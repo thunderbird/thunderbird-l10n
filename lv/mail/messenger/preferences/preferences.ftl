@@ -1218,23 +1218,76 @@ synced-acount-item-server-config = Servera konfigurācija
 synced-acount-item-filters = Filtri
 synced-acount-item-keys = OpenPGP - S/MIME
 sync-disconnected-text = Vienādo visās savās ierīcēs savus e-pasta kontus, adrešu grāmatas, kalendārus un identitātes!
+sync-disconnected-turn-on-sync = Ieslēgt vienādošanu...
 
 ## Mobile QR Export Pane
 
 qr-export-pane-header = Izgūt kontus { -brand-product-name } Mobile
+qr-export-description = Ātri pārsūtiet sava konta iestatījumus no datora uz mobilo ierīci, ģenerējot QR kodu. Atlasiet, kurus kontus iekļaut, izlemiet, vai vēlaties pārsūtīt paroli, un noskenējiet kodu ar savu mobilo ierīci. Ātri, droši un vienkārši.
+qr-export-get-app = Vai jums vēl nav { -brand-product-name } mobilajā tālrunī? <a data-l10n-name="app-link">Iegūstiet to pakalpojumā Google Play</a>.
 qr-export-create = Izveidot kvadrātkodu savu kontu izgūšanai
 qr-export-select-accounts = Atlasīt, kurus kontus izgūt:
+qr-export-no-accounts = Neredzat visus savus kontus? Daži konti var būt atspējoti, jo { -brand-product-name } tos neatbalsta operētājsistēmā Android. <a data-l10n-name="account-support-link">Atbalsts</a>
 qr-export-accounts-legend = E-pasta konti
+qr-export-select-all-accounts = Atlasīt visu
 qr-export-passwords-legend = Paroles
 qr-export-include-passwords-label = Iekļaut kontu paroles QR kodā
 qr-export-web-sign-in-note = <strong>Piezīme.</strong> Kontiem, kas izmanto tīmekļa pieteikšanos (piemēram, Gmail vai Yahoo), ir nepieciešama atkārtota autentificēšanās Tavā ierīcē.
 qr-export-private-transfer-note = <strong>Privāta pārsūtīšana:</strong> Jūsu iestatījumi un paroles tiek pārsūtītas tieši no šī datora uz jūsu tālruni. Nekas netiek nosūtīts uz Mozilla serveriem vai tajos saglabāts.
 qr-export-screen-privacy-tip = <strong>Padoms.</strong> Kamēr tiek rādīts QR kods, turiet ekrānu paslēptu no citiem.
 qr-export-security-legend = Drošība
+qr-export-include-passwords = Iekļaut visu kontu paroles
+qr-export-oauth-warning = Dažos jūsu kontos tiek izmantota autentifikācijas metode, kurai var būt nepieciešama atkārtota autentifikācija jūsu mobilajā ierīcē. Šī procesa laikā jums, iespējams, būs atkārtoti jāievada paroles.
+qr-export-security-hint = Noskenējot tālāk norādītos QR kodus, jūsu konta iestatījumi, tostarp e-pasta adrese un parole, tiks droši pārsūtīti. Procesa laikā mēs nevācam, neuzglabājam un nekopīgojam šos datus. Pārsūtīšana notiek tieši starp jūsu ierīcēm.
 qr-export-security-warning = Savai drošībai lūgums pārliecināties, ka atrodies privātā vidē, un nolasi kvadrātkodus no uzticamiem avotiem.
+qr-export-start-export = Izgūt
+# Variables:
+# $count (Number) - Total number of QR codes to step through.
+# $step (Number) - Current step number of the QR code displayed.
+qr-export-scan-progress =
+    { $count ->
+        [zero] { $step } no { $count } QR kodiem
+        [one] { $step } no { $count } QR koda
+       *[other] { $step } no { $count } QR kodiem
+    }
+# Variables:
+# $count (Number) - Total number of QR codes to step through.
+qr-export-scan-description =
+    { $count ->
+        [one] Skenējiet QR kodu ar { -brand-product-name } savā mobilajā ierīcē
+        [zero] Skenējiet QR kodus, izmantojot { -brand-product-name } savā mobilajā ierīcē
+       *[other] Skenējiet QR kodus, izmantojot { -brand-product-name } savā mobilajā ierīcē
+    }
+qr-export-scan-step1 = Izmēģiniet { -brand-product-name } mobilajām ierīcēm
+qr-export-scan-step2 = Dodieties uz iestatījumiem
+# The strong label should match https://hosted.weblate.org/translate/tb-android/settings-import/en/?checksum=bd1817a6fc9f758b&sort_by=-priority,position#translations
+qr-export-scan-step3 = Atlasiet <strong>Importēt iestatījumus</strong>
+# The strong label should match https://hosted.weblate.org/translate/tb-android/settings-import/en/?checksum=0db0b6c1d176a59b&sort_by=-priority,position#translations
+qr-export-scan-step4-revision = Pieskarieties vienumam <strong>Skenēt QR kodu</strong> un turiet tālruni virs šī koda
 qr-export-back = Atpakaļ
+qr-export-next = Nākamais
+qr-export-done = Pabeigts
+qr-export-summary-description = Konti eksportēti. Turpiniet darbu mobilajā ierīcē.
+qr-export-summary-title = Izgūšanas kopsavilkums:
+# Variables:
+# $count (Number) - Total number of QR codes shown to the user.
+qr-export-summary-qr-count =
+    { $count ->
+        [one] { $count } QR kods ģenerēts
+        [zero] Ģenerēti { $count } QR kodi
+       *[other] Ģenerēti { $count } QR kodi
+    }
+# Variables:
+# $count (Number) - Number of accounts included in the export.
+qr-export-summary-accounts =
+    { $count ->
+        [one] { $count } konts izgūts:
+        [zero] Izgūts { $count } konti:
+       *[other] Izgūti { $count } konti:
+    }
 qr-export-summary-passwords-included = Iekļautās paroles
 qr-export-summary-passwords-excluded = Vērā neņemtās paroles
+qr-export-more-accounts = Izgūt vairāk kontu
 qr-export-pane-header-mobile = Izgūt { -brand-product-name } mobilajai versijai
 qr-export-description-email-accounts = Pārsūtiet savus e-pasta kontus no šī datora uz { -brand-product-name } savā tālrunī, izmantojot QR kodu.
 qr-export-get-app-google-play = <a data-l10n-name="app-link">Iegūstiet { -brand-product-name } pakalpojumā Google Play</a>
@@ -1244,6 +1297,15 @@ qr-export-missing-accounts-support = Trūkst konta? Kontus, kas netiek atbalstī
 ## Appearance Tab
 
 appearance-category-header = Izskats
+accent-color-legend = Akcenta krāsa
+accent-color-selection-label =
+    .value = Atlasiet galvenās pogas un izcēlumu krāsu
+accent-color-label =
+    .value = Definējiet krāsu, kas tiek izmantota primārajām pogām un izceltajiem elementiem:
+accent-color-os =
+    .label = Sekojiet operētājsistēmai
+accent-color-thunderbird =
+    .label = Thunderbird zils
 appearance-view-style-select =
     .value = Izvēlieties skata stilu:
 appearance-view-style =
