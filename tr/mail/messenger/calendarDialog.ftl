@@ -160,6 +160,55 @@ calendar-event-availability-selector =
 calendar-event-availability-default = Varsayılan
 calendar-event-availability-busy = Meşgul
 calendar-event-availability-free = Müsait
+calendar-prompt-edit-confirm-button = Onayla
+calendar-event-prompt-edit-title = Etkinliği düzenle
+
+## Category controls in the event create/edit dialog.
+
+calendar-event-categories = Kategoriler
+calendar-event-add-category = Kategori ekle
+calendar-event-category-choices =
+    .aria-label = Mevcut kategoriler
+calendar-event-selected-categories =
+    .aria-label = Seçili kategoriler
+calendar-event-remaining-categories =
+    .aria-label = Kalan kategoriler
+# Variables:
+#   $category (String): The name of the category to remove.
+calendar-event-remove-category =
+    .aria-label = { $category } kategorisini kaldır
+    .title = { $category } kategorisini kaldır
+# Variables:
+#   $count (Number): The number of categories not shown in the summary.
+calendar-event-more-categories = +{ $count } tane daha
+    .aria-label =
+        { $count ->
+            [one] +{ $count } kategori daha
+           *[other] +{ $count } kategori daha
+        }
+
+## Video row in the event create/edit dialog.
+
+calendar-event-video-label = Video
+calendar-event-video-url =
+    .aria-label = Video adresi
+    .placeholder = Videonun adresini girin
+calendar-event-video-url-clear =
+    .aria-label = Video adresini temizle
+    .title = Video adresini temizle
+
+## Description controls in the event create/edit dialog.
+
+calendar-event-add-description = Açıklama ekle
+calendar-description-bold =
+    .aria-label = Kalın
+    .title = Kalın
+calendar-description-italic =
+    .aria-label = İtalik
+    .title = İtalik
+calendar-description-numbered-list =
+    .aria-label = Numaralı liste
+    .title = Numaralı liste
 
 ## These strings are formatted as a list using Intl.Listformat,
 ## resulting for example in "1 attending, 2 maybe, etc.".

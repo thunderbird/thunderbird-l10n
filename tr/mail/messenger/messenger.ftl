@@ -471,6 +471,7 @@ decrypt-and-copy-failures-multiple =
 # list, when at least one filter or action failed.
 apply-filters-failed = Süzme başarıyla tamamlanamadı. Ayrıntılar için süzgeç günlüğünü kontrol edin.
 apply-filters-failed-open-log-button = Süzgeç günlüğünü aç
+archive-message-error = Seçilen iletiler arşivlenemedi.
 
 ## Spaces toolbar
 

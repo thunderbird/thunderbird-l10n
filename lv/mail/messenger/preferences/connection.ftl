@@ -2,11 +2,22 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+connection-dialog-title = Savienojuma iestatījumi
+disable-extension-button = Atspējot paplašinājumu
+# Variables:
+#   $name (String) - The extension that is controlling the proxy settings.
+#
+# The extension-icon is the extension's icon, or a fallback image. It should be
+# purely decoration for the actual extension name, with alt="".
+proxy-settings-controlled-by-extension = Paplašinājums <img data-l10n-name="extension-icon" alt="" /> { $name } kontrolē, kā { -brand-short-name } izveido savienojumu ar internetu.
 connection-internet-proxy-legend = Savienojums ar internetu un starpniekserveris
 connection-proxy-legend = Lai piekļūtu internetam, iestatiet starpniekserverus
 proxy-type-no =
     .label = Nav starpniekservera
     .accesskey = N
+proxy-autodetect-network =
+    .label = Automātiski noteikt tīkla starpniekserveri
+    .accesskey = s
 proxy-type-wpad =
     .label = Automātiski noteikt starpniekservera iestatījumus šim tīklam
     .accesskey = A
@@ -24,6 +35,9 @@ proxy-http-label =
     .accesskey = h
 http-port-label =
     .value = Ports:
+    .accesskey = p
+proxy-https-sharing =
+    .label = Izmantojiet šo starpniekserveri drošām tīmekļa adresēm (HTTPS)
     .accesskey = p
 proxy-http-sharing =
     .label = Izmantot šo starpniekserveri arī HTTPS
@@ -46,6 +60,9 @@ proxy-socks4-label =
 proxy-socks5-label =
     .label = SOCKS v5
     .accesskey = 5
+proxy-auto-script-url =
+    .label = Automātiskās iestatīšanas skripta URL:
+    .accesskey = A
 proxy-type-auto =
     .label = Automātiskas starpniekservera iestatīšanas URL:
     .accesskey = A

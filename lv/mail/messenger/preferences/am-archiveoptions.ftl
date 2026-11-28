@@ -16,8 +16,13 @@ archive-monthly =
 keep-folder-structure =
     .label = Saglabāt arhīvā esošo vēstuļu mapju struktūru
     .accesskey = S
+recreate-inbox =
+    .label = Atjaunot iesūtnes mapi
+    .accesskey = a
 archive-example-label = Piemērs
 # This should match the default name for the "Archives" folder.
 archive-folder-name-label = Arhīvi
 # This should match the default name for the "Inbox" folder.
 inbox-folder-name-label = Iesūtne
+child-folder-name-label = Iesūtnes apakšmape
+sibling-folder-name-label = Mape vienā līmenī ar iesūtni

@@ -461,6 +461,9 @@ key-revoked-revocation-code-retired = Atslēga tika atsaukta, jo atslēga ir nov
 # $reason (String) - Key owner entered reason for revocation.
 key-revoked-revocation-reason = Atslēgas īpašnieka norādītais atsaukšanas iemesls: { $reason }
 key-do-you-accept = Vai jūs pieņemat šo atslēgu digitālo parakstu pārbaudei un ziņojumu šifrēšanai?
+# Variables:
+# $addr (String) - Email address the key claims it belongs to.
+key-verification = Pārbaudiet atslēgas pirkstu nospiedumu, izmantojot drošu saziņas kanālu, kas nav epasts, lai pārliecinātos, ka tā patiešām ir { $addr } atslēga.
 
 ## Strings enigmailMsgComposeOverlay.js
 
@@ -559,6 +562,7 @@ key-man-button-export-pub-key = Izgūt tikai &publiskās atslēgas
 key-man-button-refresh-all = &Atsvaidzināt visas atslēgas
 key-man-loading-keys = Ielādē atslēgas, lūdzu, uzgaidiet…
 ascii-armor-file = ASCII bruņotās datnes (* .asc)
+text-file = Teksta datne (*.txt)
 no-key-selected = Lai veiktu atlasīto darbību, jums jāizvēlas vismaz viena atslēga
 export-to-file = Izgūt publisko atslēgu datnē
 export-keypair-to-file = Izgūt slepeno un publisko atslēgu datnē
@@ -647,6 +651,11 @@ key-error-not-accepted-as-personal = Jūs neesat apstiprinājis, ka atslēga ar 
 
 need-online = Jūsu izvēlētā darbība nav pieejama nesaistes režīmā. Lūdzu, dodieties tiešsaistē un mēģiniet vēlreiz.
 
+## Strings used in keyRing.sys.mjs & keyLookupHelper.sys.mjs
+
+no-key-found2 = Mēs neatradām nevienu izmantojamu atslēgu, kas atbilstu norādītajiem meklēšanas kritērijiem.
+no-update-found = Jums jau ir atslēgas, kas tika atrastas tiešsaistē.
+
 ## Strings used in keyRing.sys.mjs
 
 fail-key-extract = Kļūda - atslēgas izvilkšanas komanda neizdevās
@@ -658,6 +667,9 @@ fail-key-import = Kļūda - atslēgas importēšana neizdevās
 # $output (String) - File that writing was attempted to.
 file-write-failed = Neizdevās ierakstīt datnē { $output }
 no-pgp-block = Kļūda - nav atrasts derīgs bruņots OpenPGP datu bloks
+# Variables:
+# $fingerprints (String) - A comma-separated list of fingerprints, either one or multiple, for example "ABCDEF7890ABCDEF7890ABCDEF7890ABCDEF7890, 0123456789012345678901234567890123456789"
+imported-secret-with-unsupported-features = Dažas no importētajām slepenajām atslēgām reklamē neatbalstītu funkciju. Ja izmantojat šādu atslēgu kā savu personīgo atslēgu, korespondenti var jums nosūtīt epastus vai publiskās atslēgas nesaderīgā formātā. Tas ietekmē importētās slepenās atslēgas ar šādiem pirkstu nospiedumiem: { $fingerprints }.
 help-button = Palīdzība
 
 ## Strings used in trust.sys.mjs
