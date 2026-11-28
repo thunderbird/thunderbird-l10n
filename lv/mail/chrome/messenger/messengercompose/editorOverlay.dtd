@@ -38,7 +38,7 @@
 <!-- Font Face SubMenu -->
 <!ENTITY FontFaceSelect.tooltip "Izvēlieties fontu">
 <!ENTITY fontfaceMenu.label "Fonts">
-<!ENTITY fontfaceMenu.accesskey "F">
+<!ENTITY fontfaceMenu.accesskey "D">
 <!ENTITY fontVarWidth.label "Dažāds platums">
 <!ENTITY fontVarWidth.accesskey "D">
 <!ENTITY fontFixedWidth.label "Vienāds platums">
