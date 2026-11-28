@@ -35,18 +35,31 @@ toolbar-get-all-messages-menuitem =
 ## Unified Toolbar customization
 
 customize-title = Pielāgot rīkjoslas
+customize-space-tab-addressbook = Adrešu grāmata
+    .title = Adrešu grāmata
 customize-space-tab-calendar = Kalendārs
     .title = Kalendārs
 customize-space-tab-tasks = Uzdevumi
     .title = Uzdevumi
+customize-space-tab-chat = Tērzēšana
+    .title = Tērzēšana
 customize-space-tab-settings = Iestatījumi
     .title = Iestatījumi
+customize-restore-default = Atjaunot noklusējuma
 customize-change-appearance = Mainīt izskatu
+customize-button-style-label = Pogas stils:
 customize-button-style-icons-beside-text-option = Ikonas blakus tekstam
+customize-button-style-icons-above-text-option = Ikonas virs teksta
+customize-button-style-icons-only-option = Tikai ikonas
+customize-button-style-text-only-option = Tikai teksts
 customize-cancel = Atcelt
+customize-save = Saglabāt
+customize-unsaved-changes = Nesaglabātās izmaiņas citās vietās
 customize-search-bar2 =
     .label = Meklēšanas rīkjoslas pogas
     .placeholder = Meklēšanas rīkjoslas pogas…
+customize-spaces-tabs =
+    .aria-label = Vietas
 customize-palette-tasks-specific-title = Pieejams tikai Uzdevumu laukā
 customize-palette-settings-specific-title = Pieejams tikai iestatījumu vietai
 

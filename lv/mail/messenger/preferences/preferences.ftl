@@ -1048,7 +1048,11 @@ email-e2ee-key-servers-intro =
     Tas ļauj publicēt savu publisko atslēgu un atrast un atjaunināt citu lietotāju atslēgas.
 email-e2ee-key-servers-use-following = Izmantojiet šādus atslēgu serverus:
 email-e2ee-key-servers-add = Pievienot…
+email-e2ee-key-servers-reset = Atiestatīt serveru sarakstu
 email-e2ee-key-servers-add-title = Pievienot atslēgu serveri
+email-e2ee-key-servers-add-text = Ievadiet pievienojamā atslēgu servera URL.
+email-e2ee-key-servers-add-failed-title = Atslēgu servera pievienošana neizdevās
+email-e2ee-key-servers-add-failed-text = Nevarēja izveidot savienojumu ar atslēgu serveri norādītajā URL.
 
 ## Chat Tab
 
@@ -1118,6 +1122,8 @@ chat-browse-sound-button =
 theme-label =
     .value = Tēma:
     .accesskey = T
+style-mail =
+    .label = { -brand-short-name }
 style-bubbles =
     .label = Burbuļi
 style-dark =
@@ -1132,6 +1138,19 @@ no-preview-description = Šī tēma nav derīga vai pašlaik nav pieejama (atsp�
 chat-variant-label =
     .value = Variants:
     .accesskey = V
+# This is used to determine the width of the search field in about:preferences,
+# in order to make the entire placeholder string visible
+#
+# Please keep the placeholder string short to avoid truncation.
+#
+# Notice: The value of the `.style` attribute is a CSS string, and the `width`
+# is the name of the CSS property. It is intended only to adjust the element's width.
+# Do not translate.
+search-preferences-input2 =
+    .placeholder = Atrast iestatījumos
+    .style = width: 15.4em
+managed-by-organization-notice = { -brand-short-name } pārvalda organizācija.
+managed-notice = Jūsu organizācija pārvalda { -brand-short-name } .
 chat-theme-preview-default =
     .label = Noklusējums
 chat-theme-preview-nick-1 = Andris
@@ -1145,17 +1164,32 @@ chat-theme-preview-message-3 = Es izmēģinu { -brand-short-name }. ;-)
 ## Settings UI Search Results
 
 search-results-header = Meklēšanas iznākums
+# `<span data-l10n-name="query"></span>` will be replaced by the search term.
+search-results-empty-message2 =
+    { PLATFORM() ->
+        [windows] Atvainojiet! Iestatījumos nav rezultātu vaicājumam “<span data-l10n-name="query"></span>”.
+       *[other] Atvainojiet! Iestatījumos nav rezultātu vaicājumam “<span data-l10n-name="query"></span>”.
+    }
 search-results-help-link = Vajadzīga palīdzība? Apmeklē <a data-l10n-name="url">{ -brand-short-name } atbalsta vietni</a>!
 
 ## Sync Tab
 
+sync-signedout-caption = Paņem tīmekli sev līdz
 sync-signedout-description = Vienādo savus kontus, adrešu grāmatas, kalendārus, papildinājumus un iestatījumus visās savās ierīcēs!
 # Note: "Sync" represents the Firefox Sync product so it shouldn't be translated.
 sync-signedout-account-signin-btn = Pieteikties Sync…
+sync-pane-header = Vienādot
+# Variables:
+# $userEmail (String) - The email logged into Sync.
+sync-pane-email-not-verified = “{ $userEmail }” nav verificēts.
 # Variables:
 # $userEmail (String) - The email logged into Sync.
 sync-signedin-login-failure = Lūgums pieteikties, lai atjaunotu savienojumu ar “{ $userEmail }”
+sync-pane-resend-verification = Atkārtoti nosūtīt verifikāciju
 sync-pane-sign-in = Pieteikties
+sync-pane-remove-account = Noņemt kontu
+sync-pane-edit-photo =
+    .title = Mainīt profila attēlu
 sync-pane-cancel = Atcelt
 show-synced-learn-more = Uzzināt vairāk…
 show-synced-item-address = Adrešu grāmatas
@@ -1188,10 +1222,102 @@ qr-export-missing-accounts-support = Trūkst konta? Kontus, kas netiek atbalstī
 ## Appearance Tab
 
 appearance-category-header = Izskats
+appearance-view-style-select =
+    .value = Izvēlieties skata stilu:
+appearance-view-style =
+    .value = Skata stils:
+appearance-radio-table =
+    .label = Tabulas skats
+appearance-radio-card-view =
+    .label = Kartītes skats
+card-view-options-legend = Kartīšu skata iestatījumi
+appearance-radio-cards =
+    .label = Kartīšu skats
+cards-view-legend = Kartīšu skata iestatījumi
+table-view-legend = Tabulas skata iestatījumi
+appearance-card-rows =
+    .value = Rindu skaits:
+appearance-card-style-3 =
+    .label = 3 rindas
+appearance-card-style-2 =
+    .label = 2 rindas
+default-message-list-sorting-legend = Kārtošana un pavedienu veidošana
+default-message-list-new-folders-description = Atlasīt noklusējuma kārtošanas un pavedienu veidošanas opcijas jaunām mapēm
+default-message-list-description = Definējiet jaunizveidoto mapju noklusējuma kārtošanas un pavedienu iestatīšanas opcijas.
+default-flag-label =
+    .value = Noklusējuma pavedienu veidošana:
+default-flag-unthreaded =
+    .label = Bez pavedieniem
+default-flag-threaded =
+    .label = Pavedienos
+default-flag-grouped =
+    .label = Grupēts pēc kārtošanas
+default-sort-by-label = Kārtot ziņojumus pēc:
+default-sort-label = Noklusējuma kārtošana pēc:
+default-sort-date =
+    .label = Datums
+default-sort-subject =
+    .label = Tēma
+default-sort-from =
+    .label = No
+default-sort-id =
+    .label = ID
+default-sort-thread =
+    .label = Pavediens
+default-sort-priority =
+    .label = Prioritāte
+default-sort-status =
+    .label = Statuss
+default-sort-size =
+    .label = Izmērs
+default-sort-star =
+    .label = Zvaigzne
+default-sort-unread =
+    .label = Lasīt
+default-sort-recipient =
+    .label = Saņēmējs
+default-sort-location =
+    .label = Atrašanās vieta
+default-sort-tags =
+    .label = Birkas
+default-sort-spam =
+    .label = Surogātpasta statuss
+default-sort-attachments =
+    .label = Pielikumi
+default-sort-account =
+    .label = Konts
+default-sort-received =
+    .label = Pieprasījums saņemts
+default-sort-correspondents =
+    .label = Korespondenti
+default-order-label = Noklusējuma kārtošanas secība
 default-sort-newest-bottom =
     .label = Jaunākie ziņojumi apakšā
 default-sort-new-messages-top =
     .label = Jaunākie ziņojumi augšpusē
+apply-view-settings-label = Lietojiet šos skata iestatījumus:
+apply-view-settings-to-all-folders-button =
+    .label = Visas mapes un apakšmapes
+    .accesskey = V
+select-apply-sort-folders-button =
+    .label = Atlasīt mapes
+    .accesskey = A
+default-sort-ascending =
+    .label = Augoši
 default-sort-ascending-description = Jauni ziņojumi apakšā
+default-sort-descending =
+    .label = Dilstoši
 default-sort-descending-description = Jauni ziņojumi augšpusē
+apply-thread-sort-label = Pavedienu veidošanas un kārtošanas iestatījumu izplatīšana uz:
+apply-sort-to-all-button =
+    .label = Visas esošās mapes
+    .accesskey = V
+choose-apply-sort-button =
+    .label = Izvēlēties...
+    .accesskey = I
+apply-current-view-to-folder =
+    .label = Mape…
+apply-current-view-to-folder-children =
+    .label = Mapei un tās apakšmapēm…
+apply-changes-prompt-title = Pielietot izmaiņas?
 apply-changes-prompt-message = Pielietot pašreizējos pavedienu veidošanas un kārtošanas iestatījumus visām mapēm?
