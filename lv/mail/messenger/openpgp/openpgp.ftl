@@ -365,12 +365,37 @@ openpgp-passphrase-status-unprotected = Neaizsargāts
 openpgp-passphrase-status-primary-password = Aizsargāts ar { -brand-short-name } galveno paroli
 openpgp-passphrase-status-user-passphrase = Aizsargāts ar paroli
 openpgp-passphrase-instruction-unprotected = Iestatiet paroli, lai aizsargātu šo atslēgu
+openpgp-passphrase-instruction-primary-password = Varat arī aizsargāt šo atslēgu ar atsevišķu paroli.
+openpgp-passphrase-instruction-user-passphrase = Atbloķējiet šo atslēgu, lai mainītu tās aizsardzības līmeni.
+openpgp-passphrase-unlock = Atslēgt
+openpgp-passphrase-unlocked = Atslēga sekmīgi atsaukta.
 openpgp-passphrase-unlock-failed = Atslēgu vai atslēgai pakārtotās daļas nevarēja atslēgt.
+openpgp-remove-protection = Noņemt paroles aizsardzību
+openpgp-use-primary-password = Noņemiet paroli un aizsargājiet ar primāro paroli
+openpgp-passphrase-new = Jauna parole
+openpgp-passphrase-new-repeat = Apstiprināt jauno paroli
+openpgp-passphrase-set = Iestatīt paroli
+openpgp-passphrase-change = Mainīt paroli
 openpgp-copy-cmd-label =
     .label = Kopēt
 
 ## e2e encryption settings
 
+#   $identity (String) - the email address of the currently selected identity
+openpgp-description-no-key = { -brand-short-name } nav personīgās OpenPGP atslēgas priekš <b>{ $identity } </b>
+#   $count (Number) - the number of configured keys associated with the current identity
+#   $identity (String) - the email address of the currently selected identity
+openpgp-description-has-keys =
+    { $count ->
+        [one] Atrastas { -brand-short-name } personīgās OpenPGP atslēga, kas saistītas ar <b>{ $identity } </b>
+        [zero] Atrastas { -brand-short-name } personīgās OpenPGP atslēgas, kas saistītas ar <b>{ $identity } </b>
+       *[other] Atrastas { -brand-short-name } personīgās OpenPGP atslēgas, kas saistītas ar <b>{ $identity } </b>
+    }
+#   $key (String) - the currently selected OpenPGP key
+openpgp-selection-status-have-key = Jūsu pašreizējā konfigurācijā tiek izmantots atslēgas ID <b>{ $key } </b>
+#   $key (String) - the currently selected OpenPGP key
+#   $when (String) - the relative date when the OpenPGP key will expire e.g. "in 20 days"
+openpgp-selection-status-expiring-soon = Jūsu pašreizējā konfigurācijā tiek izmantota atslēga <b>{ $key } </b>, kuras derīguma termiņš beigsies { $when }. Lai atslēga būtu derīga, lūdzu, apsveriet iespēju pagarināt atslēgas derīguma termiņu jau tagad.
 #   $key (String) - the currently selected OpenPGP key
 openpgp-selection-status-error = Jūsu pašreizējos iestatījumos tiek izmantota atslēga <b>{ $key }</b>, kurai ir beidzies derīgums.
 openpgp-add-key-button =
@@ -386,10 +411,18 @@ openpgp-keygen-external-success = Ārējas GnuPG atslēgas ID ir saglabāts!
 openpgp-radio-none =
     .label = Nav
 openpgp-radio-none-desc = Neizmantot OpenPGP šai identitātei.
+openpgp-radio-key-not-usable = Šo atslēgu nevar izmantot kā personīgo atslēgu, jo trūkst slepenās atslēgas!
+openpgp-radio-key-not-accepted = Lai izmantotu šo atslēgu, tā jāapstiprina kā personīgā atslēga!
+openpgp-radio-key-not-found = Šo atslēgu nevarēja atrast! Ja vēlaties to izmantot, tā jāimportē uz { -brand-short-name }.
 #   $date (String) - the future expiration date of when the OpenPGP key will expire
 openpgp-radio-key-expires = Derīgums: { $date }
 #   $date (String) - the past expiration date of when the OpenPGP key expired
 openpgp-radio-key-expired = Nederīga no: { $date }
+openpgp-key-expires-within-6-months-icon =
+    .title = Atslēgas derīguma termiņš beigsies mazāk nekā pēc 6 mēnešiem
+openpgp-key-has-expired-icon =
+    .title = Atslēgas derīguma termiņš beidzies
+openpgp-suggest-publishing-key = Publiskās atslēgas publicēšana atslēgu serverī ļauj citiem to atklāt.
 openpgp-key-expand-section =
     .tooltiptext = Papildu informācija
 openpgp-key-revoke-title = Atsaukt atslēgu
@@ -421,6 +454,12 @@ key-does-not-expire = Atslēga der mūžīgi
 key-expired-date = Atslēgas derīgums beidzās: { $keyExpiry }
 key-expired-simple = Atslēga ir beigusies
 key-revoked-simple = Atslēga ir atsaukta
+key-revoked-revocation-code-superseded = Atslēga tika atsaukta, jo atslēga ir aizstāta.
+key-revoked-revocation-code-compromised = Atslēga tika atsaukta, jo atslēgas materiāls ir apdraudēts.
+key-revoked-revocation-code-retired = Atslēga tika atsaukta, jo atslēga ir novecojusi un vairs netiek izmantota.
+# Variables:
+# $reason (String) - Key owner entered reason for revocation.
+key-revoked-revocation-reason = Atslēgas īpašnieka norādītais atsaukšanas iemesls: { $reason }
 key-do-you-accept = Vai jūs pieņemat šo atslēgu digitālo parakstu pārbaudei un ziņojumu šifrēšanai?
 
 ## Strings enigmailMsgComposeOverlay.js
