@@ -474,6 +474,15 @@ no-reply-reply-anyway-button = Atbildēt jebkurā gadījumā
 
 ## error messages
 
+# Variables:
+# $failures (Number) - Number of messages that could not be decrypted.
+# $total (Number) - Total number of messages that were attempted to be decrypted.
+decrypt-and-copy-failures-multiple =
+    { $failures ->
+        [zero] { $failures } no { $total } ziņojumiem nevarēja atšifrēt un netika nokopēti.
+        [one] { $failures } no { $total } ziņojumiem nevarēja atšifrēt un netika nokopēti.
+       *[other] { $failures } no { $total } ziņojumiem nevarēja atšifrēt un netika nokopēti.
+    }
 # Shown once at the end of a filter run the user started from the message
 # list, when at least one filter or action failed.
 apply-filters-failed = Atsijātāja izpilde beidzās nesekmīgi. Vairāk ir atrodams atsijātāju žurnālā.
@@ -491,32 +500,85 @@ spaces-toolbar-element =
     .aria-description = Stateniska rīkjosla, lai pārslēgtos starp dažādām vietām. Bultu taustiņi ir izmantojami, lai pārvietotos starp pieejamajām pogām.
     .aria-label = Vietu rīkjosla
     .toolbarname = Vietu rīkjosla
+spaces-toolbar-button-mail2 =
+    .title = Pasts
+spaces-toolbar-button-address-book2 =
+    .title = Adrešu grāmata
 spaces-toolbar-button-calendar2 =
     .title = Kalendārs
 spaces-toolbar-button-tasks2 =
     .title = Uzdevumi
+spaces-toolbar-button-chat2 =
+    .title = Tērzēšana
+spaces-toolbar-button-overflow =
+    .title = Citas telpas…
 spaces-toolbar-button-settings2 =
     .title = Iestatījumi
+spaces-toolbar-button-hide =
+    .title = Paslēpt atstarpju rīkjoslu
+spaces-toolbar-button-show =
+    .title = Rādīt atstarpju rīkjoslu
+spaces-context-new-tab-item =
+    .label = Atvērt jaunā cilnē
+spaces-context-new-window-item =
+    .label = Atvērt jaunā logā
+# Variables:
+# $tabName (String) - The name of the tab this item will switch to.
+spaces-context-switch-tab-item =
+    .label = Pārslēgties uz { $tabName }
 settings-context-open-settings-item2 =
     .label = Iestatījumi
 settings-context-open-accounts-item =
     .label = Konti
 settings-context-open-account-settings-item2 =
     .label = Konta iestatījumi
+settings-context-open-addons-item2 =
+    .label = Paplašinājumi un motīvi
 
 ## Spaces toolbar pinned tab menupopup
 
+spaces-toolbar-pinned-tab-button =
+    .tooltiptext = Vietu izvēlne
+spaces-pinned-button-menuitem-mail2 =
+    .label = { spaces-toolbar-button-mail2.title }
 spaces-pinned-button-menuitem-address-book2 =
     .label = { spaces-toolbar-button-address-book2.title }
+spaces-pinned-button-menuitem-calendar2 =
+    .label = { spaces-toolbar-button-calendar2.title }
 spaces-pinned-button-menuitem-tasks2 =
     .label = { spaces-toolbar-button-tasks2.title }
+spaces-pinned-button-menuitem-chat2 =
+    .label = { spaces-toolbar-button-chat2.title }
 spaces-pinned-button-menuitem-settings2 =
     .label = { spaces-toolbar-button-settings2.title }
+spaces-pinned-button-menuitem-show =
+    .label = { spaces-toolbar-button-show.title }
+# Variables:
+# $count (Number) - Number of unread messages.
+chat-button-unread-messages = { $count }
+    .title =
+        { $count ->
+            [one] Viens nelasīts ziņojums
+            [zero] { $count } nelasītas ziņas
+           *[other] { $count } nelasītas ziņas
+        }
 
 ## Spaces toolbar customize panel
 
 menuitem-customize-label =
     .label = Pielāgot…
+spaces-customize-background-color = Fona krāsa
+spaces-customize-icon-color = Pogas krāsa
+# The background color used on the buttons of the spaces toolbar when they are
+# `current`, meaning the related space/tab is active and visible.
+spaces-customize-accent-background-color = Atlasītās pogas fona krāsa
+# The icon color used on the buttons of the spaces toolbar when they are
+# `current`, meaning the related space/tab is active and visible.
+spaces-customize-accent-text-color = Atlasītā pogas krāsa
+spaces-customize-button-restore = Atjaunot sākotnējos
+    .accesskey = s
+customize-panel-button-save = Gatavs
+    .accesskey = G
 
 ## Quick Filter Bar
 
@@ -529,6 +591,25 @@ quick-filter-bar-toggle =
 # This should match quick-filter-bar-search-shortcut in about3Pane.ftl.
 quick-filter-bar-show =
     .key = k
+
+## OpenPGP
+
+openpgp-forget = Aizmirstiet OpenPGP paroles
+
+## Quota panel.
+
+# Variables:
+#   $percent (Number) - Usage percentage of the assigned IMAP quota.
+#   $usage (String) - Current quota usage (may include unit)
+#   $limit (String) - Current quota limit (may include unit)
+quota-panel-percent-used = { $percent }% pilns
+    .title = IMAP kvota: izmantota { $usage } no kopējās summas { $limit }
+
+## Sort menu.
+
+sort-by-spam-status =
+    .label = Surogātpasta statuss
+    .accesskey = r
 
 ## Message menu.
 
