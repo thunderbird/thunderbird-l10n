@@ -148,3 +148,21 @@ toolbar-throbber =
 toolbar-create-contact-label = Jauns kontakts
 toolbar-create-contact =
     .title = Izveidot jaunu kontaktu
+toolbar-add-address-book-label = Pievienot adrešu grāmatu
+toolbar-add-address-book =
+    .title = Pievienot adrešu grāmatu
+toolbar-create-list-label = Jauns saraksts
+toolbar-create-list =
+    .title = Izveidot jaunu adresātu sarakstu
+toolbar-import-contacts-label = Ievietot
+toolbar-import-contacts =
+    .title = Ievietot kontaktus no datnes
+
+## New Address Book popup items
+
+toolbar-new-address-book-popup-add-js-address-book =
+    .label = Pievienot lokālo adrešu grāmatu
+toolbar-new-address-book-popup-add-carddav-address-book =
+    .label = Pievienot CardDAV adrešu grāmatu
+toolbar-new-address-book-popup-add-ldap-address-book =
+    .label = Pievienot LDAP adrešu grāmatu

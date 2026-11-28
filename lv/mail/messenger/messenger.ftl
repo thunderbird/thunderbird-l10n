@@ -567,6 +567,7 @@ chat-button-unread-messages = { $count }
 
 menuitem-customize-label =
     .label = Pielāgot…
+spaces-customize-panel-title = Vietu rīkjoslas iestatījumi
 spaces-customize-background-color = Fona krāsa
 spaces-customize-icon-color = Pogas krāsa
 # The background color used on the buttons of the spaces toolbar when they are

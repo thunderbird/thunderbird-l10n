@@ -258,7 +258,7 @@ message-alias-removed = { $user } noņēma { $addresses } kā šīs telpas alter
 #    $removedAddresses is a comma delimited list of removed addresses.
 #    $addedAddresses is a comma delmited list of added addresses.
 message-alias-removed-and-added = Lietotājs { $user } noņēma { $removedAddresses } un pievienoja { $addedAddresses } kā šīs telpas adresi.
-message-space-not-supported = Šī telpa nav atbalstīta.
+message-space-not-supported = Šī telpa nav atbalstīta Vietās.
 message-encryption-start = Šīs sarunas ziņojumi tagad ir pilnībā šifrēti.
 #    $user is the name of the user who sent the verification request.
 #    $userReceiving is the name of the user that is receiving the verification request.
