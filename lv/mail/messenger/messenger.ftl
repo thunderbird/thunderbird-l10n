@@ -458,6 +458,19 @@ addon-removal-confirmation-button = Noņemt
 #  $name (String): The name of the add-on that will be removed.
 addon-removal-confirmation-message = Vai noņemt { $name }, kā arī tā konfigurāciju un datus no { -brand-short-name }?
 caret-browsing-prompt-title = Pārlūkošana ar kursoru
+caret-browsing-prompt-text = Nospiežot taustiņu F7, tiek ieslēgta vai izslēgta taustiņpārlūkošana. Šī funkcija ievieto pārvietojamu kursoru noteiktā saturā, ļaujot atlasīt tekstu, izmantojot tastatūru. Vai vēlaties ieslēgt taustiņpārlūkošanu?
+caret-browsing-prompt-check-text = Nejautājiet vēlreiz.
+repair-text-encoding-button =
+    .label = Labot teksta kodējumu
+    .tooltiptext = Uzminiet pareizo teksta kodējumu no ziņojuma satura
+
+## no-reply handling
+
+no-reply-title = Atbilde netiek atbalstīta
+# Variables:
+# $email (String) - Email address the reply will be sent to. Example: "noreply@example.com"
+no-reply-message = Atbildes adrese ({ $email }) nešķiet uzraudzīta adrese. Visticamāk, neviens nelasīs ziņojumus uz šo adresi.
+no-reply-reply-anyway-button = Atbildēt jebkurā gadījumā
 
 ## error messages
 
