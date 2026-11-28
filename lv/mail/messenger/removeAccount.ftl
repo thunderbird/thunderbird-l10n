@@ -34,3 +34,41 @@ remove-outgoing-servers-checkbox =
             [one] Noņemt { $count } izejošo serveri
            *[other] Noņemt { $count } izejošos serverus
         }
+# Variables:
+# $count (Number) - The number of address books to be removed.
+remove-address-books-checkbox =
+    .label =
+        { $count ->
+            [one] Noņemt adrešu grāmatu
+            [zero] Noņemt { $count } adrešu grāmatas
+           *[other] Noņemt { $count } adrešu grāmatas
+        }
+# Variables:
+# $count (Number) - The number of calendars to be removed.
+remove-calendars-checkbox =
+    .label =
+        { $count ->
+            [one] Noņemt kalendāru
+            [zero] Noņemt { $count } kalendārus
+           *[other] Noņemt { $count } kalendārus
+        }
+# Variables:
+# $count (Number) - The number of passwords to be removed.
+remove-passwords-checkbox =
+    .label =
+        { $count ->
+            [one] Noņemt paroli
+            [zero] Noņemt { $count } paroles
+           *[other] Noņemt { $count } paroles
+        }
+# Variables:
+# $count (Number) - The number of OAuth tokens to be removed.
+remove-oauth-tokens-checkbox =
+    .label =
+        { $count ->
+            [one] Noņemt OAuth pilnvaru
+            [zero] Noņemt { $count } OAuth pilnvaras
+           *[other] Noņemt { $count } OAuth pilnvaras
+        }
+remove-account-progress-success = Konts ir veiksmīgi noņemts.
+remove-account-progress-failure = Kaut kas nogāja greizi! Neizdevās pabeigt konta noņemšanu.
