@@ -52,10 +52,24 @@ proxy-type-auto =
 proxy-reload-label =
     .label = Pārlādēt
     .accesskey = P
+no-proxy-addresses-label =
+    .value = Neizmantojiet starpniekserveri šīm adresēm:
+    .accesskey = s
 no-proxy-label =
     .value = Bez starpnieka:
     .accesskey = b
 no-proxy-example = Piemēram: .mozilla.org, .net.nz, 192.168.1.0/24
+# Do not translate "localhost", "127.0.0.1/8" and "::1". (You can translate "and".)
+connection-proxy-local-network-desc = Vietējā tīkla savienojumi (piemēram, localhost) nekad neizmanto starpniekserveri.
+proxy-auto-login-saved-password =
+    .label = Automātiska pieteikšanās, ja parole ir saglabāta
+    .tooltiptext = Šī iespēja nemanot autentificēs jūs starpniekserveros, kuriem jums ir saglabāta parole. Ja autentifikācija neizdosies, jums tiks parādīts autentifikācijas logs.
+    .accesskey = i
+proxy-socks-remote-dns =
+    .label = Maršrutēt domēna pieprasījumus (DNS), izmantojot SOCKS v5 starpniekserveri
+    .accesskey = d
+# Do not translate "localhost", "127.0.0.1/8" and "::1". (You can translate "and".)
+connection-proxy-noproxy-localhost-desc-2 = Savienojumi ar localhost, 127.0.0.1/8 un ::1 nekad netiek veidoti, izmantojot starpniekserveri.
 proxy-password-prompt =
     .label = Nerādīt autentificēšanās uzvedni, ja ir saglabāta parole
     .tooltiptext = Šī iespēja nemanot autentificēs Tevi starpniekserveros, kuriem saglabāti pieteikšanās dati. Ja autentificēšanās neizdosies, tiks parādīta uzvedne.

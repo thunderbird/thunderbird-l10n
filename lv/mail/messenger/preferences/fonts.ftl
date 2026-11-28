@@ -2,18 +2,26 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+fonts-dialog-title = Fonti
 # Variables:
 #   $name {string, "Arial"} - Name of the default font
 fonts-label-default =
     .label = Noklusējums ({ $name })
 fonts-label-default-unnamed =
     .label = Noklusējums
+fonts-character-set-legend =
+    .value = Rakstzīmju kopa:
+    .accesskey = t
+font-main-style-label =
+    .value = Galvenais fonta stils:
+    .accesskey = f
 fonts-language-legend =
     .value = Fonti:
     .accesskey = t
 fonts-proportional-label =
     .value = Proporcionāli:
     .accesskey = P
+text-font-options-dialog-title = Teksta un fonta iestatījumi
 
 ## Languages
 
@@ -83,12 +91,18 @@ default-font-serif =
     .label = Serif
 default-font-sans-serif =
     .label = Sans Serif
+font-size-proportional-label =
+    .value = Izmērs:
+    .accesskey = z
 font-size-monospace-label =
     .value = Lielums:
     .accesskey = i
 font-serif-label =
     .value = Serif:
     .accesskey = S
+sans-serif-font-label =
+    .value = Sans-serif fonts:
+    .accesskey = n
 font-sans-serif-label =
     .value = Sans-serif
     .accesskey = n
@@ -110,9 +124,13 @@ use-document-fonts-checkbox =
 use-fixed-width-plain-checkbox =
     .label = Vienkārša teksta ziņām izmantot vienāda platuma fontu
     .accesskey = V
+message-font-permissions-legend = Ziņojuma fontu piekļuves atļaujas
 allow-incoming-fonts-checkbox =
     .label = Ļaut ienākošajiem ziņojumiem izmantot savus fontus
     .accesskey = s
+display-fixed-width-plain-checkbox =
+    .label = Vienkārša teksta ziņojumu attēlošana fiksēta platuma fontā
+    .accesskey = f
 
 ## Language settings
 

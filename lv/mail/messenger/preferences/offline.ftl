@@ -3,10 +3,23 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 offline-dialog-title = Nesaistes iestatījumi
+autodetect-connection-label =
+    .label = Automātiski pārslēgt režīmus, kad tiek atrasts interneta savienojums
+    .accesskey = d
 offline-startup-label = Kad atver { -brand-short-name }
+status-radio-last-used =
+    .label = Izmantot pēdējo izmantoto savienojuma režīmu
+    .accesskey = u
+status-radio-ask-connect =
+    .label = Jautāt, vai izveidot savienojumu tiešsaistē
+    .accesskey = j
+status-radio-start-online =
+    .label = Sākt tiešsaistē
+    .accesskey = t
 status-radio-start-offline =
     .label = Sākt bezsaistē
     .accesskey = S
+going-online-prompt = Sūtiet ziņojumus, kas gaida jūsu Izsūtnē
 going-online-send =
     .label = Jā, sūtīt automātiski
     .accesskey = J
