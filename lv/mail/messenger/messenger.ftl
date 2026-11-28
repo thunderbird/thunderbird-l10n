@@ -623,6 +623,27 @@ menu-mark-not-spam =
     .accesskey = n
 mark-not-junk-key =
     .key = j
+menu-recalculate-spam-score =
+    .label = Palaist surogātpasta kontroles
+    .accesskey = r
+menu-run-spam-on-folder =
+    .label = Palaist surogātpasta kontroles mapē
+    .accesskey = r
+menu-delete-spam =
+    .label = Dzēst mapē kā surogātpastu atzīmētās vēstules
+    .accesskey = D
+
+## Folder pane context.
+
+folder-context-empty-spam =
+    .label = Iztukšot surogātpastu
+    .accesskey = I
+
+## Thread pane.
+
+column-status-spam =
+    .label = Surogātpasta statuss
+    .tooltiptext = Kārtot pēc mēstuļu statusa
 
 ## Message header.
 
@@ -632,11 +653,16 @@ header-spam-button =
 
 ## Actions for the New Mail Notification
 
+mark-as-read-action = Atzīmēt kā lasītu
 delete-action = Izdzēst
+mark-as-starred-action = Atzīmēt ar zvaigznīti
 mark-as-spam-action = Atzīmēt kā mēstuli
+archive-action = Arhīvs
 
 ## Message list.
 
+menuitem-label-spam-score-origin =
+    .label = Surogātpasta vērtējuma izcelsme
 menuitem-label-spam-percentage =
     .label = Surogātpasta procentuālā daļa
 menuitem-label-spam-status =
