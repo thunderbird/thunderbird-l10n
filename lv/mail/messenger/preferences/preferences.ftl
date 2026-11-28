@@ -387,6 +387,10 @@ use-service =
     .accesskey = f
 cross-user-udpate-warning = Izmantojot šo { -brand-short-name } uzstādījumu, šis iestatījums tiks piemērots visiem Windows kontiem un { -brand-short-name } profiliem.
 networking-legend = Savienojums
+connection-config-description = Kontrolējiet, kā { -brand-short-name } izveido savienojumu ar internetu.
+connection-options-button =
+    .label = Savienojuma iespējas…
+    .accesskey = i
 offline-mode-legend = Bezsaistes režīms
 offline-settings-label = Bezsaistes iestatījumi
 proxy-config-description = Iestati, kā { -brand-short-name } izveido savienojumu ar internetu
@@ -398,6 +402,7 @@ offline-settings = Mainīt nesaistes iestatījumus
 offline-settings-button =
     .label = Bezsaistē...
     .accesskey = B
+temporary-storage-legend = Pagaidu uzglabāšana
 # Variables:
 #   $size (String) - The amount of disk space used.
 #   $unit (String) - The unit used to describe the amount of disk space.
@@ -405,10 +410,19 @@ actual-disk-cache-size =
     .value = Kešatmiņa šobrīd aizņem { $size } { $unit } diska vietas
 actual-disk-cache-size-calculating =
     .value = Aprēķina kešatmiņas lielumu…
+offline-compact-remove-deleted =
+    .label = Noņemiet datus no mapēm, kad tās jau ir izdzēstas, lai atbrīvotu vietu krātuvē.
+    .accesskey = a
+offline-compact-ask-cleanup =
+    .label = Jautāt pirms mapju tīrīšanas
+    .accesskey = p
 diskspace-legend = Diska vieta
 offline-compact-folder =
     .label = Kad saglabātas, sablīvēt visas mapes
     .accesskey = s
+offline-compact-folder-automatically =
+    .label = Vienmēr jautāt pirms mapju saspiešanas
+    .accesskey = j
 compact-folder-size =
     .value = Kopā MB
 
@@ -419,6 +433,7 @@ compact-folder-size =
 use-cache-before =
     .value = Izmantot līdz
     .accesskey = l
+use-temp-storage-after = MB vietas pagaidu failiem
 use-cache-after = MB vietas kešatmiņai
 
 ##
@@ -429,18 +444,25 @@ smart-cache-label =
 clear-cache-button =
     .label = Notīrīt tagad
     .accesskey = N
+clear-cache-shutdown-label =
+    .label = Notīrīt kešatmiņu izslēgšanas laikā
+    .accesskey = t
 underline-text-links-label =
     .label = Ziņojumos pasvītrot teksta saites
     .accesskey = k
 always-underline-links =
     .label = Vienmēr pasvītrot saites
     .accesskey = V
+font-legend = Fonti
 default-font-label =
     .value = Noklusējuma fonts:
     .accesskey = N
 default-size-label =
     .value = Izmērs:
     .accesskey = I
+customize-fonts-button =
+    .label = Pielāgot fontus…
+    .accesskey = f
 font-options-button =
     .label = Paplašināti…
     .accesskey = z
@@ -474,8 +496,12 @@ smaller-size-item =
 quoted-text-color =
     .label = Krāsa:
     .accesskey = K
+search-content-types =
+    .placeholder = Meklēt pēc satura veida
 search-handler-table =
     .placeholder = Atsijāt satura veidus un darbības
+type-column-header = Satura veids
+action-column-header = Darbība
 download-folder-desktop = Darbvirsma
 download-folder-system = Manas lejupielādes
 download-choose-folder-title = Izvēlēties mapi
@@ -534,6 +560,7 @@ choose-folder-label =
 always-ask-label =
     .label = Vienmēr vaicāt, kur saglabāt datnes
     .accesskey = V
+use-tags-text = Izmantojiet birkas, lai grupētu ziņojumus un noteiktu to prioritāti.
 display-tags-text = Birkas var izmantot, lai šķirotu ziņojumus un piešķirtu tiem svarīguma līmeni.
 new-tag-button =
     .label = Jauns…
@@ -587,15 +614,28 @@ open-msg-ex-window =
 close-move-delete =
     .label = Aizvērt ziņojuma logu/cilni pēc tā pārvietošanas vai izdzēšanas
     .accesskey = A
+address-display-legend = Sarakste
+address-display-description = Izvēlētais adreses attēlojuma formāts:
 address-display-full =
     .label = Pilns vārds un e-pasta adrese
     .accesskey = P
+address-display-email =
+    .label = Tikai epasts
+    .accesskey = e
+address-display-name =
+    .label = Tikai vārds
+    .accesskey = v
+display-name-only-label =
+    .label = Adrešu grāmatā saglabātajām kontaktpersonām rādīt tikai parādāmo vārdu
+    .accesskey = š
 condensed-addresses-label =
     .label = Adrešu grāmatā rādīt tikai tikai personas rādāmvārdu
     .accesskey = r
+table-layout-legend = Skats tabulas veidā
 table-layout-horizontal-scroll-label =
     .label = Atļaut līmenisku ritināšanu
     .accesskey = l
+conversation-view-legend = Sarunas skats
 conversation-view-limitations-description = Apkopo saistītus ziņojumus sarunā! Jauni ziņojumi var neparādīties sarunās uzreiz, un daži ziņojumi var parādīties vairākas reizes.
 conversation-view-settings-link = Sarunu skata konfigurēšana Beta iespējās
 conversation-view-callout-description = Apkopo saistītus ziņojumus sarunā!
@@ -915,6 +955,14 @@ email-e2ee-turn-off =
 email-e2ee-turn-off-notify =
     .label = Rādīt paziņojumu ikreiz, kad šifrēšana tiek automātiski izslēgta
 email-e2ee-automatism-note = Piezīme. Šifrēšanu var ieslēgt vai izslēgt arī ziņojuma rakstīšanas laikā. Atbildot uz šifrētu ziņojumu, šifrēšana vienmēr tiek ieslēgta.
+email-e2ee-auto-off =
+    .label = Automātiski atspējot šifrēšanu, kad mainās adresāti un šifrēšana vairs nav iespējama
+email-e2ee-auto-off-notify =
+    .label = Rādīt paziņojumu ikreiz, kad šifrēšana tiek automātiski atspējota
+email-e2ee-automatism-post =
+    Automātiskos lēmumus var ignorēt, manuāli iespējojot vai atspējojot šifrēšanu ziņojuma rakstīšanas laikā.
+    
+    Piezīme: šifrēšana vienmēr tiek automātiski iespējota, atbildot uz šifrētu ziņojumu.
 email-content = E-pasta saturs
 remote-content-images-label =
     .label = Atļaut attālinātu saturu (attēlus un stilus) (m)
@@ -922,13 +970,46 @@ remote-content-images-label =
 
 ## DoH Section
 
+preferences-doh-header = DNS caur HTTPS
+preferences-doh-description = Domēnu vārdu sistēma (DNS) ar HTTPS nosūta domēna vārda pieprasījumu šifrētā savienojumā, nodrošinot drošu DNS un neļaujot citiem redzēt, kurai tīmekļvietnei grasies piekļūt.
+# Variables:
+#   $status (string) - The status of the DoH connection
+preferences-doh-status = Statuss: { $status }
+# Variables:
+#   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
+preferences-doh-resolver = Pakalpojumu sniedzējs: { $name }
+# This is displayed instead of $name in preferences-doh-resolver
+# when the DoH URL is not a valid URL
+preferences-doh-bad-url = Nederīgs URL
+preferences-doh-steering-status = Izmantojot vietējo pakalpojumu sniedzēju
+preferences-doh-status-active = Aktīvs
+preferences-doh-status-disabled = Izslēgts
+# Variables:
+#   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
+preferences-doh-status-not-active = Nav aktīvs ({ $reason })
 preferences-doh-group-message = Iespējot DNS caur HTTPS ar:
+preferences-doh-expand-section =
+    .tooltiptext = Vairāk informācijas
 preferences-doh-setting-automatic =
     .label = Automātiska aizsardzība (ieteicams) (D)
     .accesskey = D
 preferences-doh-automatic-desc = { -brand-short-name } automātiski šifrē adrešu meklēšanu, ja tāda ir pieejama. Pārslēdzas atpakaļ uz standarta tīkla meklēšanu, ja rodas savienojuma problēma vai ja to pieprasa VPN/pārvaldīts tīkls.
+preferences-doh-setting-default =
+    .label = Noklusējuma aizsardzība
+    .accesskey = N
+preferences-doh-default-desc = { -brand-short-name } izlemj, kad izmantot drošu DNS, lai aizsargātu jūsu privātumu.
+preferences-doh-default-detailed-desc-1 = Izmantojiet drošu DNS serveri reģionos, kur tas ir pieejams.
+preferences-doh-default-detailed-desc-2 = Ja rodas problēmas ar drošo DNS pakalpojumu sniedzēju, izmantojiet noklusējuma DNS risinātāju.
+preferences-doh-default-detailed-desc-3 = Ja iespējams, izmantojiet vietējo pakalpojumu sniedzēju
 preferences-doh-default-detailed-desc-4 = Izslēgt, ja ir aktīva VPN, vecāku kontrole vai uzņēmuma nostājas
+preferences-doh-default-detailed-desc-5 = Izslēgt, ja tīkls norāda { -brand-short-name }, ka tam nevajadzētu izmantot drošu DNS
+preferences-doh-setting-enabled =
+    .label = Pastiprināta aizsardzība
+    .accesskey = P
 preferences-doh-increased-desc = Vienmēr izmanto izvēlēto pakalpojumu sniedzēju. Izmanto standarta savienojumu tikai tad, ja drošais pakalpojumu sniedzējs neizdodas.
+preferences-doh-enabled-desc = Jūs kontrolējat, kad izmantot drošu DNS, un izvēlaties savu pakalpojumu sniedzēju.
+preferences-doh-enabled-detailed-desc-1 = Izmantojiet izvēlēto pakalpojumu sniedzēju
+preferences-doh-enabled-detailed-desc-2 = Izmantot savu noklusējuma DNS atrisinātāju tikai tad, ja ir problēma ar drošo DNS
 preferences-doh-setting-maximum =
     .label = Maksimāla aizsardzība
     .accesskey = M
@@ -936,15 +1017,36 @@ preferences-doh-maximum-desc = Stingri nepieciešams šifrēts DNS. Tīmekļa vi
 preferences-doh-setting-strict =
     .label = Maksimāla aizsardzība
     .accesskey = M
+preferences-doh-strict-desc = { -brand-short-name } vienmēr izmantos drošo DNS. Pirms sistēmas DNS izmantošanas tiks parādīts brīdinājums par drošības apdraudējumu.
+preferences-doh-strict-detailed-desc-1 = Izmantot tikai atlasīto pakalpojumu sniedzēju
+preferences-doh-strict-detailed-desc-2 = Vienmēr brīdināt, ja nav pieejams drošais DNS
+preferences-doh-strict-detailed-desc-3 = Ja drošais DNS nav pieejams, vietnes neielādēsies un nedarbosies pareizi
+preferences-doh-setting-off =
+    .label = Izslēgts
+    .accesskey = I
 preferences-doh-off-standard-desc = Izmanto standarta interneta pakalpojumu sniedzēju vai tīklu, lai meklētu tīmekļa adreses
+preferences-doh-off-desc = Izmantot savu noklusējuma DNS atrisinātāju
 preferences-doh-checkbox-warn =
     .label = Brīdināt, ja trešā puse aktīvi liedz drošo DNS
     .accesskey = D
+preferences-doh-select-resolver = Izvēlieties pakalpojuma sniedzēju:
+# Variables:
+#   $name (String) - Display name or URL for the DNS over HTTPS provider
+preferences-doh-url-default =
+    .label = { $name } (noklusējuma)
+preferences-doh-url-custom =
+    .label = Pielāgots
+    .accesskey = P
 preferences-doh-secure-header = Droša DNS (DNS, izmantojot HTTPS)
 preferences-doh-secure-description = Droša DNS sistēma šifrē meklēšanas pieprasījumus, ko { -brand-short-name } nosūta, lai atrastu tīmekļa vietnes, tādējādi pasargājot jūsu pārlūkošanas darbības no jebkādas tīkla uzraudzības.
 
 ## Keyservers
 
+email-e2ee-key-servers-legend = OpenPGP atslēgu serveri
+email-e2ee-key-servers-intro =
+    Atslēgu serveris saņem un pēc tam nodod esošās publiskās atslēgas lietotājiem.
+    Tas ļauj publicēt savu publisko atslēgu un atrast un atjaunināt citu lietotāju atslēgas.
+email-e2ee-key-servers-use-following = Izmantojiet šādus atslēgu serverus:
 email-e2ee-key-servers-add = Pievienot…
 email-e2ee-key-servers-add-title = Pievienot atslēgu serveri
 
