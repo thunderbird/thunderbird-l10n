@@ -1306,6 +1306,18 @@ accent-color-os =
     .label = Sekojiet operētājsistēmai
 accent-color-thunderbird =
     .label = Thunderbird zils
+accent-color-purple =
+    .label = Violets
+accent-color-orange =
+    .label = Oranžs
+accent-color-pink =
+    .label = Rozā
+accent-color-ink =
+    .label = Tinte
+accent-color-teal =
+    .label = Zilganzaļa
+accent-color-disabled-description = Akcenta krāsas netiek atbalstītas augsta kontrasta režīmā.
+default-message-list-legend = Vēstuļu saraksts
 appearance-view-style-select =
     .value = Izvēlieties skata stilu:
 appearance-view-style =
@@ -1405,3 +1417,11 @@ apply-current-view-to-folder-children =
     .label = Mapei un tās apakšmapēm…
 apply-changes-prompt-title = Pielietot izmaiņas?
 apply-changes-prompt-message = Pielietot pašreizējos pavedienu veidošanas un kārtošanas iestatījumus visām mapēm?
+# Variables:
+#  $name (String): The name of the folder to apply to.
+apply-changes-prompt-folder-message = Vai mapei “{ $name }” lietot pašreizējos pavedienu grupēšanas un kārtošanas iestatījumus?
+# Variables:
+#  $name (String): The name of the folder to apply to.
+apply-changes-prompt-folder-children-message = Vai piemērot pašreizējos pavedienu grupēšanas un kārtošanas iestatījumus mapei “{ $name }” un tās apakšmapēm?
+apply-current-view-error = Nevar lietot pašreizējos skata iestatījumus
+apply-current-view-success = Pašreizējie skata iestatījumi veiksmīgi lietoti

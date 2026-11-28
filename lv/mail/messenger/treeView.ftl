@@ -5,12 +5,35 @@
 
 ## Table
 
+tree-list-view-row-select =
+    .alt = Izvēles rūtiņa, lai atlasītu pašreizējo rindu
+    .title = Atlasīt pašreizējo rindu
+tree-list-view-row-deselect =
+    .alt = Izvēles rūtiņa, lai atlasītu pašreizējo rindu
+    .title = Noņemt atlasi pašreizējai rindai
+tree-list-view-row-delete =
+    .title = Dzēst pašreizējo rindu
+tree-list-view-row-restore =
+    .title = Atjaunot pašreizējo rindu
 tree-list-view-column-picker =
     .title = Atlasiet rādāmās kolonnas
+tree-list-view-column-picker-restore-default-columns =
+    .label = Atjaunot noklusējuma kolonnas
+tree-list-view-row-thread-button =
+    .title = Šis ir pavedienveida ziņojums
 tree-list-view-row-expand-thread-button =
     .aria-label = Izvērst pavedienu
 tree-list-view-row-collapse-thread-button =
     .aria-label = Sakļaut pavedienu
+tree-list-view-row-ignored-thread = Pavediens ignorēts
+tree-list-view-row-ignored-thread-button =
+    .title = Šis pavedienveida ziņojums tiek ignorēts
+tree-list-view-row-ignored-subthread = Apakšpavediens ignorēts
+tree-list-view-row-ignored-subthread-button =
+    .title = Šī apakšpavediens tiek ignorēts
+tree-list-view-row-watched-thread = Pavedienam tiek sekots
+tree-list-view-row-watched-thread-button =
+    .title = Šim ziņojumu pavedienam tiek sekots
 tree-list-view-row-read-status =
     .alt = Lasīšanas stāvokļa rādītājs
     .title = Ziņojums izlasīts
