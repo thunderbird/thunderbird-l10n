@@ -60,10 +60,39 @@ customize-search-bar2 =
     .placeholder = Meklēšanas rīkjoslas pogas…
 customize-spaces-tabs =
     .aria-label = Vietas
+customize-main-toolbar-target =
+    .aria-label = Galvenā rīkjosla
+customize-palette-generic-title = Pieejams visām vietām
+customize-palette-mail-specific-title = Pieejams tikai pasta Vietai
+customize-palette-addressbook-specific-title = Pieejams tikai adrešu grāmatas vietai
+customize-palette-calendar-specific-title = Pieejams tikai kalendāra vietai
 customize-palette-tasks-specific-title = Pieejams tikai Uzdevumu laukā
+customize-palette-chat-specific-title = Pieejams tikai tērzēšanas vietai
 customize-palette-settings-specific-title = Pieejams tikai iestatījumu vietai
+customize-palette-extension-specific-title = Pieejams tikai šai Vietai
+
+## Unified toolbar customization palette context menu
+
+# Variables:
+# $target (String) - Name of the target the item should be added to.
+customize-palette-add-to =
+    .label = Pievienot { $target }
+customize-palette-add-everywhere =
+    .label = Pievienot visām rīkjoslām
 
 ## Unified toolbar customization target context menu
 
+customize-target-forward =
+    .label = Virzīties uz priekšu
 customize-target-backward =
     .label = Pārvietot atpakaļ
+customize-target-remove =
+    .label = Noņemt
+customize-target-remove-everywhere =
+    .label = Noņemt no visām rīkjoslām
+customize-target-add-everywhere =
+    .label = Pievienot visām rīkjoslām
+customize-target-start =
+    .label = Pārvietot uz sākumu
+customize-target-end =
+    .label = Pārvietot uz beigām
