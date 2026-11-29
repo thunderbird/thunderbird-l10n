@@ -476,6 +476,12 @@ decrypt-and-copy-failures-multiple =
 # list, when at least one filter or action failed.
 apply-filters-failed = Сүзгіні орындау сәтті аяқталмады. Толық ақпарат алу үшін сүзгі журналын тексеріңіз.
 apply-filters-failed-open-log-button = Сүзгі журналын ашу
+archive-message-error-title = Хабарламаны архивтеу қатесі
+archive-message-error = Таңдалған хабарламаларды архивтеу мүмкін болмады.
+archive-folder-missing = Бұл сәйкестік үшін архивтер бумасы табылмады. Басқа буманы таңдап, қайта көріңіз.
+save-template-error-title = Үлгіні сақтау қатесі
+save-template-error = Хабарламаны үлгі ретінде сақтау мүмкін болмады.
+template-folder-missing = Таңдалған үлгілер бумасы табылмады. Басқа буманы таңдап, қайта көріңіз.
 
 ## Spaces toolbar
 

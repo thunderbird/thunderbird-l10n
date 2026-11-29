@@ -14,6 +14,7 @@ policy-3rdparty = WebExtensions chrome.storage.managed арқылы қатына
 policy-AppAutoUpdate = Қолданбаны автожаңартуды іске қосу немесе сөндіру.
 policy-AppUpdatePin = { -brand-short-name } көрсетілген нұсқадан әрі қарай жаңартылуға тыйым салу.
 policy-AppUpdateURL = Қолданбаны жаңартудың таңдауыңызша URL-ын орнату.
+policy-Authentication2 = Оны қолдайтын веб-сайттар үшін кірістірілген аутентификацияны және қандай HTTP аутентификация сұлбалары сөндірілгенін баптау.
 policy-Authentication = Құрамдас аутентификациясын қолдайтын веб-сайттары үшін оны баптау.
 policy-BackgroundAppUpdate2 = Фондық жаңартқышты іске қосу немесе сөндіру.
 policy-BlockAboutAddons = Қосымшалар басқарушысына (about:addons) қатынауды бұғаттау.

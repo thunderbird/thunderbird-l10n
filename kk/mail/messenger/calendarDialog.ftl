@@ -193,12 +193,69 @@ calendar-event-more-categories = +тағы { $count }
 ## Video row in the event create/edit dialog.
 
 calendar-event-video-label = Видео
+calendar-event-video-url =
+    .aria-label = Видео URL-і
+    .placeholder = Видео үшін URL енгізіңіз
+calendar-event-video-url-clear =
+    .aria-label = Видео URL-ін тазарту
+    .title = Видео URL-ін тазарту
 
 ## Description controls in the event create/edit dialog.
 
+calendar-event-add-description = Сипаттама қосу
+calendar-description-formatting =
+    .aria-label = Мәтінді пішімдеу
+calendar-description-bold =
+    .aria-label = Жуан
+    .title = Жуан
+calendar-description-italic =
+    .aria-label = Курсив
+    .title = Курсив
+calendar-description-bulleted-list =
+    .aria-label = Маркерленген тізім
+    .title = Маркерленген тізім
+calendar-description-numbered-list =
+    .aria-label = Нөмірленген тізім
+    .title = Нөмірленген тізім
+calendar-description-indent =
+    .aria-label = Шегініс
+    .title = Шегініс
+calendar-description-outdent =
+    .aria-label = Шегіністі азайту
+    .title = Шегіністі азайту
+calendar-description-link =
+    .aria-label = Сілтеме
+    .title = Сілтеме
+calendar-description-link-popup = Сілтеме
+calendar-description-link-address =
+    .aria-label = Сілтеме адресі
+calendar-description-invalid-link = Жарамды сілтеме адресін енгізіңіз.
+calendar-description-apply-link = Сілтемені қолдану
+calendar-description-remove-link = Сілтемені өшіру
 calendar-description-cancel-link = Бас тарту
 calendar-description-input =
     .aria-label = Сипаттамасы
+calendar-description-frame =
+    .title = Сипаттама өңдегіші
+calendar-description-strikethrough =
+    .aria-label = Үстінен сызу
+    .title = Үстінен сызу
+calendar-description-undo =
+    .aria-label = Болдырмау
+    .title = Болдырмау
+calendar-description-redo =
+    .aria-label = Қайталау
+    .title = Қайталау
+calendar-event-add-guests = Қонақтарды қосу
+calendar-event-add-guests-expand-icon =
+    .alt = Қонақтарды қосу
+# Variables:
+#   $count (Number): Number of invited guests, including the organizer.
+calendar-event-guests-invited =
+    { $count ->
+        [one] { $count } қонақ шақырылды
+       *[other] { $count } қонақ шақырылды
+    }
 
 ## These strings are formatted as a list using Intl.Listformat,
 ## resulting for example in "1 attending, 2 maybe, etc.".

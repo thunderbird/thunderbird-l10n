@@ -10,6 +10,7 @@ send-alert-followup-to-sender = Бұл хабарламаның авторы ж�
 send-unable-to-save-template = Хабарламаңызды үлгі ретінде сақтау мүмкін емес.
 send-unable-to-save-draft = Хабарламаңызды жоба ретінде сақтау мүмкін емес.
 send-error-failed = Хабарламаны жіберу сәтсіз аяқталды.
+send-error-configured-folder-missing = Жіберілген хабарламалар үшін таңдалған бума табылмады. Басқа буманы таңдап, қайта көріңіз.
 send-unable-to-send-later = Кешіріңіз, хабарламаңызды кейінірек жіберу үшін сақтай алмадық.
 # Variables:
 # $hostname - outgoing server hostname
