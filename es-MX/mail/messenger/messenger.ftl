@@ -439,7 +439,7 @@ spaces-customize-accent-background-color = Color de fondo del botón seleccionad
 spaces-customize-accent-text-color = Color del botón seleccionado
 spaces-customize-button-restore = Restaurar valores predeterminados
     .accesskey = R
-customize-panel-button-save = Hecho
+customize-panel-button-save = Listo
     .accesskey = D
 
 ## Quick Filter Bar

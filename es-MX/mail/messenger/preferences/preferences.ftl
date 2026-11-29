@@ -831,7 +831,7 @@ sync-disconnected-turn-on-sync = Activar sincronización…
 
 qr-export-back = Atrás
 qr-export-next = Siguiente
-qr-export-done = Hecho
+qr-export-done = Listo
 qr-export-summary-description = Cuentas exportadas. Continúa en tu dispositivo móvil.
 qr-export-summary-title = Resumen de exportación:
 qr-export-summary-passwords-included = Contraseñas incluidas
