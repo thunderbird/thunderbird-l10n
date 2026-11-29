@@ -35,6 +35,8 @@ toolbar-get-all-messages-menuitem =
 ## Unified Toolbar customization
 
 customize-title = Pielāgot rīkjoslas
+customize-space-tab-mail = Pasts
+    .title = Pasts
 customize-space-tab-addressbook = Adrešu grāmata
     .title = Adrešu grāmata
 customize-space-tab-calendar = Kalendārs
