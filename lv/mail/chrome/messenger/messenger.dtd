@@ -279,7 +279,7 @@
 <!ENTITY startPageCmd.accesskey "s">
 <!-- Message Menu -->
 <!ENTITY msgMenu.label "Vēstule">
-<!ENTITY msgMenu.accesskey "M">
+<!ENTITY msgMenu.accesskey "V">
 <!ENTITY newMsgCmd.label "Jauns ziņojums">
 <!ENTITY newMsgCmd.accesskey "J">
 <!ENTITY newNewMsgCmd.label "Vēstule">
