@@ -31,7 +31,7 @@ appmenu-sync-sign-out =
 ## Add Account
 
 appmenu-new-email-account =
-    .label = Epasts
+    .label = E-pasts
     .accesskey = E
 appmenu-new-calendar =
     .label = Kalendārs
