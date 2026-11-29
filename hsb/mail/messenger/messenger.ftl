@@ -501,6 +501,7 @@ apply-filters-failed = Wuwjedźeny filter so wuspěšnje njedokónči. Pohladaj�
 apply-filters-failed-open-log-button = Protokol filtrow wočinić
 archive-message-error-title = Zmylk při archiwowanju powěsće
 archive-message-error = Wubrane powěsće njedachu so archiwować.
+archive-folder-missing = Archiwowy rjadowak za tutu identitu njeda so namakać. Wubjerće druhi rjadowak a spytajće hišće raz.
 save-template-error-title = Zmylk při składowanju předłohi
 save-template-error = Powěsć njeda so jako předłoha składować.
 
