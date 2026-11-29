@@ -209,6 +209,34 @@ calendar-description-italic =
 calendar-description-numbered-list =
     .aria-label = Numaralı liste
     .title = Numaralı liste
+calendar-description-indent =
+    .aria-label = Girinti
+    .title = Girinti
+calendar-description-outdent =
+    .aria-label = Çıkıntı
+    .title = Çıkıntı
+calendar-description-link =
+    .aria-label = Bağlantı
+    .title = Bağlantı
+calendar-description-link-popup = Bağlantı
+calendar-description-link-address =
+    .aria-label = Bağlantı adresi
+calendar-description-invalid-link = Geçerli bir bağlantı adresi girin.
+calendar-description-remove-link = Bağlantıyı kaldır
+calendar-description-cancel-link = Vazgeç
+calendar-description-input =
+    .aria-label = Açıklama
+calendar-description-frame =
+    .title = Açıklama düzenleyicisi
+calendar-description-strikethrough =
+    .aria-label = Üstü çizili
+    .title = Üstü çizili
+calendar-description-undo =
+    .aria-label = Geri al
+    .title = Geri al
+calendar-description-redo =
+    .aria-label = Yinele
+    .title = Yinele
 
 ## These strings are formatted as a list using Intl.Listformat,
 ## resulting for example in "1 attending, 2 maybe, etc.".
