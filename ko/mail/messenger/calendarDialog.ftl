@@ -142,6 +142,45 @@ calendar-event-video-url-clear =
     .aria-label = 동영상 URL 지우기
     .title = 동영상 URL 지우기
 
+## Description controls in the event create/edit dialog.
+
+calendar-event-add-description = 설명 추가
+calendar-description-formatting =
+    .aria-label = 텍스트 형식
+calendar-description-bold =
+    .aria-label = 굵게
+    .title = 굵게
+calendar-description-italic =
+    .aria-label = 기울임
+    .title = 기울임
+calendar-description-indent =
+    .aria-label = 들여쓰기
+    .title = 들여쓰기
+calendar-description-outdent =
+    .aria-label = 내어쓰기
+    .title = 내어쓰기
+calendar-description-link =
+    .aria-label = 링크
+    .title = 링크
+calendar-description-link-popup = 링크
+calendar-description-link-address =
+    .aria-label = 링크 주소
+calendar-description-apply-link = 링크 적용
+calendar-description-cancel-link = 취소
+calendar-description-input =
+    .aria-label = 설명
+calendar-description-frame =
+    .title = 설명 편집기
+calendar-description-strikethrough =
+    .aria-label = 취소선
+    .title = 취소선
+calendar-description-undo =
+    .aria-label = 실행 취소
+    .title = 실행 취소
+calendar-description-redo =
+    .aria-label = 재실행
+    .title = 재실행
+
 ## These strings are formatted as a list using Intl.Listformat,
 ## resulting for example in "1 attending, 2 maybe, etc.".
 

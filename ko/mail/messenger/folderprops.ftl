@@ -38,6 +38,7 @@ folder-props-check-for-new-messages =
     .label = 폴더에 새 메시지 도착 여부 확인
     .accesskey = C
 folder-props-rebuild-summary-explanation = 폴더 색인 파일 (.msf) 손상되어 삭제한 메시지가 표시되는 경우가 있습니다. 이러한 문제가 일어났을 때 폴더를 복구해 주시기 바랍니다.
+folder-props-rebuild-summary-confirm-title = 폴더 복구
 
 ## Retention tab (see retention.ftl)
 ##

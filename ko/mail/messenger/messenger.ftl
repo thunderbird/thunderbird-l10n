@@ -250,6 +250,8 @@ appmenu-save-as-file =
     .label = 파일…
 appmenu-settings =
     .label = 설정
+appmenu-accounts =
+    .label = 계정
 appmenu-addons-and-themes =
     .label = 부가 기능 및 테마
 
@@ -414,6 +416,14 @@ no-reply-reply-anyway-button = 무시하고 회신
 # $failures (Number) - Number of messages that could not be decrypted.
 # $total (Number) - Total number of messages that were attempted to be decrypted.
 decrypt-and-copy-failures-multiple = 메시지 { $total }개 중 { $failures }개는 복호화될 수 없어 복사되지 않았습니다.
+# Shown once at the end of a filter run the user started from the message
+# list, when at least one filter or action failed.
+apply-filters-failed = 필터 실행이 성공적으로 완료되지 않았습니다. 자세한 내용은 필터 로그를 확인하세요.
+apply-filters-failed-open-log-button = 필터 로그 열기
+archive-message-error-title = 메시지 보관 오류
+archive-message-error = 선택한 메시지를 보관할 수 없습니다.
+save-template-error-title = 템플릿 저장 오류
+save-template-error = 메시지를 템플릿으로 저장하지 못했습니다.
 
 ## Spaces toolbar
 
@@ -449,6 +459,8 @@ spaces-context-switch-tab-item =
     .label = { $tabName } 탭으로 전환
 settings-context-open-settings-item2 =
     .label = 설정
+settings-context-open-accounts-item =
+    .label = 계정
 settings-context-open-account-settings-item2 =
     .label = 계정 설정
 settings-context-open-addons-item2 =

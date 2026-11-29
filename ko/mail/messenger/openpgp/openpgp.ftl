@@ -35,6 +35,11 @@ e2e-csr-include-email = CSR에 이메일 주소({ $email }) 포함(권장)
 e2e-csr-success = CSR이 { $file }에 성공적으로 저장되었습니다.
 # $file A filename
 e2e-csr-failure = CSR을 { $file } 파일에 저장할 수 없습니다.
+e2e-default-message-encryption = 기본 메시지 암호화
+account-settings-encryption-default-description = 이메일을 작성하는 동안 개별 메시지에 대해 암호화를 끌 수 있습니다.
+account-settings-sign-unencrypted-heading = 암호화되지 않은 메시지에 디지털 서명
+account-settings-advanced-encryption = 고급 암호화 설정
+account-settings-preferred-encryption-type = 선호하는 암호화 기술
 e2e-signing-description = 디지털 서명을 사용하면 사용자가 메시지를 보냈으며 내용이 변경되지 않았음을 수신자가 확인할 수 있습니다. 암호화된 메시지는 기본적으로 항상 서명되어 있습니다.
 e2e-sign-message =
     .label = 암호화되지 않은 메시지에 서명

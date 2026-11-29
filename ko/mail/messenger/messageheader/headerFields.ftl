@@ -97,6 +97,12 @@ message-header-address-in-address-book-button =
     .title = 연락처 편집
 message-header-field-show-more = 더 보기
     .title = 모든 수신자 보기
+message-ids-field-show-more = 더 보기
+# Button shown in place of hidden items in a header field.
+# $count (Number) - The number of hidden items the button will show.
+message-header-field-show-count-more =
+    .aria-label = { $count }개 더 보기
+    .title = { $count }개 더 보기
 message-ids-field-show-all = 모두 표시
 
 ## Dark Message Mode

@@ -10,6 +10,11 @@
 #   $count - number of chosen folders
 virtual-folder-sources-chosen = { $count } 폴더 선택됨
 virtual-folder-no-search-folders-selected = 저장된 검색 폴더에 대하여 검색을 하기 위해서는 최소한 하나의 폴더를 선택해야 합니다.
+virtual-folder-missing-value-title = 검색 값 누락
+# Variables:
+#   $attribute (String) - The search attribute name from the incomplete rule.
+#   $operator (String) - The search operator from the incomplete rule.
+virtual-folder-missing-value-rule = 저장하기 전에 검색어 "{ $attribute } { $operator }"에 대한 값을 입력하세요.
 virtual-folder-properties-title = 새로 저장된 검색 폴더
 # Variables:
 #   $folderName (String): The name of the saved search folder.
