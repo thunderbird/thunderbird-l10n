@@ -14,6 +14,7 @@ policy-3rdparty = Prawidła nastajić, na kotrež WebExtensions přez chrome.sto
 policy-AppAutoUpdate = Awtomatiske aktualizacije nałoženjow zmóžnić abo znjemóžnić.
 policy-AppUpdatePin = Zadźěwać tomu, zo so { -brand-short-name } wyše podateje wersije aktualizuje.
 policy-AppUpdateURL = Nastajće swójski URL za aktualizowanje nałoženjow.
+policy-Authentication2 = Konfiguracija integrowaneje awtentifikacije za websydła, kotrež ju podpěruja, a kotre šemy awtentifikacije HTTP su znjemóžnjene.
 policy-Authentication = Konfigurujće integrowanu awtentifikaciju za websydła, kotrež ju podpěruja.
 policy-BackgroundAppUpdate2 = Pozadkowe aktualizowanje zmóžnić abo znjemóžnić.
 policy-BlockAboutAddons = Přistup k zrjadowakej přidatkow (about:addons) blokować.

@@ -504,6 +504,7 @@ archive-message-error = Wubrane powěsće njedachu so archiwować.
 archive-folder-missing = Archiwowy rjadowak za tutu identitu njeda so namakać. Wubjerće druhi rjadowak a spytajće hišće raz.
 save-template-error-title = Zmylk při składowanju předłohi
 save-template-error = Powěsć njeda so jako předłoha składować.
+template-folder-missing = Wubrany rjadowak předłohow njeda so namakać. Wubjerće druhi rjadowak a spytajće hišće raz.
 
 ## Spaces toolbar
 
