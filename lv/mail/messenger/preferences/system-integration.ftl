@@ -7,6 +7,7 @@ system-integration-dialog =
     .buttonlabelaccept = Iestatīt kā noklusējumu
     .buttonlabelcancel = Izlaist iekļaušanu
     .buttonlabelcancel2 = Atcelt
+default-app-intro = Izmantojiet { -brand-short-name } kā noklusējuma lietotni šādiem mērķiem:
 default-client-intro = Izmantot { -brand-short-name } kā noklusēto klientu:
 unset-default-tooltip = Nav iespējams { -brand-short-name } noņemt kā noklusēto klientu, darbojoties { -brand-short-name }. Lai padarītu par noklusēto citu lietotni, ir jāizmanto tās 'Iestatīt kā noklusēto' dialogs.
 checkbox-email-label =
@@ -21,6 +22,10 @@ checkbox-feeds-label =
 checkbox-calendar-label =
     .label = Kalendārs
     .tooltiptext = { unset-default-tooltip }
+# Note: "net.thunderbird://" must not be translated.
+checkbox-net-thunderbird-url-label =
+    .label = Pielāgotās Thunderbird saites (net.thunderbird://)
+    .tooltiptext = { unset-default-tooltip }
 # Note: This is the search engine name for all the different platforms.
 # Platforms that don't support it should be left blank.
 system-search-engine-name =
@@ -32,6 +37,9 @@ system-search-engine-name =
 system-search-integration-label =
     .label = Atļaut { system-search-engine-name } meklēt ziņojumus
     .accesskey = m
+check-default-email-app-label =
+    .label = Palaišanas laikā vienmēr pārbaudīt, vai { -brand-short-name } ir  noklusējuma pasta klients
+    .accesskey = n
 check-on-startup-label =
     .label = Vienmēr veikt šo pārbaudi pēc{ -brand-short-name } palaišanas
     .accesskey = V

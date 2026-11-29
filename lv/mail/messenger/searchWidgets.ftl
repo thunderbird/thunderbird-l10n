@@ -35,6 +35,7 @@ search-attrib-title = Virsraksts
 search-attrib-organization = Organizācija
 search-attrib-department = Nodaļa
 search-attrib-from-to-cc-or-bcc = No, Kam, Kopija vai Slēpta kopija
+search-attrib-spam-score-origin = Surogātpasta vērtējuma izcelsme
 search-attrib-attachment-status = Pielikuma stāvoklis
 search-attrib-label = Iezīme
 search-attrib-customize = Pielāgot…
