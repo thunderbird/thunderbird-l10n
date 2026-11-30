@@ -196,6 +196,15 @@ calendar-event-remaining-categories =
 calendar-event-remove-category =
     .aria-label = Odebrat kategorii { $category }
     .title = Odebrat kategorii { $category }
+# Variables:
+#   $count (Number): The number of categories not shown in the summary.
+calendar-event-more-categories = + další ({ $count })
+    .aria-label =
+        { $count ->
+            [one] +{ $count } další kategorie
+            [few] +{ $count } další kategorie
+           *[other] +{ $count } dalších kategorií
+        }
 
 ## Video row in the event create/edit dialog.
 
