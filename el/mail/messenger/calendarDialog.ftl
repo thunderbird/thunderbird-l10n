@@ -18,6 +18,7 @@ calendar-event-title-input-untitled =
     .aria-label = Τίτλος εκδήλωσης
     .placeholder = Εκδήλωση χωρίς τίτλο
 calendar-event-title-required = Απαιτείται
+calendar-event-title-too-long = Ο τίτλος δεν πρέπει να υπερβαίνει τους 180 χαρακτήρες
 calendar-dialog-menu-button =
     .aria-label = Άνοιγμα μενού
     .title = Άνοιγμα μενού
@@ -148,6 +149,7 @@ calendar-event-calendar-selector =
     .aria-label = Ημερολόγιο
 calendar-event-save = Αποθήκευση
 calendar-event-saving = Αποθήκευση…
+calendar-event-calendar-unavailable = Αυτό το ημερολόγιο δεν δέχεται νέες εκδηλώσεις. Επιλέξτε ένα άλλο ημερολόγιο και δοκιμάστε ξανά.
 # The status element announces Save progress and errors to screen readers.
 # Keep this message empty to clear the previous status text when Save is idle.
 calendar-event-save-idle = { "" }
