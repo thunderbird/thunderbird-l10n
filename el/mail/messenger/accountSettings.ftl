@@ -61,6 +61,7 @@ account-settings-download-limits-description = Επιλέξτε ποια μην�
 account-settings-skip-large-messages =
     .label = Παράλειψη λήψης μηνυμάτων μεγαλύτερων από:
     .accesskey = μ
+account-settings-deletion-description-imap = Καθορίστε κανόνες για την αυτόματη διαγραφή παλιών email από αυτόν τον υπολογιστή και τον διακομιστή αλληλογραφίας, ώστε να ελευθερώσετε χώρο.
 account-settings-set-deletion-rules =
     .label = Ορισμός κανόνων διαγραφής
     .accesskey = δ
