@@ -502,6 +502,7 @@ archive-message-error = Vybrané zprávy se nepodařilo archivovat.
 archive-folder-missing = Složku s archivy pro tuto identitu se nepodařilo najít. Vyberte jinou složku a zkuste to znovu.
 save-template-error-title = Chyba při ukládání šablony
 save-template-error = Zprávu se nepodařilo uložit jako šablonu.
+template-folder-missing = Vybranou složku se šablonami se nepodařilo najít. Vyberte jinou složku a zkuste to znovu.
 
 ## Spaces toolbar
 

@@ -4,6 +4,7 @@
 
 account-prefs-show-address-row-description = Aby se při zahájení psaní nové zprávy vždy zobrazil řádek adresy, ponechte pole pro adresu prázdné.
 account-prefs-sent-message-copies-description = Vyberte, kam chcete ukládat kopie odeslaných zpráv a nastavte automatická pravidla pro kopie
+account-prefs-sent-message-copies-graph-info = Poznámka: Microsoft Graph automaticky ukládá odeslané zprávy do složky Odeslaná pošta určené serverem.
 account-prefs-automatic-cc-bcc-description = Poznámka: Zaškrtnutím tohoto políčka budou do nové zprávy automaticky přidány nové kopie a skrytá kopie.
 account-prefs-sent-folder-on =
     .label = Odeslaná složka pro:
