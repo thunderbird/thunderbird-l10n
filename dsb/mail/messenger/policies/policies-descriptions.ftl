@@ -14,6 +14,7 @@ policy-3rdparty = Pšawidła nastajiś, ku kótarymž WebExtensions maju pśistu
 policy-AppAutoUpdate = Awtomatiske aktualizacije nałoženjow zmóžniś abo znjemóžniś.
 policy-AppUpdatePin = Zajźowaś tomu, až se { -brand-short-name } wušej pódaneje wersije aktualizěrujo.
 policy-AppUpdateURL = Nastajśo swójski URL za aktualizěrowanje nałoženjow.
+policy-Authentication2 = Konfiguracija integrěrowaneje awtentifikacije za websedła, kótarež ju pódpěraju, a kótare šemy awtentifikacije HTTP su znjemóžnjone.
 policy-Authentication = Konfigurěrujśo integrěrowanu awtentifikaciju za websedła, kótarež ju pódpěraju.
 policy-BackgroundAppUpdate2 = Slězynowe aktualizěrowanje zmóžniś abo znjemóžniś.
 policy-BlockAboutAddons = Pśistup k zastojnikoju dodankow (about:addons) blokěrowaś.

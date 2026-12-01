@@ -501,8 +501,10 @@ apply-filters-failed = Wuwjeźony filter njejo se wuspěšnje dokóńcył. Pógl
 apply-filters-failed-open-log-button = Protokol filtrow wócyniś
 archive-message-error-title = Zmólka pśi archiwěrowanju powěsći
 archive-message-error = Wubrane powěsćo njedaju se archiwěrowaś.
+archive-folder-missing = Archiwowy zarědnik za toś tu identitu njedajo se namakaś. Wubjeŕśo drugi zarědnik a wopytajśo hyšći raz.
 save-template-error-title = Zmólka pśi składowanju pśedłogi
 save-template-error = Powěsć njedajo se ako pśedłoga składowaś.
+template-folder-missing = Wubrany zarědnik pśedłogow njedajo se namakaś. Wubjeŕśo drugi zarědnik a wopytajśo hyšći raz.
 
 ## Spaces toolbar
 
