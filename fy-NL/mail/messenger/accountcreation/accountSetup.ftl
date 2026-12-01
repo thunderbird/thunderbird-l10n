@@ -7,9 +7,7 @@ account-setup-tab-title = Account ynstelle
 ## Header
 
 account-setup-title = Jo besteande e-mailadres ynstelle
-account-setup-description =
-    Folje om jo aktuele e-mailadres te brûken jo oanmeldgegevens yn.<br/>
-    { -brand-product-name } siket automatysk nei in wurkjende en oanrekommandearre serverkonfiguraasje.
+account-setup-description = Folje jo oanmeldgegevens yn om jo aktuele e-mailadres te brûken.
 account-setup-secondary-description = { -brand-product-name } siket automatysk nei in wurkjende en oanrekommandearre serverkonfiguraasje.
 account-setup-success-title = Account mei sukses oanmakke
 account-setup-success-description = Jo kinne dizze account no brûke mei { -brand-short-name }.

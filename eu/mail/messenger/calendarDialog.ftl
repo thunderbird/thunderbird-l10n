@@ -159,6 +159,7 @@ calendar-event-availability-selector =
 calendar-event-availability-default = Lehenetsia
 calendar-event-availability-busy = Okupatuta
 calendar-event-availability-free = Libre
+calendar-event-prompt-edit-header = Editatu gertaera hau edo bere errepikapen guztiak?
 calendar-prompt-edit-confirm-button = Berretsi
 calendar-event-prompt-edit-title = Editatu gertaera
 

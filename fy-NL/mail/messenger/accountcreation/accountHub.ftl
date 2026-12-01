@@ -277,7 +277,7 @@ account-hub-sync-accounts-found = { -brand-short-name } hat inkelde ferbûne ser
 account-hub-sync-accounts-not-found = { -brand-short-name } koe gjin ferbûne tsjinsten fine
 account-hub-sync-accounts-failure = { -brand-short-name } koe gjin ferbining meitsje mei de selektearre tsjinsten
 account-hub-email-added-success = E-mailaccount mei sukses ferbûn
-account-hub-config-test-success = Konfiguraasje-ynstellingen jildich
+account-hub-config-test-success = { -brand-short-name } hat de krekte ynstellingen fûn en bywurke.
 account-hub-select-all = Alles selektearje
 account-hub-deselect-all = Alle deselektearje
 # $count (Number) - The number of sync accounts selected.
