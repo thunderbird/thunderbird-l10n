@@ -102,6 +102,12 @@ compose-blocked-content-preferences-accesskey = T
 # $url - URL of the blocked resource
 compose-unblock-resource =
     .label = { $url } engelini kaldır
+menuitem-resize-header-area =
+    .label = Başlık alanını yeniden boyutlandır
+    .accesskey = l
+compose-header-area-splitter =
+    .aria-description = Yeniden boyutlandırmak için yukarı ve aşağı ok tuşlarını, daha büyük adımlar için Shift tuşunu kullanın. Düzenleyiciye geçmek için Tab’a veya “Konu”ya gitmek için Shift+Tab’a basın.
+    .aria-label = Başlık alanı
 
 ## Send Format
 

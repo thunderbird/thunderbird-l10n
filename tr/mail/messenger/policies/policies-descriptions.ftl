@@ -14,6 +14,7 @@ policy-3rdparty = WebExtension’ların chrome.storage.managed aracılığıyla 
 policy-AppAutoUpdate = Otomatik uygulama güncellemesini aç veya kapat.
 policy-AppUpdatePin = { -brand-short-name } uygulamasının belirtilen sürümün üzerine güncellenmesini engelle.
 policy-AppUpdateURL = Özel uygulama güncelleme URL’sini ayarla.
+policy-Authentication2 = Destekleyen web siteleri için tümleşik kimlik doğrulamayı ve devre dışı bırakılacak HTTP kimlik doğrulama yöntemlerini yapılandır.
 policy-Authentication = Destekleyen web siteleri için bütünleşik kimlik doğrulamasını yapılandır.
 policy-BackgroundAppUpdate2 = Arka plan güncelleyicisini aç veya kapat.
 policy-BlockAboutAddons = Eklenti yöneticisine (about:addons) erişimi engelle.
