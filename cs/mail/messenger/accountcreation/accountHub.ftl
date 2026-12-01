@@ -295,7 +295,7 @@ account-hub-sync-accounts-found = { -brand-short-name } nalezl některé připoj
 account-hub-sync-accounts-not-found = Aplikaci { -brand-short-name } se nepodařilo najít připojené služby
 account-hub-sync-accounts-failure = Aplikaci { -brand-short-name } se nepodařilo připojit vybrané služby
 account-hub-email-added-success = E-mailový účet byl úspěšně připojen
-account-hub-config-test-success = Konfigurační nastavení je platné
+account-hub-config-test-success = { -brand-short-name } našel správná nastavení a aktualizoval je.
 account-hub-select-all = Vybrat vše
 account-hub-deselect-all = Zrušit výběr
 # $count (Number) - The number of sync accounts selected.
