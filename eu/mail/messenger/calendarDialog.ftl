@@ -249,6 +249,13 @@ calendar-description-redo =
 calendar-event-add-guests = Gehitu gonbidatua
 calendar-event-add-guests-expand-icon =
     .alt = Gehitu gonbidatuak
+# Variables:
+#   $count (Number): Number of invited guests, including the organizer.
+calendar-event-guests-invited =
+    { $count ->
+        [one] Gonbidatu { $count } gonbidatu da
+       *[other] { $count } gonbidatu gonbidatu dira
+    }
 
 ## These strings are formatted as a list using Intl.Listformat,
 ## resulting for example in "1 attending, 2 maybe, etc.".
