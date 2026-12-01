@@ -686,6 +686,7 @@ max-recent-label = Maksimalna licba nejnowšych zarědnikow:
 beta-calendar-dialog-legend = Dialog za kalenderowe tšojenje
 beta-calendar-dialog-checkbox-label =
     .label = Kalendarjowe tšojenja w nowem dialogu pokazaś
+beta-calendar-dialog-description = Pśetwórjony kalenderowy dialog za pokazowanje drobnostkow tšojenjow.
 beta-calendar-dialog-callout-title = Dialog za nowy kalendarjowe tšojenje
 account-hub-legend = Kontowy centrum
 account-hub-checkbox-label =
