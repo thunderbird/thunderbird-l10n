@@ -7,9 +7,7 @@ account-setup-tab-title = Vytvoření účtu
 ## Header
 
 account-setup-title = Nastavit existující e-mailový účet
-account-setup-description =
-    Pro použití existující e-mailové adresy vyplňte své přihlašovací údaje.<br/>
-    { -brand-product-name } se pokusí automaticky najít funkční a doporučené nastavení serveru.
+account-setup-description = Chcete-li použít svou stávající e-mailovou adresu, zadejte své přihlašovací údaje.
 account-setup-secondary-description = { -brand-product-name } automaticky vyhledá funkční a doporučenou konfiguraci serveru.
 account-setup-success-title = Účet byl úspěšně vytvořen
 account-setup-success-description =
