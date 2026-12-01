@@ -25,3 +25,37 @@ remove-data-chat-account-description = Heq nga disku juaj vendor krejt regjistra
 show-data-button =
     .label = Shfaq vendndodhje të dhënash
     .accesskey = S
+# Variables:
+# $count (Number) - The number of address books to be removed.
+remove-address-books-checkbox =
+    .label =
+        { $count ->
+            [one] Hiqe librin e adresave
+           *[other] Hiq { $count } libra adresash
+        }
+# Variables:
+# $count (Number) - The number of calendars to be removed.
+remove-calendars-checkbox =
+    .label =
+        { $count ->
+            [one] Hiqe kalendarin
+           *[other] Hiq { $count } kalendarë
+        }
+# Variables:
+# $count (Number) - The number of passwords to be removed.
+remove-passwords-checkbox =
+    .label =
+        { $count ->
+            [one] Hiqe fjalëkalimin
+           *[other] Hiq { $count } fjalëkalime
+        }
+# Variables:
+# $count (Number) - The number of OAuth tokens to be removed.
+remove-oauth-tokens-checkbox =
+    .label =
+        { $count ->
+            [one] Hiqe tokenin OAuth
+           *[other] Hiq { $count } tokenë OAuth
+        }
+remove-account-progress-success = Llogaria u hoq me sukses.
+remove-account-progress-failure = Diç shkoi ters! S’arrihet të plotësohet heqje llogarie.
