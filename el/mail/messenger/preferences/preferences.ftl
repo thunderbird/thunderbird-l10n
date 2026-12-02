@@ -63,6 +63,7 @@ privacy-main-header = Απόρρητο
 privacy-passwords-header = Κωδικοί πρόσβασης
 privacy-spam-header = Ανεπιθύμητο
 collection-improve-header = Δεδομένα που συλλέγονται για τη βελτίωση του { -brand-short-name }
+collection-community-description = Το { -brand-short-name } αναπτύσσεται από μια παγκόσμια κοινότητα. Η κοινοποίηση ανώνυμων δεδομένων επιδόσεων μάς βοηθά να διορθώνουμε ταχύτερα τα σφάλματα και κάνουμε την εφαρμογή πιο γρήγορη για όλους.
 collection-privacy-policy = Διαβάστε την πολιτική απορρήτου μας
 collection-data-sharing-off = <strong>Η κοινοποίηση δεδομένων είναι απενεργοποιημένη.</strong> Τα προηγούμενα δεδομένα χρήσης θα διαγραφούν οριστικά από τους διακομιστές της { -vendor-short-name } εντός 30 ημερών.
 collection-header = Συλλογή και χρήση δεδομένων του { -brand-short-name }
