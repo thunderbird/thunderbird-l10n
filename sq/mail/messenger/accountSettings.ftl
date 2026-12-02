@@ -49,6 +49,10 @@ account-settings-deleting-messages =
     .value = Fshirje mesazhesh
 account-settings-offline-message-storage-title =
     .value = Depozitim mesazhesh jashtë linje
+account-settings-save-all-messages-note = Ka vend për krejt dosjet në këtë llogari.
+account-settings-offline-advanced-options =
+    .label = Rregullime dosjeje për jashtë linje…
+    .accesskey = v
 account-settings-download-limits = Kufi shkarkimesh
 account-settings-download-limits-description = Zgjidhni cilët mesazhe të depozitohen lokalisht në këtë kompjuter:
 account-settings-skip-large-messages =
@@ -66,9 +70,18 @@ outgoing-server-name = Shërbyesi Dërgues:
 outgoing-server-edit =
     .label = Përpunoni shërbyesin dërgues…
     .accesskey = o
+oauth2-use-custom-details =
+    .label = Përdorni rregullime vetjake OAuth2
+    .accesskey = v
 oauth2-client-id-label =
     .value = ID Klienti:
     .accesskey = I
+oauth2-authorization-endpoint-label =
+    .value = Pikëmbarim autorizimi:
+    .accesskey = k
+oauth2-token-endpoint-label =
+    .value = Pikëmbarim token-i:
+    .accesskey = t
 oauth2-redirection-endpoint-label =
     .value = URI Ridrejtimi
     .accesskey = U
@@ -102,6 +115,12 @@ ews-endpointhost-label =
 ews-oauthscopes-label =
     .value = Fushëveprimi OAuth
     .accesskey = F
+# Variables:
+#   $extensionName (String) - The display name of the extension providing
+#     the OAuth2 settings.
+# Shown in Account Settings below the authentication method when OAuth2
+# settings are provided by an extension.
+oauth-provider-extension-info = Rregullime OAuth2 të dhëna nga zgjerimi: <a data-l10n-name="extension">{ $extensionName }</a>
 
 ## Incoming server settings
 

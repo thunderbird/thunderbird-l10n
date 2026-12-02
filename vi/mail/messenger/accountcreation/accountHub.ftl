@@ -277,7 +277,7 @@ account-hub-sync-accounts-found = { -brand-short-name } tìm thấy một số d
 account-hub-sync-accounts-not-found = { -brand-short-name } không thể tìm thấy các dịch vụ được kết nối
 account-hub-sync-accounts-failure = { -brand-short-name } không thể kết nối các dịch vụ đã chọn
 account-hub-email-added-success = Tài khoản email được kết nối thành công
-account-hub-config-test-success = Cấu hình thiết lập hợp lệ
+account-hub-config-test-success = { -brand-short-name } đã tìm thấy các cài đặt chính xác và cập nhật chúng.
 account-hub-select-all = Chọn tất cả
 account-hub-deselect-all = Bỏ chọn tất cả
 # $count (Number) - The number of sync accounts selected.

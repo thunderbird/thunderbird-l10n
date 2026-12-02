@@ -7,9 +7,7 @@ account-setup-tab-title = Thiết lập tài khoản
 ## Header
 
 account-setup-title = Thiết lập địa chỉ email hiện tại của bạn
-account-setup-description =
-    Để sử dụng địa chỉ email hiện tại của bạn, hãy điền thông tin đăng nhập của bạn.<br/>
-    { -brand-product-name } sẽ tự động tìm kiếm cấu hình máy chủ đang hoạt động và được đề xuất.
+account-setup-description = Để sử dụng địa chỉ email hiện tại, hãy điền thông tin đăng nhập của bạn.
 account-setup-secondary-description = { -brand-product-name } sẽ tự động tìm kiếm cấu hình máy chủ đang hoạt động và được đề xuất.
 account-setup-success-title = Tạo tài khoản thành công
 account-setup-success-description = Bây giờ bạn có thể sử dụng tài khoản này với { -brand-short-name }.
