@@ -95,7 +95,7 @@ collection-share-performance =
     .accesskey = S
 collection-share-performance-description = (Zahrnuje základní technické údaje, například informace o operačním systému, využití paměti a používání funkcí. { -brand-short-name } nikdy neshromažďuje obsah e-mailů, kontakty ani osobní zprávy.)
 collection-health-report =
-    .label = Povolit aplikaci { -brand-short-name } odesílat technické údaje a údaje o používaní společnosti { -vendor-short-name }
+    .label = Povolit aplikaci { -brand-short-name } odesílat organizaci { -vendor-short-name } technické údaje a údaje o používaní
     .accesskey = t
 collection-health-report-link = Zjistit více
 # This message is displayed above disabled data sharing options in developer builds
