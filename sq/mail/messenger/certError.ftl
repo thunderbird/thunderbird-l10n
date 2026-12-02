@@ -17,6 +17,9 @@ cert-error-not-yet-valid = Dëshmia për { $hostname } s’do të jetë e vlefsh
 #   $hostname (string) - Hostname (and possibly port) of the server with certificate error.
 cert-error-untrusted-default = Dëshmia për { $hostname } s’vjen nga një burim i besuar.
 # Variables:
+#   $hostname (string) - Hostname (and possibly port) of the server.
+cert-error-ssl-connection-error = Ndodhi një gabim gjatë lidhjes me { $hostname }.
+# Variables:
 #   $hostname (string) - Hostname (and possibly port) of the server with certificate error.
 cert-error-inline-domain-mismatch =
     .title = Gabim lidhjeje. Dëshmia për { $hostname } s’është e vlefshme për atë shërbyes. Dikush mund të jetë duke u rrekur të imitojë shërbyesin dhe s’duhet të vazhdoni më tej. Klikoni që të hapen rregullime sigurie shërbyesi.
@@ -34,6 +37,10 @@ cert-error-inline-not-yet-valid =
 #   $hostname (string) - Hostname (and possibly port) of the server with certificate error.
 cert-error-inline-untrusted-default =
     .title = Gabim lidhjeje. Dëshmia për { $hostname } s’vjen nga burim i besuar. Klikoni që të hapen rregullime sigurie shërbyesi.
+# Variables:
+#   $hostname (string) - Hostname (and possibly port) of the server.
+cert-error-inline-ssl-connection-error =
+    .title = Ndodhi një gabim gjatë lidhjes me { $hostname }.
 certificate-check-test-button = Provoni lidhjen me shërbyesin
 certificate-check-view-button = Shihini Dëshminë
 certificate-check-add-exception-button = Shtoni Përjashtim
