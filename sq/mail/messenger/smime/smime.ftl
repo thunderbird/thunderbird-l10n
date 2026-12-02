@@ -20,3 +20,20 @@ smime-crypto-key-encryption = Algoritëm Fshehtëzimi Me Kyç:
 # $keySize - The key size in bits (e.g. "256")
 smime-crypto-cipher-with-key-size = { $algorithm } ({ $keySize }-bit)
 smime-crypto-details-summary = Algoritme
+# $errorMsg A sentence that explains the error.
+# $errorCodeStr A human readable error code, e.g. SEC_ERROR_UNKNOWN_ISSUER
+# Note the initial empty line is necessary to preserve the line breaks.
+configured-cert-failure-use-anyway-detail-v2 =
+    Ka një problem me këtë dëshmi.
+    
+    Verifikimi i dëshmisë dështoi me gabimin vijues: { $errorMsg } (Kod Gabimi: { $errorCodeStr })
+    
+    Do të donit të përdoret kjo dëshmi, sido qoftë?
+# $errorCode A numeric error code
+# Note the initial empty line is necessary to preserve the line breaks.
+configured-cert-failure-use-anyway-v2 =
+    Ka një problem me këtë dëshmi.
+    
+    Verifikimi i dëshmisë dështoi me kod gabimi { $errorCode }.
+    
+    Do të donit të përdoret kjo dëshmi, sido qoftë?
