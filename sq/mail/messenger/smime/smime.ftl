@@ -12,3 +12,11 @@ configured-cert-ok-sig = Dëshmia e kaloi testin dhe mund të përdoret për në
 configured-cert-failure-detail = Verifikimi i dëshmisë dështoi me gabimin vijues: { $errorMsg } (Kod Gabimi: { $errorCodeStr })
 # $errorCode A numeric error code
 configured-cert-failure = Verifikimi i dëshmisë dështoi me kod gabimi { $errorCode }
+# Cryptographic details displayed in the message security popup
+smime-crypto-signature-algorithm = Algoritëm nënshkrimi:
+smime-crypto-cipher = Algoritëm fshehtëzimi:
+smime-crypto-key-encryption = Algoritëm Fshehtëzimi Me Kyç:
+# $algorithm - The encryption algorithm name (e.g. "AES-GCM")
+# $keySize - The key size in bits (e.g. "256")
+smime-crypto-cipher-with-key-size = { $algorithm } ({ $keySize }-bit)
+smime-crypto-details-summary = Algoritme
