@@ -35,3 +35,4 @@ system-search-integration-label =
 check-on-startup-label =
     .label = Kryeje përherë këtë kontroll, kur niset { -brand-short-name }-i
     .accesskey = K
+system-settings-dialog-title = Rregullime sistemi
