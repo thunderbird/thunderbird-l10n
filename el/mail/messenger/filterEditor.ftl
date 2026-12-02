@@ -32,6 +32,14 @@ filter-failure-sending-reply-aborted = Η αποστολή απάντησης α
 filter-failure-move-failed = Αποτυχία μετακίνησης
 filter-failure-copy-failed = Αποτυχία αντιγραφής
 filter-failure-action = Αποτυχία εφαρμογής της ενέργειας φίλτρου
+# Variables:
+# $folder (String) - The URI of the destination folder.
+# $errorCode (String) - The hexadecimal error code for the batch.
+filter-copy-batch-failed = Δεν ήταν δυνατή η ολοκλήρωση της μετακίνησης μηνυμάτων στον φάκελο «{ $folder }». Ορισμένα μηνύματα ενδέχεται να έχουν αντιγραφεί. Σφάλμα: { $errorCode }. Αναγνωριστικά ζητούμενων μηνυμάτων: { filter-batch-message-ids }
+# Variables:
+# $folder (String) - The URI of the destination folder.
+# $errorCode (String) - The hexadecimal error code for the batch.
+filter-move-batch-failed = Δεν ήταν δυνατή η ολοκλήρωση της μετακίνησης μηνυμάτων στον φάκελο «{ $folder }». Ορισμένα μηνύματα ενδέχεται να έχουν αντιγραφεί χωρίς να έχουν αφαιρεθεί από τον φάκελο προέλευσης. Σφάλμα: { $errorCode }. Αναγνωριστικά ζητούμενων μηνυμάτων: { filter-batch-message-ids }
 # Referenced by filter-copy-batch-failed and filter-move-batch-failed.
 # Variables:
 # $messageIds (String) - Up to 20 requested message IDs, separated by commas.
@@ -158,6 +166,9 @@ filter-running-message =
     Θέλετε να συνεχίσετε με την εφαρμογή φίλτρων;
 filter-stop-button = Διακοπή
 filter-continue-button = Συνέχεια
+# Shown once at the end of a filter run the user started, when at least one
+# filter or action failed. The individual failures are in the filter log.
+filter-run-failed = Δεν ήταν δυνατή η εφαρμογή ορισμένων φίλτρων. Ελέγξτε το αρχείο καταγραφής φίλτρων για λεπτομέρειες.
 filter-run-failed-open-log-button = Άνοιγμα αρχείου καταγραφής φίλτρου
 
 ## Filter Editor
