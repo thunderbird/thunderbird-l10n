@@ -6,15 +6,22 @@
 <!ENTITY lightning.preferencesLabel "Kalendārs">
 <!-- New menu popup in File menu -->
 <!ENTITY lightning.menupopup.new.event.label "Notikums...">
+<!ENTITY lightning.menupopup.new.event.accesskey "E">
 <!ENTITY lightning.menupopup.new.task.label "Uzdevums…">
+<!ENTITY lightning.menupopup.new.task.accesskey "T">
 <!ENTITY lightning.menupopup.new.calendar.label "Kalendārs…">
+<!ENTITY lightning.menupopup.new.calendar.accesskey "n">
 <!-- Open menu popup in File menu -->
 <!ENTITY lightning.menupopup.open.calendar.label "Kalendāra datne…">
+<!ENTITY lightning.menupopup.open.calendar.accesskey "C">
 <!-- View Menu -->
 <!ENTITY lightning.menu.view.calendar.label "Kalendārs">
+<!ENTITY lightning.menu.view.calendar.accesskey "n">
 <!ENTITY lightning.menu.view.tasks.label "Uzdevumi">
+<!ENTITY lightning.menu.view.tasks.accesskey "k">
 <!-- Events and Tasks menu -->
 <!ENTITY lightning.menu.eventtask.label "Notikumi un uzdevumi">
+<!ENTITY lightning.menu.eventtask.accesskey "n">
 <!-- properties dialog, calendar creation wizard
      LOCALIZATON NOTE(lightning.calendarproperties.email.label,
      lightning.calendarproperties.forceEmailScheduling.label)
@@ -74,11 +81,17 @@
 <!ENTITY lightning.imipbar.btnDontSend.label "Nesūtiet atbildi">
 <!ENTITY lightning.imipbar.btnDontSend.tooltiptext "Mainīt dalības statusu, nesūtot atbildi organizatoram">
 <!ENTITY lightning.imipbar.btnDontSendSeries.tooltiptext "Mainiet savu dalības statusu seriālā, nesūtot atbildi organizatoram">
+<!-- Lightning specific keybindings -->
+<!ENTITY lightning.keys.event.new "I">
+<!ENTITY lightning.keys.todo.new "D">
 <!-- Account Central page -->
 <!ENTITY lightning.acctCentral.newCalendar.label "Izveidot jaunu kalendāru">
 <!-- today-pane-specific -->
 <!ENTITY todaypane.showMinimonth.label "Rādīt mazo mēneša kalendāru">
 <!ENTITY todaypane.showMinimonth.accesskey "m">
 <!ENTITY todaypane.showMiniday.label "Rādīt mini dienu">
+<!ENTITY todaypane.showMiniday.accesskey "d">
 <!ENTITY todaypane.showNone.label "Nerādīt nevienu">
+<!ENTITY todaypane.showNone.accesskey "N">
 <!ENTITY todaypane.showTodayPane.label "Rādīt šodienas rūti">
+<!ENTITY todaypane.showTodayPane.accesskey "o">
