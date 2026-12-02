@@ -14,6 +14,7 @@ virtual-folder-sources-chosen =
        *[other] Επιλέχθηκαν { $count } φάκελοι
     }
 virtual-folder-no-search-folders-selected = Θα πρέπει να επιλέξετε τουλάχιστον έναν φάκελο για να κάνετε αναζήτηση για τον αποθηκευμένο φάκελο αναζήτησης.
+virtual-folder-missing-value-title = Απουσία τιμής αναζήτησης
 # Variables:
 #   $attribute (String) - The search attribute name from the incomplete rule.
 #   $operator (String) - The search operator from the incomplete rule.

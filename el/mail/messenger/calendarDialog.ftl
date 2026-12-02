@@ -191,6 +191,9 @@ calendar-event-more-categories = +{ $count } ακόμα
 ## Video row in the event create/edit dialog.
 
 calendar-event-video-label = Βίντεο
+calendar-event-video-url =
+    .aria-label = URL βίντεο
+    .placeholder = Εισαγάγετε το URL του βίντεο
 calendar-event-video-url-clear =
     .aria-label = Απαλοιφή URL βίντεο
     .title = Απαλοιφή URL βίντεο

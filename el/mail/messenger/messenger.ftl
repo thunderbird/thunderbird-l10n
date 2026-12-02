@@ -15,6 +15,10 @@ messenger-save-message-failed = Δεν είναι δυνατή η αποθήκε
 # Variables:
 # $filename (String) - Full path of the file that already exists.
 messenger-file-exists = Το { $filename } υπάρχει ήδη. Θέλετε να το αντικαταστήσετε;
+# Variables:
+# $folder (String) - The path of the destination folder within its account.
+# $server (String) - The name of the account containing the folder.
+folder-file-not-found = Δεν ήταν δυνατή η εύρεση του αρχείου για τον φάκελο «{ $folder }» στο { $server }. Επαναφέρετε το αρχείο ή επιλέξτε έναν άλλο φάκελο προορισμού και δοκιμάστε ξανά.
 
 ## Window controls
 
@@ -461,6 +465,7 @@ decrypt-and-copy-failures-multiple =
     }
 apply-filters-failed-open-log-button = Άνοιγμα αρχείου καταγραφής φίλτρου
 archive-message-error-title = Σφάλμα αρχειοθέτησης μηνύματος
+archive-message-error = Δεν ήταν δυνατή η αρχειοθέτηση των επιλεγμένων μηνυμάτων.
 save-template-error-title = Σφάλμα αποθήκευσης προτύπου
 
 ## Spaces toolbar

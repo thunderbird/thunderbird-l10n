@@ -102,6 +102,12 @@ compose-blocked-content-preferences-accesskey = Π
 # $url - URL of the blocked resource
 compose-unblock-resource =
     .label = Άρση αποκλεισμού του «{ $url }»
+menuitem-resize-header-area =
+    .label = Αλλαγή μεγέθους περιοχής επικεφαλίδας
+    .accesskey = ρ
+compose-header-area-splitter =
+    .aria-description = Χρησιμοποιήστε τα πλήκτρα πάνω και κάτω βέλους για αλλαγή του μεγέθους, σε συνδυασμό με το Shift για μεγαλύτερα βήματα. Πατήστε το Tab για μετάβαση στο εργαλείο επεξεργασίας ή τα Shift+Tab για μετάβαση στο θέμα.
+    .aria-label = Περιοχή επικεφαλίδας
 
 ## Send Format
 
