@@ -26,6 +26,14 @@ show-data-button =
     .label = Shfaq vendndodhje të dhënash
     .accesskey = S
 # Variables:
+# $count (Number) - The number of outgoing servers to be removed.
+remove-outgoing-servers-checkbox =
+    .label =
+        { $count ->
+            [one] Hiqe shërbyesin dërgues të largët
+           *[other] Hiq { $count } shërbyes dërgues të largët
+        }
+# Variables:
 # $count (Number) - The number of address books to be removed.
 remove-address-books-checkbox =
     .label =
