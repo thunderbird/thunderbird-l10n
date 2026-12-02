@@ -97,7 +97,7 @@ compose-custom-from-address-ignore = Nekad vairs neziņot par to
 compose-blocked-content-options-button = Iespējas
 compose-blocked-content-options-accesskey = O
 compose-blocked-content-preferences-button = Izvēles
-compose-blocked-content-preferences-accesskey = P
+compose-blocked-content-preferences-accesskey = I
 # Variables:
 # $url - URL of the blocked resource
 compose-unblock-resource =
