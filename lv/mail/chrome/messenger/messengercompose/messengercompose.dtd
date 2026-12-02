@@ -6,7 +6,7 @@
 <!ENTITY msgComposeWindow.title "Rakstīt: (nav tēmas)">
 <!-- File Menu -->
 <!ENTITY fileMenu.label "Datne">
-<!ENTITY fileMenu.accesskey "F">
+<!ENTITY fileMenu.accesskey "D">
 <!ENTITY newMenu.label "Jauns">
 <!ENTITY newMenu.accesskey "J">
 <!ENTITY newMessage.label "Vēstule">
@@ -47,7 +47,7 @@
 <!ENTITY printCmd.accesskey "D">
 <!-- Edit Menu -->
 <!ENTITY editMenu.label "Labot">
-<!ENTITY editMenu.accesskey "R">
+<!ENTITY editMenu.accesskey "L">
 <!ENTITY undoCmd.label "Atsaukt">
 <!ENTITY undoCmd.key "Z">
 <!ENTITY undoCmd.accesskey "A">
