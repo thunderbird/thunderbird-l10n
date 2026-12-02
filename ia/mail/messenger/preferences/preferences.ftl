@@ -1262,7 +1262,7 @@ chat-theme-preview-nick-2 = Patrick
 chat-theme-preview-buddy-2 = patrick@im.instantbird.org
 chat-theme-preview-message-1 = Holla :-)
 chat-theme-preview-message-2 = Como va?
-chat-theme-preview-message-3 = Io prova { -brand-short-name }! ;-)
+chat-theme-preview-message-3 = Io essaya { -brand-short-name }! ;-)
 
 ## Settings UI Search Results
 

@@ -627,8 +627,7 @@ delete-key-title = Deler clave OpenPGP
 delete-external-key-title = Remover le clave externe GnuPG
 delete-external-key-description = Vole tu remover iste ID clave externe GnuPG?
 key-in-use-title = Clave OpenPGP actualmente in uso
-delete-key-in-use-description = Impossibile continuar! Le clave que tu ha seligite pro deletion es actualmente usate per iste identitate. Elige un clave differente o nulle e reproba.
-revoke-key-in-use-description = Impossibile continuar! Le clave que tu ha seligite pro revocation es actualmente usate per iste identitate. Elige un clave differente o nulle e reproba.
+revoke-key-in-use-description = Impossibile continuar! Le clave que tu ha seligite pro revocation es actualmente usate per iste identitate. Elige un clave differente o nulle e retenta.
 
 ## Strings used in errorHandling.sys.mjs
 
@@ -642,7 +641,7 @@ key-error-not-accepted-as-personal = Tu non ha confirmate que le clave con ID '{
 
 ## Strings used in enigmailKeyManager.js & windows.sys.mjs
 
-need-online = Le function que tu ha seligite non es disponibile in modo sin connexion. Per favor va online e reproba.
+need-online = Le function que tu ha seligite non es disponibile in modo sin connexion. Per favor va online e retenta.
 
 ## Strings used in keyRing.sys.mjs & keyLookupHelper.sys.mjs
 
