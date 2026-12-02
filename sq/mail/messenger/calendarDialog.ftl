@@ -150,9 +150,11 @@ calendar-event-calendar-selector =
 calendar-event-save = Ruaje
 calendar-event-saving = Po ruhet…
 calendar-event-save-failed = Veprimtaria s’u ruajt dot. Riprovoni.
+calendar-event-calendar-unavailable = Ky kalendar s’pranon veprimtari të reja. Përzgjidhni një tjetër kalendar dhe riprovoni.
 calendar-event-availability-default = Parazgjedhje
 calendar-event-availability-busy = I zënë
 calendar-event-availability-free = I lirë
+calendar-event-prompt-edit-header = Të përpunohet kjo veprimtari, apo krejt hasjet e kësaj veprimtarie?
 calendar-prompt-edit-confirm-button = Ripohojeni
 calendar-event-prompt-edit-title = Përpunoni veprimtari
 
@@ -165,6 +167,15 @@ calendar-event-category-name =
     .placeholder = Shtoni kategori të re
 calendar-event-category-choices =
     .aria-label = Kategori të gatshme
+calendar-event-selected-categories =
+    .aria-label = Kategori të përzgjedhura
+calendar-event-remaining-categories =
+    .aria-label = Kategori të mbetura
+# Variables:
+#   $category (String): The name of the category to remove.
+calendar-event-remove-category =
+    .aria-label = Hiqe kategorinë { $category }
+    .title = Hiqe kategorinë { $category }
 # Variables:
 #   $count (Number): The number of categories not shown in the summary.
 calendar-event-more-categories = +{ $count } më tepër
@@ -180,6 +191,9 @@ calendar-event-video-label = Video
 calendar-event-video-url =
     .aria-label = URL videoje
     .placeholder = Jepni URL-në për videon
+calendar-event-video-url-clear =
+    .aria-label = Spastroje URL-në e videos
+    .title = Spastroje URL-në e videos
 
 ## Description controls in the event create/edit dialog.
 
@@ -211,6 +225,7 @@ calendar-description-link-popup = Lidhje
 calendar-description-link-address =
     .aria-label = Adresë lidhjeje
 calendar-description-invalid-link = Jepni një adresë të vlefshme lidhjeje.
+calendar-description-apply-link = Aplikoje lidhjen
 calendar-description-remove-link = Hiqe lidhjen
 calendar-description-cancel-link = Anuloje
 calendar-description-input =
@@ -226,10 +241,20 @@ calendar-description-undo =
 calendar-description-redo =
     .aria-label = Ribëje
     .title = Ribëje
+calendar-event-add-guests = Shtoni të ftuar
+calendar-event-add-guests-expand-icon =
+    .alt = Shtoni të ftuar
 
 ## These strings are formatted as a list using Intl.Listformat,
 ## resulting for example in "1 attending, 2 maybe, etc.".
 
+# Variables:
+#   $count (Number): Number of guests that responded "attending".
+calendar-dialog-attendee-summary-going =
+    { $count ->
+        [one] { $count } që do të marrë pjesë
+       *[other] { $count } që do të marrin pjesë
+    }
 # Variables:
 #   $count (Number): Number of guests that responded "maybe".
 calendar-dialog-attendee-summary-maybe =
