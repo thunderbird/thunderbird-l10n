@@ -218,6 +218,16 @@ calendar-description-undo =
 calendar-description-redo =
     .aria-label = Gjer om
     .title = Gjer om
+calendar-event-add-guests = Legg til gjestar
+calendar-event-add-guests-expand-icon =
+    .alt = Legg til gjestar
+# Variables:
+#   $count (Number): Number of invited guests, including the organizer.
+calendar-event-guests-invited =
+    { $count ->
+        [one] { $count } gjest invitert
+       *[other] { $count } gjestar inviterte
+    }
 
 ## These strings are formatted as a list using Intl.Listformat,
 ## resulting for example in "1 attending, 2 maybe, etc.".

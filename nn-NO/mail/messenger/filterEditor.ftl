@@ -148,6 +148,7 @@ filter-running-message =
     Ønskjer du å fortsetja med filtreringa?
 filter-stop-button = Stopp
 filter-continue-button = Hald fram
+filter-run-failed-open-log-button = Opne filterlogg
 
 ## Filter Editor
 

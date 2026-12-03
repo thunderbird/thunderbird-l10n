@@ -448,6 +448,7 @@ decrypt-and-copy-failures-multiple =
         [one] { $failures } av { $total } meldingar kunne ikkje dekrypterast og vart ikkje kopierte.
        *[other] { $failures } av { $total } meldingar kunne ikkje dekrypterast og vart ikkje kopierte.
     }
+apply-filters-failed-open-log-button = Opne filterlogg
 
 ## Spaces toolbar
 
