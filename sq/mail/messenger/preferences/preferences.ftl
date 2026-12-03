@@ -963,6 +963,9 @@ email-e2ee-automatism-post =
     Vendime për automatizim mund të anashkalohen duke aktivizuar apo çaktivizuar dorazi fshehtëzimin, kur hartohet një mesash.
     Shënim: fshehtëzimi është përherë i aktivizuar automatikisht, kur i përgjigjeni një mesazhi të fshehtëzuar.
 email-content = Lëndë email-i
+remote-content-images-label =
+    .label = Lejo lëndë së largëti (figura dhe stile)
+    .accesskey = a
 
 ## DoH Section
 
@@ -986,6 +989,9 @@ preferences-doh-status-not-active = Jo aktiv ({ $reason })
 preferences-doh-group-message = Aktivizoni DNS përmes HTTPS-je duke përdorur:
 preferences-doh-expand-section =
     .tooltiptext = Më tepër hollësi
+preferences-doh-setting-automatic =
+    .label = Mbrojtje e automatizuar (E këshilluar)
+    .accesskey = k
 preferences-doh-setting-default =
     .label = Mbrojtje Parazgjedhje
     .accesskey = P
@@ -1001,6 +1007,10 @@ preferences-doh-setting-enabled =
 preferences-doh-enabled-desc = Ju keni kontroll kur të përdoret DNS dhe zgjidhet furnizuesi juaj
 preferences-doh-enabled-detailed-desc-1 = Përdorni furnizuesin që përzgjodhët
 preferences-doh-enabled-detailed-desc-2 = Përdoreni ftilluesin tuaj parazgjedhje të DNS-ve vetën nëse ka ndonjë problem me DNS të siguruar
+preferences-doh-setting-maximum =
+    .label = Mbrojtje maksimum
+    .accesskey = a
+preferences-doh-maximum-desc = Kërko rreptësisht DNS të fshehtëzuar. Sajtet s’do të ngarkohen, nëse s’arrihet lidhje e siguruar.
 preferences-doh-setting-strict =
     .label = Mbrojtje Maksimale
     .accesskey = a
@@ -1011,6 +1021,7 @@ preferences-doh-strict-detailed-desc-3 = Nëse s’ka DNS të gatshëm, sajtet s
 preferences-doh-setting-off =
     .label = Off
     .accesskey = O
+preferences-doh-off-standard-desc = Përdor shërbimin ose rrjetin standard internet për të kërkuar adresa web
 preferences-doh-off-desc = Përdorni ftilluesin tuaj DNS parazgjedhje
 preferences-doh-checkbox-warn =
     .label = Sinjalizo, nëse një palë e tretë pengon aktivisht DNS të siguruar
@@ -1023,6 +1034,7 @@ preferences-doh-url-default =
 preferences-doh-url-custom =
     .label = Vetjak
     .accesskey = V
+preferences-doh-secure-header = DNS e Siguruar (DNS përmes HTTPS-je)
 
 ## Keyservers
 
@@ -1133,6 +1145,7 @@ chat-variant-label =
 search-preferences-input2 =
     .placeholder = Gjeni te Rregullime
     .style = width: 20em
+managed-by-organization-notice = { -brand-short-name } administrohet nga një ent.
 managed-notice = { -brand-short-name } administrohet nga enti juaj.
 chat-theme-preview-default =
     .label = Parazgjedhje
@@ -1208,6 +1221,8 @@ qr-export-no-accounts = S’i shihni krejt llogaritë tuaja? Disa llogari mund t
 qr-export-accounts-legend = Llogari email
 qr-export-select-all-accounts = Përzgjidhi krejt
 qr-export-passwords-legend = Fjalëkalime
+qr-export-include-passwords-label = Përfshi te kodi QR fjalëkalime llogarish
+qr-export-web-sign-in-note = <strong>Shënim:</strong> Llogaritë që përdorin hyrje që nga web-i (fjala vjen, Gmail, ose Yahoo), lypin sërish mirëfilltësim në pajisjen tuaj.
 qr-export-security-legend = Siguri
 qr-export-include-passwords = Përfshi krejt fjalëkalimet e llogarive
 qr-export-oauth-warning = Disa nga llogaritë tuaja përdorin një metodë mirëfilltësimi që mund të lypë rimirëfilltësim në pajisjen tuaj celulare. Gjatë këtij procesi mund t’ju duhet të rijepni fjalëkalimin tuaj.
@@ -1257,6 +1272,9 @@ qr-export-summary-accounts =
 qr-export-summary-passwords-included = Me përfshirje fjalëkalimesh
 qr-export-summary-passwords-excluded = Pa përfshirë fjalëkalime
 qr-export-more-accounts = Eksportoni më tepër llogari
+qr-export-description-email-accounts = Shpërngulni llogaritë tuaja email nga ky kompjuter te { -brand-product-name }- në telefonin tuaj, duke përdorur një kod QR.
+qr-export-get-app-google-play = <a data-l10n-name="app-link">Merreni { -brand-product-name }-in në Google Play</a>
+qr-export-select-accounts-title = Përzgjidhni llogari të eksportohen:
 
 ## Appearance Tab
 
