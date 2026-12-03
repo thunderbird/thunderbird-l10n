@@ -159,6 +159,103 @@ calendar-event-availability-selector =
 calendar-event-availability-default = پیش‌گزیده
 calendar-event-availability-busy = مشغول
 calendar-event-availability-free = آزاد
+calendar-event-prompt-edit-header = این رویداد یا همهٔ رخدادهای آن ویرایش شود؟
+calendar-prompt-edit-confirm-button = تأیید
+calendar-event-prompt-edit-title = ویرایش رویداد
+
+## Category controls in the event create/edit dialog.
+
+calendar-event-categories = دسته‌ها
+calendar-event-add-category = افزودن دسته
+calendar-event-category-name =
+    .aria-label = افزودن دستهٔ جدید
+    .placeholder = افزودن دستهٔ جدید
+calendar-event-category-choices =
+    .aria-label = دسته‌های موجود
+calendar-event-selected-categories =
+    .aria-label = دسته‌های انتخاب‌شده
+calendar-event-remaining-categories =
+    .aria-label = دسته‌های باقی‌مانده
+# Variables:
+#   $category (String): The name of the category to remove.
+calendar-event-remove-category =
+    .aria-label = برداشتن دستهٔ { $category }
+    .title = برداشتن دستهٔ { $category }
+# Variables:
+#   $count (Number): The number of categories not shown in the summary.
+calendar-event-more-categories = +{ $count } دیگر
+    .aria-label =
+        { $count ->
+            [one] +{ $count } دستهٔ دیگر
+           *[other] +{ $count } دستهٔ دیگر
+        }
+
+## Video row in the event create/edit dialog.
+
+calendar-event-video-label = ویدیو
+calendar-event-video-url =
+    .aria-label = نشانی ویدیو
+    .placeholder = نشانی ویدیو را وارد کنید
+calendar-event-video-url-clear =
+    .aria-label = پاک کردن نشانی ویدیو
+    .title = پاک کردن نشانی ویدیو
+
+## Description controls in the event create/edit dialog.
+
+calendar-event-add-description = افزودن شرح
+calendar-description-formatting =
+    .aria-label = قالب‌بندی متن
+calendar-description-bold =
+    .aria-label = پررنگ
+    .title = پررنگ
+calendar-description-italic =
+    .aria-label = کج
+    .title = کج
+calendar-description-bulleted-list =
+    .aria-label = فهرست نشانه‌دار
+    .title = فهرست نشانه‌دار
+calendar-description-numbered-list =
+    .aria-label = فهرست شماره‌دار
+    .title = فهرست شماره‌دار
+calendar-description-indent =
+    .aria-label = افزایش تورفتگی
+    .title = افزایش تورفتگی
+calendar-description-outdent =
+    .aria-label = کاهش تورفتگی
+    .title = کاهش تورفتگی
+calendar-description-link =
+    .aria-label = پیوند
+    .title = پیوند
+calendar-description-link-popup = پیوند
+calendar-description-link-address =
+    .aria-label = نشانی پیوند
+calendar-description-invalid-link = نشانی پیوند معتبری وارد کنید.
+calendar-description-apply-link = اعمال پیوند
+calendar-description-remove-link = برداشتن پیوند
+calendar-description-cancel-link = لغو
+calendar-description-input =
+    .aria-label = شرح
+calendar-description-frame =
+    .title = ویرایشگر شرح
+calendar-description-strikethrough =
+    .aria-label = خط‌خورده
+    .title = خط‌خورده
+calendar-description-undo =
+    .aria-label = واگرد
+    .title = واگرد
+calendar-description-redo =
+    .aria-label = انجام دوباره
+    .title = انجام دوباره
+calendar-event-add-guests = افزودن مهمانان
+calendar-event-add-guests-expand-icon =
+    .alt = افزودن مهمانان
+# Variables:
+#   $count (Number): Number of invited guests, including the organizer.
+calendar-event-guests-invited =
+    { $count ->
+        [one] { $count } مهمان دعوت شده است
+       *[other] { $count } مهمان دعوت شده‌اند
+    }
 
 ## These strings are formatted as a list using Intl.Listformat,
 ## resulting for example in "1 attending, 2 maybe, etc.".

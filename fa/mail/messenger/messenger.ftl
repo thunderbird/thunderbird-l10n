@@ -476,6 +476,12 @@ decrypt-and-copy-failures-multiple =
 # list, when at least one filter or action failed.
 apply-filters-failed = اجرای پالایه با موفقیت کامل نشد. برای جزئیات، گزارش پالایه را ببینید.
 apply-filters-failed-open-log-button = باز کردن گزارش پالایه
+archive-message-error-title = خطای بایگانی پیام
+archive-message-error = پیام‌های انتخاب‌شده بایگانی نشدند.
+archive-folder-missing = پوشهٔ بایگانی این هویت پیدا نشد. پوشهٔ دیگری انتخاب کنید و دوباره تلاش کنید.
+save-template-error-title = خطای ذخیرهٔ قالب
+save-template-error = پیام به‌عنوان قالب ذخیره نشد.
+template-folder-missing = پوشهٔ قالب‌های انتخاب‌شده پیدا نشد. پوشهٔ دیگری انتخاب کنید و دوباره تلاش کنید.
 
 ## Spaces toolbar
 

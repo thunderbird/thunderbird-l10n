@@ -10,6 +10,7 @@ send-alert-followup-to-sender = نویسندهٔ این پیام درخواست 
 send-unable-to-save-template = ذخیرهٔ پیام شما به‌عنوان قالب ممکن نیست.
 send-unable-to-save-draft = ذخیرهٔ پیام شما به‌عنوان پیش‌نویس ممکن نیست.
 send-error-failed = ارسال پیام ناموفق بود.
+send-error-configured-folder-missing = پوشه‌ای که برای پیام‌های ارسال‌شده انتخاب شده بود پیدا نشد. پوشهٔ دیگری انتخاب کنید و دوباره تلاش کنید.
 send-unable-to-send-later = متأسفیم، ذخیرهٔ پیام شما برای ارسال بعدی ممکن نشد.
 # Variables:
 # $hostname - outgoing server hostname

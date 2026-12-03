@@ -4,6 +4,7 @@
 
 account-prefs-show-address-row-description = برای اینکه هنگام آغاز پیام جدید ردیف نشانی همیشه نمایش داده شود، زمینهٔ نشانی را خالی بگذارید.
 account-prefs-sent-message-copies-description = انتخاب کنید رونوشت پیام‌های ارسال‌شده کجا ذخیره شود و قوانین خودکار Cc/Bcc را تنظیم کنید
+account-prefs-sent-message-copies-graph-info = توجه: Microsoft Graph پیام‌های ارسال‌شده را به‌طور خودکار در پوشهٔ «موارد ارسال‌شده» که کارساز تعیین کرده ذخیره می‌کند.
 account-prefs-automatic-cc-bcc-description = توجه: علامت زدن این کادرها هنگام نوشتن پیام جدید، ردیف‌های Cc/Bcc خودکار اضافه می‌کند.
 account-prefs-sent-folder-on =
     .label = پوشهٔ ارسال‌شده‌ها در:

@@ -14,6 +14,7 @@ policy-3rdparty = تنظیم سیاست‌هایی که WebExtensionها می‌
 policy-AppAutoUpdate = به‌کار گرفتن یا ازکار انداختن به‌روزرسانی خودکار برنامه.
 policy-AppUpdatePin = جلوگیری از به‌روزرسانی { -brand-short-name } فراتر از نگارش مشخص‌شده.
 policy-AppUpdateURL = تنظیم نشانی سفارشی به‌روزرسانی برنامه.
+policy-Authentication2 = پیکربندی احراز هویت یکپارچه برای وبگاه‌هایی که از آن پشتیبانی می‌کنند، و اینکه کدام طرح‌های احراز هویت HTTP غیرفعال باشند.
 policy-Authentication = پیکربندی احراز هویت یکپارچه برای وبگاه‌هایی که از آن پشتیبانی می‌کنند.
 policy-BackgroundAppUpdate2 = به‌کار انداختن یا ازکار انداختن به‌روزرسان پس‌زمینه.
 policy-BlockAboutAddons = مسدود کردن دسترسی به مدیر برافزا‌ها (about:addons).
