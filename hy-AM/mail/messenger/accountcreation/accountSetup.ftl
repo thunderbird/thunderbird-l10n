@@ -166,6 +166,7 @@ insecure-dialog-confirm-button = Հաստատել
 
 ## Warning Exchange confirmation dialog
 
+exchange-dialog-confirm-button = Մուտքանուն
 exchange-dialog-cancel-button = Չեղարկել
 
 ## Dismiss account creation dialog

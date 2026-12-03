@@ -10,17 +10,81 @@ appmenu-sync-panel-title =
 
 ## Add Account
 
+appmenu-new-email-account =
+    .label = Էլ. փոստ
+    .accesskey = Է
+appmenu-new-calendar =
+    .label = Օրացույց
+    .accesskey = Օ
 appmenu-new-chat-account =
     .label = Զրույց
     .accesskey = h
+appmenu-add-account-panel =
+    .label = Հաշվի ավելացում
+    .accesskey = Հ
+
+## New Account / Address Book
+
+appmenu-add-address-book =
+    .label = Հասցեագիրք
+    .accesskey = Հ
 
 ## Create
 
 appmenu-create-panel-title =
     .title = Ստեղծել
+appmenu-create-panel =
+    .label = Ստեղծել
+    .accesskey = Ս
+appmenu-create-message =
+    .label = Նամակ
+    .accesskey = Ն
+appmenu-create-event =
+    .label = Իրադարձություն
+    .accesskey = Ի
+appmenu-create-task =
+    .label = Առաջադրանք
+    .accesskey = Ա
+appmenu-create-contact =
+    .label = Կոնտակտ
+    .accesskey = Կ
+
+## Open
+
+appmenu-open-file-panel =
+    .label = Բացել ֆայլից
+    .accesskey = Բ
+appmenu-open-file-panel-title =
+    .title = Բացել ֆայլից
+appmenu-open-message =
+    .label = Նամակ…
+    .accesskey = Ն
+appmenu-open-calendar =
+    .label = Օրացույց…
+    .accesskey = Օ
+
+## View / Layout
+
+appmenu-view-panel-title =
+    .title = Տեսք
+appmenu-view-panel =
+    .label = Տեսք
+    .accesskey = Տ
+appmenu-font-size-value = Տառատեսակի չափ
 
 ## Tools
 
+appmenu-tools-panel-title =
+    .title = Գործիքներ
+appmenu-tools-panel =
+    .label = Գործիքներ
+    .accesskey = Գ
+appmenu-tools-import =
+    .label = Ներմուծել
+    .accesskey = Ն
+appmenu-tools-export =
+    .label = Արտահանել
+    .accesskey = Ա
 appmenu-export-for-mobile =
     .label = Արտահանել բջջայինի համար
     .accesskey = Ա

@@ -11,12 +11,21 @@ calendar-dialog-close-button =
     .title = Փակել
 calendar-event-create-edit-dialog =
     .aria-label = Իրադարձություն
+calendar-event-title-input-new =
+    .aria-label = Միջոցառման վերնագիր
+    .placeholder = Նոր միջոցառում
+calendar-event-title-input-untitled =
+    .aria-label = Միջոցառման վերնագիր
+    .placeholder = Անանուն միջոցառում
+calendar-event-title-required = Պահանջված
+calendar-event-title-too-long = Վերնագիրը չպետք է գերազանցի 180 նիշը
 calendar-dialog-menu-button =
     .aria-label = Բացել ցանկը
     .title = Բացել ցանկը
 calendar-dialog-back-button =
     .aria-label = Նախորդը
     .title = Նախորդը
+calendar-event-create-edit-dialog-back-button = Հետ
 calendar-dialog-date-row-icon =
     .alt = Ամսաթիվ և ժամ
 calendar-dialog-date-row-recurring-icon =
@@ -70,3 +79,65 @@ calendar-dialog-add-reminder-button = Ավելացնել հիշեցում
 calendar-dialog-reminder-select =
     .aria-label = Ընտրեք նոր հիշեցման տևողությունը
 calendar-dialog-save-reminder-button = Պահել
+calendar-dialog-accept-tentative = Միգուցե
+    .title = Միգուցե
+calendar-dialog-join-meeting-button = Միանալ հանդիպմանը
+calendar-dialog-join-meeting-row-icon =
+    .alt = Միանալ հանդիպմանը
+calendar-dialog-attachments-row-icon =
+    .alt = Կցորդներ
+calendar-dialog-attachments-label = Կցորդներ
+calendar-event-prompt-edit-title = Խմբագրել միջոցառումը
+
+## Category controls in the event create/edit dialog.
+
+calendar-event-categories = Անվանակարգեր
+calendar-event-add-category = Ավելացնել անվանակարգ
+calendar-event-category-name =
+    .aria-label = Ավելացնել նոր անվանակարգ
+    .placeholder = Ավելացնել նոր անվանակարգ
+
+## Video row in the event create/edit dialog.
+
+calendar-event-video-label = Տեսանյութ
+calendar-event-video-url =
+    .aria-label = Տեսանյութի URL-ը
+    .placeholder = Մուտքագրեք տեսանյութի URL-ը
+calendar-event-video-url-clear =
+    .aria-label = Մաքրել տեսանյութի URL-ը
+    .title = Մաքրել տեսանյութի URL-ը
+
+## Description controls in the event create/edit dialog.
+
+calendar-event-add-description = Ավելացնել նկարագրություն
+calendar-description-formatting =
+    .aria-label = Տեքստի ձևաչափում
+calendar-description-bold =
+    .aria-label = Թավ
+    .title = Թավ
+calendar-description-italic =
+    .aria-label = Շեղ
+    .title = Շեղ
+calendar-description-bulleted-list =
+    .aria-label = Կետավոր ցուցակ
+    .title = Կետավոր ցուցակ
+calendar-description-numbered-list =
+    .aria-label = Համարակալված ցուցակ
+    .title = Համարակալված ցուցակ
+calendar-description-indent =
+    .aria-label = Նահանջ
+    .title = Նահանջ
+calendar-description-outdent =
+    .aria-label = Դուրս շեղում
+    .title = Դուրս շեղում
+calendar-description-link =
+    .aria-label = Հղում
+    .title = Հղում
+calendar-description-link-popup = Հղում
+calendar-description-link-address =
+    .aria-label = Հղման հասցե
+calendar-description-cancel-link = Չեղարկել
+calendar-description-input =
+    .aria-label = Նկարագրություն
+calendar-description-frame =
+    .title = Նկարագրության խմբագիր

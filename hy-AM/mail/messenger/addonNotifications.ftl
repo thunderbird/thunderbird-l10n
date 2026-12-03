@@ -45,6 +45,9 @@ webext-perms-update-menu-item = { $addonName }-ը պահանջում է նոր �
 
 ## Add-on removal warning
 
+# Variables:
+#  $name (String): The name of the add-on that will be removed.
+addon-removal-title = Հեռացնե՞լ { $name }-ը:
 addon-removal-button = Հեռացնել
 addon-removal-abuse-report-checkbox = Զեկուցեք այս ընդլայնման մասին { -vendor-short-name }-ին
 # Variables:
