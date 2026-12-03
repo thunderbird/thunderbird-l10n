@@ -160,14 +160,64 @@ calendar-event-prompt-edit-title = Rediger hending
 
 calendar-event-categories = Kategoriar
 calendar-event-add-category = Legg til kategori
+calendar-event-category-name =
+    .aria-label = Legg til ein ny kategori
+    .placeholder = Legg til ein ny kategori
 calendar-event-category-choices =
     .aria-label = Tilgjengelege kategoriar
 calendar-event-selected-categories =
     .aria-label = Valde kategoriar
+calendar-event-remaining-categories =
+    .aria-label = Attståande kategoriar
+# Variables:
+#   $category (String): The name of the category to remove.
+calendar-event-remove-category =
+    .aria-label = Fjern kategorien { $category }
+    .title = Fjern kategorien { $category }
 
 ## Video row in the event create/edit dialog.
 
 calendar-event-video-label = Video
+
+## Description controls in the event create/edit dialog.
+
+calendar-description-bold =
+    .aria-label = Feit
+    .title = Feit
+calendar-description-italic =
+    .aria-label = Kursiv
+    .title = Kursiv
+calendar-description-numbered-list =
+    .aria-label = Nummerert liste
+    .title = Nummerert liste
+calendar-description-indent =
+    .aria-label = Auk innrykk
+    .title = Auk innrykk
+calendar-description-outdent =
+    .aria-label = Reduser innrykk
+    .title = Reduser innrykk
+calendar-description-link =
+    .aria-label = Lenke
+    .title = Lenke
+calendar-description-link-popup = Lenke
+calendar-description-link-address =
+    .aria-label = Lenkeadresse
+calendar-description-invalid-link = Skriv inn ei gyldig lenkeadresse.
+calendar-description-remove-link = Fjern lenke
+calendar-description-cancel-link = Avbryt
+calendar-description-input =
+    .aria-label = Skildring
+calendar-description-frame =
+    .title = Skildringsredigerar
+calendar-description-strikethrough =
+    .aria-label = Gjennomstreking
+    .title = Gjennomstreking
+calendar-description-undo =
+    .aria-label = Angre
+    .title = Angre
+calendar-description-redo =
+    .aria-label = Gjer om
+    .title = Gjer om
 
 ## These strings are formatted as a list using Intl.Listformat,
 ## resulting for example in "1 attending, 2 maybe, etc.".
