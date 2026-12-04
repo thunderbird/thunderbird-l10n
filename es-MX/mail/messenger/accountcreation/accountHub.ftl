@@ -179,7 +179,7 @@ account-hub-password-info = Solo se guardarán sus credenciales en tu computador
 account-hub-sync-accounts-not-found = { -brand-short-name } no pudo encontrar los servicios conectados
 account-hub-sync-accounts-failure = { -brand-short-name } no pudo conectar con los servicios seleccionados
 account-hub-email-added-success = La cuenta de correo electrónico se conectó correctamente
-account-hub-config-test-success = Ajustes de configuración válidos
+account-hub-config-test-success = { -brand-short-name } encontró la configuración correcta y la actualizó.
 account-hub-select-all = Seleccionar todo
 account-hub-deselect-all = Deseleccionar todo
 # $count (Number) - The number of sync accounts selected.
