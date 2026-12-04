@@ -43,6 +43,7 @@ account-settings-encryption-default-on =
     .label = 預設加密新訊息
     .accesskey = n
 account-settings-encryption-default-description = 可在寫信時，針對個別訊息關閉加密。
+account-settings-encryption-auto-controlled = 自動使用加密功能目前可在 <a data-l10n-name="e2e-settings-link">電子郵件端到端加密設定</a> 中管理。
 account-settings-sign-unencrypted-heading = 數位簽署未加密的訊息
 account-settings-sign-unencrypted =
     .label = 數位簽署未加密的訊息

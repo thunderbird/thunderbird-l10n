@@ -4,6 +4,7 @@
 
 permissions-dialog-title = 例外
 remote-content-permissions-title = 例外 - 遠端內容
+remote-content-permissions-description-2 = 透過網站或寄件者電子郵件地址允許或封鎖遠端內容。網站權限也適用於子網域。若要包含同一網域及其子網域中的所有寄件者請在網域名稱前輸入 @ 例: @example.com。
 remote-content-permissions-description = 您可以指定要載入來自哪些網站的遠端內容，也可以允許某位寄件者寄來的郵件當中的遠端內容。請輸入您想要管理的網站網址或寄件者信箱，然後點擊「封鎖」或「允許」。
 cookie-permissions-title = 例外網站 - Cookie
 cookie-permissions-description = 您可以指定網站能否使用 Cookie。請輸入完整網址後按「封鎖」、「此次瀏覽階段允許」或「允許」。

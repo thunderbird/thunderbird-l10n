@@ -12,3 +12,8 @@ extension-thunderbird-compact-light-name = 亮色
 extension-thunderbird-compact-light-description = 亮色佈景主題。
 extension-thunderbird-compact-dark-name = 暗色
 extension-thunderbird-compact-dark-description = 暗色佈景主題。
+
+## Do not translate following strings.
+
+extension-default-theme-description2 = { extension-default-theme-description }
+extension-default-theme-name2 = { extension-default-theme-name-auto }

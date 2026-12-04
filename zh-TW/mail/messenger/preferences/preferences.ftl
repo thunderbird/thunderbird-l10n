@@ -1051,6 +1051,7 @@ email-e2ee-turn-off =
     .label = 當變更收件者，無法再加密時，自動關閉加密
 email-e2ee-turn-off-notify =
     .label = 系統自動關閉加密時顯示通知
+email-e2ee-automatism-note2 = 注: 您也可以在寫訊息時手動開啟或關閉加密。回復加密訊息時總是會開啟加密功能。
 email-e2ee-automatism-note = 註：撰寫訊息時，您也可以手動開啟或關閉加密。回覆加密訊息時，則一律會自動開啟加密。
 email-e2ee-automatism-pre = { -brand-short-name } 可在撰寫郵件時自動開啟或關閉加密功能。是否要自動開啟 / 關閉，取決於您有多少往來通訊者的有效且已接受的金鑰或憑證。
 email-e2ee-auto-on =

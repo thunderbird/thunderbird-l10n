@@ -720,6 +720,18 @@ attachment-view-attachment-count = { $count } 個附件
 allow-remote-content-resource =
     .label = 允許來自 { $origin } 的遠端內容
 # Variables:
+#    $origin - website origin, including scheme and port
+allow-remote-content-website =
+    .label = 允許來自 { $origin } 及其子網域的遠端內容
+# Variables:
+#    $email - sender email address
+allow-remote-content-sender =
+    .label = 允許來自 { $email } 的遠端內容
+# Variables:
+#    $domain - the sender's email domain
+allow-remote-content-sender-domain =
+    .label = 允許來自 { $domain } 及其子網域的遠端內容
+# Variables:
 #    $count - the number of origins to allow
 remote-content-option-allow-all =
     .label = 允許上方列出的 { $count } 個來源的遠端內容

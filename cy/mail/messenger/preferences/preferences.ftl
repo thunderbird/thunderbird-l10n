@@ -1051,6 +1051,7 @@ email-e2ee-turn-off =
     .label = Diffodd amgryptio yn awtomatig pan fydd derbynwyr yn newid ac nid yw amgryptio bellach yn bosibl
 email-e2ee-turn-off-notify =
     .label = Dangos hysbysiad pryd bynnag y bydd amgryptio'n cael ei ddiffodd yn awtomatig
+email-e2ee-automatism-note2 = Nodyn: Gallwch hefyd droi amgryptio ymlaen neu i ffwrdd â llaw wrth ysgrifennu neges. Mae ymateb i neges wedi'i hamgryptio bob amser yn troi amgryptio ymlaen.
 email-e2ee-automatism-note = Nodyn: Gallwch hefyd droi amgryptio ymlaen neu i ffwrdd â llaw wrth ysgrifennu neges. Mae ymateb i neges wedi'i hamgryptio bob tro'n troi amgryptio ymlaen.
 email-e2ee-automatism-pre = Gall { -brand-short-name } gynorthwyo drwy alluogi neu analluogi amgryptio yn awtomatig wrth ysgrifennu e-byst. Mae awto alluogi/analluogi yn seiliedig ar argaeledd allweddi neu dystysgrifau gohebwyr dilys a derbyniol.
 email-e2ee-auto-on =

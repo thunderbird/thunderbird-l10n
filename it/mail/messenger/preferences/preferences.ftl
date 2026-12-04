@@ -1051,6 +1051,7 @@ email-e2ee-turn-off =
     .label = Disattiva automaticamente la crittografia quando i destinatari cambiano e la crittografia non è più possibile
 email-e2ee-turn-off-notify =
     .label = Mostra una notifica ogni volta che la crittografia viene disattivata automaticamente
+email-e2ee-automatism-note2 = Nota: è anche possibile attivare o disattivare manualmente la crittografia durante la scrittura di un messaggio. La risposta a un messaggio crittato attiva sempre la crittografia.
 email-e2ee-automatism-note = Nota: è possibile attivare o disattivare manualmente la crittografia durante la scrittura di un messaggio. La crittografia viene sempre attivata quando si risponde a un messaggio crittato.
 email-e2ee-automatism-pre = { -brand-short-name } può aiutarti attivando o disattivando automaticamente la crittografia durante la composizione di un’email. L’attivazione/disattivazione automatica si basa sulla disponibilità di chiavi o certificati validi e accettati.
 email-e2ee-auto-on =

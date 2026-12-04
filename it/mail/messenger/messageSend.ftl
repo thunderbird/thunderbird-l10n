@@ -21,6 +21,7 @@ send-error-smtp-request-refused = Non è stato possibile inviare il messaggio pe
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-interrupted = Non è stato possibile inviare il messaggio perché la connessione al server di posta in uscita (SMTP) { $hostname } è stata interrotta durante la trasmissione. Riprova.
+smtp-delivery-unconfirmed = La connessione è stata chiusa prima che il server in uscita confermasse di aver accettato il messaggio. Un nuovo invio potrebbe causare un duplicato.
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-timeout = Non è stato possibile inviare il messaggio perché la connessione al server di posta in uscita (SMTP) { $hostname } è scaduta. Riprova.

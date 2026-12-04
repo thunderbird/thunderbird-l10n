@@ -12,3 +12,8 @@ extension-thunderbird-compact-light-name = Golau
 extension-thunderbird-compact-light-description = Thema gyda chynllun lliw golau.
 extension-thunderbird-compact-dark-name = Tywyll
 extension-thunderbird-compact-dark-description = Thema sydd â chynllun lliw tywyll.
+
+## Do not translate following strings.
+
+extension-default-theme-description2 = { extension-default-theme-description }
+extension-default-theme-name2 = { extension-default-theme-name-auto }

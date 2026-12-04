@@ -290,6 +290,7 @@ calendar-event-guests-invited =
         [many] { $count } gwestai wedi'u gwahodd
        *[other] { $count } gwestai wedi'u gwahodd
     }
+calendar-event-create-edit-location-label = Lleoliad
 
 ## These strings are formatted as a list using Intl.Listformat,
 ## resulting for example in "1 attending, 2 maybe, etc.".

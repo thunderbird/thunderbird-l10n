@@ -43,6 +43,7 @@ account-settings-encryption-default-on =
     .label = Amgryptio negeseuon newydd fel arfer
     .accesskey = A
 account-settings-encryption-default-description = Mae modd diffodd amgryptio ar gyfer negeseuon unigol wrth ysgrifennu e-byst.
+account-settings-encryption-auto-controlled = Mae defnydd awtomatig o amgryptio yn cael ei reoli ar hyn o bryd mewn <a data-l10n-name="e2e-settings-link">Gosodiadau amgryptio e-bost o un pen i'r llall</a>.
 account-settings-sign-unencrypted-heading = Llofnodi negeseuon heb eu hamgryptio'n ddigidol
 account-settings-sign-unencrypted =
     .label = Llofnodi negeseuon heb eu hamgryptio'n ddigidol

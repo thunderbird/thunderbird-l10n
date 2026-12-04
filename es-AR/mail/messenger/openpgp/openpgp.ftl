@@ -43,6 +43,7 @@ account-settings-encryption-default-on =
     .label = Cifrar los mensajes nuevos de forma predeterminada
     .accesskey = n
 account-settings-encryption-default-description = El cifrado se puede desactivar para mensajes individuales mientras se escriben correos electrónicos.
+account-settings-encryption-auto-controlled = El uso automático de cifrado se administra actualmente en <a data-l10n-name="e2e-settings-link">Configuración de cifrado de extremo a extremo del correo electrónico</a>.
 account-settings-sign-unencrypted-heading = Firmar digitalmente mensajes sin cifrar
 account-settings-sign-unencrypted =
     .label = Firmar digitalmente mensajes sin cifrar

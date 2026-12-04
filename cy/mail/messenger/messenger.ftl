@@ -801,6 +801,18 @@ attachment-view-attachment-count =
 allow-remote-content-resource =
     .label = Caniatáu cynnwys pell o { $origin }
 # Variables:
+#    $origin - website origin, including scheme and port
+allow-remote-content-website =
+    .label = Caniatáu cynnwys o bell o { $origin } a'i is-barthau
+# Variables:
+#    $email - sender email address
+allow-remote-content-sender =
+    .label = Caniatáu cynnwys o bell o { $email }
+# Variables:
+#    $domain - the sender's email domain
+allow-remote-content-sender-domain =
+    .label = Caniatáu cynnwys o bell gan bob anfonwr yn { $domain } a'i is-barthau
+# Variables:
 #    $count - the number of origins to allow
 remote-content-option-allow-all =
     .label =

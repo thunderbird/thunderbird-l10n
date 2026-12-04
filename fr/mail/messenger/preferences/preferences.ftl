@@ -1051,6 +1051,7 @@ email-e2ee-turn-off =
     .label = Désactiver automatiquement le chiffrement lorsque les destinataires changent et que le chiffrement n’est plus possible
 email-e2ee-turn-off-notify =
     .label = Afficher une notification lorsque le chiffrement est désactivé automatiquement
+email-e2ee-automatism-note2 = Remarque : vous pouvez également activer ou désactiver manuellement le chiffrement lorsque vous rédigez un message. Répondre à un message chiffré active toujours le chiffrement.
 email-e2ee-automatism-note = Remarque : vous pouvez également activer ou désactiver manuellement le chiffrement lorsque vous rédigez un message. Répondre à un message chiffré active toujours le chiffrement.
 email-e2ee-automatism-pre = { -brand-short-name } peut vous aider en activant ou désactivant automatiquement le chiffrement lors de la rédaction d’un e-mail. L’activation/la désactivation automatique est effectuée en fonction de la disponibilité de clés ou de certificats valides et acceptés pour les correspondants.
 email-e2ee-auto-on =

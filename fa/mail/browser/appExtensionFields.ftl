@@ -12,3 +12,8 @@ extension-thunderbird-compact-light-name = روشن
 extension-thunderbird-compact-light-description = پوسته‌ای با طرح رنگ روشن.
 extension-thunderbird-compact-dark-name = تیره
 extension-thunderbird-compact-dark-description = پوسته‌ای با طرح رنگ تیره.
+
+## Do not translate following strings.
+
+extension-default-theme-description2 = { extension-default-theme-description }
+extension-default-theme-name2 = { extension-default-theme-name-auto }

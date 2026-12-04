@@ -1051,6 +1051,7 @@ email-e2ee-turn-off =
     .label = Desactivar automáticamente el cifrado cuando los destinatarios cambien y el cifrado ya no sea posible
 email-e2ee-turn-off-notify =
     .label = Mostrar una notificación cuando el cifrado se desactive automáticamente
+email-e2ee-automatism-note2 = Nota: También puede activar o desactivar manualmente el cifrado mientras escribe un mensaje. Responder a un mensaje cifrado siempre activa el cifrado.
 email-e2ee-automatism-note = Nota: También puede activar o desactivar manualmente el cifrado mientras se escribe un mensaje. Responder a un mensaje cifrado siempre activa el cifrado.
 email-e2ee-automatism-pre = { -brand-short-name } puede ayudar habilitando o deshabilitando automáticamente el cifrado al redactar un correo electrónico. La habilitación / deshabilitación automática se basa en la disponibilidad de claves o certificados de corresponsales válidos y aceptados.
 email-e2ee-auto-on =

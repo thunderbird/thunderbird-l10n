@@ -12,3 +12,8 @@ extension-thunderbird-compact-light-name = Clair
 extension-thunderbird-compact-light-description = Un thème avec des couleurs claires.
 extension-thunderbird-compact-dark-name = Sombre
 extension-thunderbird-compact-dark-description = Un thème avec des couleurs sombres.
+
+## Do not translate following strings.
+
+extension-default-theme-description2 = { extension-default-theme-description }
+extension-default-theme-name2 = { extension-default-theme-name-auto }
