@@ -55,9 +55,6 @@ account-settings-attach-public-key-when-signing =
 account-settings-encrypt-message-subject =
     .label = Criptează câmpul de subiect al mesajului
     .accesskey = b
-account-settings-encrypt-saved-drafts =
-    .label = Criptează câmpul de subiect al  mesajului
-    .accesskey = r
 # Do not translate "Autocrypt", it's the name of a standard.
 account-settings-include-public-key-autocrypt =
     .label = Include această cheie publică din cont în anteturile mesajului (pentru compatibilitate cu Autocrypt)

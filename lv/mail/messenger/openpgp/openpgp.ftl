@@ -58,9 +58,6 @@ account-settings-encrypt-message-subject =
 account-settings-encrypt-draft-messages =
     .label = Šifrēt melnraksta ziņojumus
     .accesskey = r
-account-settings-encrypt-saved-drafts =
-    .label = Šifrēt ziņojuma temata rindu
-    .accesskey = f
 # Do not translate "Autocrypt", it's the name of a standard.
 account-settings-include-public-key-autocrypt =
     .label = Iekļaut šī konta publisko atslēgu ziņojumu galvenēs (saderībai ar Autocrypt)

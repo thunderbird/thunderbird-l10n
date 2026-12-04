@@ -627,7 +627,7 @@ attachment-view-attachment-count = { $count } ไฟล์แนบ
 ## Remote content blocking
 
 # Variables:
-#    $origin - origin of the remote content to allow
+#    $origin - an IP address or other origin without subdomain inheritance
 allow-remote-content-resource =
     .label = อนุญาตเนื้อหาระยะไกลจาก { $origin }
 # Variables:

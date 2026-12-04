@@ -58,9 +58,6 @@ account-settings-encrypt-message-subject =
 account-settings-encrypt-draft-messages =
     .label = წინასწარი წერილების დაშიფვრა
     .accesskey = წ
-account-settings-encrypt-saved-drafts =
-    .label = წერილის თემის ველის დაშიფვრა
-    .accesskey = ვ
 # Do not translate "Autocrypt", it's the name of a standard.
 account-settings-include-public-key-autocrypt =
     .label = ამ ანგარიშის საჯარო გასაღების დართვა წერილის თავსართში (თვითდაშიფვრის თავსებადობისთვის)

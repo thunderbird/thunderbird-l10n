@@ -58,9 +58,6 @@ account-settings-encrypt-message-subject =
 account-settings-encrypt-draft-messages =
     .label = رمزگذاری پیش‌نویس پیام‌ها
     .accesskey = ز
-account-settings-encrypt-saved-drafts =
-    .label = رمزگذاری موضوع پیام
-    .accesskey = ر
 # Do not translate "Autocrypt", it's the name of a standard.
 account-settings-include-public-key-autocrypt =
     .label = گنجاندن کلید عمومی این حساب در سرآیند پیام‌ها (برای سازگاری با Autocrypt)

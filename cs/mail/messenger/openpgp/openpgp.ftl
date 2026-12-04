@@ -58,9 +58,6 @@ account-settings-encrypt-message-subject =
 account-settings-encrypt-draft-messages =
     .label = Šifrovat koncepty zpráv
     .accesskey = f
-account-settings-encrypt-saved-drafts =
-    .label = Šifrovat předmět zprávy
-    .accesskey = p
 # Do not translate "Autocrypt", it's the name of a standard.
 account-settings-include-public-key-autocrypt =
     .label = Zahrnout do hlavičky zprávy veřejný klíč tohoto účtu (z důvodu kompatibility s Autocrypt)

@@ -58,9 +58,6 @@ account-settings-encrypt-message-subject =
 account-settings-encrypt-draft-messages =
     .label = 加密草稿訊息
     .accesskey = r
-account-settings-encrypt-saved-drafts =
-    .label = 加密訊息主旨
-    .accesskey = r
 # Do not translate "Autocrypt", it's the name of a standard.
 account-settings-include-public-key-autocrypt =
     .label = 在訊息標頭中，加入此帳號的公鑰（以相容於 Autocrypt）

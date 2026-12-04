@@ -58,9 +58,6 @@ account-settings-encrypt-message-subject =
 account-settings-encrypt-draft-messages =
     .label = Encriptar mensagens de rascunho
     .accesskey = r
-account-settings-encrypt-saved-drafts =
-    .label = Encriptar a linha de assunto da mensagem
-    .accesskey = t
 # Do not translate "Autocrypt", it's the name of a standard.
 account-settings-include-public-key-autocrypt =
     .label = Incluir a chave pública desta conta nos cabeçalhos das mensagens (para compatibilidade com o Autocrypt)

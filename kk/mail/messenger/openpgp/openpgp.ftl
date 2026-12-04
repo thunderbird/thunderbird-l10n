@@ -58,9 +58,6 @@ account-settings-encrypt-message-subject =
 account-settings-encrypt-draft-messages =
     .label = Нобай хабарламаларын шифрлеу
     .accesskey = р
-account-settings-encrypt-saved-drafts =
-    .label = Хабарлама тақырыбын шифрлеу
-    .accesskey = р
 # Do not translate "Autocrypt", it's the name of a standard.
 account-settings-include-public-key-autocrypt =
     .label = Осы тіркелгінің ашық кілтін хабарлама тақырыптамаларына қосу (Autocrypt үйлесімділігі үшін)

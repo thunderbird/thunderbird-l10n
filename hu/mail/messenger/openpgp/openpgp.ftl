@@ -58,9 +58,6 @@ account-settings-encrypt-message-subject =
 account-settings-encrypt-draft-messages =
     .label = Piszkozatok titkosítása
     .accesskey = P
-account-settings-encrypt-saved-drafts =
-    .label = Üzenet tárgysorának titkosítása
-    .accesskey = t
 # Do not translate "Autocrypt", it's the name of a standard.
 account-settings-include-public-key-autocrypt =
     .label = A fiók nyilvános kulcsának hozzáadása az üzenetfejlécekhez (az Autocrypt-kompatibilitás érdekében)

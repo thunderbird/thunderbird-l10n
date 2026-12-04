@@ -58,9 +58,6 @@ account-settings-encrypt-message-subject =
 account-settings-encrypt-draft-messages =
     .label = Konseptberjochten fersiferje
     .accesskey = K
-account-settings-encrypt-saved-drafts =
-    .label = Berjochtûnderwerprigel fersiferje
-    .accesskey = B
 # Do not translate "Autocrypt", it's the name of a standard.
 account-settings-include-public-key-autocrypt =
     .label = Publike kaai fan dizze account yn berjochtkop opnimme (foar Autocrypt-kompatibiliteit)

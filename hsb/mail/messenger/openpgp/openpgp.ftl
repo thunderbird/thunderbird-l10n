@@ -58,9 +58,6 @@ account-settings-encrypt-message-subject =
 account-settings-encrypt-draft-messages =
     .label = Naćiskowe powěsće zaklučować
     .accesskey = i
-account-settings-encrypt-saved-drafts =
-    .label = Temu powěsće zaklučować
-    .accesskey = z
 # Do not translate "Autocrypt", it's the name of a standard.
 account-settings-include-public-key-autocrypt =
     .label = Zjawny kluč tutoho konta do hłowowych linkow powěsćow zasadźić (za kompatibelnosć z Autocrypt)

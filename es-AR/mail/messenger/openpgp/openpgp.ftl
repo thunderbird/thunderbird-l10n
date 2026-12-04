@@ -58,9 +58,6 @@ account-settings-encrypt-message-subject =
 account-settings-encrypt-draft-messages =
     .label = Cifrar borradores
     .accesskey = r
-account-settings-encrypt-saved-drafts =
-    .label = Cifrar el asunto del mensaje
-    .accesskey = r
 # Do not translate "Autocrypt", it's the name of a standard.
 account-settings-include-public-key-autocrypt =
     .label = Incluir la clave pública de esta cuenta en los encabezados de los mensajes (para compatibilidad con Autocrypt)

@@ -58,9 +58,6 @@ account-settings-encrypt-message-subject =
 account-settings-encrypt-draft-messages =
     .label = Amgryptio negeseuon drafft
     .accesskey = A
-account-settings-encrypt-saved-drafts =
-    .label = Amgryptio llinell pwnc neges
-    .accesskey = p
 # Do not translate "Autocrypt", it's the name of a standard.
 account-settings-include-public-key-autocrypt =
     .label = Cynnwys allwedd gyhoeddus y cyfrif hwn mewn penawdau neges (ar gyfer cydnawsedd Autocrypt)

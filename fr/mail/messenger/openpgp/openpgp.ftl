@@ -58,9 +58,6 @@ account-settings-encrypt-message-subject =
 account-settings-encrypt-draft-messages =
     .label = Chiffrer les brouillons
     .accesskey = C
-account-settings-encrypt-saved-drafts =
-    .label = Chiffrer le sujet du message
-    .accesskey = C
 # Do not translate "Autocrypt", it's the name of a standard.
 account-settings-include-public-key-autocrypt =
     .label = Inclure la clé publique de ce compte dans les en-têtes des messages (pour la compatibilité avec Autocrypt)

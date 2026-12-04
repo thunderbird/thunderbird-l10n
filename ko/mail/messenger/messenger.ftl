@@ -674,7 +674,7 @@ attachment-view-attachment-count = 첨부 파일 { $count }개
 ## Remote content blocking
 
 # Variables:
-#    $origin - origin of the remote content to allow
+#    $origin - an IP address or other origin without subdomain inheritance
 allow-remote-content-resource =
     .label = { $origin }로 부터의 원격 콘텐츠 허용
 # Variables:

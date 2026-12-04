@@ -58,9 +58,6 @@ account-settings-encrypt-message-subject =
 account-settings-encrypt-draft-messages =
     .label = Nacerjeńske powěsćo koděrowaś
     .accesskey = c
-account-settings-encrypt-saved-drafts =
-    .label = Temu powěsći koděrowaś
-    .accesskey = k
 # Do not translate "Autocrypt", it's the name of a standard.
 account-settings-include-public-key-autocrypt =
     .label = Zjawny kluc toś togo konta do głowowych smužkow powěsćow zasajźiś (za kompatibelnosć z Autocrypt)

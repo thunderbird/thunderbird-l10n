@@ -58,9 +58,6 @@ account-settings-encrypt-message-subject =
 account-settings-encrypt-draft-messages =
     .label = Critta le bozze dei messaggi
     .accesskey = b
-account-settings-encrypt-saved-drafts =
-    .label = Critta la riga dell’oggetto del messaggio
-    .accesskey = m
 # Do not translate "Autocrypt", it's the name of a standard.
 account-settings-include-public-key-autocrypt =
     .label = Includi la chiave pubblica di questo account nelle intestazioni dei messaggi (per compatibilità con Autocrypt)

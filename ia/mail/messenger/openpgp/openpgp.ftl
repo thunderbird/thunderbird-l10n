@@ -58,9 +58,6 @@ account-settings-encrypt-message-subject =
 account-settings-encrypt-draft-messages =
     .label = Cryptar minutas de message
     .accesskey = r
-account-settings-encrypt-saved-drafts =
-    .label = Linea del subjecto del messages cryptate
-    .accesskey = r
 # Do not translate "Autocrypt", it's the name of a standard.
 account-settings-include-public-key-autocrypt =
     .label = Includer iste clave public del conto in titulos del messages (pro compatibilitate con cryptation automatic)

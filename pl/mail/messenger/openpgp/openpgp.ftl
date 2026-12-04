@@ -58,9 +58,6 @@ account-settings-encrypt-message-subject =
 account-settings-encrypt-draft-messages =
     .label = Zaszyfruj szkice wiadomości
     .accesskey = f
-account-settings-encrypt-saved-drafts =
-    .label = Zaszyfruj zapisane szkice
-    .accesskey = r
 # Do not translate "Autocrypt", it's the name of a standard.
 account-settings-include-public-key-autocrypt =
     .label = Dołącz klucz publiczny tego konta do nagłówków wiadomości (dla zapewnienia zgodności z Autocrypt)

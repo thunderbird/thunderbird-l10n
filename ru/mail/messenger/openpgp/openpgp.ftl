@@ -58,9 +58,6 @@ account-settings-encrypt-message-subject =
 account-settings-encrypt-draft-messages =
     .label = Шифровать черновики сообщений
     .accesskey = к
-account-settings-encrypt-saved-drafts =
-    .label = Шифровать строку темы сообщения
-    .accesskey = к
 # Do not translate "Autocrypt", it's the name of a standard.
 account-settings-include-public-key-autocrypt =
     .label = Включать открытый ключ этой учётной записи в заголовки сообщений (для совместимости с Autocrypt)

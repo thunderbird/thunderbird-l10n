@@ -650,7 +650,7 @@ attachment-view-attachment-count = { $count } lampiran
 ## Remote content blocking
 
 # Variables:
-#    $origin - origin of the remote content to allow
+#    $origin - an IP address or other origin without subdomain inheritance
 allow-remote-content-resource =
     .label = Selalu ijinkan konten jarak jauh dari { $origin }
 # Variables:

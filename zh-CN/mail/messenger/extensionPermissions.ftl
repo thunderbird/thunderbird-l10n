@@ -3,11 +3,9 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-## Extension permission description keys are derived from permission names.
-## Permissions for which the message has been changed and the key updated
-## must have a corresponding entry in the `PERMISSION_L10N_ID_OVERRIDES` map.
-## All localized permissions have to be added to the `PERMISSIONS_WITH_MESSAGE`
-## map. Both maps are populated in mail/modules/ExtensionsUI.sys.mjs.
+## Extension permission description keys are mapped to permission names in
+## `PERMISSIONS_WITH_MESSAGE`, which is populated in
+## mail/modules/ExtensionsUI.sys.mjs.
 
 webext-perms-description-accountsFolders = 创建、重命名或删除您的邮件账户文件夹
 webext-perms-description-accountsIdentities = 创建、修改或删除您的邮件账户身份

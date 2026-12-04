@@ -58,9 +58,6 @@ account-settings-encrypt-message-subject =
 account-settings-encrypt-draft-messages =
     .label = Encrypt draft messages
     .accesskey = r
-account-settings-encrypt-saved-drafts =
-    .label = Encrypt message subject line
-    .accesskey = r
 # Do not translate "Autocrypt", it's the name of a standard.
 account-settings-include-public-key-autocrypt =
     .label = Include this account’s public key in message headers (for Autocrypt compatibility)

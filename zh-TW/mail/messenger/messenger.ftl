@@ -716,7 +716,7 @@ attachment-view-attachment-count = { $count } 個附件
 ## Remote content blocking
 
 # Variables:
-#    $origin - origin of the remote content to allow
+#    $origin - an IP address or other origin without subdomain inheritance
 allow-remote-content-resource =
     .label = 允許來自 { $origin } 的遠端內容
 # Variables:

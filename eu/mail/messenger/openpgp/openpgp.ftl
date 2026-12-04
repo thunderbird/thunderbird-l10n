@@ -58,9 +58,6 @@ account-settings-encrypt-message-subject =
 account-settings-encrypt-draft-messages =
     .label = Zirriborro-mezuak zifratu
     .accesskey = Z
-account-settings-encrypt-saved-drafts =
-    .label = Encrypt message subject line
-    .accesskey = g
 # Do not translate "Autocrypt", it's the name of a standard.
 account-settings-include-public-key-autocrypt =
     .label = Sartu kontu honen gako publikoa mezu-goiburuetan (Autocrypt-ekin bateragarria izateko)

@@ -58,9 +58,6 @@ account-settings-encrypt-message-subject =
 account-settings-encrypt-draft-messages =
     .label = Conceptberichten versleutelen
     .accesskey = C
-account-settings-encrypt-saved-drafts =
-    .label = Onderwerpregel van bericht versleutelen
-    .accesskey = s
 # Do not translate "Autocrypt", it's the name of a standard.
 account-settings-include-public-key-autocrypt =
     .label = Publieke sleutel van deze account in berichtkop opnemen (voor compatibiliteit met Autocrypt)

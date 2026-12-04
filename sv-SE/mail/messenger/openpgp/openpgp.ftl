@@ -58,9 +58,6 @@ account-settings-encrypt-message-subject =
 account-settings-encrypt-draft-messages =
     .label = Kryptera meddelandeutkast
     .accesskey = r
-account-settings-encrypt-saved-drafts =
-    .label = Kryptera meddelandets ämnesrad
-    .accesskey = r
 # Do not translate "Autocrypt", it's the name of a standard.
 account-settings-include-public-key-autocrypt =
     .label = Lägg till kontots publika nyckel i meddelandehuvuden (för kompatibilitet med Autocrypt)
