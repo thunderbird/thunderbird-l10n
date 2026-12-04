@@ -160,6 +160,7 @@ calendar-event-availability-selector =
 calendar-event-availability-default = Varsayılan
 calendar-event-availability-busy = Meşgul
 calendar-event-availability-free = Müsait
+calendar-event-prompt-edit-header = Yalnızca bu etkinlik mi yoksa etkinliğin tüm tekrarları mı düzenlensin?
 calendar-prompt-edit-confirm-button = Onayla
 calendar-event-prompt-edit-title = Etkinliği düzenle
 
@@ -167,6 +168,9 @@ calendar-event-prompt-edit-title = Etkinliği düzenle
 
 calendar-event-categories = Kategoriler
 calendar-event-add-category = Kategori ekle
+calendar-event-category-name =
+    .aria-label = Yeni kategori ekle
+    .placeholder = Yeni kategori ekle
 calendar-event-category-choices =
     .aria-label = Mevcut kategoriler
 calendar-event-selected-categories =
@@ -200,12 +204,17 @@ calendar-event-video-url-clear =
 ## Description controls in the event create/edit dialog.
 
 calendar-event-add-description = Açıklama ekle
+calendar-description-formatting =
+    .aria-label = Metin biçimlendirmesi
 calendar-description-bold =
     .aria-label = Kalın
     .title = Kalın
 calendar-description-italic =
     .aria-label = İtalik
     .title = İtalik
+calendar-description-bulleted-list =
+    .aria-label = Madde işaretli liste
+    .title = Madde işaretli liste
 calendar-description-numbered-list =
     .aria-label = Numaralı liste
     .title = Numaralı liste
@@ -222,6 +231,7 @@ calendar-description-link-popup = Bağlantı
 calendar-description-link-address =
     .aria-label = Bağlantı adresi
 calendar-description-invalid-link = Geçerli bir bağlantı adresi girin.
+calendar-description-apply-link = Bağlantıyı uygula
 calendar-description-remove-link = Bağlantıyı kaldır
 calendar-description-cancel-link = Vazgeç
 calendar-description-input =
@@ -237,6 +247,16 @@ calendar-description-undo =
 calendar-description-redo =
     .aria-label = Yinele
     .title = Yinele
+calendar-event-add-guests = Konuk ekle
+calendar-event-add-guests-expand-icon =
+    .alt = Konuk ekle
+# Variables:
+#   $count (Number): Number of invited guests, including the organizer.
+calendar-event-guests-invited =
+    { $count ->
+        [one] { $count } konuk davet edildi
+       *[other] { $count } konuk davet edildi
+    }
 
 ## These strings are formatted as a list using Intl.Listformat,
 ## resulting for example in "1 attending, 2 maybe, etc.".
