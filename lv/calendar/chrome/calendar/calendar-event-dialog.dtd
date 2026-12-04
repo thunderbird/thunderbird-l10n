@@ -265,6 +265,13 @@
 <!ENTITY event.recurrence.every.label "Katru:">
 <!ENTITY repeat.units.years.both "Gadu(-us)">
 <!ENTITY event.recurrence.pattern.yearly.every.month.label "Katru">
+<!-- LOCALIZATON NOTE
+     Some languages use a preposition when describing dates:
+     Portuguese: 6 de Setembro
+     English: 6 [of] September
+     event.recurrence.pattern.yearly.of.label is "of" in
+     Edit recurrence window -> Recurrence pattern -> Repeat yearly -->
+<!ENTITY event.recurrence.pattern.yearly.of.label "">
 <!ENTITY event.recurrence.yearly.every.label "Katru">
 <!ENTITY event.recurrence.yearly.first.label "Pirmais">
 <!ENTITY event.recurrence.yearly.second.label "Otrais">
