@@ -32,6 +32,14 @@ filter-failure-sending-reply-aborted = Hætt við að senda svar
 filter-failure-move-failed = Færsla mistókst
 filter-failure-copy-failed = Afritun mistókst
 filter-failure-action = Mistókst að beita síuaðgerðinni
+# Variables:
+# $folder (String) - The URI of the destination folder.
+# $errorCode (String) - The hexadecimal error code for the batch.
+filter-copy-batch-failed = Ekki tókst að ljúka við að afrita skilaboð í { $folder }. Sum skilaboð kunna að hafa verið afrituð. Villa: { $errorCode }. Umbeðin auðkenni skilaboða: { filter-batch-message-ids }
+# Variables:
+# $folder (String) - The URI of the destination folder.
+# $errorCode (String) - The hexadecimal error code for the batch.
+filter-move-batch-failed = Ekki tókst að ljúka við að flytja skilaboð í { $folder }. Sum skilaboð kunna að hafa verið afrituð án þess að vera fjarlægð úr upprunamöppunni. Villa: { $errorCode }. Umbeðin auðkenni skilaboða: { filter-batch-message-ids }
 # Referenced by filter-copy-batch-failed and filter-move-batch-failed.
 # Variables:
 # $messageIds (String) - Up to 20 requested message IDs, separated by commas.
@@ -158,6 +166,10 @@ filter-running-message =
     Viltu halda áfram að keyra síur?
 filter-stop-button = Stöðva
 filter-continue-button = Áfram
+# Shown once at the end of a filter run the user started, when at least one
+# filter or action failed. The individual failures are in the filter log.
+filter-run-failed = Ekki var hægt að nota sumar síur. Skoðaðu síuatvikaskrána til að fá nánari upplýsingar.
+filter-run-failed-open-log-button = Opna síuatvikaskrá
 
 ## Filter Editor
 
