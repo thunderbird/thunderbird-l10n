@@ -12,3 +12,8 @@ extension-thunderbird-compact-light-name = Világos
 extension-thunderbird-compact-light-description = Egy téma világos színpalettával.
 extension-thunderbird-compact-dark-name = Sötét
 extension-thunderbird-compact-dark-description = Egy téma sötét színpalettával.
+
+## Do not translate following strings.
+
+extension-default-theme-description2 = { extension-default-theme-description }
+extension-default-theme-name2 = { extension-default-theme-name-auto }

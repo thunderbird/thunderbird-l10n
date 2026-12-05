@@ -1051,6 +1051,7 @@ email-e2ee-turn-off =
     .label = Titkosítás automatikus kikapcsolása, ha a címzett megváltozik, és a titkosítás már nem lehetséges
 email-e2ee-turn-off-notify =
     .label = Értesítés megjelenítése, ha a titkosítás automatikusan kikapcsolásra kerül
+email-e2ee-automatism-note2 = Megjegyzés: A titkosítást kézzel is be- vagy kikapcsolhatja üzenetírás közben. A titkosított üzenetre küldött válasz mindig bekapcsolja a titkosítást.
 email-e2ee-automatism-note = Megjegyzés: A titkosítást kézzel is be- vagy kikapcsolhatja üzenetírás közben. A titkosított üzenetekre küldött válasz mindig bekapcsolja a titkosítást.
 email-e2ee-automatism-pre =
     A { -brand-short-name } segíthet a titkosítás automatikus be- vagy kikapcsolásával az e-mail írása során.

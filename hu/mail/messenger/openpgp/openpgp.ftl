@@ -43,6 +43,7 @@ account-settings-encryption-default-on =
     .label = Új üzenetek titkosítása alapértelmezés szerint
     .accesskey = a
 account-settings-encryption-default-description = E-mail írásakor az egyes üzenetek titkosítása külön-külön kapcsolható ki.
+account-settings-encryption-auto-controlled = A titkosítás automatikus használatát jelenleg az <a data-l10n-name="e2e-settings-link">E-mail végpontok között titkosítása</a> beállításai között kezelheti.
 account-settings-sign-unencrypted-heading = Titkosítatlan üzenetek aláírása digitálisan
 account-settings-sign-unencrypted =
     .label = Titkosítatlan üzenetek aláírása digitálisan

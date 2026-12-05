@@ -21,6 +21,7 @@ send-error-smtp-request-refused = Az üzenet küldése sikertelen, mert nem lehe
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-interrupted = Az üzenet küldése sikertelen, mert a levélküldő (SMTP) kiszolgálóval ({ $hostname }) való kapcsolat megszakadt a tranzakció közben. Próbálja újra.
+smtp-delivery-unconfirmed = A kapcsolat megszakadt, mielőtt a kimenő levelezőkiszolgáló visszaigazolta volna az üzenet fogadását. Ha újraküldi, előfordulhat, hogy a címzett kétszer kapja meg.
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-timeout = Az üzenet küldése sikertelen, mert a levélküldő (SMTP) kiszolgálóval ({ $hostname }) való kapcsolat időtúllépés miatt megszakadt. Próbálja újra.

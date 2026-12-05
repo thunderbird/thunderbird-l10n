@@ -741,6 +741,18 @@ attachment-view-attachment-count =
 allow-remote-content-resource =
     .label = Távoli tartalom engedélyezése tőle: { $origin }
 # Variables:
+#    $origin - website origin, including scheme and port
+allow-remote-content-website =
+    .label = Távoli tartalom engedélyezése a(z) { $origin } webhelyről és annak aldomainjeiről
+# Variables:
+#    $email - sender email address
+allow-remote-content-sender =
+    .label = Távoli tartalom engedélyezése tőle: { $email }
+# Variables:
+#    $domain - the sender's email domain
+allow-remote-content-sender-domain =
+    .label = Távoli tartalom engedélyezése a(z) { $origin } és aldomainjeinek összes feladójától
+# Variables:
 #    $count - the number of origins to allow
 remote-content-option-allow-all =
     .label =
