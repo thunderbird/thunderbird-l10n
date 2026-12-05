@@ -1051,6 +1051,7 @@ email-e2ee-turn-off =
     .label = Verschlüsselung automatisch deaktivieren, wenn sich die Empfängerliste ändert und keine Verschlüsselung mehr möglich ist
 email-e2ee-turn-off-notify =
     .label = Benachrichtigung anzeigen, wenn die Verschlüsselung automatisch deaktiviert wird
+email-e2ee-automatism-note2 = Hinweis: Beim Verfassen einer Nachricht können Sie die Verschlüsselung auch manuell ein- oder ausschalten. Beim Antworten auf eine verschlüsselte Nachricht wird die Verschlüsselung immer aktiviert.
 email-e2ee-automatism-note = Hinweis: Beim Verfassen einer Nachricht können Sie die Verschlüsselung auch manuell ein- oder ausschalten. Beim Antworten auf eine verschlüsselte Nachricht wird die Verschlüsselung immer aktiviert.
 email-e2ee-automatism-pre =
     { -brand-short-name } kann beim Verfassen einer E-Mail helfen, die Verschlüsselung automatisch zu aktivieren oder zu deaktivieren.

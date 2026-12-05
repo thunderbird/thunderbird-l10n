@@ -43,6 +43,7 @@ account-settings-encryption-default-on =
     .label = Neue Nachrichten standardmäßig verschlüsseln
     .accesskey = n
 account-settings-encryption-default-description = Beim Verfassen von E-Mails lässt sich die Verschlüsselung für einzelne Nachrichten deaktivieren.
+account-settings-encryption-auto-controlled = Die automatische Verschlüsselung wird derzeit unter <a data-l10n-name="e2e-settings-link">Einstellungen für die Ende-zu-Ende-Verschlüsselung von E-Mails</a> verwaltet.
 account-settings-sign-unencrypted-heading = Unverschlüsselte Nachrichten digital signieren
 account-settings-sign-unencrypted =
     .label = Unverschlüsselte Nachrichten digital signieren

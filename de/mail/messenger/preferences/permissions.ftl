@@ -4,6 +4,7 @@
 
 permissions-dialog-title = Ausnahmen
 remote-content-permissions-title = Externe Inhalte - Ausnahmen
+remote-content-permissions-description-2 = Externe Inhalte anhand der Website oder der E-Mail-Adresse des Absenders erlauben oder blockieren. Berechtigungen für Websites gelten auch für deren Subdomains. Um alle Absender einer Domain und ihrer Subdomains einzuschließen, geben Sie @ gefolgt vom Domainnamen ein (zum Beispiel @example.com).
 remote-content-permissions-description = Es kann angegeben werden, von welchen Websites externe Inhalte wie etwa Grafiken geladen werden dürfen. Weiterhin kann jeglicher externer Inhalt durch die Freigabe des Absenders erlaubt werden. Geben Sie die Adresse der Website oder die E-Mail-Adresse ein und klicken Sie anschließend auf "Blockieren" oder "Erlauben".
 cookie-permissions-title = Ausnahmen - Cookies
 cookie-permissions-description = Sie können festlegen, welchen Websites Sie immer oder niemals erlauben möchten, Cookies zu benutzen. Geben Sie bitte die exakte Adresse der Website ein, die Sie verwalten möchten, und klicken Sie dann Blockieren, für diese Sitzung erlauben oder Erlauben.

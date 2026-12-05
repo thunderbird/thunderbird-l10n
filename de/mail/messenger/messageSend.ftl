@@ -21,6 +21,7 @@ send-error-smtp-request-refused = Die Nachricht konnte nicht gesendet werden, we
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-interrupted = Die Nachricht konnte nicht gesendet werden, weil die Verbindung mit dem SMTP-Server { $hostname } mitten in der Transaktion verloren wurde. Versuchen Sie es nochmals.
+smtp-delivery-unconfirmed = Die Verbindung wurde getrennt, bevor der Postausgangsserver den Empfang Ihrer Nachricht bestätigt hat. Wenn Sie die Nachricht erneut senden, wird sie möglicherweise doppelt zugestellt.
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-timeout = Die Nachricht konnte nicht gesendet werden, weil die Verbindung mit dem SMTP-Server { $hostname } ihre Ablaufzeit (Timeout) überschritten hat. Versuchen Sie es nochmals.
