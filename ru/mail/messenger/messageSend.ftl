@@ -21,6 +21,7 @@ send-error-smtp-request-refused = Сообщение не может быть о
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-interrupted = Сообщение не может быть отправлено, так как соединение с Сервером исходящей почты (SMTP) «{ $hostname }» было утеряно в середине транзакции. Попробуйте снова.
+smtp-delivery-unconfirmed = Соединение было закрыто до того, как сервер исходящей почты подтвердил, что он принял ваше сообщение. Повторная отправка может привести к созданию дубликата.
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-timeout = Сообщение не может быть отправлено, так как время ожидания соединения с Сервером исходящей почты (SMTP) «{ $hostname }» истекло. Попробуйте снова.

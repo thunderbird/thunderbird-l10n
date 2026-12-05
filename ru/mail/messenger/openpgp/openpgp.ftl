@@ -43,6 +43,7 @@ account-settings-encryption-default-on =
     .label = Шифровать новые сообщения по умолчанию
     .accesskey = т
 account-settings-encryption-default-description = Шифрование можно отключить для отдельных сообщений при написании электронных писем.
+account-settings-encryption-auto-controlled = Автоматическое использование шифрования в настоящее время управляется в <a data-l10n-name="e2e-settings-link">настройках сквозного шифрования электронной почты</a>.
 account-settings-sign-unencrypted-heading = Подписывать цифровой подписью незашифрованные сообщения
 account-settings-sign-unencrypted =
     .label = Подписывать цифровой подписью незашифрованные сообщения
