@@ -4,6 +4,7 @@
 
 permissions-dialog-title = Wuwzaća
 remote-content-permissions-title = Wuwzaća - Zdaleny wobsah
+remote-content-permissions-description-2 = Dowolće abo blokujće zdaleny wobsah po websydle abo e-mejlowej adresy wotpósłarja. Prawa websydłow tež za poddomeny płaća. Zo byšće wšěch wotpósłarjow domeny a jeho poddomenow zapřijał, zapodajće @ a za tym mjeno domeny (na přikład @example.com).
 remote-content-permissions-description = Móžeće podać, z kotrychž websydłow wobrazy a druhi zdaleny wobsah smědźa so začitać. Móžeće tež wšón zdaleny wobsah na zakładźe e-mejloweje adresy wotpósłarja dowolić. Zapisajće adresu sydła abo e-mejlki, kotruž chceće zrjadować a klikńće potom na Blokować abo Dowolić.
 cookie-permissions-title = Wuwzaća - Placki
 cookie-permissions-description = Móžeće podać, kotre websydła smědźa abo njesmědźa placki wužiwać. Zapisajće eksaktnu adresu sydła, kotrež chceće zrjadować a klikńće potom na Blokować, Za posedźenje dowolić abo Dowolić.

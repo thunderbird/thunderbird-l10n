@@ -43,6 +43,7 @@ account-settings-encryption-default-on =
     .label = Nowe powěsće po standardźe zaklučować
     .accesskey = z
 account-settings-encryption-default-description = Zaklučowanje da so za jednotliwe powěsće znjemóžnić, mjeztym zo mejlki pisaće.
+account-settings-encryption-auto-controlled = Awtomatiske wužiwanje zaklučowanja so tuchwilu w <a data-l10n-name="e2e-settings-link">nastajenjach za Zaklučowanje wot kónc do kónca za e-mejl</a> rjaduje.
 account-settings-sign-unencrypted-heading = Njezaklučowane powěsće digitalnje signować
 account-settings-sign-unencrypted =
     .label = Njezaklučowane powěsće digitalnje signować

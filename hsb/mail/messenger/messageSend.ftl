@@ -21,6 +21,7 @@ send-error-smtp-request-refused = Powěsć njeda so wotpósłać, dokelž zwjazo
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-interrupted = Powěsć njeda so słać, dokelž zwisk z wuchadnym serwerom (SMTP) { $hostname } je so za transakciju zhubił. Spytajće hišće raz.
+smtp-delivery-unconfirmed = Zwisk je so dźělił, prjedy hač wuchadny serwer je wobkrućił, zo je wašu powěsć akceptował. Hdyž ju znowa sćeleće, dóńdźe snano dwójce.
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-timeout = Powěsć njeda so słać, dokelž zwisk z wuchadnym serwerom (SMTP) { $hostname } je čas překročił. Spytajće hišće raz.
