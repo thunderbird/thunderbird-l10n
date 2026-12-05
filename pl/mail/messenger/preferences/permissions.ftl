@@ -4,6 +4,7 @@
 
 permissions-dialog-title = Wyjątki
 remote-content-permissions-title = Zdalna zawartość – wyjątki
+remote-content-permissions-description-2 = Zezwalaj na lub blokuj zdalną zawartość według witryny lub adresu e-mail nadawcy. Uprawnienia witryny dotyczą również subdomen. Aby uwzględnić wszystkich nadawców w domenie i jej subdomenach, wpisz @, a następnie nazwę domeny (na przykład @example.com).
 remote-content-permissions-description = Możesz określić, z jakich stron obrazy i inne zdalne treści będą mogły być wczytywane. Możesz również zezwolić na wczytywanie wszystkich zdalnych treści od wybranych nadawców. Podaj adres strony lub e-mail, dla którego chcesz ustanowić wyjątek, a następnie naciśnij Zezwalaj lub Blokuj.
 cookie-permissions-title = Wyjątki – Ciasteczka
 cookie-permissions-description = Możesz określić zasady akceptacji ciasteczek. Podaj dokładny adres witryny, której uprawnienia chcesz zmodyfikować, a następnie naciśnij Zezwalaj, Blokuj lub Zezwalaj na czas sesji.

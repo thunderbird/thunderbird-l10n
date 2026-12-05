@@ -1051,6 +1051,7 @@ email-e2ee-turn-off =
     .label = Automatycznie wyłączaj szyfrowanie, gdy zmieniają się odbiorcy i szyfrowanie nie jest już możliwe
 email-e2ee-turn-off-notify =
     .label = Wyświetlaj powiadomienie za każdym razem, gdy szyfrowanie zostanie automatycznie wyłączone
+email-e2ee-automatism-note2 = Uwaga: podczas pisania wiadomości możesz też ręcznie włączyć lub wyłączyć szyfrowanie. Przy odpowiadaniu na zaszyfrowaną wiadomość szyfrowanie jest zawsze włączane.
 email-e2ee-automatism-note = Uwaga: podczas pisania wiadomości możesz też ręcznie włączyć lub wyłączyć szyfrowanie. Przy odpowiadaniu na zaszyfrowaną wiadomość szyfrowanie jest zawsze włączane.
 email-e2ee-automatism-pre =
     { -brand-short-name } może pomagać w automatycznym włączaniu lub wyłączaniu szyfrowania podczas tworzenia wiadomości.

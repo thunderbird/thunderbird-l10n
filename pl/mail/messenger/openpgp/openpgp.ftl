@@ -43,6 +43,7 @@ account-settings-encryption-default-on =
     .label = Domyślnie szyfruj nowe wiadomości
     .accesskey = s
 account-settings-encryption-default-description = Szyfrowanie można wyłączyć dla poszczególnych wiadomości podczas pisania wiadomości e-mail.
+account-settings-encryption-auto-controlled = Automatyczne używanie szyfrowania jest obecnie zarządzane w <a data-l10n-name="e2e-settings-link">ustawieniach szyfrowania wiadomości e-mail typu „end-to-end”</a>.
 account-settings-sign-unencrypted-heading = Podpisz cyfrowo niezaszyfrowane wiadomości
 account-settings-sign-unencrypted =
     .label = Podpisz cyfrowo niezaszyfrowane wiadomości
