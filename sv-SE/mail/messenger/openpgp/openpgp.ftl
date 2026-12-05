@@ -43,6 +43,7 @@ account-settings-encryption-default-on =
     .label = Kryptera nya meddelanden som standard
     .accesskey = K
 account-settings-encryption-default-description = När du skriver e-post kan du stänga av krypteringen för enskilda meddelanden.
+account-settings-encryption-auto-controlled = Automatisk kryptering hanteras för närvarande under <a data-l10n-name="e2e-settings-link">Inställningar för end-to-end kryptering av e-post</a>.
 account-settings-sign-unencrypted-heading = Signera okrypterade meddelanden digitalt
 account-settings-sign-unencrypted =
     .label = Signera okrypterade meddelanden digitalt

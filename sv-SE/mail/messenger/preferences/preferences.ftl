@@ -1047,6 +1047,7 @@ email-e2ee-turn-off =
     .label = Stäng av krypteringen automatiskt när mottagarna ändras och kryptering inte längre är möjlig
 email-e2ee-turn-off-notify =
     .label = Visa en avisering när kryptering stängs av automatiskt
+email-e2ee-automatism-note2 = Obs! Du kan även slå på eller av kryptering manuellt när du skriver ett meddelande. Kryptering aktiveras alltid när du svarar på ett krypterat meddelande.
 email-e2ee-automatism-note = Obs! Du kan även aktivera eller inaktivera kryptering manuellt när du skriver ett meddelande. När du svarar på ett krypterat meddelande aktiveras kryptering alltid.
 email-e2ee-automatism-pre =
     { -brand-short-name } kan hjälpa till genom att automatiskt aktivera eller inaktivera kryptering när du skriver ett e-postmeddelande.
