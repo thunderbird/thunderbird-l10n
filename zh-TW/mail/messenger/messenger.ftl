@@ -726,11 +726,11 @@ allow-remote-content-website =
 # Variables:
 #    $email - sender email address
 allow-remote-content-sender =
-    .label = 允許來自 { $email } 的遠端內容
+    .label = 允許 { $email } 寄出的遠端內容
 # Variables:
 #    $domain - the sender's email domain
 allow-remote-content-sender-domain =
-    .label = 允許來自 { $domain } 及其子網域的遠端內容
+    .label = 允許來自 { $domain } 及其子網域的所有寄件者寄出的遠端內容
 # Variables:
 #    $count - the number of origins to allow
 remote-content-option-allow-all =

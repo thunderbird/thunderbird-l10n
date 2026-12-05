@@ -21,7 +21,7 @@ send-error-smtp-request-refused = 因為無法連線至寄件伺服器 (SMTP) { 
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-interrupted = 因為與寄件伺服器 (SMTP) { $hostname } 間的連線在傳輸過程中中斷，無法寄出訊息。請再試一次。
-smtp-delivery-unconfirmed = 寄件伺服器確認已接受您的訊息前連線已關閉。再次寄出可能會重複寄出。
+smtp-delivery-unconfirmed = 在寄件伺服器確認接受您的訊息前，連線就已關閉。再次寄信可能會發生重複寄件。
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-timeout = 因為與寄件伺服器 (SMTP) { $hostname } 間的連線逾時，無法寄出訊息。請再試一次。
