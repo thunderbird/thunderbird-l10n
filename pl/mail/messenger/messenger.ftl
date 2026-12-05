@@ -753,7 +753,7 @@ allow-remote-content-resource =
 # Variables:
 #    $origin - website origin, including scheme and port
 allow-remote-content-website =
-    .label = Zezwalaj na zdalną zawartość z witryny { $origin } i jej subdomen
+    .label = Zezwalaj na zdalną zawartość z witryny { $origin } i jej poddomen
 # Variables:
 #    $email - sender email address
 allow-remote-content-sender =
@@ -761,7 +761,7 @@ allow-remote-content-sender =
 # Variables:
 #    $domain - the sender's email domain
 allow-remote-content-sender-domain =
-    .label = Zezwalaj na zdalną zawartość od wszystkich nadawców z domeny { $domain } i jej subdomen
+    .label = Zezwalaj na zdalną zawartość od wszystkich nadawców z domeny { $domain } i jej poddomen
 # Variables:
 #    $count - the number of origins to allow
 remote-content-option-allow-all =
