@@ -43,6 +43,7 @@ account-settings-encryption-default-on =
     .label = დაიშიფროს ახალი წერილები ნაგულისხმევად
     .accesskey = ა
 account-settings-encryption-default-description = დაშიფვრა შეიძლება გამოირთოს ცალკეული წერილებისთვის მათი შედგენის დროს.
+account-settings-encryption-auto-controlled = თვითდაშიფვრა ამჟამად გამართულია <a data-l10n-name="e2e-settings-link">ელფოსტის გამჭოლი დაშიფვრის პარამეტრებიდან</a>.
 account-settings-sign-unencrypted-heading = ციფრული ხელმოწერა დაუშიფრავი წერილებისთვის
 account-settings-sign-unencrypted =
     .label = ციფრული ხელმოწერა დაუშიფრავი წერილებისთვის
