@@ -39,6 +39,7 @@ folder-props-check-for-new-messages =
     .accesskey = t
 folder-props-rebuild-summary-explanation = Stundum getur komið fyrir að yfirlitsskrá möppu (.msf) skemmist og póstur virðist vera týndur eða póst sem hefur verið eytt birtist áfram; ef þú endurbyggir möppuna er venjulega hægt að laga þessi vandamál.
 folder-props-rebuild-summary-confirm-title = Laga möppu
+folder-props-rebuild-summary-confirm-message = Viðgerð á þessari möppu eyðir staðbundnum skilaboðum hennar og ný eintök eru sótt af póstþjóninum, en skilaboðin á þjóninum haldast óbreytt. Þetta gæti tekið smá tíma. Viltu halda áfram?
 
 ## Retention tab (see retention.ftl)
 ##

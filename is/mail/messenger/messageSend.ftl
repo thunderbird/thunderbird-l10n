@@ -10,6 +10,7 @@ send-alert-followup-to-sender = Höfundur póstsins hefur beðið um að svar s�
 send-unable-to-save-template = Gat ekki vistað póst sem sniðmát.
 send-unable-to-save-draft = Gat ekki vistað póst sem drög.
 send-error-failed = Sending á pósti mistókst.
+send-error-configured-folder-missing = Mappan sem valin var fyrir send skilaboð fannst ekki. Veldu aðra möppu og reyndu aftur.
 send-unable-to-send-later = Því miður, gátum við ekki vistað póstinn til að senda seinna.
 # Variables:
 # $hostname - outgoing server hostname
@@ -20,6 +21,7 @@ send-error-smtp-request-refused = Ekki tókst að senda póst þar sem tenging v
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-interrupted = Ekki tókst að senda póst á póstþjón fyrir útsendan póst (SMTP) { $hostname } þar sem tenging slitnaði í miðjum klíðum. Reyndu aftur.
+smtp-delivery-unconfirmed = Tengingin rofnaði áður en útsendiþjónninn staðfesti að hann hefði samþykkt skilaboðin þín. Að senda þau aftur gæti skilað tvítaki.
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-timeout = Ekki tókst að senda póst á póstþjón fyrir útsendan póst (SMTP) { $hostname } þar sem tenging rann út. Reyndu aftur.
@@ -88,6 +90,13 @@ smtp-auth-hint-plain-to-encrypt = Póstþjónn fyrir útsendan póst (SMTP) { $h
 # Variables:
 # $hostname - outgoing server hostname
 smtp-auth-failure = Get ekki tengst við póstþjón fyrir útsendan póst (SMTP) { $hostname }. Athugaðu lykilorðið og gakktu úr skugga um að ‘Auðkennisaðferð’ í ‘Stillingar reiknings | Póstþjónn út (SMTP)’ sé rétt stillt.
+# Variables:
+# $hostname - outgoing server hostname
+# $serverResponse - server response
+smtp-auth-oauth2-failure = Ekki tókst að auðkenna á útsendipóstþjón (SMTP) { $hostname } með OAuth2. Þjónninn svaraði: { $serverResponse }
+# Variables:
+# $hostname - outgoing server hostname
+smtp-auth-oauth2-failure-no-response = Ekki tókst að auðkenna á útsendipóstþjón (SMTP) { $hostname } með OAuth2.
 # Variables:
 # $hostname - outgoing server hostname
 smtp-auth-gssapi = Kerberos/GSSAPI auðkenni var hafnað af póstþjóni fyrir útsendan póst (SMTP) { $hostname }. Gakktu úr skugga um að þú sért skráður inn á Kerberos/GSSAPI netið.
