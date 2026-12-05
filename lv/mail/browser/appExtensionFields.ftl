@@ -12,3 +12,8 @@ extension-thunderbird-compact-light-name = Gaišs
 extension-thunderbird-compact-light-description = Motīvs gaišā krāsā.
 extension-thunderbird-compact-dark-name = Tumšs
 extension-thunderbird-compact-dark-description = Motīvs tumšā krāsā.
+
+## Do not translate following strings.
+
+extension-default-theme-description2 = { extension-default-theme-description }
+extension-default-theme-name2 = { extension-default-theme-name-auto }

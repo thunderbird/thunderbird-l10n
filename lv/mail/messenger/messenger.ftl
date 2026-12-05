@@ -755,6 +755,14 @@ attachment-view-attachment-count =
 allow-remote-content-resource =
     .label = Atļaut attālo saturu no { $origin }
 # Variables:
+#    $origin - website origin, including scheme and port
+allow-remote-content-website =
+    .label = Atļaut attālinātu saturu no { $origin } un tā apakšdomēniem
+# Variables:
+#    $email - sender email address
+allow-remote-content-sender =
+    .label = Atļaut attālinātu saturu no { $email }
+# Variables:
 #    $count - the number of origins to allow
 remote-content-option-allow-all =
     .label =

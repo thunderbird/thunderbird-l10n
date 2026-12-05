@@ -266,6 +266,7 @@ calendar-event-guests-invited =
         [zero] Uzaicināti { $count } viesu
        *[other] Uzaicināti { $count } viesi
     }
+calendar-event-create-edit-location-label = Atrašanās vieta
 
 ## These strings are formatted as a list using Intl.Listformat,
 ## resulting for example in "1 attending, 2 maybe, etc.".

@@ -21,6 +21,7 @@ send-error-smtp-request-refused = Vēstuli neizdevās nosūtīt, jo neizdevās i
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-interrupted = Ziņojumu neizdevās nosūtīt, jo darbības laikā pazuda savienojums ar izejošo serveri (SMTP) { $hostname }. Jāmēģina vēlreiz.
+smtp-delivery-unconfirmed = Savienojums tika pārtraukts, pirms izejošā pasta serveris apstiprināja ziņojuma pieņemšanu. Nosūtot to vēlreiz, var tikt piegādāts dublikāts.
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-timeout = Ziņojumu neizdevās nosūtīt, jo savienojumam ar izejošo serveri (SMTP) { $hostname } iestājās noildze. Jāmēģina vēlreiz.
