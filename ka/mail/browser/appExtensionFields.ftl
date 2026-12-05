@@ -12,3 +12,8 @@ extension-thunderbird-compact-light-name = ნათელი
 extension-thunderbird-compact-light-description = გაფორმება ნათელი ფერებით.
 extension-thunderbird-compact-dark-name = მუქი
 extension-thunderbird-compact-dark-description = გაფორმება მუქი ფერებით.
+
+## Do not translate following strings.
+
+extension-default-theme-description2 = { extension-default-theme-description }
+extension-default-theme-name2 = { extension-default-theme-name-auto }

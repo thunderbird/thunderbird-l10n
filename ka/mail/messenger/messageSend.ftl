@@ -21,6 +21,7 @@ send-error-smtp-request-refused = წერილის გაგზავნა
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-interrupted = წერილის გაგზავნა შეუძლებელია, რადგან გამავალ სერვერთან (SMTP) { $hostname } კავშირი გაწყდა გადაცემისას. სცადეთ ხელახლა.
+smtp-delivery-unconfirmed = კავშირი დაიხურა მანამ, სანამ გამავალი სერვერი დაადასტურებდა, რომ თქვენი წერილი მიღებულია. ხელახლა გაგზავნით შესაძლოა, განმეორებით მიუვიდეს მიმღებს.
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-timeout = წერილის გაგზავნა შეუძლებელია, რადგან გამავალ სერვერთან (SMTP) { $hostname } კავშირის ვადა ამოიწურა. სცადეთ ხელახლა.
