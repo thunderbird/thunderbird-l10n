@@ -460,6 +460,7 @@ decrypt-and-copy-failures-multiple =
         [one] Ekki var hægt að afkóða { $failures } af { $total } skilaboðum og þau voru ekki afrituð.
        *[other] Ekki var hægt að afkóða { $failures } af { $total } skilaboðum og þau voru ekki afrituð.
     }
+apply-filters-failed-open-log-button = Opna síuatvikaskrá
 
 ## Spaces toolbar
 
