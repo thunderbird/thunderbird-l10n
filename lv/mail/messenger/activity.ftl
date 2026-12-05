@@ -116,3 +116,30 @@ extension-sent-activity-event-status =
         [zero] { $count } ziņojumi (pagājušais laiks: { $time })
        *[other] { $count } ziņojumi (pagājušais laiks: { $time })
     }
+# Status line shown under extension-send-activity-event. Reports how many
+# messages were sent and the wall-clock time between the first and last send in
+# the batch (rounded to whole seconds, at least one).
+# Variables:
+#   $count (Number) - number of messages sent in this batch
+#   $seconds (Number) - elapsed seconds between the first and last send
+extension-send-activity-event-status =
+    { $count ->
+        [zero]
+            { $seconds ->
+                [zero] { $count } ziņojumu { $seconds } sekundēs
+                [one] { $count } ziņojumu { $seconds } sekundē
+               *[other] { $count } ziņojumu { $seconds } sekundēs
+            }
+        [one]
+            { $seconds ->
+                [zero] { $count } ziņojums { $seconds } sekundēs
+                [one] { $count } ziņojums { $seconds } sekundē
+               *[other] { $count } ziņojums { $seconds } sekundēs
+            }
+       *[other]
+            { $seconds ->
+                [zero] { $count } ziņojumi { $seconds } sekundēs
+                [one] { $count } ziņojumi { $seconds } sekundē
+               *[other] { $count } ziņojumi { $seconds } sekundēs
+            }
+    }

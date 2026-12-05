@@ -525,6 +525,15 @@ apply-current-view-to-folder-message = Vai lietot pašreizējās mapes skatu uz 
 #  $name (String): The name of the folder to apply to.
 apply-current-view-to-folder-with-children-message = Vai lietot pašreizējās mapes skatu uz { $name } un zemākām mapēm?
 # Variables:
+# $unread (Number) - Number of unread messages in thread.
+# $total (Number) - Number of messages in thread.
+threadpane-sort-header-unread-count =
+    { $unread ->
+        [zero] <span>{ $unread }</span> neizlasītu ziņojumu no <span>{ $total }</span>
+        [one] <span>{ $unread }</span> neizlasīts ziņojums no <span>{ $total }</span>
+       *[other] <span>{ $unread }</span> neizlasīti ziņojumi no <span>{ $total }</span>
+    }
+# Variables:
 # $total (Number) - Number of messages in thread.
 threadpane-sort-header-count =
     { $total ->
