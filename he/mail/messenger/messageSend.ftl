@@ -19,6 +19,7 @@ send-error-smtp-request-refused = לא ניתן לשלוח את ההודעה כ�
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-interrupted = לא ניתן לשלוח את ההודעה כיוון שהחיבור לשרת היוצא (SMTP) { $hostname } נקטע במהלך ההעברה. נא לנסות שוב.
+smtp-delivery-unconfirmed = החיבור נסגר לפני ששרת הדוא״ל היוצא אישר שקיבל את ההודעה שלך. שליחה נוספת עלולה לספק הודעה כפולה.
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-timeout = לא ניתן לשלוח את ההודעה כיוון שהחיבור לשרת היוצא (SMTP) { $hostname } פג. נא לנסות שוב.

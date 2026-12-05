@@ -117,3 +117,4 @@ calendar-event-guests-invited =
         [one] אורח אחד הוזמן
        *[other] { $count } אורחים הוזמנו
     }
+calendar-event-create-edit-location-label = מיקום

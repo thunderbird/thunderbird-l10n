@@ -487,6 +487,7 @@ certificate-auto =
 certificate-ask =
     .label = שאל אותי תמיד
     .accesskey = מ
+email-e2ee-automatism-note2 = הערה: ניתן גם להפעיל או לכבות הצפנה באופן ידני בעת כתיבת הודעה. מענה להודעה מוצפנת תמיד מפעיל את ההצפנה.
 
 ## Chat Tab
 

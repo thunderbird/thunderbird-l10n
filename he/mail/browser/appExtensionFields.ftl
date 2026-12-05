@@ -12,3 +12,8 @@ extension-thunderbird-compact-light-name = בהיר
 extension-thunderbird-compact-light-description = ערכת נושא עם צבעים בהירים.
 extension-thunderbird-compact-dark-name = כהה
 extension-thunderbird-compact-dark-description = ערכת נושא עם צבעים כהים.
+
+## Do not translate following strings.
+
+extension-default-theme-description2 = { extension-default-theme-description }
+extension-default-theme-name2 = { extension-default-theme-name-auto }

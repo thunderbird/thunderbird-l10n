@@ -2,6 +2,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+account-settings-encryption-auto-controlled = השימוש האוטומטי בהצפנה מנוהל כעת ב־a data-l10n-name="e2e-settings-link">הגדרות הצפנת דוא״ל מקצה לקצה</a>.
 account-settings-encrypt-draft-messages =
     .label = הצפנת הודעות טיוטה
     .accesskey = ה

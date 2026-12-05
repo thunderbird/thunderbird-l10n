@@ -265,6 +265,18 @@ attachment-view-attachment-count =
 #    $origin - an IP address or other origin without subdomain inheritance
 allow-remote-content-resource =
     .label = לאפשר תוכן מרוחק מ־{ $origin }
+# Variables:
+#    $origin - website origin, including scheme and port
+allow-remote-content-website =
+    .label = לאפשר תוכן מרוחק מ־{ $origin } ותתי המתחם שלו
+# Variables:
+#    $email - sender email address
+allow-remote-content-sender =
+    .label = לאפשר תוכן מרוחק מ־{ $email }
+# Variables:
+#    $domain - the sender's email domain
+allow-remote-content-sender-domain =
+    .label = לאפשר תוכן מרוחק מכל השולחים ב־{ $origin } ותתי המתחם שלו
 
 ## Tags
 
