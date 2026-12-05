@@ -21,6 +21,7 @@ send-error-smtp-request-refused = Хабарламаны жіберу мүмкі
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-interrupted = Хабарламаны жіберу мүмкін емес, өйткені { $hostname } шығыс пошта серверіне (SMTP) байланыс алмасудың ортасында үзілген. Қайталап көріңіз.
+smtp-delivery-unconfirmed = Шығыс сервер хабарламаңызды қабылдағанын растамас бұрын байланыс үзілді. Оны қайта жіберу көшірмесін әкелуі мүмкін.
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-timeout = Хабарламаны жіберу мүмкін емес, өйткені { $hostname } шығыс пошта серверіне (SMTP) байланысты орнатудың уақыты аяқталды. Қайталап көріңіз.

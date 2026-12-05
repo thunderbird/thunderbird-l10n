@@ -740,6 +740,18 @@ attachment-view-attachment-count =
 allow-remote-content-resource =
     .label = { $origin } адресінен қашықтағы құраманы рұқсат ету
 # Variables:
+#    $origin - website origin, including scheme and port
+allow-remote-content-website =
+    .label = { $origin } және оның ішкі домендерінен қашықтағы мазмұнға рұқсат беру
+# Variables:
+#    $email - sender email address
+allow-remote-content-sender =
+    .label = { $email } адресінен қашықтағы мазмұнға рұқсат беру
+# Variables:
+#    $domain - the sender's email domain
+allow-remote-content-sender-domain =
+    .label = { $domain } және оның ішкі домендеріндегі барлық жіберушілерден қашықтағы мазмұнға рұқсат беру
+# Variables:
 #    $count - the number of origins to allow
 remote-content-option-allow-all =
     .label =

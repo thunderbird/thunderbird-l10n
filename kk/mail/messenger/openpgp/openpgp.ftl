@@ -43,6 +43,7 @@ account-settings-encryption-default-on =
     .label = Үнсіз келісім бойынша жаңа хабарламаларды шифрлеу
     .accesskey = ф
 account-settings-encryption-default-description = Эл. хаттарды жазу кезінде жекелеген хабарламалар үшін шифрлеуді сөндіруге болады.
+account-settings-encryption-auto-controlled = Шифрлеуді автоматты түрде пайдалану қазіргі уақытта <a data-l10n-name="e2e-settings-link">Электрондық поштаның толық шифрлеу параметрлерінде</a> басқарылады.
 account-settings-sign-unencrypted-heading = Шифрленбеген хабарламаларға цифрлық қол қою
 account-settings-sign-unencrypted =
     .label = Шифрленбеген хабарламаларға цифрлық қол қою

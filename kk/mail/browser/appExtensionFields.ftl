@@ -12,3 +12,8 @@ extension-thunderbird-compact-light-name = Ашық түсті
 extension-thunderbird-compact-light-description = Ақшыл түсті тема.
 extension-thunderbird-compact-dark-name = Күңгірт
 extension-thunderbird-compact-dark-description = Қараңғы түсті тема.
+
+## Do not translate following strings.
+
+extension-default-theme-description2 = { extension-default-theme-description }
+extension-default-theme-name2 = { extension-default-theme-name-auto }
