@@ -168,6 +168,9 @@ calendar-event-prompt-edit-title = Breyta atburði
 
 calendar-event-categories = Flokkar
 calendar-event-add-category = Bæta við flokki
+calendar-event-category-name =
+    .aria-label = Bæta við nýjum flokki
+    .placeholder = Bæta við nýjum flokki
 calendar-event-category-choices =
     .aria-label = Tiltækir flokkar
 calendar-event-selected-categories =
@@ -197,6 +200,64 @@ calendar-event-video-url =
 calendar-event-video-url-clear =
     .aria-label = Hreinsa vefslóð myndskeiðs
     .title = Hreinsa vefslóð myndskeiðs
+
+## Description controls in the event create/edit dialog.
+
+calendar-event-add-description = Bæta við lýsingu
+calendar-description-formatting =
+    .aria-label = Textasnið
+calendar-description-bold =
+    .aria-label = Feitletrað
+    .title = Feitletrað
+calendar-description-italic =
+    .aria-label = Skáletrað
+    .title = Skáletrað
+calendar-description-bulleted-list =
+    .aria-label = Punktalisti
+    .title = Punktalisti
+calendar-description-numbered-list =
+    .aria-label = Tölusettur listi
+    .title = Tölusettur listi
+calendar-description-indent =
+    .aria-label = Inndráttur
+    .title = Inndráttur
+calendar-description-outdent =
+    .aria-label = Útdráttur
+    .title = Útdráttur
+calendar-description-link =
+    .aria-label = Tengill
+    .title = Tengill
+calendar-description-link-popup = Tengill
+calendar-description-link-address =
+    .aria-label = Vistfang tengils
+calendar-description-invalid-link = Settu inn gilt vistfang tengils.
+calendar-description-apply-link = Virkja tengil
+calendar-description-remove-link = Fjarlægja tengil
+calendar-description-cancel-link = Hætta við
+calendar-description-input =
+    .aria-label = Lýsing
+calendar-description-frame =
+    .title = Ritstjóri lýsingar
+calendar-description-strikethrough =
+    .aria-label = Yfirstrikun
+    .title = Yfirstrikun
+calendar-description-undo =
+    .aria-label = Afturkalla
+    .title = Afturkalla
+calendar-description-redo =
+    .aria-label = Endurtaka
+    .title = Endurtaka
+calendar-event-add-guests = Bæta við gestum
+calendar-event-add-guests-expand-icon =
+    .alt = Bæta við gestum
+# Variables:
+#   $count (Number): Number of invited guests, including the organizer.
+calendar-event-guests-invited =
+    { $count ->
+        [one] { $count } gesti boðið
+       *[other] { $count } gestum boðið
+    }
+calendar-event-create-edit-location-label = Staðsetning
 
 ## These strings are formatted as a list using Intl.Listformat,
 ## resulting for example in "1 attending, 2 maybe, etc.".

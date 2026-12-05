@@ -12,3 +12,8 @@ extension-thunderbird-compact-light-name = Ljóst
 extension-thunderbird-compact-light-description = Þema með ljósu litastefi.
 extension-thunderbird-compact-dark-name = Dökkt
 extension-thunderbird-compact-dark-description = Þema með dökku litastefi.
+
+## Do not translate following strings.
+
+extension-default-theme-description2 = { extension-default-theme-description }
+extension-default-theme-name2 = { extension-default-theme-name-auto }
