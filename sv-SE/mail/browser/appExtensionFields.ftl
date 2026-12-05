@@ -12,3 +12,8 @@ extension-thunderbird-compact-light-name = Ljus
 extension-thunderbird-compact-light-description = Ett tema med en ljus färgskala.
 extension-thunderbird-compact-dark-name = Mörk
 extension-thunderbird-compact-dark-description = Ett tema med en mörk färgskala.
+
+## Do not translate following strings.
+
+extension-default-theme-description2 = { extension-default-theme-description }
+extension-default-theme-name2 = { extension-default-theme-name-auto }

@@ -4,6 +4,7 @@
 
 permissions-dialog-title = Izņēmumi
 remote-content-permissions-title = Izņēmumi — attālais saturs
+remote-content-permissions-description-2 = Atļaut vai liegt attālu saturu pēc tīmekļvietnes vai sūtītāja e-pasta adreses. Tīmekļvietņu atļaujas attiecas arī uz apakšdomēniem. Lai iekļautu domēna un tā apakšdomēna visus sūtītājus, jāievada @, kam seko domēna nosaukums (piemēram, @example.com).
 remote-content-permissions-description = Var norādīt, no kurām tīmekļa vietnēm ir ļauts ielādēt attēlus un citu attālo saturu. Var arī atļaut visu attālo saturu, vadoties pēc sūtītāja e-pasta adreses. Jāievada pārvaldāmās vietnes vai e-pasta adrese tad jāklikšķina “Liegt” vai “Atļaut”.
 cookie-permissions-title = Izņēmumi — sīkdatnes
 cookie-permissions-description = Var norādīt, kurām tīmekļa vietnēm vienmēr vai nekad ir atļauts izmantot sīkdatnes.  Jāievada tieša pārvaldāmās vietnes adrese un tad jāklikšķina “Liegt”, “Atļaut sesijai” vai “Atļaut”.

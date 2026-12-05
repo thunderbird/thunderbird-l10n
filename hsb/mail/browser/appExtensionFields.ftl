@@ -12,3 +12,8 @@ extension-thunderbird-compact-light-name = Swětły
 extension-thunderbird-compact-light-description = Drasta ze swětłej barbowej šemu.
 extension-thunderbird-compact-dark-name = Ćmowy
 extension-thunderbird-compact-dark-description = Drasta z ćmowej barbowej šemu.
+
+## Do not translate following strings.
+
+extension-default-theme-description2 = { extension-default-theme-description }
+extension-default-theme-name2 = { extension-default-theme-name-auto }

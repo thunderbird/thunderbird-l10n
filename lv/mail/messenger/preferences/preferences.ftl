@@ -1047,6 +1047,7 @@ email-e2ee-turn-off =
     .label = Automātiski izslēgt šifrēšanu, kad mainās adresāti un šifrēšana vairs nav iespējama.
 email-e2ee-turn-off-notify =
     .label = Rādīt paziņojumu ikreiz, kad šifrēšana tiek automātiski izslēgta
+email-e2ee-automatism-note2 = Piezīme: šifrēšanu var arī pašrocīgi ieslēgt vai izslēgt ziņojuma rakstīšanas laikā. Atbildēšana uz šifrētu ziņojumu vienmēr ieslēdz šifrēšanu.
 email-e2ee-automatism-note = Piezīme. Šifrēšanu var ieslēgt vai izslēgt arī ziņojuma rakstīšanas laikā. Atbildot uz šifrētu ziņojumu, šifrēšana vienmēr tiek ieslēgta.
 email-e2ee-automatism-pre =
     { -brand-short-name } var palīdzēt, automātiski iespējojot vai atspējojot šifrēšanu epasta rakstīšanas laikā.

@@ -21,6 +21,7 @@ send-error-smtp-request-refused = Meddelandet kunde inte skickas eftersom anslut
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-interrupted = Meddelandet kunde inte skickas eftersom anslutningen till utgående server (SMTP) { $hostname } förlorades mitt under transaktionen. Försök igen.
+smtp-delivery-unconfirmed = Anslutningen bröts innan servern för utgående e-post hann bekräfta att meddelandet hade tagits emot. Om du skickar det igen kan mottagaren få det två gånger.
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-timeout = Meddelandet kunde inte skickas eftersom anslutningen till utgående server (SMTP) { $hostname } gjorde timeout. Försök igen.

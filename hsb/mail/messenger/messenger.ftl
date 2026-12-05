@@ -771,6 +771,10 @@ attachment-view-attachment-count =
 allow-remote-content-resource =
     .label = Zdaleny wobsah z { $origin } dowolić
 # Variables:
+#    $email - sender email address
+allow-remote-content-sender =
+    .label = Zdaleny wobsah z { $email } dowolić
+# Variables:
 #    $count - the number of origins to allow
 remote-content-option-allow-all =
     .label =

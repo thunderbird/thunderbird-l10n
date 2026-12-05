@@ -740,6 +740,18 @@ attachment-view-attachment-count =
 allow-remote-content-resource =
     .label = Tillåt fjärrinnehåll från { $origin }
 # Variables:
+#    $origin - website origin, including scheme and port
+allow-remote-content-website =
+    .label = Tillåt externt innehåll från { $origin } och dess underdomäner
+# Variables:
+#    $email - sender email address
+allow-remote-content-sender =
+    .label = Tillåt externt innehåll från { $email }
+# Variables:
+#    $domain - the sender's email domain
+allow-remote-content-sender-domain =
+    .label = Tillåt externt innehåll från alla avsändare på { $domain } och dess underdomäner
+# Variables:
 #    $count - the number of origins to allow
 remote-content-option-allow-all =
     .label =
