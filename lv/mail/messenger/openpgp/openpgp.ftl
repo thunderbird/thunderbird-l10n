@@ -43,6 +43,7 @@ account-settings-encryption-default-on =
     .label = Pēc noklusējuma šifrēt jaunus ziņojumus
     .accesskey = j
 account-settings-encryption-default-description = Šifrēšanu var izslēgt atsevišķiem ziņojumiem e-vēstuļu rakstīšanas laikā.
+account-settings-encryption-auto-controlled = Automātiska šifrēšanas izmantošana pašreiz tiek pārvaldīta <a data-l10n-name="e2e-settings-link">Pilnīgas e-pasta šifrēšanas iestatījumos</a>.
 account-settings-sign-unencrypted-heading = Cipariski parakstīt nešifrētus ziņojumus
 account-settings-sign-unencrypted =
     .label = Cipariski parakstīt nešifrētus ziņojumus

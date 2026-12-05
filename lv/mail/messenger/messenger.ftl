@@ -757,11 +757,15 @@ allow-remote-content-resource =
 # Variables:
 #    $origin - website origin, including scheme and port
 allow-remote-content-website =
-    .label = Atļaut attālinātu saturu no { $origin } un tā apakšdomēniem
+    .label = Atļaut attālu saturu no { $origin } un tā apakšdomēniem
 # Variables:
 #    $email - sender email address
 allow-remote-content-sender =
-    .label = Atļaut attālinātu saturu no { $email }
+    .label = Atļaut attālu saturu no { $email }
+# Variables:
+#    $domain - the sender's email domain
+allow-remote-content-sender-domain =
+    .label = Atļaut attālu saturu no visiem sūtītājiem, kas izmanto { $domain } un tā apakšdomēnus
 # Variables:
 #    $count - the number of origins to allow
 remote-content-option-allow-all =
