@@ -1051,6 +1051,7 @@ email-e2ee-turn-off =
     .label = Koděrowanje awtomatiski znjemóžniś, gaž se dostawarje změnjaju a koděrowanje wěcej njejo móžne
 email-e2ee-turn-off-notify =
     .label = Powěźeńku pokazaś, gažkuli se koděrowanje awtomatiski znjemóžnja
+email-e2ee-automatism-note2 = Pokaz: Móžośo teke koděrowanje manuelnje zmóžniś abo znjemóžniś, gaž powěsć pišośo. Gaž na koděrowane powěsć wótegranjaśo, se koděrowanje pśecej zmóžnja.
 email-e2ee-automatism-note = Pokaz: Móžośo teke koděrowanje manuelnje zmóžniś abo znjemóžniś, gaž powěsć pišośo. Gaž na koděrowane powěsćo wótegranjaśo, se koděrowanje pśecej zmóžnja.
 email-e2ee-automatism-pre =
     { -brand-short-name } móžo was pódpěraś, gaž koděrowanje awtomatiski zmóžna abo znjemóžnja, mjaztym až mejlku pišośo.
