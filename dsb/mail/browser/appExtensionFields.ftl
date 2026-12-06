@@ -12,3 +12,8 @@ extension-thunderbird-compact-light-name = Swětły
 extension-thunderbird-compact-light-description = Drastwa ze zwobraznjenim w swětłej barwje.
 extension-thunderbird-compact-dark-name = Śamny
 extension-thunderbird-compact-dark-description = Drastwa ze zwobraznjenim w śamnej barwje.
+
+## Do not translate following strings.
+
+extension-default-theme-description2 = { extension-default-theme-description }
+extension-default-theme-name2 = { extension-default-theme-name-auto }

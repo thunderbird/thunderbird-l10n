@@ -771,6 +771,18 @@ attachment-view-attachment-count =
 allow-remote-content-resource =
     .label = Daloke wopśimjeśe z { $origin } dowóliś
 # Variables:
+#    $origin - website origin, including scheme and port
+allow-remote-content-website =
+    .label = Zdalone wopśimjeśe z { $origin } a jeje póddomenow dowóliś
+# Variables:
+#    $email - sender email address
+allow-remote-content-sender =
+    .label = Zdalone wopśimjeśe z { $email } dowóliś
+# Variables:
+#    $domain - the sender's email domain
+allow-remote-content-sender-domain =
+    .label = Zdalone wopśimjeśe wóte wšych wótpósłarjow na { $domain } a jeje póddomenow dowóliś
+# Variables:
 #    $count - the number of origins to allow
 remote-content-option-allow-all =
     .label =

@@ -43,6 +43,7 @@ account-settings-encryption-default-on =
     .label = Nowe powěsći pó standarźe koděrowaś
     .accesskey = k
 account-settings-encryption-default-description = Koděrowanje dajo se za jadnotliwe powěsći znjemóžniś, mjaztym až mejlki pišośo.
+account-settings-encryption-auto-controlled = Awtomatiske wužywanje koděrowanja se tuchylu w <a data-l10n-name="e2e-settings-link">nastajenjach za Koděrowanje wót kóńca do kóńca za e-mail</a> zastoj.
 account-settings-sign-unencrypted-heading = Njekoděrowane powěsći digitalnje signěrowaś
 account-settings-sign-unencrypted =
     .label = Njekoděrowane powěsći digitalnje signěrowaś
