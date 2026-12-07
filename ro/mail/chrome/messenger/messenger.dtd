@@ -416,7 +416,7 @@
 <!-- Developer Tools Submenu -->
 <!ENTITY devtoolsMenu.label "Instrumente pentru dezvoltatori">
 <!ENTITY devtoolsMenu.accesskey "e">
-<!ENTITY devToolboxCmd.label "Caseta de instrumente pentru dezvoltatori">
+<!ENTITY devToolboxCmd.label "Casetă de instrumente pentru dezvoltatori">
 <!ENTITY devToolboxCmd.accesskey "t">
 <!ENTITY devToolboxCmd.commandkey "i">
 <!ENTITY debugAddonsCmd.label "Depanează suplimente">

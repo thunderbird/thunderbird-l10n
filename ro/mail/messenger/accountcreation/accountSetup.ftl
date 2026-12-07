@@ -209,7 +209,7 @@ exit-dialog-confirm-button = Ieși din configurare
 account-setup-creation-error-title = Eroare la crearea contului
 account-setup-error-server-exists = Serverul de primire există deja.
 account-setup-confirm-advanced-title = Confirmă configurația avansată
-account-setup-confirm-advanced-description = Caseta de dialog se va închide și va fi creat un cont cu setările actuale, chiar dacă configurația este incorectă. Vrei să continui?
+account-setup-confirm-advanced-description = Fereastra de dialog se va închide și va fi creat un cont cu setările actuale, chiar dacă configurația este incorectă. Vrei să continui?
 
 ## Addon installation section
 

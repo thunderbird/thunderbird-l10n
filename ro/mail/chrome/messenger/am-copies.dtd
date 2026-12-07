@@ -16,7 +16,7 @@
 <!ENTITY bccAddress.label "Bcc la următoarele adrese:">
 <!ENTITY bccAddress.accesskey "B">
 <!ENTITY bccAddressList.placeholder "Separă adresele prin virgulă">
-<!ENTITY saveMessageDlg.label "Afișează caseta de dialog pentru confirmare la salvarea mesajelor">
+<!ENTITY saveMessageDlg.label "Afișează fereastra de dialog pentru confirmare la salvarea mesajelor">
 <!ENTITY saveMessageDlg.accesskey "s">
 <!-- LOCALIZATION NOTE (sentFolderOn.label): OK to translate this, bug #57440 -->
 <!ENTITY sentFolderOn.label "Dosarul „Mesaje trimise” din:">

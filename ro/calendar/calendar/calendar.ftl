@@ -739,7 +739,7 @@ show-only-calendar-name =
 # LOCALIZATION NOTE (modify-conflict-*)
 # Used by the event dialog to resolve item modification conflicts.
 modify-conflict-prompt-title = Conflict la modificarea elementului
-modify-conflict-prompt-message = Elementul editat din caseta de dialog a fost modificat de când a fost deschis.
+modify-conflict-prompt-message = Elementul editat din fereastra de dialog a fost modificat după deschidere.
 modify-conflict-prompt-button1 = Suprascrie celelalte modificări
 modify-conflict-prompt-button2 = Înlătură aceste modificări
 # Accessible description of a grid calendar with no selected date

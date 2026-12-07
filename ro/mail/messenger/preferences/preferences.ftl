@@ -701,7 +701,7 @@ new-calendar-legend = Fereastră de dialog pentru eveniment nou din calendar
 new-calendar-checkbox-label =
     .label = Afișează evenimentele din calendar în noua fereastră de dialog
 new-calendar-checkbox-description = Fereastră de dialog în versiune experimentală pentru vizualizarea evenimentelor din calendar
-new-calendar-dialog-settings-link = Configurează caseta de dialog pentru evenimente noi în calendar în funcționalități Beta
+new-calendar-dialog-settings-link = Configurează fereastra de dialog pentru evenimente noi în calendar în funcționalități Beta
 
 ## Compose Tab
 
