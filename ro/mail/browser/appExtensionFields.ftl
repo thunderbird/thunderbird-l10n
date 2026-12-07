@@ -12,3 +12,8 @@ extension-thunderbird-compact-light-name = Luminoasă
 extension-thunderbird-compact-light-description = O temă cu o paletă de culori deschise.
 extension-thunderbird-compact-dark-name = Întunecată
 extension-thunderbird-compact-dark-description = O temă cu o paletă de culori închise.
+
+## Do not translate following strings.
+
+extension-default-theme-description2 = { extension-default-theme-description }
+extension-default-theme-name2 = { extension-default-theme-name-auto }
