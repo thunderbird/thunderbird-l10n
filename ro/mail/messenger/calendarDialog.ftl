@@ -166,6 +166,106 @@ calendar-event-availability-selector =
 calendar-event-availability-default = ImplicitImplicit
 calendar-event-availability-busy = Ocupat
 calendar-event-availability-free = Liber
+calendar-event-prompt-edit-header = Editezi evenimentul sau toate ocurențele evenimentului?
+calendar-prompt-edit-confirm-button = Confirmă
+calendar-event-prompt-edit-title = Editează evenimentul
+
+## Category controls in the event create/edit dialog.
+
+calendar-event-categories = Categorii
+calendar-event-add-category = Adaugă categorie
+calendar-event-category-name =
+    .aria-label = Adaugă o categorie nouă
+    .placeholder = Adaugă o categorie nouă
+calendar-event-category-choices =
+    .aria-label = Categorii disponibile
+calendar-event-selected-categories =
+    .aria-label = Categorii selectate
+calendar-event-remaining-categories =
+    .aria-label = Categorii rămase
+# Variables:
+#   $category (String): The name of the category to remove.
+calendar-event-remove-category =
+    .aria-label = Elimină categoria { $category }
+    .title = Elimină categoria { $category }
+# Variables:
+#   $count (Number): The number of categories not shown in the summary.
+calendar-event-more-categories = + { $count } în plus
+    .aria-label =
+        { $count ->
+            [one] + { $count } categorie în plus
+            [few] + { $count } categorii în plus
+           *[other] + { $count } de categorii în plus
+        }
+
+## Video row in the event create/edit dialog.
+
+calendar-event-video-label = Videoclip
+calendar-event-video-url =
+    .aria-label = URL videoclip
+    .placeholder = Introdu URL-ul pentru videoclip
+calendar-event-video-url-clear =
+    .aria-label = Șterge URL-ul videoclipului
+    .title = Șterge URL-ul videoclipului
+
+## Description controls in the event create/edit dialog.
+
+calendar-event-add-description = Adaugă o descriere
+calendar-description-formatting =
+    .aria-label = Formatare text
+calendar-description-bold =
+    .aria-label = Aldin
+    .title = Aldin
+calendar-description-italic =
+    .aria-label = Cursiv
+    .title = Cursiv
+calendar-description-bulleted-list =
+    .aria-label = Listă cu marcatori
+    .title = Listă cu marcatori
+calendar-description-numbered-list =
+    .aria-label = Listă numerotată
+    .title = Listă numerotată
+calendar-description-indent =
+    .aria-label = Mărește indentarea
+    .title = Mărește indentarea
+calendar-description-outdent =
+    .aria-label = Micșorează indentarea
+    .title = Micșorează indentarea
+calendar-description-link =
+    .aria-label = Link
+    .title = Link
+calendar-description-link-popup = Link
+calendar-description-link-address =
+    .aria-label = Adresă link
+calendar-description-invalid-link = Introdu o adresă validă pentru link.
+calendar-description-apply-link = Aplică linkul
+calendar-description-remove-link = Elimină linkul
+calendar-description-cancel-link = Anulează
+calendar-description-input =
+    .aria-label = Descriere
+calendar-description-frame =
+    .title = Editor descrieri
+calendar-description-strikethrough =
+    .aria-label = Tăiat
+    .title = Tăiat
+calendar-description-undo =
+    .aria-label = Anulează
+    .title = Anulează
+calendar-description-redo =
+    .aria-label = Refă
+    .title = Refă
+calendar-event-add-guests = Adaugă invitați
+calendar-event-add-guests-expand-icon =
+    .alt = Adaugă invitați
+# Variables:
+#   $count (Number): Number of invited guests, including the organizer.
+calendar-event-guests-invited =
+    { $count ->
+        [one] { $count } invitat
+        [few] { $count } invitați
+       *[other] { $count } de invitați
+    }
+calendar-event-create-edit-location-label = Locație
 
 ## These strings are formatted as a list using Intl.Listformat,
 ## resulting for example in "1 attending, 2 maybe, etc.".

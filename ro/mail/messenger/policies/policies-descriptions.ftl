@@ -14,6 +14,7 @@ policy-3rdparty = Setează politicile pe care WebExtensions le poate accesa prin
 policy-AppAutoUpdate = Activează sau dezactivează actualizarea automată a aplicației.
 policy-AppUpdatePin = Împiedică actualizarea { -brand-short-name } peste versiunea specificată.
 policy-AppUpdateURL = Setează URL personalizat de actualizare a aplicațiilor.
+policy-Authentication2 = Configurează autentificarea integrată pentru site-urile web care o acceptă și ce scheme de autentificare HTTP sunt dezactivate.
 policy-Authentication = Configurează autentificarea integrată pentru site-urile care o acceptă.
 policy-BackgroundAppUpdate2 = Activează sau dezactivează actualizarea în fundal.
 policy-BlockAboutAddons = Blochează accesul la Managerul de suplimente (about:addons).

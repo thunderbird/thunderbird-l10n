@@ -10,6 +10,7 @@ send-alert-followup-to-sender = Autorul acestui mesaj cere ca răspunsurile să 
 send-unable-to-save-template = Mesajul nu poate fi salvat ca șablon.
 send-unable-to-save-draft = Mesajul nu poate fi salvat ca mesaj nefinalizat.
 send-error-failed = Trimiterea mesajului a eșuat.
+send-error-configured-folder-missing = Dosarul selectat pentru mesaje trimise nu a fost găsit. Alege alt dosar și încearcă din nou.
 send-unable-to-send-later = Ne pare rău, nu am putut salva mesajul pentru expediere mai târziu.
 # Variables:
 # $hostname - outgoing server hostname
@@ -20,6 +21,7 @@ send-error-smtp-request-refused = Mesajul nu a putut fi trimis deoarece conexiun
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-interrupted = Mesajul nu a putut fi trimis deoarece conexiunea la serverul de trimitere (SMTP) { $hostname } s-a pierdut în mijlocul tranzacției. Încearcă din nou.
+smtp-delivery-unconfirmed = Conexiunea s-a închis înainte ca serverul de trimitere să fi confirmat că ți-a acceptat mesajul. Dacă îl trimiți din nou, s-ar putea să îl trimiți de două ori.
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-timeout = Mesajul nu a putut fi trimis deoarece conexiunea la serverul de trimitere (SMTP) { $hostname } a expirat. Încearcă din nou.

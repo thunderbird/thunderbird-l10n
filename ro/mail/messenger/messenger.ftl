@@ -486,6 +486,12 @@ decrypt-and-copy-failures-multiple =
 # list, when at least one filter or action failed.
 apply-filters-failed = Aplicarea filtrului nu a fost finalizată cu succes. Verifică jurnalul de filtre pentru detalii.
 apply-filters-failed-open-log-button = Deschide jurnalul de filtre
+archive-message-error-title = Arhivează eroarea mesajului
+archive-message-error = Mesajele selectate nu au putut fi arhivate.
+archive-folder-missing = Dosarul de arhivare pentru această identitate nu a fost găsit. Alege un dosar diferit și încearcă din nou.
+save-template-error-title = Salvează șablonul de eroare
+save-template-error = Mesajul nu a putut fi salvat ca șablon.
+template-folder-missing = Dosarul selectat pentru șabloane nu a putut fi găsit. Alege alt dosar și încearcă din nou.
 
 ## Spaces toolbar
 
@@ -747,6 +753,18 @@ attachment-view-attachment-count =
 #    $origin - an IP address or other origin without subdomain inheritance
 allow-remote-content-resource =
     .label = Permite conținuturi de la distanță de la { $origin }
+# Variables:
+#    $origin - website origin, including scheme and port
+allow-remote-content-website =
+    .label = Permite conținut la distanță de la { $origin } și subdomeniile sale
+# Variables:
+#    $email - sender email address
+allow-remote-content-sender =
+    .label = Permite conținut de la distanță de la { $email }
+# Variables:
+#    $domain - the sender's email domain
+allow-remote-content-sender-domain =
+    .label = Permite conținut la distanță de la toți expeditorii către { $origin } și subdomeniile sale
 # Variables:
 #    $count - the number of origins to allow
 remote-content-option-allow-all =

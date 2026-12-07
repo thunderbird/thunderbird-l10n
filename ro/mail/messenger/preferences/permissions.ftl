@@ -4,6 +4,7 @@
 
 permissions-dialog-title = Excepții
 remote-content-permissions-title = Excepții - Conținut de la distanță
+remote-content-permissions-description-2 = Permite sau blochează conținutul la distanță în funcție de site-ul web sau de adresa de e-mail a expeditorului. Permisiunile pentru site-uri web se aplică și subdomeniilor. Pentru a include toți expeditorii dintr-un domeniu și subdomeniile sale, tastează @ urmat de numele domeniului (de exemplu, @exemplu.com).
 remote-content-permissions-description = Poți să specifici ce site-uri web pot încărca imagini și alte conținuturi de la distanță. Poți permite și tot conținutul de la distanță în funcție de adresa de e-mail a expeditorului. Tastează adresa site-ului sau adresa de e-mail pe care vrei să o gestionezi și apoi dă clic pe „Blochează” sau „Permite”.
 cookie-permissions-title = Excepții - Cookie-uri
 cookie-permissions-description = Poți specifica ce site-uri web pot folosi cookie-uri întotdeauna sau niciodată.  Tastează adresa exactă a site-ului pe care vrei să o gestionezi și apoi dă clic pe Blochează, Permite pentru sesiune sau Permite.

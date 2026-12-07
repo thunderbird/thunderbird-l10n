@@ -43,6 +43,7 @@ account-settings-encryption-default-on =
     .label = Criptează mesajele noi implicit
     .accesskey = n
 account-settings-encryption-default-description = Criptarea poate fi dezactivată pentru mesaje individuale în timpul compunerii.
+account-settings-encryption-auto-controlled = Utilizarea automată a criptării este gestionată în prezent în <a data-l10n-name="e2e-settings-link">setările de criptare end-to-end a e-mailurilor</a>.
 account-settings-sign-unencrypted-heading = Semnează digital mesajele necriptate
 account-settings-sign-unencrypted =
     .label = Semnează digital mesajele necriptate
@@ -55,6 +56,9 @@ account-settings-attach-public-key-when-signing =
 account-settings-encrypt-message-subject =
     .label = Criptează câmpul de subiect al mesajului
     .accesskey = b
+account-settings-encrypt-draft-messages =
+    .label = Criptează mesajele nefinalizate
+    .accesskey = r
 # Do not translate "Autocrypt", it's the name of a standard.
 account-settings-include-public-key-autocrypt =
     .label = Include această cheie publică din cont în anteturile mesajului (pentru compatibilitate cu Autocrypt)

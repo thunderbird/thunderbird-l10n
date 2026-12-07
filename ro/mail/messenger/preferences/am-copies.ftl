@@ -4,6 +4,7 @@
 
 account-prefs-show-address-row-description = Lasă câmpul de adresă necompletat pentru a afișa întotdeauna rândul de adresă când începi un mesaj nou.
 account-prefs-sent-message-copies-description = Alege unde să fie salvate copiile mesajelor trimise și setează reguli Cc/Bcc automate
+account-prefs-sent-message-copies-graph-info = Notă: Microsoft Graph salvează automat mesajele trimise în dosarul de elemente trimise desemnat pe server.
 account-prefs-automatic-cc-bcc-description = Notă: Bifarea acestor casete adaugă automat rânduri Cc/Bcc la compunerea de mesaje noi.
 account-prefs-sent-folder-on =
     .label = Dosar mesaje trimise pe:
