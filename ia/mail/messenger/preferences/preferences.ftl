@@ -1053,6 +1053,7 @@ email-e2ee-turn-off =
     .label = Automaticamente disactivar cryptation quando le destinatarios cambia e le cryptation non es plus possibile
 email-e2ee-turn-off-notify =
     .label = Monstrar un aviso quandocunque le cryptation es disactivate automaticamente
+email-e2ee-automatism-note2 = Nota: tu alsi pote manualmente activar o disactivar cryptation dum tu scribe un message. Responder a un message cryptate sempre activa le cryptation.
 email-e2ee-automatism-note = Nota: tu alsi pote manualmente activar o disactivar cryptation dum tu scribe un message. Responder a un message cryptate sempre activa le cryptation.
 email-e2ee-automatism-pre =
     { -brand-short-name } pote assister per activar o disactivar automaticamente le cryptation durante le composition de un e-mail.
