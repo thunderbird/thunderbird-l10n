@@ -1051,6 +1051,7 @@ email-e2ee-turn-off =
     .label = Desativar automaticamente a encriptação quando os destinatários forem alterados e a encriptação já não for possível
 email-e2ee-turn-off-notify =
     .label = Mostrar uma notificação quando a encriptação é desativada automaticamente
+email-e2ee-automatism-note2 = Nota: pode também ativar ou desativar manualmente a encriptação enquanto escreve uma mensagem. Responder a uma mensagem encriptada ativa sempre a encriptação.
 email-e2ee-automatism-note = Nota: pode também ativar ou desativar manualmente a encriptação enquanto escreve uma mensagem. Responder a uma mensagem encriptada ativa sempre a encriptação.
 email-e2ee-automatism-pre =
     O { -brand-short-name } pode ajudar ativando ou desativando automaticamente a encriptação ao escrever um e-mail.

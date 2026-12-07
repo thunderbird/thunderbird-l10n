@@ -43,6 +43,7 @@ account-settings-encryption-default-on =
     .label = Encriptar novas mensagens por predefinição
     .accesskey = n
 account-settings-encryption-default-description = A encriptação pode ser desativada para mensagens individuais enquanto escreve emails.
+account-settings-encryption-auto-controlled = O uso automático de encriptação é atualmente gerido nas <a data-l10n-name="e2e-settings-link">definições de encriptação ponto a ponto do e-mail</a>.
 account-settings-sign-unencrypted-heading = Assinar digitalmente mensagens não encriptadas
 account-settings-sign-unencrypted =
     .label = Assinar digitalmente mensagens não encriptadas

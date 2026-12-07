@@ -4,6 +4,7 @@
 
 permissions-dialog-title = Exceções
 remote-content-permissions-title = Exceções - Conteúdo remoto
+remote-content-permissions-description-2 = Permitir ou bloquear conteúdo remoto por site ou endereço de email do remetente. As permissões de sites também se aplicam a subdomínios. Para incluir todos os remetentes de um domínio e respetivos subdomínios, digite @ seguido do nome do domínio (por exemplo, @exemplo.com).
 remote-content-permissions-description = Pode escolher os websites com permissão para mostrar imagens ou outro conteúdo remoto. Também pode permitir todo o conteúdo remoto tendo por base o remetente da mensagem. Escreva o endereço web ou eletrónico que pretende gerir e clique em Bloquear ou Permitir.
 cookie-permissions-title = Exceções - Cookies
 cookie-permissions-description = Pode especificar que websites são sempre ou nunca autorizados a usar cookies.  Escreva o endereço exato do site que deseja gerir e clique em Bloquear, Permitir nesta sessão ou Permitir.
