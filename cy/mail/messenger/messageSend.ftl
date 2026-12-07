@@ -21,7 +21,7 @@ send-error-smtp-request-refused = Nid oedd modd anfon y neges gan fod cysylltu �
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-interrupted = Nid oedd modd anfon y neges gan fod cysylltiad â'r gweinydd Anfon (SMTP) { $hostname } wedi ei golli yng nghanol trosglwyddiad. Ceisiwch eto.
-smtp-delivery-unconfirmed = Caeodd y cysylltiad cyn i'r gweinydd sy'n mynd allan gadarnhau ei fod yn derbyn eich neges. Gallai anfon copi dyblyg eto.
+smtp-delivery-unconfirmed = Caeodd y cysylltiad cyn i'r gweinydd allan gadarnhau ei fod yn derbyn eich neges. Gall ei anfon eto anfon un dyblyg.
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-timeout = Nid oedd modd anfon y neges gan fod cysylltu â'r gweinydd Anfon (SMTP) { $hostname } wedi dod i ben. Ceisiwch eto.

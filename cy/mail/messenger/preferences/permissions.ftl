@@ -4,7 +4,7 @@
 
 permissions-dialog-title = Eithriadau
 remote-content-permissions-title = Eithriadau - Cynnwys Pell
-remote-content-permissions-description-2 = Caniatáu neu rwystro cynnwys o bell yn ôl gwefan neu gyfeiriad e-bost anfonwr. Mae caniatâd gwefan hefyd yn berthnasol i is-barthau. I gynnwys yr holl anfonwyr mewn parth a'i is-barthau, teipiwch @ ac yna'r enw parth (er enghraifft, @example.com).
+remote-content-permissions-description-2 = Caniatáu neu rwystro cynnwys o bell yn ôl gwefan neu gyfeiriad e-bost yr anfonwr. Mae caniatâd gwefan hefyd yn berthnasol i is-barthau. I gynnwys yr holl anfonwyr mewn parth a'i is-barthau, teipiwch @ ac yna'r enw parth (er enghraifft, @example.com).
 remote-content-permissions-description = Mae modd i chi bennu pa ddelweddau gwefannau a chynnwys pell eraill sy'n cael caniatâd i'w llwytho. Mae hefyd modd i chi ganiatáu'r holl gynnwys pell yn seiliedig ar gyfeiriad e-bost yr anfonwr. Teipiwch gyfeiriad y wefan neu e-bost rydych am ei rheoli ac yna chlicio Rhwystro neu Caniatáu.
 cookie-permissions-title = Eithriadau - Cwcis
 cookie-permissions-description = Gallwch nodi pa wefannau sy'n cael defnyddio cwcis.  Teipiwch union gyfeiriad y wefan rydych am ei ganiatáu ac yna cliciwch Rhwystro, Caniatáu am y Sesiwn neu Caniatáu.
