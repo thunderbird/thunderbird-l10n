@@ -741,6 +741,18 @@ attachment-view-attachment-count =
 allow-remote-content-resource =
     .label = Permitir conteúdo remoto de { $origin }
 # Variables:
+#    $origin - website origin, including scheme and port
+allow-remote-content-website =
+    .label = Permitir conteúdo remoto de { $origin } e dos respetivos subdomínios
+# Variables:
+#    $email - sender email address
+allow-remote-content-sender =
+    .label = Permitir conteúdo remoto de { $email }
+# Variables:
+#    $domain - the sender's email domain
+allow-remote-content-sender-domain =
+    .label = Permitir conteúdo remoto de todos os remetentes do domínio { $domain } e dos respetivos subdomínios
+# Variables:
 #    $count - the number of origins to allow
 remote-content-option-allow-all =
     .label =

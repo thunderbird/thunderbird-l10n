@@ -21,6 +21,7 @@ send-error-smtp-request-refused = A mensagem não foi enviada porque a ligação
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-interrupted = A mensagem não foi enviada porque a ligação ao servidor de envio (SMTP) { $hostname } foi perdida no meio da transação. Tente novamente.
+smtp-delivery-unconfirmed = A ligação foi fechada antes de o servidor de envio confirmar a aceitação da mensagem. Se a enviar novamente, poderá ser entregue em duplicado.
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-timeout = A mensagem não foi enviada porque a ligação ao servidor de envio (SMTP) { $hostname } expirou. Tente novamente.
