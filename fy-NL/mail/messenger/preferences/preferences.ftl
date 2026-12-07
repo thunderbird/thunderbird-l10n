@@ -1051,6 +1051,7 @@ email-e2ee-turn-off =
     .label = Fersifering automatysk útskeakelje wannear ûntfangers wizigje en fersifering net mear mooglik is
 email-e2ee-turn-off-notify =
     .label = In melding toane wannear’t fersifering automatysk útskeakele wurdt
+email-e2ee-automatism-note2 = Noat: jo kinne fersifering ek hânmjittich yn- of útskeakelje by it skriuwen fan in berjocht. It beäntwurdzjen fan in fersifere berjocht skeakelet fersifering altyd yn.
 email-e2ee-automatism-note = Noat: jo kinne fersifering ek hânmjittich yn- of útskeakelje by it skriuwen fan in berjocht. It beäntwurdzjen fan in fersifere berjocht skeakelet fersifering altyd yn.
 email-e2ee-automatism-pre =
     { -brand-short-name } kin helpe troch fersifering automatysk yn of út te skeakeljen wylst it opstellen fan in e-mailberjocht.

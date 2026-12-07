@@ -12,3 +12,8 @@ extension-thunderbird-compact-light-name = Ljocht
 extension-thunderbird-compact-light-description = In tema mei in ljocht kleureskema.
 extension-thunderbird-compact-dark-name = Donker
 extension-thunderbird-compact-dark-description = In tema mei in donker kleureskema.
+
+## Do not translate following strings.
+
+extension-default-theme-description2 = { extension-default-theme-description }
+extension-default-theme-name2 = { extension-default-theme-name-auto }
