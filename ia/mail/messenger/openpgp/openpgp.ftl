@@ -43,6 +43,7 @@ account-settings-encryption-default-on =
     .label = Cryptar nove messages de ordinario
     .accesskey = n
 account-settings-encryption-default-description = Le cryptation pote esser disactivate pro messages singule scribente e-mails.
+account-settings-encryption-auto-controlled = Le uso automatic de cryptation es actualmente gerite in <a data-l10n-name="e2e-settings-link">Configuration del cryptation de e-mail de extremo-a-extremo</a>.
 account-settings-sign-unencrypted-heading = Firmar digitalmente messages non cryptate
 account-settings-sign-unencrypted =
     .label = Firmar digitalmente messages non cryptate
