@@ -1063,6 +1063,7 @@ email-e2ee-turn-off =
     .label = Versleuteling automatisch uitschakelen wanneer ontvangers wijzigen en versleuteling niet meer mogelijk is
 email-e2ee-turn-off-notify =
     .label = Een melding tonen wanneer versleuteling automatisch wordt uitgeschakeld
+email-e2ee-automatism-note2 = Noot: u kunt versleuteling tijdens het schrijven van een bericht ook handmatig in- of uitschakelen. Als u een versleuteld bericht beantwoordt, wordt versleuteling altijd ingeschakeld.
 email-e2ee-automatism-note = Noot: u kunt versleuteling tijdens het schrijven van een bericht ook handmatig in- of uitschakelen. Als u een versleuteld bericht beantwoordt, wordt versleuteling altijd ingeschakeld.
 email-e2ee-automatism-pre =
     { -brand-short-name } kan helpen door versleuteling automatisch in of uit te schakelen tijdens het opstellen van een e-mailbericht.
