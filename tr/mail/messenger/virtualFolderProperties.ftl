@@ -14,6 +14,11 @@ virtual-folder-sources-chosen =
        *[other] { $count } klasör seçildi
     }
 virtual-folder-no-search-folders-selected = Kayıtlı arama klasörü araması yapmak için en az bir klasör seçmelisiniz.
+virtual-folder-missing-value-title = Arama değeri eksik
+# Variables:
+#   $attribute (String) - The search attribute name from the incomplete rule.
+#   $operator (String) - The search operator from the incomplete rule.
+virtual-folder-missing-value-rule = Bu aramayı kaydetmeden önce “{ $attribute } { $operator }” arama terimi için bir değer girin.
 virtual-folder-properties-title = Yeni Kayıtlı Arama Klasörü
 # Variables:
 #   $folderName (String): The name of the saved search folder.
