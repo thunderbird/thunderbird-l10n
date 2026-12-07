@@ -43,6 +43,7 @@ account-settings-encryption-default-on =
     .label = Nieuwe berichten standaard versleutelen
     .accesskey = s
 account-settings-encryption-default-description = Versleuteling kan voor individuele berichten worden uitgeschakeld tijdens het schrijven van e-mailberichten.
+account-settings-encryption-auto-controlled = Automatisch gebruik van versleuteling wordt momenteel beheerd in de <a data-l10n-name="e2e-settings-link">instellingen voor end-to-end-versleuteling</a>.
 account-settings-sign-unencrypted-heading = Onversleutelde berichten digitaal ondertekenen
 account-settings-sign-unencrypted =
     .label = Onversleutelde berichten digitaal ondertekenen

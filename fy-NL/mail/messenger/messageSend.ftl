@@ -21,6 +21,7 @@ send-error-smtp-request-refused = It berjocht koe net ferstjoerd wurde, omdat it
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-interrupted = It berjocht koe net ferstjoerd wurde, omdat de ferbining mei de útgeande (SMTP-)server { $hostname } yn it midden fan de transaksje ferbrutsen waard. Probearje it opnij.
+smtp-delivery-unconfirmed = De ferbining waard ferbrutsen eardat de útgeande server befêstige dat it jo berjocht akseptearre hat. Opnij ferstjoere kin in duplikaat opleverje.
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-timeout = It berjocht koe net ferstjoerd wurde, omdat de wachttiid foar de ferbining mei de útgeande (SMTP-)server { $hostname } ferrûn is. Probearje it opnij.

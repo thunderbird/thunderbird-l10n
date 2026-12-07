@@ -741,9 +741,17 @@ attachment-view-attachment-count =
 allow-remote-content-resource =
     .label = Eksterne ynhâld fan { $origin } tastean
 # Variables:
+#    $origin - website origin, including scheme and port
+allow-remote-content-website =
+    .label = Eksterne ynhâld fan { $origin } en byhearrende subdomeinen tastean
+# Variables:
 #    $email - sender email address
 allow-remote-content-sender =
     .label = Eksterne ynhâld fan { $email } tastean
+# Variables:
+#    $domain - the sender's email domain
+allow-remote-content-sender-domain =
+    .label = Eksterne ynhâld fan alle ôfstjoerders mei it domein { $domain } en byhearrende subdomeinen tastean
 # Variables:
 #    $count - the number of origins to allow
 remote-content-option-allow-all =

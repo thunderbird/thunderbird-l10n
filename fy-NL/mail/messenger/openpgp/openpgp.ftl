@@ -43,6 +43,7 @@ account-settings-encryption-default-on =
     .label = Nije berjochten standert fersiferje
     .accesskey = s
 account-settings-encryption-default-description = Fersifering kin foar yndividuele berjochten útskeakele wurde by it skriuwen fan e-mailberjochten.
+account-settings-encryption-auto-controlled = Automatysk gebrûk fan fersifering wurdt op dit stuit beheard yn de <a data-l10n-name="e2e-settings-link">ynstellingen foar end-to-end-fersifering</a>.
 account-settings-sign-unencrypted-heading = Net-fersifere berjochten digitaal ûndertekenje
 account-settings-sign-unencrypted =
     .label = Net-fersifere berjochten digitaal ûndertekenje

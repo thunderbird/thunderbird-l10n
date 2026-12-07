@@ -21,6 +21,7 @@ send-error-smtp-request-refused = Het bericht kon niet worden verzonden, omdat h
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-interrupted = Het bericht kon niet worden verzonden, omdat de verbinding met uitgaande (SMTP-)server { $hostname } in het midden van de transactie werd verbroken. Probeer het opnieuw.
+smtp-delivery-unconfirmed = De verbinding werd verbroken voordat de uitgaande server bevestigde dat deze uw bericht heeft geaccepteerd. Opnieuw verzenden kan een duplicaat opleveren.
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-timeout = Het bericht kon niet worden verzonden, omdat de wachttijd voor de verbinding met uitgaande (SMTP-)server { $hostname } is verlopen. Probeer het opnieuw.
