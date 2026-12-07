@@ -473,6 +473,8 @@ apply-filters-failed = Süzme başarıyla tamamlanamadı. Ayrıntılar için sü
 apply-filters-failed-open-log-button = Süzgeç günlüğünü aç
 archive-message-error-title = İleti arşivleme hatası
 archive-message-error = Seçilen iletiler arşivlenemedi.
+save-template-error-title = Şablon kaydetme hatası
+save-template-error = İleti şablon olarak kaydedilemedi.
 
 ## Spaces toolbar
 
@@ -711,6 +713,10 @@ attachment-view-attachment-count =
 #    $origin - an IP address or other origin without subdomain inheritance
 allow-remote-content-resource =
     .label = { $origin } konumundan uzak içeriğe izin ver
+# Variables:
+#    $email - sender email address
+allow-remote-content-sender =
+    .label = { $email } adresinden uzak içeriğe izin ver
 # Variables:
 #    $count - the number of origins to allow
 remote-content-option-allow-all =

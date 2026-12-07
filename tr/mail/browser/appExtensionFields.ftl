@@ -12,3 +12,8 @@ extension-thunderbird-compact-light-name = Açık
 extension-thunderbird-compact-light-description = Açık renklere sahip bir tema.
 extension-thunderbird-compact-dark-name = Koyu
 extension-thunderbird-compact-dark-description = Koyu renklerle sahip bir tema.
+
+## Do not translate following strings.
+
+extension-default-theme-description2 = { extension-default-theme-description }
+extension-default-theme-name2 = { extension-default-theme-name-auto }

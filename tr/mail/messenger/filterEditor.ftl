@@ -32,6 +32,16 @@ filter-failure-sending-reply-aborted = Yanıtın gönderilmesinden vazgeçildi
 filter-failure-move-failed = Taşıma başarısız oldu
 filter-failure-copy-failed = Kopyalama başarısız oldu
 filter-failure-action = Süzgeç eyleminin uygulanması başarısız oldu
+# Referenced by filter-copy-batch-failed and filter-move-batch-failed.
+# Variables:
+# $messageIds (String) - Up to 20 requested message IDs, separated by commas.
+# $count (Number) - The number of additional requested messages whose IDs are omitted.
+filter-batch-message-ids =
+    { $count ->
+        [0] { $messageIds }
+        [one] { $messageIds } ve { $count } ileti daha
+       *[other] { $messageIds } ve { $count } ileti daha
+    }
 # Variables:
 # $filterName (String) - The name of the filter that was applied.
 # $author (String) - The sender of the message.
