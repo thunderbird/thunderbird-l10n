@@ -21,6 +21,7 @@ send-error-smtp-request-refused = Le message non poteva esser inviate perque le 
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-interrupted = Le message non poteva esser inviate perque le connexion al servitor de exito (SMTP) { $hostname } ha essite perdite durante le transaction. Tenta lo de novo.
+smtp-delivery-unconfirmed = Le connexion claudeva ante que le servitor in exito confirmava que illo acceptava tu message.  Inviar lo ancora poterea fornir un duplicato.
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-timeout = Le message non poteva esser inviate perque le connexion al servitor de exito (SMTP) { $hostname } ha expirate. Tenta lo de novo.

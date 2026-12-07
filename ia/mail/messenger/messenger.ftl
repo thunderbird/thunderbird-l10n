@@ -740,6 +740,18 @@ attachment-view-attachment-count =
 allow-remote-content-resource =
     .label = Consentir contento remote ab { $origin }
 # Variables:
+#    $origin - website origin, including scheme and port
+allow-remote-content-website =
+    .label = Permitter contento remote ab { $origin } e su sub-dominios
+# Variables:
+#    $email - sender email address
+allow-remote-content-sender =
+    .label = Permitter contento remote de { $email }
+# Variables:
+#    $domain - the sender's email domain
+allow-remote-content-sender-domain =
+    .label = Permitter contento remote de tote le expeditores a { $domain } e su sub-dominios
+# Variables:
 #    $count - the number of origins to allow
 remote-content-option-allow-all =
     .label =
