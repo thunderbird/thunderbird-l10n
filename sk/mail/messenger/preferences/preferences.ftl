@@ -1051,6 +1051,7 @@ email-e2ee-turn-off =
     .label = Automaticky vypnúť šifrovanie po zmene príjemcov, ak už šifrovanie nie je možné
 email-e2ee-turn-off-notify =
     .label = Upozorniť vždy, keď sa šifrovanie automaticky vypne
+email-e2ee-automatism-note2 = Poznámka: Šifrovanie môžete zapnúť alebo vypnúť aj manuálne počas písania správy. Pri odpovedi na šifrovanú správu sa šifrovanie zapne vždy.
 email-e2ee-automatism-note = Poznámka: Šifrovanie môžete zapnúť alebo vypnúť aj manuálne počas písania správy. Pri odpovedi na šifrovanú správu sa šifrovanie zapne vždy.
 email-e2ee-automatism-pre =
     { -brand-short-name } môže pomôcť automatickým povolením alebo zakázaním šifrovania pri písaní e‑mailu.

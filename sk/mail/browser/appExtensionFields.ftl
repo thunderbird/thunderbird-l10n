@@ -12,3 +12,8 @@ extension-thunderbird-compact-light-name = Svetlá
 extension-thunderbird-compact-light-description = Téma vzhľadu so svetlou schémou.
 extension-thunderbird-compact-dark-name = Tmavá
 extension-thunderbird-compact-dark-description = Téma vzhľadu s tmavou schémou.
+
+## Do not translate following strings.
+
+extension-default-theme-description2 = { extension-default-theme-description }
+extension-default-theme-name2 = { extension-default-theme-name-auto }

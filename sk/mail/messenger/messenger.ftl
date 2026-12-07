@@ -763,6 +763,18 @@ attachment-view-attachment-count =
 allow-remote-content-resource =
     .label = Povoliť vzdialený obsah z { $origin }
 # Variables:
+#    $origin - website origin, including scheme and port
+allow-remote-content-website =
+    .label = Povoliť vzdialený obsah z lokality { $origin } a jej subdomén
+# Variables:
+#    $email - sender email address
+allow-remote-content-sender =
+    .label = Povoliť vzdialený obsah od odosielateľa { $email }
+# Variables:
+#    $domain - the sender's email domain
+allow-remote-content-sender-domain =
+    .label = Povoliť vzdialený obsah od všetkých odosielateľov z domény { $domain } a jej subdomén
+# Variables:
 #    $count - the number of origins to allow
 remote-content-option-allow-all =
     .label =
