@@ -9,7 +9,7 @@
 <!ENTITY MsgSyncDirections.label "Lejuplādēt un/vai sinhronizēt sekojošus:">
 <!ENTITY syncTypeMail.label "Pasta vēstules">
 <!ENTITY syncTypeMail.accesskey "P">
-<!ENTITY syncTypeNews.label "Ziņu grupas ziņas">
+<!ENTITY syncTypeNews.label "Ziņu kopas ziņas">
 <!ENTITY syncTypeNews.accesskey "Z">
 <!ENTITY sendMessage.label "Sūtīt nenosūtītās vēstules">
 <!ENTITY sendMessage.accesskey "S">

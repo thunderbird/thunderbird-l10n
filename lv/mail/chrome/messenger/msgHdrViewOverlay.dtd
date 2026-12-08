@@ -11,7 +11,7 @@
 <!ENTITY subjectField4.label "Tēma">
 <!ENTITY ccField4.label "Kopija">
 <!ENTITY bccField4.label "Slēpta kopija">
-<!ENTITY newsgroupsField4.label "Ziņu grupas">
+<!ENTITY newsgroupsField4.label "Ziņu kopas">
 <!ENTITY followupToField4.label "Sekot">
 <!ENTITY tagsHdr4.label "Birkas">
 <!ENTITY dateField4.label "Datums">
@@ -30,7 +30,7 @@
 <!ENTITY hdrReplyListButton1.label "Atbildes saraksts">
 <!ENTITY hdrReplyListButton1.tooltip "Atbildēt adresātu sarakstam">
 <!ENTITY hdrFollowupButton1.label "Sekot">
-<!ENTITY hdrFollowupButton1.tooltip "Publicēt sekojumu šajā ziņu grupā">
+<!ENTITY hdrFollowupButton1.tooltip "Iesūtīt sekojumu šajā ziņu kopā">
 <!ENTITY hdrForwardButton1.label "Pārsūtīt">
 <!ENTITY hdrForwardButton1.tooltip "Pārsūtīt šo vēstuli">
 <!ENTITY hdrTrashButton1.label "Izdzēst">

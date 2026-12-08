@@ -4,7 +4,7 @@
 <!ENTITY emailSectionHdr.label "E-pasta adrese">
 <!ENTITY readMsgsLink.label "Lasīt vēstules">
 <!ENTITY composeMsgLink.label "Rakstīt jaunu vēstuli">
-<!ENTITY newsSectionHdr.label "Ziņu grupas">
+<!ENTITY newsSectionHdr.label "Ziņu kopas">
 <!ENTITY subscribeNewsLink.label "Pārvaldīt ziņu kopu abonementus">
 <!ENTITY feedsSectionHdr.label "Plūsmas">
 <!ENTITY subscribeFeeds.label "Pārvaldīt pierakstus">
