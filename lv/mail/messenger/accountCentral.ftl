@@ -48,6 +48,6 @@ read = Lasīt vēstules
 compose = Rakstīt jaunu ziņojumu
 search = Meklēt ziņojumus
 filter = Pārvaldīt vēstuļu filtrus
-nntp-subscription = Pārvaldīt ziņu grupu abonementus
+nntp-subscription = Pārvaldīt ziņu kopu abonementus
 rss-subscription = Pārvaldīt plūsmu abonementus
 e2e = Pilnīga šifrēšana

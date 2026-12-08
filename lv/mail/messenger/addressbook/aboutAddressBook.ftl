@@ -99,7 +99,7 @@ about-addressbook-table-layout =
 ## Each string is listed here twice, and the values should match.
 
 about-addressbook-column-header-generatedname2 = Vārds
-    .title = Kārtot pēc nosaukuma
+    .title = Kārtot pēc vārda
 about-addressbook-column-label-generatedname2 =
     .label = Vārds
 # Variables:
