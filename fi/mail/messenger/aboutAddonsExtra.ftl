@@ -11,3 +11,5 @@ atn-addons-heading-search-input =
 atn-addons-heading-search-button =
     .aria-label = Hae addons.thunderbird.netistä
     .title = Hae addons.thunderbird.netistä
+details-notification-suppressed-esr-2 =
+    .message = Lisäosa poistettiin käytöstä, koska se käyttää vanhoja API-rajapintoja. Vanhoja API-rajapintoja käyttävät lisäosat voivat muokata kaikkia { -brand-product-name } -tuotteen osia, ja ne on päivitettävä, tarkistettava ja hyväksyttävä aina, kun { -brand-product-name } itse muuttuu. Tällaisia lisäosia ei siksi tueta tässä { -brand-product-name } -versiossa, vaan ainoastaan { -brand-product-name } ESR:ssä, johon tehdään vähemmän koodimuutoksia ja joka pysyy vakaana koko vuoden mittaisen ESR-syklin ajan.

@@ -75,7 +75,38 @@ send-undisclosed-recipients = ei-julkituotuja-vastaanottajia
 # Variables:
 # $recipient - recipient address
 smtp-error-illegal-local-part = Vastaanottajan osoitteen { $recipient } paikallisessa osassa on muita kuin ASCII-merkkejä, eikä palvelimesi tue SMTPUTF8-protokollaa. Vaihda tämä osoite ja yritä uudelleen.
-smtp-error-no-recipients = SMTP-lähetykselle ei määritetty vastaanottajia.
+smtp-error-no-recipients = SMTP-lähetykselle ei ole määritetty vastaanottajia.
+# Variables:
+# $hostname - outgoing server hostname
+smtp-auth-hint-encrypt-to-plain-no-ssl = Lähtevän postin palvelin (SMTP) { $hostname } ei näytä tukevan salattuja salasanoja. Jos olet juuri määrittänyt tilin, kokeile vaihtaa Tilin asetukset | Lähtevän postin palvelin (SMTP) -kohdassa Todennusmenetelmä-asetukseksi ”Salasana, lähetetään suojaamattomasti”. Jos yhteys toimi aiemmin mutta ei enää, salasanasi saattaa olla vaarassa joutua varastetuksi.
+# Variables:
+# $hostname - outgoing server hostname
+smtp-auth-hint-encrypt-to-plain-ssl = Lähtevän postin palvelin (SMTP) { $hostname } ei vaikuta tukevan salattuja salasanoja. Jos olet juuri määrittänyt tilin, kokeile vaihtaa Tilin asetukset | Lähtevän postin palvelin (SMTP) -kohdassa Todennusmenetelmä-asetukseksi Normaali salasana.
+# Variables:
+# $hostname - outgoing server hostname
+smtp-auth-hint-plain-to-encrypt = Lähtevän postin palvelin (SMTP) { $hostname } ei hyväksy salaamattomia salasanoja. Kokeile vaihtaa Tiliasetukset | Lähtevän postin palvelin (SMTP) -kohdassa todennusmenetelmäksi ”Salattu salasana”.
+# Variables:
+# $hostname - outgoing server hostname
+smtp-auth-failure = Todentaminen lähtevän postin palvelimelle (SMTP) { $hostname } epäonnistui. Tarkista salasana ja varmista ”Todennusmenetelmä” kohdasta ”Tilin asetukset | Lähtevän postin palvelin (SMTP)”.
+# Variables:
+# $hostname - outgoing server hostname
+# $serverResponse - server response
+smtp-auth-oauth2-failure = Todennus lähtevän postin palvelimelle (SMTP) { $hostname } OAuth2:lla epäonnistui. Palvelin vastasi: { $serverResponse }
+# Variables:
+# $hostname - outgoing server hostname
+smtp-auth-oauth2-failure-no-response = Lähtevän postin palvelimelle (SMTP) { $hostname } ei voitu todentaa OAuth2:lla.
+# Variables:
+# $hostname - outgoing server hostname
+smtp-auth-gssapi = Lähtevän postin palvelin (SMTP) { $hostname } ei hyväksynyt Kerberos/GSSAPI-tikettiä. Tarkista, että olet kirjautunut Kerberos/GSSAPI-alueelle.
+# Variables:
+# $hostname - outgoing server hostname
+smtp-auth-mechanism-not-supported = Lähtevän postin palvelin (SMTP) { $hostname } ei tue valittua todennusmenetelmää. Muuta todennusmenetelmää kohdassa Tilin asetukset | Lähtevän postin palvelin (SMTP).
+# Variables:
+# $serverResponse - server response
+smtp-server-error = Sähköpostin lähetys epäonnistui: Lähtevän postin palvelimessa (SMTP) tapahtui virhe. Palvelimen vastaus:  { $serverResponse }.
+# Variables:
+# $hostname - outgoing server hostname
+smtp-starttls-failed = Sähköpostia lähetettäessä tapahtui virhe: Suojatun yhteyden muodostaminen lähtevän postin palvelimeen (SMTP) { $hostname } STARTTLS:ää käyttäen ei onnistu, koska palvelin ei mainosta kyseistä ominaisuutta. Poista STARTTLS käytöstä kyseisellä palvelimella tai ota yhteyttä palveluntarjoajaasi.
 # Variables:
 # $serverResponse - server response
 smtp-too-many-recipients = Viestiä ei lähetetty, koska vastaanottajien sallittu määrä ylittyi. Palvelin vastasi: { $serverResponse }.
@@ -85,6 +116,12 @@ smtp-error-sending-from-command = Postia lähetettäessä tapahtui virhe. Postip
 # Variables:
 # $serverResponse - server response
 smtp-permanent-size-exceeded = Viestin, jota yritit lähettää, koko ylittää palvelimen kokorajoituksen viesteille. Viestiä ei lähetetty. Tee viestistäsi pienempi ja yritä uudelleen. Palvelin vastasi:  { $serverResponse }.
+# Variables:
+# $serverResponse - server response; $recipient - intended recipient
+smtp-error-sending-recipient-command =
+    Sähköpostia lähetettäessä tapahtui virhe. Sähköpostipalvelin vastasi:
+    { $serverResponse }.
+    Tarkista viestin vastaanottaja “{ $recipient }” ja yritä uudelleen.
 # Variables:
 # $serverResponse - server response
 smtp-error-sending-data-command = Lähtevän palvelimen (SMTP) virhe tapahtui postia lähetettäessä. Palvelin vastasi:  { $serverResponse }.

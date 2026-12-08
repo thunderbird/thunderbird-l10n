@@ -267,6 +267,8 @@ appmenu-save-as-file =
     .label = Tiedosto…
 appmenu-settings =
     .label = Asetukset
+appmenu-accounts =
+    .label = Tilit
 appmenu-addons-and-themes =
     .label = Lisäosat ja teemat
 
@@ -295,6 +297,9 @@ mail-context-menu-open =
     .accesskey = A
 mail-context-menu-reply =
     .label = Vastaa
+    .accesskey = V
+mail-context-menu-forward-redirect =
+    .label = Välitä ja ohjaa uudelleen
     .accesskey = V
 mail-context-menu-forward-forward =
     .label = Välitä
@@ -331,6 +336,15 @@ mail-context-messages-delete =
            *[other] Poista valitut viestit
         }
     .tooltiptext = { mail-context-messages-delete.label }
+# Variables:
+# $count (Number) - Number of selected messages.
+mail-context-messages-undelete =
+    .label =
+        { $count ->
+            [one] Palauta viesti
+           *[other] Kumoa valittujen viestien poisto
+        }
+    .tooltiptext = { mail-context-messages-undelete.label }
 context-menu-decrypt-to-folder2 =
     .label = Luo salauksesta purettu kopio kansioon
     .accesskey = r
@@ -341,9 +355,17 @@ other-action-redirect-msg =
     .label = Uudelleenohjaa
 other-action-copy-message-link =
     .label = Kopioi viestin linkki
+other-action-copy-news-link =
+    .label = Kopioi uutislinkki
+message-header-msg-flagged =
+    .aria-label = Tähdellä merkitty
+    .title = Tähdellä merkitty
 message-header-delete =
     .label = Poista
     .tooltiptext = Poista tämä viesti
+message-header-undelete =
+    .label = Palauta
+    .tooltiptext = Palauta tämä viesti
 # Variables:
 # $address (String) - The email address of the recipient this picture belongs to.
 message-header-recipient-avatar =
@@ -371,6 +393,9 @@ message-header-show-recipient-avatar =
 message-header-show-big-avatar =
     .label = Suurempi profiilikuva
     .accesskey = f
+message-header-hide-label-column =
+    .label = Piilota tunnistesarake
+    .accesskey = P
 message-header-large-subject =
     .label = Suuri aihe
     .accesskey = S
@@ -424,6 +449,9 @@ decrypt-and-copy-failures-multiple =
         [one] { $failures }/{ $total } viestin salausta ei voitu purkaa, joten sitä ei kopioitu.
        *[other] { $failures }/{ $total } viestin salausta ei voitu purkaa, joten niitä ei kopioitu.
     }
+# Shown once at the end of a filter run the user started from the message
+# list, when at least one filter or action failed.
+apply-filters-failed = Suodatusajo ei onnistunut. Tarkista lisätietoja suodatuslokista.
 
 ## Spaces toolbar
 
