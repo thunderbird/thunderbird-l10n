@@ -27,6 +27,7 @@ policy-DisableBuiltinPDFViewer = Poista käytöstä PDF.js, { -brand-short-name 
 policy-DisabledCiphers = Poista salaus käytöstä.
 policy-DefaultDownloadDirectory = Aseta oletusarvoinen latauskansio.
 policy-DisableAppUpdate = Estä { -brand-short-name }in päivitykset.
+policy-DisableChat = Poista chat-toiminto käytöstä.
 policy-DisableDefaultClientAgent = Estä oletusselainagenttia tekemästä mitään. Tällä on vaikutusta vain Windowsissa, koska muille alustoille ei ole agenttia.
 policy-DisableDeveloperTools = Estä pääsy kehittäjätyökaluihin.
 policy-DisableFeedbackCommands = Estä komennot, joilla voi antaa palautetta Ohje-valikosta (Anna palautetta ja Ilmoita petollinen sivusto).

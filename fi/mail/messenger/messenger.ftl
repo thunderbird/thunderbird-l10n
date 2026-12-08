@@ -15,6 +15,19 @@ messenger-save-message-failed = Viestin tallentaminen epäonnistui. Tarkista tie
 # Variables:
 # $filename (String) - Full path of the file that already exists.
 messenger-file-exists = Tiedosto { $filename } on jo olemassa. Korvataanko se?
+# Variables:
+# $folder (String) - The path of the destination folder within its account.
+# $server (String) - The name of the account containing the folder.
+folder-file-not-found = Kansion ”{ $folder }” tiedostoa palvelimella { $server } ei löytynyt. Palauta tiedosto tai valitse toinen kohdekansio ja yritä sitten uudelleen.
+# Variables:
+# $folder (String) - The path of the destination folder within its account.
+# $server (String) - The name of the account containing the folder.
+folder-file-access-denied = Kansioon “{ $folder }” palvelimella { $server } ei ole pääsyä. Tarkista kansion tiedosto-oikeudet ja yritä uudelleen.
+# Variables:
+# $folder (String) - The path of the destination folder within its account.
+# $server (String) - The name of the account containing the folder.
+# $errorCode (String) - The hexadecimal filesystem error code.
+folder-file-error = Kansioon “{ $folder }” ei pääse palvelimella { $server }. Tarkista, että kansion tiedostot ovat saatavilla ja kirjoitettavissa, ja yritä uudelleen. Virhe: { $errorCode }
 
 ## Window controls
 
@@ -97,6 +110,17 @@ open-tabs-warning-confirmation =
         [one] Viestin avaaminen voi olla hidasta. Jatketaanko silti?
        *[other] { $count } viestin avaaminen voi olla hidasta. Jatketaanko silti?
     }
+
+## Sign-in window
+
+# Shown when the provider's sign-in page cannot use cookies because they are
+# blocked.
+browser-request-cookies-blocked = Evästeet on estetty, joten sisäänkirjautuminen ei ehkä onnistu.
+# Turns cookies back on. Same action as the "Accept cookies from sites" option
+# in Settings, Privacy & Security.
+browser-request-cookies-accept =
+    .label = Hyväksy evästeet sivustoilta
+    .accesskey = H
 
 ## Toolbar
 
