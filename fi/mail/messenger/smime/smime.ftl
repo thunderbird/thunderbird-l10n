@@ -14,8 +14,27 @@ configured-cert-failure-detail = Varmenteen vahvistus epäonnistui seuraavan vir
 configured-cert-failure = Varmenteen vahvistus epäonnistui virhekoodilla { $errorCode }
 # Cryptographic details displayed in the message security popup
 smime-crypto-signature-algorithm = Allekirjoitusalgoritmi:
+smime-crypto-digest-algorithm = Allekirjoituksen tiivistealgoritmi:
 smime-crypto-cipher = Salausalgoritmi:
+smime-crypto-key-encryption = Avaimen salausalgoritmi:
 # $algorithm - The encryption algorithm name (e.g. "AES-GCM")
 # $keySize - The key size in bits (e.g. "256")
 smime-crypto-cipher-with-key-size = { $algorithm } ({ $keySize }-bit)
 smime-crypto-details-summary = Algoritmit
+# $errorMsg A sentence that explains the error.
+# $errorCodeStr A human readable error code, e.g. SEC_ERROR_UNKNOWN_ISSUER
+# Note the initial empty line is necessary to preserve the line breaks.
+configured-cert-failure-use-anyway-detail-v2 =
+    Tässä varmenteessa on ongelma.
+    
+    Varmenteen tarkistus epäonnistui seuraavan virheen vuoksi: { $errorMsg } (Virhekoodi: { $errorCodeStr })
+    
+    Haluatko silti käyttää tätä varmennetta?
+# $errorCode A numeric error code
+# Note the initial empty line is necessary to preserve the line breaks.
+configured-cert-failure-use-anyway-v2 =
+    Tässä varmenteessa on ongelma.
+    
+    Varmenteen tarkistus epäonnistui virhekoodilla { $errorCode }.
+    
+    Haluatko silti käyttää tätä varmennetta?

@@ -1094,6 +1094,9 @@ preferences-doh-setting-off =
     .accesskey = P
 preferences-doh-off-standard-desc = Käyttää verkko-osoitteiden hakemiseen tavallista internet-palveluntarjoajaa tai verkkoa
 preferences-doh-off-desc = Käytä oletusarvoista DNS-selvittäjää
+preferences-doh-checkbox-warn =
+    .label = Varoita, jos kolmas osapuoli aktiivisesti estää suojatun DNS:n
+    .accesskey = V
 preferences-doh-select-resolver = Valitse palveluntarjoaja:
 # Variables:
 #   $name (String) - Display name or URL for the DNS over HTTPS provider
@@ -1103,6 +1106,7 @@ preferences-doh-url-custom =
     .label = Mukautettu
     .accesskey = M
 preferences-doh-secure-header = Suojattu DNS (DNS HTTPS:n kautta)
+preferences-doh-secure-description = Suojattu DNS salaa hakupyynnöt, joita { -brand-short-name } lähettää verkkosivustojen löytämiseksi, pitäen selaustoimintasi suojattuna verkon valvonnalta.
 
 ## Keyservers
 
@@ -1112,9 +1116,11 @@ email-e2ee-key-servers-intro =
     Sen avulla voit julkaista oman julkisen avaimesi ja löytää sekä päivittää muiden avaimia.
 email-e2ee-key-servers-use-following = Käytä seuraavia avainpalvelimia:
 email-e2ee-key-servers-add = Lisää…
+email-e2ee-key-servers-reset = Palauta palvelinluettelo oletusasetuksiin
 email-e2ee-key-servers-add-title = Lisää avainpalvelin
 email-e2ee-key-servers-add-text = Anna lisättävän avainpalvelimen verkko-osoite.
 email-e2ee-key-servers-add-failed-title = Avainpalvelimen lisääminen epäonnistui
+email-e2ee-key-servers-add-failed-text = Yhteyden muodostaminen annetussa URL-osoitteessa olevaan avainpalvelimeen ei onnistu.
 
 ## Chat Tab
 
@@ -1211,6 +1217,8 @@ chat-variant-label =
 search-preferences-input2 =
     .placeholder = Etsi asetuksista
     .style = width: 15.4em
+managed-by-organization-notice = Organisaatio hallinnoi sovellusta { -brand-short-name }.
+managed-notice = Organisaatiosi hallinnoi sovellusta { -brand-short-name }.
 chat-theme-preview-default =
     .label = Oletus
 chat-theme-preview-nick-1 = Florian
@@ -1286,6 +1294,9 @@ qr-export-accounts-legend = Sähköpostitilit
 qr-export-select-all-accounts = Valitse kaikki
 qr-export-passwords-legend = Salasanat
 qr-export-include-passwords-label = Sisällytä tilien salasanat QR-koodiin
+qr-export-web-sign-in-note = <strong>Huomaa:</strong> Verkkokirjautumista käyttävät tilit (kuten Gmail ja Yahoo) on todennettava uudelleen laitteellasi.
+qr-export-private-transfer-note = <strong>Yksityinen siirto:</strong> Asetuksesi ja salasanasi siirretään suoraan tältä tietokoneelta puhelimeesi. Mitään ei lähetetä Mozillan palvelimille eikä tallenneta niille.
+qr-export-screen-privacy-tip = <strong>Vinkki:</strong> Suojaa näyttösi muiden katseilta, kun QR-koodi on näkyvissä.
 qr-export-security-legend = Turvallisuus
 qr-export-include-passwords = Sisällytä kaikkien tilien salasanat
 qr-export-oauth-warning = Jotkin tilisi käyttävät todennusmenetelmää, joka saattaa vaatia uudelleentodennuksen mobiililaitteellasi. Saatat joutua syöttämään salasanasi uudelleen tämän prosessin aikana.
@@ -1335,12 +1346,18 @@ qr-export-summary-accounts =
 qr-export-summary-passwords-included = Salasanat mukana
 qr-export-summary-passwords-excluded = Salasanat eivät mukana
 qr-export-more-accounts = Vie lisää tilejä
+qr-export-pane-header-mobile = Vie { -brand-product-name } mobiilisovellukseen
+qr-export-description-email-accounts = Siirrä sähköpostitilisi tältä tietokoneelta puhelimesi { -brand-product-name }-sovellukseen QR-koodilla.
+qr-export-get-app-google-play = <a data-l10n-name="app-link">Lataa { -brand-product-name } Google Playsta</a>
 qr-export-select-accounts-title = Valitse vietävät tilit:
+qr-export-missing-accounts-support = Puuttuuko tili? Tilejä, joita { -brand-product-name } ei tue Androidissa, ei voi valita. <a data-l10n-name="account-support-link">Katso tuetut tilityypit</a>
 
 ## Appearance Tab
 
 appearance-category-header = Ulkoasu
 accent-color-legend = Korostusväri
+accent-color-selection-label =
+    .value = Valitse pääpainikkeen ja korostusten väri
 accent-color-label =
     .value = Määritä ensisijaisten painikkeiden ja korostettujen elementtien väri:
 accent-color-os =
@@ -1379,6 +1396,7 @@ appearance-card-style-3 =
 appearance-card-style-2 =
     .label = 2 riviä
 default-message-list-sorting-legend = Lajittelu ja ketjutus
+default-message-list-new-folders-description = Määritä uusien kansioiden oletusasetukset lajittelulle ja viestiketjuille
 default-message-list-description = Määritä uusien kansioiden oletuslajittelu- ja ketjutusasetukset.
 default-flag-label =
     .value = Oletusketjutus:
@@ -1388,6 +1406,7 @@ default-flag-threaded =
     .label = Viestiketjuina
 default-flag-grouped =
     .label = Ryhmiteltynä
+default-sort-by-label = Lajittele viestit:
 default-sort-label = Oletusjärjestys:
 default-sort-date =
     .label = Päiväys
@@ -1395,12 +1414,24 @@ default-sort-subject =
     .label = Aihe
 default-sort-from =
     .label = Lähettäjä
+default-sort-id =
+    .label = Tunniste
+default-sort-thread =
+    .label = Viestiketju
+default-sort-priority =
+    .label = Tärkeysaste
 default-sort-status =
     .label = Tila
 default-sort-size =
     .label = Koko
+default-sort-star =
+    .label = Tähti
+default-sort-unread =
+    .label = Luettu
 default-sort-recipient =
     .label = Vastaanottaja
+default-sort-location =
+    .label = Sijainti
 default-sort-tags =
     .label = Tunnisteet
 default-sort-spam =
@@ -1411,6 +1442,8 @@ default-sort-account =
     .label = Tili
 default-sort-received =
     .label = Saapumisjärjestys
+default-sort-correspondents =
+    .label = Viestikumppanit
 default-order-label = Oletuslajittelujärjestys:
 default-sort-newest-bottom =
     .label = Uusimmat viestit alimmaisina
