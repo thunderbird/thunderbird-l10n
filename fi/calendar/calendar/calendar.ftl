@@ -158,6 +158,9 @@ week-title-label =
     .aria-label = Viikko { $title }
 calendar-none =
     .label = Ei mitään
+# Variables:
+#   $fileName (String) - The backup file name, e.g. 'local-2020-05-11T21-30-17.sqlite'.
+too-new-dbschema-error-text = Kalenteritietosi eivät ole yhteensopivia tämän { -brand-short-name }-version kanssa. Profiilisi kalenteritiedot on päivitetty uudemmalla { -brand-short-name }-versiolla. Datatiedostosta on luotu varmuuskopio nimeltä ”{ $fileName }”. Jatketaan käyttämällä uutta datatiedostoa.
 imip-bar-unsupported-text = Tässä viestissä on tapahtuma, jota nykyinen versio { -brand-short-name } ei voi käsitellä.
 # Error strings
 # @name UID_NOT_FOUND
