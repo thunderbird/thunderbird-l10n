@@ -452,6 +452,13 @@ decrypt-and-copy-failures-multiple =
 # Shown once at the end of a filter run the user started from the message
 # list, when at least one filter or action failed.
 apply-filters-failed = Suodatusajo ei onnistunut. Tarkista lisätietoja suodatuslokista.
+apply-filters-failed-open-log-button = Avaa suodatusloki
+archive-message-error-title = Viestin arkistointivirhe
+archive-message-error = Valittuja viestejä ei voitu arkistoida.
+archive-folder-missing = Tämän identiteetin arkistokansiota ei löytynyt. Valitse jokin muu kansio ja yritä uudelleen.
+save-template-error-title = Mallin tallennusvirhe
+save-template-error = Viestin tallentaminen malliksi epäonnistui.
+template-folder-missing = Valittua mallikansiota ei löytynyt. Valitse toinen kansio ja yritä uudelleen.
 
 ## Spaces toolbar
 
@@ -487,6 +494,8 @@ spaces-context-switch-tab-item =
     .label = Vaihda näkymään { $tabName }
 settings-context-open-settings-item2 =
     .label = Asetukset
+settings-context-open-accounts-item =
+    .label = Tilit
 settings-context-open-account-settings-item2 =
     .label = Tilin asetukset
 settings-context-open-addons-item2 =
@@ -570,8 +579,14 @@ sort-by-spam-status =
 
 ## Message menu.
 
+menu-mark-as-spam =
+    .label = Roskapostia
+    .accesskey = R
 mark-as-junk-key =
     .key = j
+menu-mark-not-spam =
+    .label = Ei roskapostia
+    .accesskey = E
 mark-not-junk-key =
     .key = j
 menu-recalculate-spam-score =
@@ -590,6 +605,12 @@ folder-context-empty-spam =
     .label = Tyhjennä roskapostikansio
     .accesskey = T
 
+## Thread pane.
+
+column-status-spam =
+    .label = Roskapostin tila
+    .tooltiptext = Järjestä roskapostitilan mukaan
+
 ## Message header.
 
 header-spam-button =
@@ -600,11 +621,16 @@ header-spam-button =
 
 mark-as-read-action = Merkitse luetuksi
 delete-action = Poista
+mark-as-starred-action = Lisää tähti
 mark-as-spam-action = Merkitse roskapostiksi
 archive-action = Arkistoi
 
 ## Message list.
 
+menuitem-label-spam-score-origin =
+    .label = Roskapostiluokituksen lähde
+menuitem-label-spam-percentage =
+    .label = Roskapostiprosentti
 menuitem-label-spam-status =
     .label = Roskapostin tila
 message-priority-lowest = Matalin
@@ -655,6 +681,25 @@ prompt-dont-ask-again = Älä kysy uudestaan.
 spam-analysis-percentage = Roskapostianalyysi { NUMBER($percentage, maximumSignificantDigits: 2, style: "percent") } valmis
 spam-processing-message = Käsitellään roskapostiviestejä
 
+## Ignore threads
+
+# Variables:
+#    $count - the number of threads that were selected
+#    $subject - the message thread title (subject)
+ignored-theads-feedback =
+    { $count ->
+        [one] Vastauksia ketjuun “{ $subject }” ei näytetä.
+       *[other] Valittujen { $count } keskusteluketjun vastauksia ei näytetä.
+    }
+# Variables:
+#    $count - the number of threads that were selected
+#    $subject - the message thread title (subject)
+ignored-subtheads-feedback =
+    { $count ->
+        [one] Vastauksia aliketjuun “{ $subject }” ei näytetä.
+       *[other] Valittujen { $count } aliketjen vastauksia ei näytetä.
+    }
+
 ## Attachments
 
 # Variables:
@@ -671,6 +716,18 @@ attachment-view-attachment-count =
 #    $origin - an IP address or other origin without subdomain inheritance
 allow-remote-content-resource =
     .label = Salli etäsisältö lähteestä { $origin }
+# Variables:
+#    $origin - website origin, including scheme and port
+allow-remote-content-website =
+    .label = Salli etäsisältö osoitteesta { $origin } ja sen aliverkkotunnuksista
+# Variables:
+#    $email - sender email address
+allow-remote-content-sender =
+    .label = Salli ulkoinen sisältö lähettäjältä { $email }
+# Variables:
+#    $domain - the sender's email domain
+allow-remote-content-sender-domain =
+    .label = Salli etäsisältö kaikilta verkkotunnuksen { $domain } ja sen aliverkkotunnusten lähettäjiltä
 # Variables:
 #    $count - the number of origins to allow
 remote-content-option-allow-all =
