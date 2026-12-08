@@ -14,6 +14,11 @@ virtual-folder-sources-chosen =
        *[other] { $count } kansiota valittu
     }
 virtual-folder-no-search-folders-selected = Valitse ainakin yksi kansio, jossa haku suoritetaan.
+virtual-folder-missing-value-title = Hakuarvo puuttuu
+# Variables:
+#   $attribute (String) - The search attribute name from the incomplete rule.
+#   $operator (String) - The search operator from the incomplete rule.
+virtual-folder-missing-value-rule = Syötä hakutermille ”{ $attribute } { $operator }” arvo ennen haun tallentamista.
 virtual-folder-properties-title = Uusi tallennetun haun kansio
 # Variables:
 #   $folderName (String): The name of the saved search folder.
