@@ -99,6 +99,8 @@ account-hub-ssl-noencryption-option =
 account-hub-auth-no-authentication-option =
     .label = Ei todennusta
 account-hub-auth-label = Todennustapa
+account-hub-select-option =
+    .label = Valitse vaihtoehto
 account-hub-username-label = Käyttäjätunnus
 account-hub-username-warning-icon = Käyttäjätunnus vaaditaan
 account-hub-address-book-username-error-text = Kirjoita käyttäjätunnus
@@ -132,6 +134,7 @@ address-book-carddav-connection-error = Yhteyden muodostus epäonnistui.
 address-book-ldap-duplicate-error = LDAP-hakemiston nimi on jo olemassa. Anna toinen hakemiston nimi.
 address-book-ldap-creation-error = LDAP-hakemiston luominen epäonnistui.
 account-hub-email-setup-ews = Palvelimen asetukset
+account-hub-exchange-service-url-label = Anna palvelun URL-osoite
 account-hub-email-credentials-confirmation = Tilin määritys
 account-hub-result-unknown-hostname = Tuntematon isäntänimi
 account-hub-result-unknown-cert = Vahvistamaton varmenne
@@ -142,6 +145,7 @@ account-hub-minimize-button =
 account-hub-maximize-button =
     .title = Suurenna tilikeskus
 account-hub-email-manual-configuration = Manuaalinen määritys
+account-hub-notification-unknown-host = Asennustiedot löytyivät ulkopuolisesta verkkotunnuksesta
 account-hub-ssl-noencryption = Ei mitään
 account-hub-email-skip-button = Ohita
 account-hub-finding-sync-accounts = Tili luotu. Etsitään osoitekirjoja ja kalentereita…
@@ -206,6 +210,21 @@ account-hub-manual-config-imap-title = IMAP-asetukset
 account-hub-manual-config-pop3-title = POP3-asetukset
 account-hub-manual-config-incoming-legend = Saapuvan postin palvelin
 account-hub-manual-config-outgoing-legend = Lähtevän postin palvelin
+# Label for checkbox that will hide an outgoing username input if it's the same is the incoming
+account-hub-same-username-checkbox = Sama käyttäjätunnus kuin saapuvan postin palvelimella
+# Variables:
+# $oldValue (String): The value requested before the configuration was tested.
+# $newValue (String): The value found after the configuration was tested.
+account-hub-manual-config-security-changed = Ei löytynyt arvoa { $oldValue }, mutta { $newValue } on saatavilla.
+# Variables:
+# $oldValue (String): The port requested before the configuration was tested.
+# $newValue (String): The port found after the configuration was tested.
+account-hub-manual-config-port-changed = Porttiin { $oldValue } ei saatu yhteyttä, mutta portti { $newValue } on käytettävissä.
+# Variables:
+# $oldValue (String): The value requested before the configuration was tested.
+# $newValue (String): The value found after the configuration was tested.
+account-hub-manual-config-value-changed = { $oldValue } -arvoa ei voitu käyttää, mutta { $newValue } on käytettävissä.
+account-hub-protocol-imap = Synkronoi eri laitteiden välillä
 account-hub-protocol-microsoft = Exchange tai Microsoft 365
 account-hub-protocol-pop3 = Lataa laitteelle
 account-hub-oauth-unsupported-title = Lisämäärityksiä vaaditaan
@@ -218,6 +237,7 @@ account-hub-email-setup-incoming = Saapuvan postin palvelimen asetukset
 account-hub-email-setup-outgoing = Lähtevän postin palvelimen asetukset
 account-hub-email-exchange-settings = Exchange-asetukset
 account-hub-email-protocol-select-header = Valitse sähköpostitilin tyyppi
+account-hub-email-protocol-select-additional-info = Tämän tilin käyttöönotto edellyttää lisätietoja.
 account-hub-email-enter-password = Kirjoita sähköpostitilisi salasana
 account-hub-email-sync-accounts = Synkronoi kalenterisi ja osoitekirjasi
 account-hub-test-configuration = Testaa
@@ -230,6 +250,7 @@ account-hub-result-graph-shortname = Exchange (Graph)
 account-hub-result-graph-description = Synkronoi kansiot ja sähköpostit Microsoft Graph API:n avulla
 account-hub-result-exchange-description = Synkronoi kansiot ja sähköpostit Exchangen tai Office 365:n kanssa
 account-hub-result-ews-text = Palvelin
+account-hub-result-ews-expanded-text = Exchange-verkkopalvelut
 account-hub-result-recommended-label = Suositeltu
 account-hub-result-addon-label = Vaatii lisäosan
 account-hub-edit-configuration = Muokkaa asetuksia
@@ -237,6 +258,7 @@ account-hub-config-success-title = Tilin asetukset löytyivät automaattisesti.
 account-hub-config-success-description-db = Kokoonpanon määritys löytyi Mozillan ISP-tietokannasta.
 account-hub-config-success-description-exchange = Kokoonpanon määritykset löydettiin Microsoft Exchange -palvelimelle.
 account-hub-config-success-description-disk = Kokoonpanon määritys löytyi { -brand-short-name }-asennuksesta.
+account-hub-config-success-description-isp = Sähköpostipalveluntarjoajan määritykset löytyivät.
 account-hub-config-success-description-read-more = Voit <a data-l10n-name="automated-setup-link">lukea lisää siitä, miten automaattinen sähköpostin määritys toimii.</a>
 account-hub-password-info = Kirjautumistietosi tallennetaan vain paikallisesti tietokoneellesi
 account-hub-creating-account = Luodaan tiliä…
@@ -265,6 +287,7 @@ account-hub-port-error-text = Portin on oltava välillä 1–65535
     .title = Portin on oltava välillä 1–65535
 account-hub-username-error-text = Käyttäjätunnus vaaditaan
     .title = Käyttäjätunnus vaaditaan
+account-hub-manual-config-error-summary = Korjaa seuraavat virheet:
 account-hub-oauth-pending = Odotetaan valtuutusta kirjautumisikkunassa…
 account-hub-addon-install-button = Asenna
 account-hub-addon-error = Lisäosan asennus epäonnistui. Yritä uudelleen tai ota yhteyttä lisäosan tekijään saadaksesi apua.
@@ -315,7 +338,11 @@ account-hub-new-remote-address-book = Uusi etäosoitekirja
 
 account-hub-exchange-type-account-type = Tilin tyyppi
 account-hub-card-graph-description = Microsoft Graph on moderni yhteysmenetelmä Microsoft 365:lle.
+account-hub-card-ews-title = Exchange-verkkopalvelut
 account-hub-card-ews-description = Exchange Web Services (EWS) muodostaa yhteyden Microsoft Exchangeen sähköpostin synkronointia varten.
+# This is shown after the type description, so "it" is referring to the type (either Microsoft Graph or Exchange Web Services).
+account-hub-card-recommended-description = Sitä suositellaan, koska se vastaa palvelusi URL-osoitetta.
 account-hub-exchange-type-username = Käyttäjätunnus
+account-hub-exchange-type-username-hint = Tavallisesti sähköpostiosoitteesi tai Active Directoryn UPN-tunnuksesi.
 account-hub-exchange-type-authentication = Todennustapa
 account-hub-exchange-type-title = Valitse tilin tyyppi

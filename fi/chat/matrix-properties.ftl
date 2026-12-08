@@ -20,6 +20,8 @@ options-backup-passphrase = Avaimen varmuuskopiointisalasana
 #   strings are combined with a pipe (|) between.
 options-encryption-enabled = Kryptografiset funktiot: { $status }
 # $status (String) a status
+options-encryption-secret-storage = Salainen säilytyspaikka: { $status }
+# $status (String) a status
 options-encryption-key-backup = Salausavaimen varmuuskopio: { $status }
 # $status (String) a status
 options-encryption-cross-signing = Ristiinallekirjoitus: { $status }
@@ -172,6 +174,10 @@ command-join = { $commandName } &lt;roomId&gt;: Liity valittuun huoneeseen.
 #    $user is the name of the user who banned.
 #    $userBanned is the name of the user who got banned.
 message-banned = { $user } antoi porttikiellon käyttäjälle { $userBanned }.
+#    $user is the name of the user who banned.
+#    $userBanned is the name of the user who got banned.
+#    $reason is the reason the user was banned.
+message-banned-with-reason = { $user } asetti käyttäjän { $userBanned } porttikieltoon. Syy: { $reason }
 #    $user is the name of the user who accepted the invitation.
 #    $userWhoSent is the name of the user who sent the invitation.
 message-accepted-invite-for = { $user } hyväksyi kutsun käyttäjälle { $userWhoSent }.
@@ -205,6 +211,10 @@ message-kicked = { $user } esti käyttäjän { $userGotKicked }.
 #    $user is the name of the user who withdrew invitation.
 #    $userInvitationWithdrawn is the name of the user whose invitation has been withdrawn.
 message-withdrew-invite = { $user } peruutti käyttäjän { $userInvitationWithdrawn } kutsun.
+#    $user is the name of the user who withdrew invitation.
+#    $userInvitationWithdrawn is the name of the user whose invitation has been withdrawn.
+#    $reason is the reason the invite was withdrawn.
+message-withdrew-invite-with-reason = { $user } peruutti käyttäjän { $userInvitationWithdrawn } kutsun. Syy: { $reason }
 #    $user is the name of the user who has removed the room name.
 message-room-name-remove = { $user } poisti huoneen nimen.
 #    $user is the name of the user who changed the room name.

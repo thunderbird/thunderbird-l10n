@@ -125,6 +125,21 @@ calendar-prompt-this-event =
 calendar-prompt-all-events =
     .label = Kaikki tapahtumat
 calendar-prompt-delete-button = Poista
+calendar-event-save-failed = Tapahtumaa ei voitu tallentaa. Yritä uudelleen.
+calendar-event-calendar-unavailable = Tämä kalenteri ei hyväksy uusia tapahtumia. Valitse toinen kalenteri ja yritä uudelleen.
+calendar-event-availability-selector =
+    .aria-label = Saatavuus
+calendar-event-availability-default = Oletuksena
+calendar-event-availability-busy = Varattu
+calendar-event-availability-free = Vapaa
+calendar-event-prompt-edit-header = Muokataanko tätä tapahtumaa vai kaikkia sen esiintymiä?
+calendar-prompt-edit-confirm-button = Vahvista
+calendar-event-prompt-edit-title = Muokkaa tapahtumaa
+
+## Category controls in the event create/edit dialog.
+
+calendar-event-categories = Kategoriat
+calendar-event-add-category = Lisää kategoria
 
 ## These strings are formatted as a list using Intl.Listformat,
 ## resulting for example in "1 attending, 2 maybe, etc.".
