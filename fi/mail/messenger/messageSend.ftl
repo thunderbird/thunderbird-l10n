@@ -10,6 +10,7 @@ send-alert-followup-to-sender = Viestin kirjoittaja on pyytänyt, että vastauks
 send-unable-to-save-template = Viestiä ei voitu tallentaa mallipohjana.
 send-unable-to-save-draft = Viestiä ei voitu tallentaa luonnoksena.
 send-error-failed = Viestin lähettäminen epäonnistui.
+send-error-configured-folder-missing = Lähetettyjen viestien kansiota ei löytynyt. Valitse toinen kansio ja yritä uudelleen.
 send-unable-to-send-later = Valitettavasti emme pystyneet tallentamaan viestiäsi myöhempää lähettämistä varten.
 # Variables:
 # $hostname - outgoing server hostname
@@ -20,6 +21,7 @@ send-error-smtp-request-refused = Viestiä ei voitu lähettää, koska yhteyttä
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-interrupted = Viestiä ei voitu lähettää, koska yhteys SMTP-palvelimeen { $hostname } katkesi kesken tiedonsiirron. Yritä uudelleen.
+smtp-delivery-unconfirmed = Yhteys katkesi, ennen kuin lähtevän postin palvelin ehti vahvistaa vastaanottaneensa viestisi. Jos lähetät viestin uudelleen, se saatetaan toimittaa kahteen kertaan.
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-timeout = Viestiä ei voitu lähettää, koska yhteys SMTP-palvelimeen { $hostname } aikakatkaistiin. Yritä uudelleen.

@@ -33,6 +33,10 @@ about-addressbook-card-count = Yhteyshenkilöjä osoitekirjassa { $name }: { $co
 # Variables:
 # $count (Number) - The number of contacts in all address books.
 about-addressbook-card-count-all = Yhteyshenkilöjä kaikissa osoitekirjoissa: { $count }
+about-addressbook-books-context-new-contact =
+    .label = Uusi yhteyshenkilö
+about-addressbook-books-context-new-list =
+    .label = Uusi lista
 about-addressbook-books-context-properties =
     .label = Ominaisuudet
 about-addressbook-books-context-edit-list =

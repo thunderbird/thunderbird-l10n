@@ -102,6 +102,12 @@ compose-blocked-content-preferences-accesskey = A
 # $url - URL of the blocked resource
 compose-unblock-resource =
     .label = Poista esto verkko-osoitteelta { $url }
+menuitem-resize-header-area =
+    .label = Muuta otsikkoalueen kokoa
+    .accesskey = M
+compose-header-area-splitter =
+    .aria-description = Muuta kokoa Ylös- ja Alas-näppäimillä ja paina Shiftiä suurempia askelmia varten. Siirry editoriin painamalla Tab-näppäintä tai aiheeseen painamalla Shift+Tab-näppäinyhdistelmää.
+    .aria-label = Otsakealue
 
 ## Send Format
 
@@ -148,6 +154,10 @@ pill-tooltip-not-in-address-book = { $email } ei ole osoitekirjassasi
 pill-action-edit =
     .label = Muokkaa osoitetta
     .accesskey = M
+#   $type (String) - the type of the addressing row, e.g. Cc, Bcc, etc.
+pill-action-select-all-sibling-pills =
+    .label = Valitse kaikki osoitteet kohteessa { $type }
+    .accesskey = V
 pill-action-select-all-pills =
     .label = Valitse kaikki osoitteet
     .accesskey = k
@@ -299,6 +309,30 @@ menu-view-certificates =
 menu-open-key-manager =
     .label = Avainhallinta
     .accesskey = H
+# Variables:
+# $addr (String) - Email address (which related to the currently selected
+#                  from address) which isn't set up to end-to-end encryption.
+openpgp-key-issue-notification-from = Päästä päähän salattujen viestien lähettämistä osoitteesta { $addr } ei ole määritetty.
+# Variables:
+# $addr (String) - Email address with key issues.
+openpgp-key-issue-notification-single = Päästä päähän -salaus edellyttää osoitteen { $addr } avainongelmien ratkaisemista.
+# Variables:
+# $count (Number) - Number of recipients with key issues.
+openpgp-key-issue-notification-multi =
+    { $count ->
+        [one] Päästä päähän -salaus edellyttää { $count } vastaanottajan avainongelmien ratkaisemista.
+       *[other] Päästä päähän -salaus edellyttää { $count } vastaanottajan avainongelmien ratkaisemista.
+    }
+# Variables:
+# $addr (String) - mail address with certificate issues.
+smime-cert-issue-notification-single = Päästä päähän -salaus edellyttää varmenneongelmien ratkaisemista vastaanottajan { $addr } osalta
+# Variables:
+# $count (Number) - Number of recipients with certificate issues.
+smime-cert-issue-notification-multi =
+    { $count ->
+        [one] Päästä päähän -salaus edellyttää { $count } vastaanottajan varmenneongelmien ratkaisemista.
+       *[other] Päästä päähän -salaus edellyttää { $count } vastaanottajan varmenneongelmien ratkaisemista.
+    }
 key-notification-disable-encryption =
     .label = Älä salaa
     .tooltiptext = Poista päästä päähän -salaus käytöstä

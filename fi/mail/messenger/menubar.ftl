@@ -12,6 +12,13 @@ system-tray-app-name = { -brand-full-name }
 menu-tools-settings =
     .label = Asetukset
     .accesskey = A
+menu-accounts =
+    .label = Tilit
+    .accesskey =
+        { PLATFORM() ->
+            [linux] T
+           *[other] T
+        }
 menu-addons-and-themes =
     .label = Lisäosat ja teemat
     .accesskey = L

@@ -5,6 +5,11 @@
 about-update-whats-new = Mitä uutta
 about-dialog-title = Tietoja { -brand-full-name }ista
 release-notes-link = Julkaisutiedot
+# This describes the codename logo shown in the About Thunderbird dialog for the current annual release.
+# Do not translate: Meadow
+about-dialog-meadow-logo =
+    .alt = { -brand-short-name }in Meadow-koodinimitunnus
+    .title = { -brand-short-name }in Meadow-koodinimi
 update-internal-error = Päivityksiä ei voi tarkistaa sisäisen virheen vuoksi. Päivitykset ovat saatavilla osoitteessa <a data-l10n-name="manual-link"/>
 update-check-for-updates-button = Hae päivityksiä
     .accesskey = H

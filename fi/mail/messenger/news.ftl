@@ -66,6 +66,12 @@ cancel-confirm = Poistetaanko tämä viesti?
 # $newsgroup (String) - The name of the newsgroup.
 auto-subscribe-text = Tilataanko ryhmä { $newsgroup }?
 
+## Unknown News Server Dialog
+
+# Variables:
+# $server (String) - The hostname:port of the news server, e.g. news.example.com:119.
+unknown-news-server-text = Tämä linkki osoittaa palvelimelle { $server }, mutta kyseiselle uutispalvelimelle ei ole määritetty tiliä. Yhdistetäänkö silti?
+
 ## News Server Credentials
 
 enter-news-credentials-title = Tarvitaan käyttäjätunnus ja salasana keskusteluryhmäpalvelimelle
