@@ -43,7 +43,7 @@ account-settings-encryption-default-on =
     .label = Critta i nuovi messaggi per impostazione predefinita
     .accesskey = a
 account-settings-encryption-default-description = La crittografia può essere disattivata per i singoli messaggi durante la composizione delle email.
-account-settings-encryption-auto-controlled = L’utilizzo automatico della crittografia è attualmente gestito nelle <a data-l10n-name="e2e-settings-link">impostazioni della crittografia end-to-end</a>.
+account-settings-encryption-auto-controlled = È possibile gestire l’utilizzo automatico della crittografia nelle <a data-l10n-name="e2e-settings-link">impostazioni per la crittografia end-to-end delle email</a>.
 account-settings-sign-unencrypted-heading = Firma digitale nei messaggi non crittati
 account-settings-sign-unencrypted =
     .label = Firma digitalmente i messaggi non crittati

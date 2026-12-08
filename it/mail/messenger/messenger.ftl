@@ -742,7 +742,7 @@ allow-remote-content-resource =
 # Variables:
 #    $origin - website origin, including scheme and port
 allow-remote-content-website =
-    .label = Consenti contenuti remoti da { $origin } e dai suoi sottodomini
+    .label = Consenti contenuti remoti da { $domain } e relativi sottodomini
 # Variables:
 #    $email - sender email address
 allow-remote-content-sender =
