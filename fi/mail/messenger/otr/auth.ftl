@@ -32,6 +32,7 @@ auth-shared-secret-label =
 auth-manual-instruction = Ota yhteyttä aiottuun keskustelukumppaniisi jollain muulla todennetulla kanavalla, kuten OpenPGP-allekirjoitetulla sähköpostilla tai puhelimitse. Teidän tulisi kertoa toisillenne sormenjälkenne. (Sormenjälki on tarkistussumma, joka varmistaa salausavaimen.) Jos sormenjälki täsmää, Ilmoita alla olevassa valintaikkunassa, että olet varmistanut sormenjäljen.
 auth-how = Kuinka haluaisit varmistaa yhteyshenkilösi henkilöllisyyden?
 auth-qa-instruction = Mieti kysymystä, jonka vastauksen tiedätte vain sinä ja yhteyshenkilösi. Kirjoita kysymys ja vastaus, ja odota sitten yhteystietosi antamaa vastausta. Jos vastaukset eivät täsmää, käyttämääsi viestintäkanavaa saatetaan valvoa.
+auth-secret-instruction = Ajattele salaisuutta, jonka tiedätte vain sinä ja yhteyshenkilösi. Älä käytä samaa Internet-yhteyttä salaisuuden kertomiseen. Syötä salaisuus ja odota sitten yhteyshenkilösi syöttävän sen. Jos salaisuudet eivät täsmää, käyttämääsi viestintäkanavaa saatetaan valvoa.
 auth-question = Kirjoita kysymys:
 auth-answer = Kirjoita vastaus (kirjainkoosta riippuvainen):
 auth-secret = Kirjoita salaisuus:
