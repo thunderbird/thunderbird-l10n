@@ -12,3 +12,8 @@ extension-thunderbird-compact-light-name = Vaalea
 extension-thunderbird-compact-light-description = Vaalean värimaailman teema.
 extension-thunderbird-compact-dark-name = Tumma
 extension-thunderbird-compact-dark-description = Tumman värimaailman teema.
+
+## Do not translate following strings.
+
+extension-default-theme-description2 = { extension-default-theme-description }
+extension-default-theme-name2 = { extension-default-theme-name-auto }

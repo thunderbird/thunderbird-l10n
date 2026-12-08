@@ -36,3 +36,4 @@ panel-settings-spam = Roskapostiasetukset
 # $account (String) - The account name.
 spam-settings-alert-message = Roskapostiasetuksissa havaittu ongelma tilillä { $account }. Haluatko tarkistaa asetukset ennen muutosten tallentamista?
 open-settings-sidebar-button = Asetukset
+account-manager-document-title = Tilit

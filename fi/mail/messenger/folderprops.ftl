@@ -38,6 +38,8 @@ folder-props-check-for-new-messages =
     .label = Tarkista tilille saapuvien viestien yhteydessä, onko tähän kansioon tullut uusia viestejä
     .accesskey = T
 folder-props-rebuild-summary-explanation = Joissain tilanteissa kansion hakemistotiedosto (.msf) vaurioituu ja tällöin jotkin tai kaikki kansion viestit voivat näyttää kadonneen tai jo poistetut viestit voivat palata listaukseen. Joissain tapauksissa kansion korjaaminen auttaa ongelmaan.
+folder-props-rebuild-summary-confirm-title = Korjaa kansio
+folder-props-rebuild-summary-confirm-message = Tämän kansion korjaaminen poistaa sen paikalliset viestit ja lataa uudet kopiot palvelimelta, jolloin palvelimen viestit pysyvät ennallaan. Tämä voi kestää jonkin aikaa. Jatketaanko?
 
 ## Retention tab (see retention.ftl)
 ##

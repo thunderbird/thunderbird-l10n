@@ -30,4 +30,5 @@ count-unread-messages-radio =
 count-new-messages-radio =
     .label = Uusien viestien lukumäärä
     .accesskey = U
+notification-settings-info2 = Voit poistaa merkin käytöstä Järjestelmäasetusten Ilmoitukset-osiossa.
 dock-icon-notification-dialog-title = Sovelluskuvakkeen ilmoitusasetukset

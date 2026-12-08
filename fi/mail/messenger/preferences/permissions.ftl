@@ -4,6 +4,7 @@
 
 permissions-dialog-title = Poikkeukset
 remote-content-permissions-title = Poikkeukset - Etäsisältö
+remote-content-permissions-description-2 = Salli tai estä etäsisältö verkkosivuston tai lähettäjän sähköpostiosoitteen mukaan. Verkkosivuston käyttöoikeudet koskevat myös aliverkkotunnuksia. Jos haluat sisällyttää kaikki lähettäjät verkkotunnukseen ja sen aliverkkotunnuksiin, kirjoita @ ja sen perään verkkotunnuksen nimi (esimerkiksi @esimerkki.com).
 remote-content-permissions-description = Voit määrittää, miltä sivustoilta voidaan ladata kuvia ja muuta etäsisältöä. Voit myös sallia etäsisältöä lähettäjän sähköpostiosoitteen mukaan. Kirjoita sen sivuston osoite tai sähköpostiosoite, jonka asetuksia haluat muokata ja valitse Estä tai Salli.
 cookie-permissions-title = Poikkeukset - Evästeet
 cookie-permissions-description = Voit määrittää, mitkä palvelimet voivat asettaa evästeitä. Kirjoita palvelimen osoite ja valitse Estä, Salli istunnon ajaksi tai Salli

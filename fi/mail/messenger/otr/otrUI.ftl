@@ -7,13 +7,16 @@ refresh-label = Päivitä salattu keskustelu
 auth-label = Varmista yhteyshenkilösi henkilöllisyys
 reauth-label = Vahvista yhteyshenkilösi henkilöllisyys uudelleen
 auth-cancel = Peruuta
+auth-cancel-access-key = C
 auth-error = Yhteyshenkilön henkilöllisyyden varmistamisessa tapahtui virhe.
 auth-success = Yhteyshenkilösi henkilöllisyyden varmistaminen onnistui.
 auth-success-them = Yhteyshenkilösi on vahvistanut henkilöllisyytesi. Voit myös varmistaa heidän henkilöllisyytensä esittämällä oman kysymyksesi.
 auth-fail = Yhteyshenkilösi henkilöllisyyden varmistaminen epäonnistui.
 auth-waiting = Odotetaan yhteyshenkilön varmistuksen suorittamista ...
 finger-verify = Varmista
+finger-verify-access-key = V
 finger-ignore = Ohita
+finger-ignore-access-key = I
 # Do not translate 'OTR' (name of an encryption protocol)
 buddycontextmenu-label = Lisää OTR-sormenjälki
 # Variables:

@@ -109,6 +109,25 @@ calendar-items-count =
         [one] Tiedosto sisältää { $count } kohteen.
        *[other] Tiedosto sisältää { $count } kohdetta.
     }
+# Column headers of the list of calendar items to import.
+calendar-items-column-title-a11y =
+    .aria-label = Otsikko
+calendar-items-column-title = Otsikko
+    .title = Lajittele otsikon mukaan
+# The start date and time of each item.
+calendar-items-column-start-a11y =
+    .aria-label = Aloita
+calendar-items-column-start = Aloita
+    .title = Lajittele alun mukaan
+# The end date and time of each item.
+calendar-items-column-end-a11y =
+    .aria-label = Lopeta
+calendar-items-column-end = Lopeta
+    .title = Lajittele lopun mukaan
+# The column of checkboxes, to choose which items to import.
+calendar-items-column-import-a11y =
+    .aria-label = Tuo
+calendar-items-column-import = Tuo
 calendar-items-filter-input2 =
     .label = Suodata kohteita
     .placeholder = Suodata kohteita…
