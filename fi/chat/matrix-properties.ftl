@@ -21,9 +21,13 @@ options-backup-passphrase = Avaimen varmuuskopiointisalasana
 options-encryption-enabled = Kryptografiset funktiot: { $status }
 # $status (String) a status
 options-encryption-key-backup = Salausavaimen varmuuskopio: { $status }
+# $status (String) a status
+options-encryption-cross-signing = Ristiinallekirjoitus: { $status }
 options-encryption-status-ok = ok
 options-encryption-status-not-ok = ei valmis
 options-encryption-need-backup-passphrase = Anna varmuuskopioavaimesi salasana protokolla-asetuksiin.
+options-encryption-set-up-secret-storage = Asentaaksesi salaisen tallennustilan, käytä toista asiakasohjelmaa ja anna sen jälkeen luotu varmuuskopioavaimen salasana ”Yleiset”-välilehdellä.
+options-encryption-set-up-backup-and-cross-signing = Ota salausavainten varmuuskopiointi ja ristiallekirjoitus käyttöön syöttämällä varmuuskopioavaimen tunnuslause Yleiset-välilehdellä tai vahvistamalla jonkin alla olevan istunnon identiteetti.
 # $sessionId (String) is the session ID, $sessionDisplayName (String) is the session display name
 options-encryption-session = { $sessionId } ({ $sessionDisplayName })
 # LOCALIZATION NOTE (connection-*):
@@ -40,6 +44,7 @@ connection-request-access = Viimeistellään tunnistusta
 connection-error-no-supported-flow = Palvelin ei tarjoa yhteensopivaa kirjautumiskulkua.
 connection-error-auth-cancelled = Peruit valtuutusprosessin.
 connection-error-session-ended = Istunto kirjattiin ulos.
+connection-error-server-not-found = Annetun Matrix-tilin Matrix-palvelinta ei voitu tunnistaa.
 # LOCALIZATION NOTE (chat-room-field-*):
 #   These are the name of fields displayed in the 'Join Chat' dialog
 #   for Matrix accounts.
@@ -228,5 +233,10 @@ message-redacted = Viesti on sensuroitu.
 message-action-request-key = Pyydä avaimet uudelleen
 #    Label in the message context menu
 message-action-redact = Sensuroi
+message-action-report = Ilmoita viesti
 message-action-retry = Yritä lähettää uudelleen
 message-action-cancel = Peruuta viesti
+# LOCALIZATION NOTE (error-*)
+#    These are strings shown as system messages when an action the user took fails.
+#    $message is the message.
+error-send-message-failed = Viestiäsi ”{ $message }” lähetettäessä tapahtui virhe.
