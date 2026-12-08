@@ -140,6 +140,27 @@ calendar-event-prompt-edit-title = Muokkaa tapahtumaa
 
 calendar-event-categories = Kategoriat
 calendar-event-add-category = Lisää kategoria
+calendar-event-category-choices =
+    .aria-label = Käytettävissä olevat kategoriat
+calendar-event-selected-categories =
+    .aria-label = Valitut kategoriat
+calendar-event-remaining-categories =
+    .aria-label = Muut kategoriat
+# Variables:
+#   $category (String): The name of the category to remove.
+calendar-event-remove-category =
+    .aria-label = Poista kategoria { $category }
+    .title = Poista kategoria { $category }
+
+## Video row in the event create/edit dialog.
+
+calendar-event-video-label = Video
+calendar-event-video-url =
+    .aria-label = Videon URL-osoite
+    .placeholder = Anna videon URL-osoite
+calendar-event-video-url-clear =
+    .aria-label = Tyhjennä videon URL-osoite
+    .title = Tyhjennä videon URL-osoite
 
 ## These strings are formatted as a list using Intl.Listformat,
 ## resulting for example in "1 attending, 2 maybe, etc.".
