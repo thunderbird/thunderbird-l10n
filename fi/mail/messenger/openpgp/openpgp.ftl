@@ -35,6 +35,33 @@ e2e-csr-include-email = Sisällytä sähköpostiosoite ({ $email }) CSR:ään (s
 e2e-csr-success = CSR tallennettiin tiedostoon { $file }
 # $file A filename
 e2e-csr-failure = CSR:tä ei voitu tallentaa tiedostoon { $file }
+account-settings-encryption-default-off =
+    .label = Älä salaa uusia viestejä oletuksena
+    .accesskey = Ä
+account-settings-encryption-default-on =
+    .label = Salaa uudet viestit oletuksena
+    .accesskey = S
+account-settings-encryption-default-description = Yksittäisten viestien salaus voidaan poistaa käytöstä sähköpostia kirjoitettaessa.
+account-settings-sign-unencrypted-heading = Allekirjoita salaamattomat viestit digitaalisesti
+account-settings-sign-unencrypted =
+    .label = Allekirjoita salaamattomat viestit digitaalisesti
+    .accesskey = A
+account-settings-sign-unencrypted-description = Todistaa vastaanottajille, että viesti tuli sinulta eikä sitä ole muutettu siirron aikana. Salatut viestit allekirjoitetaan oletuksena.
+account-settings-advanced-encryption = Salauksen lisäasetukset
+account-settings-attach-public-key-when-signing =
+    .label = Liitä tämän identiteetin julkinen avain mukaan, kun allekirjoitat viestejä digitaalisesti
+    .accesskey = L
+account-settings-encrypt-message-subject =
+    .label = Salaa viestin otsikkorivi
+    .accesskey = S
+account-settings-encrypt-draft-messages =
+    .label = Salaa viestiluonnokset
+    .accesskey = S
+# Do not translate "Autocrypt", it's the name of a standard.
+account-settings-include-public-key-autocrypt =
+    .label = Lisää tämän tilin julkinen avain viestien otsakkeisiin (Autocrypt-yhteensopivuutta varten)
+    .accesskey = L
+account-settings-preferred-encryption-type = Ensisijainen salaustekniikka
 e2e-signing-description = Digitaalinen allekirjoitus varmistaa vastaanottajille, että viesti on sinun lähettämä ja että viestin sisältöä ei ole muutettu. Salatut viestit allekirjoitetaan aina oletuksena.
 e2e-sign-message =
     .label = Allekirjoita salaamattomat viestit
@@ -208,6 +235,13 @@ openpgp-key-man-change-expiry =
 openpgp-key-man-refresh-online =
     .label = Päivitä verkossa
     .accesskey = P
+# Do not translate: PQC
+openpgp-key-man-add-pqc =
+    .label = Luo PQC-salauksen aliavain
+    .accesskey = L
+# Do not translate: PQC
+openpgp-pqc-confirm-generate = Luodaanko salauksen aliavain käyttämällä post-kvanttikryptografiaa (PQC)? Luominen voi kestää useita minuutteja.
+openpgp-pqc-generate-failed = PQC-salauksen aliavainta ei voitu luoda.
 openpgp-key-man-ignored-ids =
     .label = Sähköpostiosoitteet
 openpgp-key-man-del-key =
@@ -325,6 +359,7 @@ openpgp-passphrase-instruction-primary-password = Vaihtoehtoisesti voit suojata 
 openpgp-passphrase-instruction-user-passphrase = Avaa tämän avaimen lukitus muuttaaksesi sen suojausta.
 openpgp-passphrase-unlock = Avaa
 openpgp-passphrase-unlocked = Avain avattu onnistuneesti.
+openpgp-passphrase-unlock-failed = Avainta tai sen alaisia osia ei voitu avata.
 openpgp-remove-protection = Poista tunnuslausesuojaus
 openpgp-use-primary-password = Poista tunnuslause ja suojaa pääsalasanalla
 openpgp-passphrase-new = Uusi tunnuslause
@@ -408,6 +443,12 @@ key-does-not-expire = Avain ei vanhene
 key-expired-date = Avain vanhentui { $keyExpiry }
 key-expired-simple = Avain on vanhentunut
 key-revoked-simple = Avain kumottiin
+key-revoked-revocation-code-superseded = Avain kumottiin, koska se on korvattu uudella.
+key-revoked-revocation-code-compromised = Avain mitätöitiin, koska sen avaintieto oli vaarantunut.
+key-revoked-revocation-code-retired = Avain mitätöitiin, koska se on poistettu käytöstä.
+# Variables:
+# $reason (String) - Key owner entered reason for revocation.
+key-revoked-revocation-reason = Avaimen omistajan ilmoittama kumoamisen syy: { $reason }
 key-do-you-accept = Hyväksytkö tämän avaimen digitaalisten allekirjoitusten todentamiseksi ja viestien salaamiseksi?
 # Variables:
 # $addr (String) - Email address the key claims it belongs to.

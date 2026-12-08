@@ -24,4 +24,7 @@ webext-perms-description-messagesRead2 = Lue sähköpostiviestisi
 webext-perms-description-messagesUpdate = Muokkaa sähköpostiviestiesi ominaisuuksia ja tunnisteita
 webext-perms-description-messages-send = Lähetä sähköpostiviestejä automaattisesti suurina määrinä ilman visuaalista palautetta. Käytä Toimintojen hallintaa tarkastellaksesi lisäosan lähetyshistoriaa.
 webext-perms-description-messages-save = Tallenna sähköpostiviestit luonnoksina tai malleina ohjelmallisesti ilman sinun toimiasi
+webext-perms-description-messagesTags = Luo, muokkaa ja poista viestitunnisteita
+webext-perms-description-messagesTagsList = Näytä viestitunnisteet
+webext-perms-description-sensitiveDataUpload = Siirrä arkaluonteiset käyttäjätiedot (jos käyttöoikeus on myönnetty) etäpalvelimelle jatkokäsittelyä varten
 webext-perms-description-messengerSettings = Lue { -brand-short-name }in asetukset

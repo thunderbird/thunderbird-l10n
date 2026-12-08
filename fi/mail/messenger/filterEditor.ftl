@@ -5,6 +5,10 @@
 
 ## Filter List Dialog
 
+run-filter-before-spam =
+    .label = Suodata ennen roskapostiluokittelua
+run-filter-after-spam =
+    .label = Suodata roskapostiluokittelun jälkeen
 # Variables:
 #   $minutes - the number of minutes
 run-periodically =
@@ -144,6 +148,10 @@ filter-running-message =
     Jatketaanko suodattimien käyttöönottoa?
 filter-stop-button = Pysäytä
 filter-continue-button = Jatka
+# Shown once at the end of a filter run the user started, when at least one
+# filter or action failed. The individual failures are in the filter log.
+filter-run-failed = Joitakin suodattimia ei voitu käyttää. Tarkista lisätietoja suodatinlokista.
+filter-run-failed-open-log-button = Avaa suodatusloki
 
 ## Filter Editor
 
@@ -184,6 +192,11 @@ filter-editor-invalid-search-title = Virheelliset hakutermit
 #   $attribute (String) - The search attribute name from the invalid rule.
 #   $operator (String) - The search operator from the bad rule.
 filter-editor-invalid-search-rule = Suodatinta ei voi tallentaa, koska hakutermi ja ehto "{ $attribute } { $operator }" eivät sovi tähän käyttötarkoitukseen.
+filter-editor-missing-value-title = Hakuarvo puuttuu
+# Variables:
+#   $attribute (String) - The search attribute name from the incomplete rule.
+#   $operator (String) - The search operator from the incomplete rule.
+filter-editor-missing-value-rule = Tätä suodatinta ei voida tallentaa, koska hakutermille ”{ $attribute } { $operator }” ei ole annettu arvoa.
 filter-editor-action-order-explanation = Kun viesti on suodattimen mukainen, suodattimen toimet suoritetaan seuraavassa järjestyksessä:
 filter-editor-action-order-title = Todellinen toimintajärjestys
 # Variables:

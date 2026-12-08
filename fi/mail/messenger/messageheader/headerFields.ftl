@@ -12,15 +12,34 @@ message-header-reply-to-list-name = Vastausosoite
 message-header-cc-list-name = Kopio
 message-header-bcc-list-name = Piilokopio
 message-header-newsgroups-list-name = Keskusteluryhmät
+message-header-followup-to-list-name = Jatkoa aiheeseen
 message-header-tags-list-name = Tunnisteet
+# List management header - RFC 2369.
+message-header-list-id = Listan tunniste
+# List management header - RFC 2369.
+message-header-list-help = Listan ohjeet
+# List management header - RFC 2369.
+message-header-list-unsubscribe = Listan peruutus
+# List management header - RFC 2369.
+message-header-list-subscribe = Listan tilaaminen
+# List management header - RFC 2369.
+message-header-list-post = Listalle lähettäminen
+# List management header - RFC 2369.
+message-header-list-owner = Listan ylläpitäjä
+# List management header - RFC 2369.
+message-header-list-archive = Listan arkisto
+# Direct link to the archived form of an individual email message - RFC 5064.
+message-header-archived-at = Arkistoitu osoitteeseen
 
 ## Other message headers.
 ## The field-separator is for screen readers to separate the field name from the field value.
 
+message-header-author-field = Tekijä<span data-l10n-name="field-separator">:</span>
 message-header-organization-field = Organisaatio<span data-l10n-name="field-separator">:</span>
 message-header-subject-field = Aihe<span data-l10n-name="field-separator">:</span>
 message-header-date-field = Päiväys<span data-l10n-name="field-separator">:</span>
 message-header-user-agent-field = Käyttäjäagentti<span data-l10n-name="field-separator">:</span>
+message-header-references-field = Viitteet<span data-l10n-name="field-separator">:</span>
 message-header-website-field = Verkkosivusto<span data-l10n-name="field-separator">:</span>
 # Describes (i.e. http or mailto URL) how to access help for the mailing list.
 list-id-context-list-help =

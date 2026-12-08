@@ -14,6 +14,7 @@ auth-your-fp-value = Sormenjälkesi, { $own_name }:
 # Variables:
 #   $their_name (String) - the screen name of a chat contact
 auth-their-fp-value = Sormenjälki yhteyshenkilöllle { $their_name }:
+auth-question-received = Tämä on yhteyshenkilösi esittämä kysymys:
 auth-yes =
     .label = Kyllä
 auth-no =
@@ -28,7 +29,9 @@ auth-question-and-answer-label =
     .label = { auth-question-and-answer }
 auth-shared-secret-label =
     .label = { auth-shared-secret }
+auth-manual-instruction = Ota yhteyttä aiottuun keskustelukumppaniisi jollain muulla todennetulla kanavalla, kuten OpenPGP-allekirjoitetulla sähköpostilla tai puhelimitse. Teidän tulisi kertoa toisillenne sormenjälkenne. (Sormenjälki on tarkistussumma, joka varmistaa salausavaimen.) Jos sormenjälki täsmää, Ilmoita alla olevassa valintaikkunassa, että olet varmistanut sormenjäljen.
 auth-how = Kuinka haluaisit varmistaa yhteyshenkilösi henkilöllisyyden?
+auth-qa-instruction = Mieti kysymystä, jonka vastauksen tiedätte vain sinä ja yhteyshenkilösi. Kirjoita kysymys ja vastaus, ja odota sitten yhteystietosi antamaa vastausta. Jos vastaukset eivät täsmää, käyttämääsi viestintäkanavaa saatetaan valvoa.
 auth-question = Kirjoita kysymys:
 auth-answer = Kirjoita vastaus (kirjainkoosta riippuvainen):
 auth-secret = Kirjoita salaisuus:
