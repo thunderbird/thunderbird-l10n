@@ -12,3 +12,8 @@ extension-thunderbird-compact-light-name = Světlý
 extension-thunderbird-compact-light-description = Vzhled se světlým barevným motivem.
 extension-thunderbird-compact-dark-name = Tmavý
 extension-thunderbird-compact-dark-description = Vzhled s tmavým barevným motivem.
+
+## Do not translate following strings.
+
+extension-default-theme-description2 = { extension-default-theme-description }
+extension-default-theme-name2 = { extension-default-theme-name-auto }
