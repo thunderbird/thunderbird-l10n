@@ -39,6 +39,7 @@ account-settings-instant-server-notifications =
 account-settings-folder-options =
     .label = Lisäasetukset…
     .accesskey = L
+account-settings-save-all-messages-note = Koskee kaikkia tämän tilin kansioita.
 delete-account-button =
     .label = Poista
 default-account-button =
