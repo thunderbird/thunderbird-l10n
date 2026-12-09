@@ -35,6 +35,7 @@ e2e-csr-include-email = Sisällytä sähköpostiosoite ({ $email }) CSR:ään (s
 e2e-csr-success = CSR tallennettiin tiedostoon { $file }
 # $file A filename
 e2e-csr-failure = CSR:tä ei voitu tallentaa tiedostoon { $file }
+e2e-default-message-encryption = Viestien oletussalaus
 account-settings-encryption-default-off =
     .label = Älä salaa uusia viestejä oletuksena
     .accesskey = Ä

@@ -71,10 +71,18 @@ message-header-address-in-address-book-button =
     .title = Muokkaa yhteystietoa
 message-header-field-show-more = Lisää
     .title = Näytä kaikki vastaanottajat
+message-ids-field-show-more = Näytä lisää
+# Button shown in place of hidden items in a header field.
+# $count (Number) - The number of hidden items the button will show.
+message-header-field-show-count-more =
+    .aria-label = Näytä { $count } lisää
+    .title = Näytä { $count } lisää
 message-ids-field-show-all = Näytä kaikki
 
 ## Dark Message Mode
 
+dark-message-mode-toggle-enabled =
+    .title = Poista tumma viestitila käytöstä
 dark-message-mode-toggle-disabled =
     .title = Ota tummien viestien tila käyttöön
 

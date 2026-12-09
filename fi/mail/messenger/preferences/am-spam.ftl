@@ -43,3 +43,7 @@ global-spam-preferences-button =
 manage-spam-title = Hallitse roskapostia
 manage-spam-header =
     .value = Hallitse roskapostia
+training-description-learns = Kun toiminto on käytössä, { -brand-short-name } oppii viesteistä, jotka merkitset roskapostiksi tai muuksi kuin roskapostiksi. Mitä enemmän opetat sitä, sitä paremmin { -brand-short-name } tunnistaa roskapostin.
+spam-auto-detection-checkbox =
+    .label = Ota automaattinen roskapostin tunnistus käyttöön tälle tilille
+    .accesskey = O
