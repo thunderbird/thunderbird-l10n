@@ -73,7 +73,7 @@ send-later-error-title = Erro ao guardar para enviar mais tarde
 send-save-draft-error-title = Erro ao guardar rascunho
 send-save-template-error-title = Erro ao guardar modelo
 # LOCALIZATION NOTE: This string must use only US-ASCII characters.
-send-undisclosed-recipients = destinatários não revelados
+send-undisclosed-recipients = destinatarios-nao-divulgados
 # Variables:
 # $recipient - recipient address
 smtp-error-illegal-local-part = Existem caracteres não ASCII na parte local do endereço do destinatário { $recipient } e o seu servidor não suporta SMTPUTF8. Por favor, altere este endereço e tente novamente.
