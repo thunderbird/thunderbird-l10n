@@ -186,6 +186,7 @@ close-to-tray-label =
 start-in-tray-label =
     .label = Ræsa { -brand-short-name } í kerfisbakkanum
     .accesskey = s
+notifications-mail-header = Tilkynningar
 new-message-arrival-legend = Þegar ný skilaboð berast:
 minimize-to-tray-label =
     .label = Þegar { -brand-short-name } er lágmarkað skal færa það í kerfisbakkann

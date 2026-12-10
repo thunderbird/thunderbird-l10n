@@ -461,6 +461,8 @@ decrypt-and-copy-failures-multiple =
        *[other] Ekki var hægt að afkóða { $failures } af { $total } skilaboðum og þau voru ekki afrituð.
     }
 apply-filters-failed-open-log-button = Opna síuatvikaskrá
+save-template-error = Ekki var hægt að vista skilaboðin sem sniðmát.
+template-folder-missing = Mappan sem valin var fyrir sniðmát fannst ekki. Veldu aðra möppu og reyndu aftur.
 
 ## Spaces toolbar
 
@@ -718,6 +720,18 @@ attachment-view-attachment-count =
 #    $origin - an IP address or other origin without subdomain inheritance
 allow-remote-content-resource =
     .label = Leyfa fjarlæg gögn frá { $origin }
+# Variables:
+#    $origin - website origin, including scheme and port
+allow-remote-content-website =
+    .label = Leyfa fjartengt efni frá { $origin } og undirlénum þess
+# Variables:
+#    $email - sender email address
+allow-remote-content-sender =
+    .label = Leyfa fjartengt efni frá { $email }
+# Variables:
+#    $domain - the sender's email domain
+allow-remote-content-sender-domain =
+    .label = Leyfa fjartengt efni frá öllum sendendum á { $domain } og undirlénum þess
 # Variables:
 #    $count - the number of origins to allow
 remote-content-option-allow-all =

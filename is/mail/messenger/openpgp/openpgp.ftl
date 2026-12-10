@@ -52,6 +52,13 @@ account-settings-advanced-encryption = Ítarlegri dulritunarstillingar
 account-settings-encrypt-message-subject =
     .label = Dulkóða efnislínu skilaboða
     .accesskey = b
+account-settings-encrypt-draft-messages =
+    .label = Dulrita drög að skilaboðum
+    .accesskey = r
+# Do not translate "Autocrypt", it's the name of a standard.
+account-settings-include-public-key-autocrypt =
+    .label = Hafa opinberan dreifilykil þessa reiknings með í skilaboðahausum (til að tryggja samhæfni við Autocrypt)
+    .accesskey = i
 account-settings-preferred-encryption-type = Æskileg dulritunartækni:
 e2e-signing-description = Stafræn undirritun gerir viðtakendum kleift að staðfesta að skilaboðin hafi verið send af þér og að efni þeirra hafi ekki verið breytt. Dulrituð skilaboð eru sjálfgefið alltaf undirrituð.
 e2e-sign-message =
