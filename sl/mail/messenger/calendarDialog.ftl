@@ -11,12 +11,21 @@ calendar-dialog-close-button =
     .title = Zapri
 calendar-event-create-edit-dialog =
     .aria-label = Dogodek
+calendar-event-title-input-new =
+    .aria-label = Naslov dogodka
+    .placeholder = Nov dogodek
+calendar-event-title-input-untitled =
+    .aria-label = Naslov dogodka
+    .placeholder = Neimenovan dogodek
+calendar-event-title-required = Zahtevano
+calendar-event-title-too-long = Naslov ne sme biti daljši od 180 znakov
 calendar-dialog-menu-button =
     .aria-label = Odpri meni
     .title = Odpri meni
 calendar-dialog-back-button =
     .aria-label = Nazaj
     .title = Nazaj
+calendar-event-create-edit-dialog-back-button = Nazaj
 calendar-dialog-date-row-icon =
     .alt = Datum in čas
 calendar-dialog-date-row-recurring-icon =
@@ -146,6 +155,80 @@ calendar-prompt-this-event =
 calendar-prompt-all-events =
     .label = Vsi dogodki
 calendar-prompt-delete-button = Izbriši
+calendar-dialog-edit-button = Uredi
+calendar-event-create-edit-save-button = Shrani
+calendar-event-calendar-selector =
+    .aria-label = Koledar
+calendar-event-save = Shrani
+calendar-event-saving = Shranjevanje …
+calendar-event-save-failed = Dogodka ni bilo mogoče shraniti. Poskusite znova.
+calendar-event-calendar-unavailable = V ta koledar ni mogoče dodajati novih dogodkov. Izberite drug koledar in poskusite znova.
+# The status element announces Save progress and errors to screen readers.
+# Keep this message empty to clear the previous status text when Save is idle.
+calendar-event-save-idle = { "" }
+calendar-event-availability-selector =
+    .aria-label = Razpoložljivost
+calendar-event-availability-default = Privzeto
+calendar-prompt-edit-confirm-button = Potrdi
+calendar-event-prompt-edit-title = Uredi dogodek
+
+## Category controls in the event create/edit dialog.
+
+calendar-event-categories = Kategorije
+calendar-event-add-category = Dodaj kategorijo
+calendar-event-category-name =
+    .aria-label = Dodaj novo kategorijo
+    .placeholder = Dodaj novo kategorijo
+calendar-event-category-choices =
+    .aria-label = Kategorije na voljo
+calendar-event-selected-categories =
+    .aria-label = Izbrane kategorije
+
+## Video row in the event create/edit dialog.
+
+calendar-event-video-label = Video
+calendar-event-video-url =
+    .aria-label = Spletni naslov videoposnetka
+    .placeholder = Vnesite naslov URL videoposnetka
+
+## Description controls in the event create/edit dialog.
+
+calendar-event-add-description = Dodaj opis
+calendar-description-formatting =
+    .aria-label = Oblikovanje besedila
+calendar-description-bold =
+    .aria-label = Krepko
+    .title = Krepko
+calendar-description-italic =
+    .aria-label = Ležeče
+    .title = Ležeče
+calendar-description-numbered-list =
+    .aria-label = Oštevilčen seznam
+    .title = Oštevilčen seznam
+calendar-description-indent =
+    .aria-label = Zamik desno
+    .title = Zamik desno
+calendar-description-outdent =
+    .aria-label = Zamik levo
+    .title = Zamik levo
+calendar-description-link =
+    .aria-label = Povezava
+    .title = Povezava
+calendar-description-link-popup = Povezava
+calendar-description-link-address =
+    .aria-label = Naslov povezave
+calendar-description-cancel-link = Prekliči
+calendar-description-input =
+    .aria-label = Opis
+calendar-description-undo =
+    .aria-label = Razveljavi
+    .title = Razveljavi
+calendar-description-redo =
+    .aria-label = Ponovi
+    .title = Ponovi
+calendar-event-add-guests = Dodaj goste
+calendar-event-add-guests-expand-icon =
+    .alt = Dodaj goste
 
 ## These strings are formatted as a list using Intl.Listformat,
 ## resulting for example in "1 attending, 2 maybe, etc.".
