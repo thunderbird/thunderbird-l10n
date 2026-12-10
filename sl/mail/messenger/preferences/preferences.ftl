@@ -45,6 +45,7 @@ general-reading-and-viewing-header = Branje in ogled
 general-reading-and-display-header = Branje in prikaz
 general-updates-header = Posodobitve
 general-network-and-storage-header = Omrežje in shramba
+compose-writing-emails-header = Pisanje sporočil
 general-network-and-diskspace-header = Omrežje in prostor na disku
 general-indexing-label = Indeksiranje
 composition-category-header = Sestavljanje
@@ -164,6 +165,8 @@ close-to-tray-label =
 start-in-tray-label =
     .label = Zaženi { -brand-short-name(sklon: "tozilnik") } v pladnju opravilne vrstice
     .accesskey = Z
+notifications-mail-header = Obvestila
+new-message-arrival-legend = Ko prispe novo sporočilo:
 minimize-to-tray-label =
     .label = Ob pomanjšanju premakni { -brand-short-name } v pladenj opravilne vrstice
     .accesskey = m
@@ -605,6 +608,9 @@ auto-save-label =
     .label = Samodejno shrani vsakih
     .accesskey = S
 auto-save-end = minut
+autosave-draft-label =
+    .label = Samodejno shrani osnutek vsakih
+    .accesskey = a
 
 ##
 
@@ -617,6 +623,9 @@ add-link-previews =
 spellcheck-label =
     .label = Pred pošiljanjem preveri črkovanje
     .accesskey = P
+spellcheck-while-typing-label =
+    .label = Preverjaj črkovanje med tipkanjem
+    .accesskey = e
 spellcheck-inline-label =
     .label = Omogoči preverjanje črkovanja med tipkanjem
     .accesskey = O
@@ -667,6 +676,9 @@ directories-label =
     .accesskey = m
 directories-none-label =
     .none = Brez
+save-added-contacts-label =
+    .value = Shrani ročno dodane stike v:
+    .accesskey = r
 edit-directories-label =
     .label = Uredi imenike …
     .accesskey = U
@@ -681,6 +693,11 @@ default-last-label =
 attachment-label =
     .label = Preveri, ali morda manjkajo priponke
     .accesskey = r
+edit-keywords-label =
+    .label = Uredi ključne besede …
+    .accesskey = k
+offer-share-large-files-label =
+    .label = Predlagaj skupno rabo datoteke prek povezave, če njena velikost presega:
 attachment-options-label =
     .label = Ključne besede …
     .accesskey = K
@@ -831,6 +848,7 @@ email-e2ee-auto-off-notify =
 email-e2ee-automatism-post =
     Samodejne odločitve lahko preglasite tako, da med sestavljanjem sporočila ročno omogočite ali onemogočite šifriranje.
     Opomba: ob odgovarjanju na šifrirano sporočilo je šifriranje vedno samodejno vključeno.
+email-content = Vsebina pošte
 
 ## DoH Section
 
@@ -1220,6 +1238,10 @@ default-sort-received =
 default-sort-correspondents =
     .label = po dopisnikih
 default-order-label = Privzeti vrstni red:
+default-sort-newest-bottom =
+    .label = Najnovejša sporočila na dnu
+default-sort-new-messages-top =
+    .label = Najnovejša sporočila na vrhu
 default-sort-ascending =
     .label = Naraščajoče
 default-sort-ascending-description = Nova sporočila na dnu
