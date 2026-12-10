@@ -187,8 +187,8 @@ calendar-event-remove-category =
 calendar-event-more-categories = +{ $count } de plus
     .aria-label =
         { $count ->
-            [one] +{ $count } de catégorie en plus
-           *[other] +{ $count } de catégories supplémentaires
+            [one] +{ $count } catégorie de plus
+           *[other] +{ $count } catégories de plus
         }
 
 ## Video row in the event create/edit dialog.
