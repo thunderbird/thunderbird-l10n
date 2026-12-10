@@ -21,7 +21,7 @@ send-error-smtp-request-refused = Le message n’a pas pu être envoyé car la c
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-interrupted = Le message n’a pas pu être envoyé car la connexion au serveur sortant (SMTP) « { $hostname } » a été perdue pendant la transaction. Veuillez essayer à nouveau.
-smtp-delivery-unconfirmed = La connexion s’est fermée avant que le serveur sortant ne confirme qu’il a accepté votre message. L’envoyer à nouveau pourrait livrer un duplicata.
+smtp-delivery-unconfirmed = La connexion a été interrompue avant que le serveur d’envoi ne confirme avoir accepté votre message. Un nouvel envoi pourrait créer un doublon.
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-timeout = Le message n’a pas pu être envoyé car la connexion au serveur sortant (SMTP) « { $hostname } » a expiré. Veuillez essayer à nouveau.

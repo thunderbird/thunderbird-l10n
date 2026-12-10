@@ -43,7 +43,7 @@ account-settings-encryption-default-on =
     .label = Chiffrer les nouveaux messages par défaut
     .accesskey = C
 account-settings-encryption-default-description = Le chiffrement peut être désactivé pour certains messages lors de la rédaction des e-mails.
-account-settings-encryption-auto-controlled = L’utilisation automatique du chiffrement est actuellement gérée dans les <a data-l10n-name="e2e-settings-link">paramètres de chiffrement de bout en bout des courriels</a>.
+account-settings-encryption-auto-controlled = L’utilisation automatique du chiffrement est actuellement contrôlée dans les <a data-l10n-name="e2e-settings-link">paramètres de chiffrement de bout en bout des e-mails</a>.
 account-settings-sign-unencrypted-heading = Signer numériquement les messages non chiffrés
 account-settings-sign-unencrypted =
     .label = Signer numériquement les messages non chiffrés

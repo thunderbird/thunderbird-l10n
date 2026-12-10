@@ -4,7 +4,7 @@
 
 permissions-dialog-title = Exceptions
 remote-content-permissions-title = Exceptions - Contenu distant
-remote-content-permissions-description-2 = Autorisez ou bloquez le contenu distant par site web ou adresse électronique d’expéditeur. Les permissions des sites web s’appliquent également aux sous-domaines. Pour inclure tous les expéditeurs d’un domaine et de ses sous-domaines, saisissez @ suivi du nom du domaine (par exemple, @example.com).
+remote-content-permissions-description-2 = Autorisez ou bloquez le contenu distant selon le site web ou l’adresse e-mail de l’expéditeur. Les autorisations accordées aux sites web s’appliquent également à leurs sous-domaines. Pour inclure tous les expéditeurs d’un domaine et de ses sous-domaines, saisissez @ suivi du nom de domaine (par exemple, @example.com).
 remote-content-permissions-description = Vous pouvez indiquer depuis quels sites web vous autorisez le chargement d’images et d’autres contenus distants. Vous pouvez également autoriser tous les contenus distants d’après l’adresse e-mail de l’expéditeur. Saisissez l’adresse du site ou l’adresse e-mail que vous souhaitez gérer puis cliquez sur Bloquer ou Autoriser.
 cookie-permissions-title = Exceptions - Cookies
 cookie-permissions-description = Vous pouvez indiquer les sites web qui sont toujours ou ne sont jamais autorisés à utiliser des cookies. Saisissez l’adresse exacte du site et cliquez sur Bloquer, Autoriser pour la session, ou Autoriser.
