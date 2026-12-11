@@ -90,7 +90,6 @@ extension-send-activity-progress =
     { $count ->
         [one] Odoslaná { $count } správa
         [few] Odoslané { $count } správy
-        [many] Odoslaných { $count } správ
        *[other] Odoslaných { $count } správ
     }
 # Permanent Activity Manager entry written when the live send process is
@@ -103,7 +102,6 @@ extension-send-activity-event =
     { $count ->
         [one] Rozšírenie “{ $extensionName }” odoslalo automatickú správu
         [few] Rozšírenie “{ $extensionName }” odoslalo viacero automatických správ
-        [many] Rozšírenie “{ $extensionName }” odoslalo viacero automatických správ
        *[other] Rozšírenie “{ $extensionName }” odoslalo viacero automatických správ
     }
 # Status line shown under extension-send-activity-event.
@@ -130,28 +128,18 @@ extension-send-activity-event-status =
             { $seconds ->
                 [one] { $count } správa za { $seconds } sekundu
                 [few] { $count } správa za { $seconds } sekundy
-                [many] { $count } správa za { $seconds } sekúnd
                *[other] { $count } správa za { $seconds } sekúnd
             }
         [few]
             { $seconds ->
                 [one] { $count } správy za { $seconds } sekundu
                 [few] { $count } správy za { $seconds } sekundy
-                [many] { $count } správy za { $seconds } sekúnd
                *[other] { $count } správy za { $seconds } sekúnd
-            }
-        [many]
-            { $seconds ->
-                [one] { $count } správ za { $seconds } sekundu
-                [few] { $count } správ za { $seconds } sekundy
-                [many] { $count } správ za { $seconds } sekúnd
-               *[other] { $count } správ za { $seconds } sekúnd
             }
        *[other]
             { $seconds ->
                 [one] { $count } správ za { $seconds } sekundu
                 [few] { $count } správ za { $seconds } sekundy
-                [many] { $count } správ za { $seconds } sekúnd
                *[other] { $count } správ za { $seconds } sekúnd
             }
     }

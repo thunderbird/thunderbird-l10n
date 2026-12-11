@@ -328,7 +328,6 @@ openpgp-key-issue-notification-multi =
     { $count ->
         [one] Obojstranné šifrovanie vyžaduje vyriešenie problémov s kľúčom pre { $count } príjemcu.
         [few] Obojstranné šifrovanie vyžaduje vyriešenie problémov s kľúčom pre { $count } príjemcov.
-        [many] Obojstranné šifrovanie vyžaduje vyriešenie problémov s kľúčom pre { $count } príjemcov.
        *[other] Obojstranné šifrovanie vyžaduje vyriešenie problémov s kľúčom pre { $count } príjemcov.
     }
 # Variables:
@@ -340,7 +339,6 @@ smime-cert-issue-notification-multi =
     { $count ->
         [one] Obojstranné šifrovanie vyžaduje vyriešenie problémov s certifikátom pre { $count } príjemcu.
         [few] Obojstranné šifrovanie vyžaduje vyriešenie problémov s certifikátom pre { $count } príjemcov.
-        [many] Obojstranné šifrovanie vyžaduje vyriešenie problémov s certifikátom pre { $count } príjemcov.
        *[other] Obojstranné šifrovanie vyžaduje vyriešenie problémov s certifikátom pre { $count } príjemcov.
     }
 key-notification-disable-encryption =
@@ -413,7 +411,6 @@ public-recipients-notice-multi =
     { $count ->
         [one] { $count } príjemca v poliach Komu a Kópia si navzájom uvidí adresy. Zverejňovaniu príjemcov sa môžete vyhnúť použitím Skrytej kópie.
         [few] { $count } príjemcovia v poliach Komu a Kópia si navzájom uvidia adresy. Zverejňovaniu príjemcov sa môžete vyhnúť použitím Skrytej kópie.
-        [many] { $count } príjemcov v poliach Komu a Kópia si navzájom uvidí adresy. Zverejňovaniu príjemcov sa môžete vyhnúť použitím Skrytej kópie.
        *[other] { $count } príjemcov v poliach Komu a Kópia si navzájom uvidí adresy. Zverejňovaniu príjemcov sa môžete vyhnúť použitím Skrytej kópie.
     }
 many-public-recipients-bcc =

@@ -239,7 +239,6 @@ about-addressbook-confirm-remove-contacts-multi =
     { $count ->
         [one] Naozaj chcete odstrániť tento { $count } kontakt zo zoznamu { $list }?
         [few] Naozaj chcete odstrániť tieto { $count } kontakty zo zoznamu { $list }?
-        [many] Naozaj chcete odstrániť týchto { $count } kontaktov zo zoznamu { $list }?
        *[other] Naozaj chcete odstrániť týchto { $count } kontaktov zo zoznamu { $list }?
     }
 # Variables:
@@ -259,7 +258,6 @@ about-addressbook-confirm-delete-contacts-multi =
     { $count ->
         [one] Naozaj chcete odstrániť tento { $count } kontakt?
         [few] Naozaj chcete odstrániť tieto { $count } kontakty?
-        [many] Naozaj chcete odstrániť týchto { $count } kontaktov?
        *[other] Naozaj chcete odstrániť týchto { $count } kontaktov?
     }
 about-addressbook-column-header-a11y-generatedname2 =
@@ -282,7 +280,6 @@ about-addressbook-selection-mixed-header2 =
     { $count ->
         [one] { $count } označená položka adresára
         [few] { $count } označené položky adresára
-        [many] { $count } označených položiek adresára
        *[other] { $count } označených položiek adresára
     }
 # Variables:
@@ -291,7 +288,6 @@ about-addressbook-selection-contacts-header2 =
     { $count ->
         [one] { $count } označený kontakt
         [few] { $count } označené kontakty
-        [many] { $count } označených kontaktov
        *[other] { $count } označených kontaktov
     }
 # Variables:
@@ -300,7 +296,6 @@ about-addressbook-selection-lists-header2 =
     { $count ->
         [one] { $count } označený zoznam
         [few] { $count } označené zoznamy
-        [many] { $count } označených zoznamov
        *[other] { $count } označených zoznamov
     }
 about-addressbook-details-edit-photo =

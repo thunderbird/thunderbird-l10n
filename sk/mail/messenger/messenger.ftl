@@ -200,7 +200,6 @@ menu-file-compact =
             [1] Vykonať údržbu priečinka
             [one] Vykonať údržbu priečinka
             [few] Vykonať údržbu priečinkov
-            [many] Vykonať údržbu priečinkov
            *[other] Vykonať údržbu priečinkov
         }
     .accesskey = V
@@ -346,7 +345,6 @@ mail-context-menu-forward-as-attachment =
         { $count ->
             [one] Ako prílohu
             [few] Ako prílohy
-            [many] Ako prílohy
            *[other] Ako prílohy
         }
     .accesskey = A
@@ -368,7 +366,6 @@ mail-context-messages-delete =
         { $count ->
             [one] Odstrániť správu
             [few] Odstrániť označené správy
-            [many] Odstrániť označené správy
            *[other] Odstrániť označené správy
         }
     .tooltiptext = { mail-context-messages-delete.label }
@@ -379,7 +376,6 @@ mail-context-messages-undelete =
         { $count ->
             [one] Obnoviť správu
             [few] Obnoviť označené správy
-            [many] Obnoviť označené správy
            *[other] Obnoviť označené správy
         }
     .tooltiptext = { mail-context-messages-undelete.label }
@@ -486,7 +482,6 @@ decrypt-and-copy-failures-multiple =
     { $failures ->
         [one] { $failures } z { $total } správ sa nepodarilo dešifrovať a nebola skopírovaná.
         [few] { $failures } z { $total } správ sa nepodarilo dešifrovať a neboli skopírované.
-        [many] { $failures } z { $total } správ sa nepodarilo dešifrovať a neboli skopírované.
        *[other] { $failures } z { $total } správ sa nepodarilo dešifrovať a neboli skopírované.
     }
 # Shown once at the end of a filter run the user started from the message
@@ -731,7 +726,6 @@ ignored-theads-feedback =
     { $count ->
         [one] Odpovede na vlákno "{ $subject }" sa nezobrazia.
         [few] Odpovede na { $count } označené vlákna sa nezobrazia.
-        [many] Odpovede na { $count } označených vlákien sa nezobrazia.
        *[other] Odpovede na { $count } označených vlákien sa nezobrazia.
     }
 # Variables:
@@ -741,7 +735,6 @@ ignored-subtheads-feedback =
     { $count ->
         [one] Odpovede na podvlákno "{ $subject }" sa nezobrazia.
         [few] Odpovede na { $count } označené podvlákna sa nezobrazia.
-        [many] Odpovede na { $count } označených podvlákien sa nezobrazia.
        *[other] Odpovede na { $count } označených podvlákien sa nezobrazia.
     }
 

@@ -44,7 +44,6 @@ calendar-dialog-attendee-count =
     { $count ->
         [one] { $count } hosť
         [few] { $count } hostia
-        [many] { $count } hostí
        *[other] { $count } hostí
     }
 calendar-dialog-attendee-organizer = Organizátor
@@ -77,7 +76,6 @@ calendar-dialog-more-categories =
     { $additionalCategories ->
         [one] + { $additionalCategories } ďalšia
         [few] + { $additionalCategories } ďalšie
-        [many] + { $additionalCategories } ďalších
        *[other] + { $additionalCategories } ďalších
     }
     .title = { $categories }
@@ -119,7 +117,6 @@ calendar-dialog-reminder-count =
     { $count ->
         [one] { $count } pripomienka
         [few] { $count } pripomienky
-        [many] { $count } pripomienok
        *[other] { $count } pripomienok
     }
 calendar-dialog-accept = Zúčastním sa
@@ -144,7 +141,6 @@ calendar-dialog-attachments-summary-label =
     { $count ->
         [one] { $count } príloha
         [few] { $count } prílohy
-        [many] { $count } príloh
        *[other] { $count } príloh
     }
 calendar-event-prompt-delete-title = Odstrániť udalosť
@@ -281,7 +277,6 @@ calendar-dialog-attendee-summary-going =
     { $count ->
         [one] { $count } sa zúčastní
         [few] { $count } sa zúčastnia
-        [many] { $count } sa zúčastní
        *[other] { $count } sa zúčastní
     }
 # Variables:
@@ -290,7 +285,6 @@ calendar-dialog-attendee-summary-maybe =
     { $count ->
         [one] { $count } možno
         [few] { $count } možno
-        [many] { $count } možno
        *[other] { $count } možno
     }
 # Variables:
@@ -299,7 +293,6 @@ calendar-dialog-attendee-summary-declined =
     { $count ->
         [one] { $count } sa nezúčastní
         [few] { $count } sa nezúčastnia
-        [many] { $count } sa nezúčastní
        *[other] { $count } sa nezúčastní
     }
 # Variables:
@@ -308,6 +301,5 @@ calendar-dialog-attendee-summary-pending =
     { $count ->
         [one] { $count } nepotvrdený
         [few] { $count } nepotvrdení
-        [many] { $count } nepotvrdených
        *[other] { $count } nepotvrdených
     }

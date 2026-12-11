@@ -10,6 +10,5 @@ notification-single-crash-label =
     { $count ->
         [one] Predchádzajúce spustenie sa neočakávane ukončilo pri pripájaní { $count } nového alebo upraveného účtu. Účet ešte nebol pripojený, takže jeho nastavenia nemôžete upraviť.
         [few] Predchádzajúce spustenie sa neočakávane ukončilo pri pripájaní { $count } nových alebo upravených účtov. Účty ešte neboli pripojené, takže ich nastavenia nemôžete upraviť.
-        [many] Predchádzajúce spustenie sa neočakávane ukončilo pri pripájaní { $count } nových alebo upravených účtov. Účty ešte neboli pripojené, takže ich nastavenia nemôžete upraviť.
        *[other] Predchádzajúce spustenie sa neočakávane ukončilo pri pripájaní { $count } nových alebo upravených účtov. Účty ešte neboli pripojené, takže ich nastavenia nemôžete upraviť.
     }

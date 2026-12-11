@@ -8,7 +8,6 @@ facets-mode-to-list-all-label =
     { $count ->
         [one] Zobraziť { $count }
         [few] Zobraziť všetky { $count }
-        [many] Zobraziť všetkých { $count }
        *[other] Zobraziť všetkých { $count }
     }
 # Last item in a a list like A, B, C and "3 others".
@@ -18,7 +17,6 @@ facet-view-and-others =
     { $count ->
         [one] { $count } ďalšia
         [few] { $count } ďalšie
-        [many] { $count } ďalších
        *[other] { $count } ďalších
     }
 # Variables:

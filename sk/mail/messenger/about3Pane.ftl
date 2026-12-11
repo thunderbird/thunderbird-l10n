@@ -221,7 +221,6 @@ folder-pane-unread-aria-label =
     { $count ->
         [one] Jedna neprečítaná správa
         [few] { $count } neprečítané správy
-        [many] { $count } neprečítaných správ
        *[other] { $count } neprečítaných správ
     }
 # Variables:
@@ -230,7 +229,6 @@ folder-pane-total-aria-label =
     { $count ->
         [one] Celkovo jedna správa
         [few] Celkovo { $count } správy
-        [many] Celkovo { $count } správ
        *[other] Celkovo { $count } správ
     }
 
@@ -471,7 +469,6 @@ threadpane-replies =
     { $count ->
         [one] { $count } odpoveď
         [few] { $count } odpovede
-        [many] { $count } odpovedí
        *[other] { $count } odpovedí
     }
 threadpane-column-header-a11y-select =
@@ -536,28 +533,18 @@ threadpane-sort-header-unread-count =
             { $total ->
                 [one] <span>1</span> správa, z toho <span>1</span> neprečítaná
                 [few] <span>{ $total }</span> správy, z toho <span>1</span> neprečítaná
-                [many] <span>{ $total }</span> správ, z toho <span>1</span> neprečítaná
                *[other] <span>{ $total }</span> správ, z toho <span>1</span> neprečítaná
             }
         [few]
             { $total ->
                 [one] <span>1</span> správa, z toho <span>{ $unread }</span> neprečítané
                 [few] <span>{ $total }</span> správy, z toho <span>{ $unread }</span> neprečítané
-                [many] <span>{ $total }</span> správ, z toho <span>{ $unread }</span> neprečítané
                *[other] <span>{ $total }</span> správ, z toho <span>{ $unread }</span> neprečítané
-            }
-        [many]
-            { $total ->
-                [one] <span>1</span> správa, z toho <span>{ $unread }</span> neprečítaných
-                [few] <span>{ $total }</span> správy, z toho <span>{ $unread }</span> neprečítaných
-                [many] <span>{ $total }</span> správ, z toho <span>{ $unread }</span> neprečítaných
-               *[other] <span>{ $total }</span> správ, z toho <span>{ $unread }</span> neprečítaných
             }
        *[other]
             { $total ->
                 [one] <span>1</span> správa, z toho <span>{ $unread }</span> neprečítaných
                 [few] <span>{ $total }</span> správy, z toho <span>{ $unread }</span> neprečítaných
-                [many] <span>{ $total }</span> správ, z toho <span>{ $unread }</span> neprečítaných
                *[other] <span>{ $total }</span> správ, z toho <span>{ $unread }</span> neprečítaných
             }
     }
@@ -567,7 +554,6 @@ threadpane-sort-header-count =
     { $total ->
         [one] <span>1</span> správa
         [few] <span>{ $total }</span> správy
-        [many] <span>{ $total }</span> správ
        *[other] <span>{ $total }</span> správ
     }
 threadpane-card-menu-button =
@@ -584,7 +570,6 @@ folder-pane-context-mark-folder-read =
         { $count ->
             [one] Označiť priečinok ako prečítaný
             [few] Označiť priečinky ako prečítané
-            [many] Označiť priečinky ako prečítané
            *[other] Označiť priečinky ako prečítané
         }
     .accesskey = O
@@ -601,7 +586,6 @@ folder-pane-context-compact =
             [1] Vykonať údržbu priečinka
             [one] Vykonať údržbu priečinka
             [few] Vykonať údržbu priečinkov
-            [many] Vykonať údržbu priečinkov
            *[other] Vykonať údržbu priečinkov
         }
     .accesskey = V

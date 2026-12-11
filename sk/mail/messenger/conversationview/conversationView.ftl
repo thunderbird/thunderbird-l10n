@@ -8,7 +8,6 @@ total-message-count =
     { $count ->
         [one] 1 správa
         [few] { $count } správy
-        [many] { $count } správ
        *[other] { $count } správ
     }
 # Variables:
@@ -17,7 +16,6 @@ new-message-count =
     { $count ->
         [one] 1 nová
         [few] { $count } nové
-        [many] { $count } nových
        *[other] { $count } nových
     }
 # Variables:
@@ -26,6 +24,5 @@ unread-message-count =
     { $count ->
         [one] 1 neprečítaná
         [few] { $count } neprečítané
-        [many] { $count } neprečítaných
        *[other] { $count } neprečítaných
     }

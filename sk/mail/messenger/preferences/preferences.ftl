@@ -1344,7 +1344,6 @@ qr-export-scan-progress =
     { $count ->
         [one] QR kód { $step } z { $count }
         [few] QR kód { $step } z { $count }
-        [many] QR kód { $step } z { $count }
        *[other] QR kód { $step } z { $count }
     }
 # Variables:
@@ -1353,7 +1352,6 @@ qr-export-scan-description =
     { $count ->
         [one] Naskenujte QR kód pomocou { -brand-product-name(case: "gen") } na svojom mobilnom zariadení
         [few] Naskenujte QR kódy pomocou { -brand-product-name(case: "gen") } na svojom mobilnom zariadení
-        [many] Naskenujte QR kódy pomocou { -brand-product-name(case: "gen") } na svojom mobilnom zariadení
        *[other] Naskenujte QR kódy pomocou { -brand-product-name(case: "gen") } na svojom mobilnom zariadení
     }
 qr-export-scan-step1 = Otvorte { -brand-product-name } na svojom mobilnom zariadení
@@ -1373,7 +1371,6 @@ qr-export-summary-qr-count =
     { $count ->
         [one] Bol vygenerovaný { $count } QR kód
         [few] Boli vygenerované { $count } QR kódy
-        [many] Bolo vygenerovaných { $count } QR kódov
        *[other] Bolo vygenerovaných { $count } QR kódov
     }
 # Variables:
@@ -1382,7 +1379,6 @@ qr-export-summary-accounts =
     { $count ->
         [one] { $count } exportovaný účet:
         [few] { $count } exportované účty:
-        [many] { $count } exportovaných účtov:
        *[other] { $count } exportovaných účtov:
     }
 qr-export-summary-passwords-included = Vrátane hesiel

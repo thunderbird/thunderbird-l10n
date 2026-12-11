@@ -285,7 +285,6 @@ account-hub-sync-accounts-selected =
     { $count ->
         [one] { $count } označený
         [few] { $count } označené
-        [many] { $count } označených
        *[other] { $count } označených
     }
 account-hub-no-address-books = Nenašli sa žiadne adresáre
@@ -333,7 +332,6 @@ account-hub-address-book-sync-books-data =
     { $addressBooks ->
         [one] 1 dostupný adresár
         [few] { $addressBooks } dostupné adresáre
-        [many] { $addressBooks } dostupných adresárov
        *[other] { $addressBooks } dostupných adresárov
     }
 address-book-sync-existing-description = Získavajú sa existujúce účty…
