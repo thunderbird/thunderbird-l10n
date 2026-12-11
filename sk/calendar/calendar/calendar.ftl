@@ -670,7 +670,6 @@ event-duration-menuitem-minutes =
         { $count ->
             [one] minúta
             [few] minúty
-            [many] minút
            *[other] minút
         }
 event-duration-label-minutes =
@@ -682,7 +681,6 @@ event-duration-menuitem-hours =
         { $count ->
             [one] hodina
             [few] hodiny
-            [many] hodín
            *[other] hodín
         }
 event-duration-label-hours =
@@ -694,7 +692,6 @@ event-duration-menuitem-days =
         { $count ->
             [one] deň
             [few] dni
-            [many] dní
            *[other] dní
         }
 event-duration-label-days =
@@ -706,7 +703,6 @@ event-duration-menuitem-weeks =
         { $count ->
             [one] týždeň
             [few] týždne
-            [many] týždňov
            *[other] týždňov
         }
 event-duration-label-weeks =
@@ -1024,7 +1020,6 @@ calendar-alarm-snooze-preset-minutes =
         { $count ->
             [one] { $count } minúta
             [few] { $count } minúty
-            [many] { $count } minút
            *[other] { $count } minút
         }
 # Variables:
@@ -1034,7 +1029,6 @@ calendar-alarm-snooze-preset-hours =
         { $count ->
             [one] { $count } hodina
             [few] { $count } hodiny
-            [many] { $count } hodín
            *[other] { $count } hodín
         }
 # Variables:
@@ -1044,7 +1038,6 @@ calendar-alarm-snooze-preset-days =
         { $count ->
             [one] { $count } deň
             [few] { $count } dni
-            [many] { $count } dní
            *[other] { $count } dní
         }
 # LOCALIZATION NOTE (calendar-alarm-snooze-cancel):

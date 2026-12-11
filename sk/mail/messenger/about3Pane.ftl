@@ -16,7 +16,6 @@ thread-pane-folder-message-count =
     { $count ->
         [one] { $count } správa
         [few] { $count } správy
-        [many] { $count } správ
        *[other] { $count } správ
     }
 # Variables:
@@ -25,7 +24,6 @@ thread-pane-folder-selected-count =
     { $count ->
         [one] { $count } označená
         [few] { $count } označené
-        [many] { $count } označených
        *[other] { $count } označených
     }
 thread-pane-header-context-table-view =
