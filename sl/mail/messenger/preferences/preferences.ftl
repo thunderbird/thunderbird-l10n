@@ -735,6 +735,7 @@ remote-content-label =
 exceptions-button =
     .label = Izjeme …
     .accesskey = z
+remote-content-privacy-link = Kako oddaljena vsebina vpliva na zasebnost
 remote-content-info =
     .value = Več o vprašanjih zasebnosti oddaljene vsebine
 web-content = Spletna vsebina
@@ -760,10 +761,17 @@ cookies-button =
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
 global-privacy-control-search = Global Privacy Control (GPC)
+global-privacy-control-label =
+    .label = Spletnim mestom sporočaj, naj ne prodajajo ali delijo osebnih podatkov
+    .accesskey = n
 global-privacy-control-description =
     .label = Spletnim mestom sporočaj, naj ne prodajajo ali delijo mojih podatkov
     .accesskey = n
 do-not-track-removal = Signala "Brez sledenja" ne podpiramo več
+primary-password-session-description = Glavno geslo varuje vsa gesla in ga je treba vnesti enkrat na sejo.
+use-primary-password-label =
+    .label = Uporabi glavno geslo
+    .accesskey = U
 passwords-description = { -brand-short-name } si lahko zapomni gesla za vse vaše račune.
 passwords-button =
     .label = Shranjena gesla …
@@ -784,6 +792,12 @@ spam-description = Nastavite privzete nastavitve za neželeno pošto. Nastavitve
 spam-marked-label =
     .label = Ko so sporočila označena kot neželena:
     .accesskey = K
+spam-move-folder-label =
+    .label = jih premakni v mapo z neželeno pošto
+    .accesskey = o
+spam-delete-immediately-label =
+    .label = jih takoj izbriši
+    .accesskey = š
 spam-move-label =
     .label = jih prestavi v mapo "Neželeno" tega računa
     .accesskey = p
@@ -849,6 +863,9 @@ email-e2ee-automatism-post =
     Samodejne odločitve lahko preglasite tako, da med sestavljanjem sporočila ročno omogočite ali onemogočite šifriranje.
     Opomba: ob odgovarjanju na šifrirano sporočilo je šifriranje vedno samodejno vključeno.
 email-content = Vsebina pošte
+remote-content-images-label =
+    .label = Dovoli oddaljeno vsebino (slike in sloge)
+    .accesskey = D
 
 ## DoH Section
 
