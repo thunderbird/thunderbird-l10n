@@ -78,7 +78,7 @@ openpgp-key-assistant-key-source =
         [zero] Pirmkodi
        *[other] Pirmkodi
     }
-openpgp-key-assistant-key-collected-attachment = epasta pielikums
+openpgp-key-assistant-key-collected-attachment = e-pasta pielikums
 # Autocrypt is the name of a standard.
 openpgp-key-assistant-key-collected-autocrypt = Autokriptēšanas galvene
 openpgp-key-assistant-key-collected-keyserver = Atslēgu serveris
@@ -95,7 +95,7 @@ openpgp-key-assistant-keys-has-collected =
        *[other] Tika atrastas vairākas atslēgas, bet neviena no tām vēl nav pieņemta.
     }
 openpgp-key-assistant-key-rejected = Šī atslēga iepriekš ir tikusi noraidīta.
-openpgp-key-assistant-key-accepted-other = Šī atslēga iepriekš ir pieņemta citai epasta adresei.
+openpgp-key-assistant-key-accepted-other = Šī atslēga iepriekš tika pieņemta citai e-pasta adresei.
 # Variables:
 # $recipient (String) - The email address of the recipient needing resolution.
 openpgp-key-assistant-resolve-discover-info = Atklājiet papildu vai atjauninātas atslēgas saņēmējam { $recipient } tiešsaistē vai importējiet tās no datnes.

@@ -30,7 +30,7 @@ e2e-csr-select-strength = Izvēlieties vēlamo šifrēšanas stiprumu (ātrāku 
 e2e-csr-summary = { -brand-short-name } iestatījumos tiks ģenerēta jauna { $type } { $strength } slepenā atslēga. Šis process var aizņemt kādu laiku un izraisīt īslaicīgus nereaģēšanas gadījumus; lūdzu, esiet pacietīgi šīs darbības laikā. Pa to laiku tiks izveidots sertifikāta parakstīšanas pieprasījuma (CSR) fails, kas saglabāts kā { $file }.
 # $email An email address
 # Do not translate: CSR
-e2e-csr-include-email = Iekļaujiet epasta adresi ({ $email }) CSR (ieteicams)
+e2e-csr-include-email = Iekļaut e-pasta adresi ({ $email }) CSR (ieteicams)
 # $file A filename
 e2e-csr-success = CSR tika veiksmīgi saglabāts datnē { $file }
 # $file A filename
@@ -87,7 +87,7 @@ e2e-encrypt-drafts =
     .accesskey = m
 # Do not translate "Autocrypt", it's the name of a standard.
 e2e-autocrypt-headers =
-    .label = Nosūtīt OpenPGP publisko(-ās) atslēgu(-as) epasta galvenēs, lai nodrošinātu saderību ar Autocrypt
+    .label = Nosūtīt OpenPGP publisko(-ās) atslēgu(-as) e-pasta galvenēs, lai nodrošinātu saderību ar Autocrypt
     .accesskey = t
 openpgp-key-created-label =
     .label = Izveidots
@@ -461,7 +461,7 @@ key-revoked-revocation-reason = Atslēgas īpašnieka norādītais atsaukšanas 
 key-do-you-accept = Vai jūs pieņemat šo atslēgu digitālo parakstu pārbaudei un ziņojumu šifrēšanai?
 # Variables:
 # $addr (String) - Email address the key claims it belongs to.
-key-verification = Pārbaudiet atslēgas pirkstu nospiedumu, izmantojot drošu saziņas kanālu, kas nav epasts, lai pārliecinātos, ka tā patiešām ir { $addr } atslēga.
+key-verification = Apliecini atslēgas pirkstu nospiedumu drošā saziņas kanālā, kas nav e-pasts, lai pārliecinātos, ka tā patiešām ir { $addr } atslēga!
 
 ## Strings enigmailMsgComposeOverlay.js
 
@@ -667,7 +667,7 @@ file-write-failed = Neizdevās ierakstīt datnē { $output }
 no-pgp-block = Kļūda - nav atrasts derīgs bruņots OpenPGP datu bloks
 # Variables:
 # $fingerprints (String) - A comma-separated list of fingerprints, either one or multiple, for example "ABCDEF7890ABCDEF7890ABCDEF7890ABCDEF7890, 0123456789012345678901234567890123456789"
-imported-secret-with-unsupported-features = Dažas no importētajām slepenajām atslēgām reklamē neatbalstītu funkciju. Ja izmantojat šādu atslēgu kā savu personīgo atslēgu, korespondenti var jums nosūtīt epastus vai publiskās atslēgas nesaderīgā formātā. Tas ietekmē importētās slepenās atslēgas ar šādiem pirkstu nospiedumiem: { $fingerprints }.
+imported-secret-with-unsupported-features = Dažas no ievietotajām slepenajām atslēgām reklamē neatbalstītu iespēju. Ja izmanto šādu atslēgu kā savu personīgo atslēgu, sarakstes dalībnieki var nosūtīt Tev e-pasta ziņojumus vai publiskās atslēgas nesaderīgā veidolā. Tas ietekmē ievietotās slepenās atslēgas ar šādiem pirkstu nospiedumiem: { $fingerprints }.
 help-button = Palīdzība
 
 ## Strings used in trust.sys.mjs

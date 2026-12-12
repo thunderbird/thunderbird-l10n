@@ -22,9 +22,9 @@ openpgp-pubkey-import-intro =
 # $num (Number) - Number of keys to accept.
 openpgp-pubkey-import-accept =
     { $num ->
-        [one] Vai jūs pieņemat šo atslēgu digitālo parakstu pārbaudei un ziņojumu šifrēšanai visām parādītajām epasta adresēm?
-        [zero] Vai jūs pieņemat šīs atslēgas digitālo parakstu pārbaudei un ziņojumu šifrēšanai visām parādītajām epasta adresēm?
-       *[other] Vai jūs pieņemat šīs atslēgas digitālo parakstu pārbaudei un ziņojumu šifrēšanai visām parādītajām epasta adresēm?
+        [one] Vai Tu pieņem šo atslēgu ciparu parakstu apliecināšanai un ziņojumu šifrēšanai visām parādītajām e-pasta adresēm?
+        [zero] Vai Tu pieņemat šīs atslēgas ciparu parakstu apliecināšanai un ziņojumu šifrēšanai visām parādītajām e-pasta adresēm?
+       *[other] Vai Tu pieņem šīs atslēgas ciparu parakstu apliecināšanai un ziņojumu šifrēšanai visām parādītajām e-pasta adresēm?
     }
 pubkey-import-button =
     .buttonlabelaccept = Ievietot

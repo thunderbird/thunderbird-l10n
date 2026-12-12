@@ -19,7 +19,7 @@ openpgp-view-your-encryption-key =
     .label = Skatīt atšifrēšanas atslēgu
 openpgp-openpgp = OpenPGP
 openpgp-no-sig = Nav digitālā paraksta
-openpgp-no-sig-info = Šajā ziņojumā nav sūtītāja digitālā paraksta. Digitālā paraksta neesamība nozīmē, ka ziņojumu varētu būt nosūtījis kāds, kurš izliekas, ka viņam ir šī epasta adrese. Iespējams arī, ka ziņojums ir mainīts tā pārsūtīšanas laikā tīklā.
+openpgp-no-sig-info = Šajā ziņojumā nav iekļauts sūtītāja ciparu paraksts. Tā neesamība nozīmē, ka ziņojumu varētu būt nosūtījis kāds, kurš izliekas, ka tam ir šī e-pasta adrese. Ir arī iespējams, ka ziņojums ir mainīts, kamēr tas tika pārraidīts tīklā.
 openpgp-uncertain-sig = Neskaidrs digitālais paraksts
 # Variables:
 # $date (String) - Date with time the signature was made in a short format.
