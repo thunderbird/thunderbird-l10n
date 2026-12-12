@@ -479,9 +479,9 @@ cloud-file-placeholder-intro = Datne { $filename } tika pievienots kā saite. To
 # $count (Number) - Number of files.
 cloud-file-count-header =
     { $count ->
-        [one] Esmu saistījis { $count } datni ar šo epastu:
-        [zero] Esmu saistījis { $count } datnes ar šo epastu:
-       *[other] Esmu saistījis { $count } datnes ar šo epastu:
+        [one] Piesaistīju { $count } datni šai e-pasta adresei:
+        [zero] Piesaistīju { $count } datnes šai e-pasta adresei:
+       *[other] Piesaistīju { $count } datnes šai e-pasta adresei:
     }
 # A text used in a footer, instructing the reader where to find additional
 # information about the used service provider.

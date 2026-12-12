@@ -32,7 +32,7 @@
 <!ENTITY event.attendees.notify.accesskey "f">
 <!ENTITY event.attendees.notifyundisclosed.label "Atsevišķs ielūgums katram dalībniekam">
 <!ENTITY event.attendees.notifyundisclosed.accesskey "x">
-<!ENTITY event.attendees.notifyundisclosed.tooltip "Šī opcija nosūta vienu uzaicinājuma epastu katram dalībniekam. Katrā uzaicinājumā ir norādīts tikai saņēmējs, lai netiktu atklāta citu dalībnieku identitāte.">
+<!ENTITY event.attendees.notifyundisclosed.tooltip "Šī iespēja nosūta vienu uzaicinājuma e-pasta ziņojumu katram dalībniekam. Katrā uzaicinājumā ir norādīts tikai saņēmējs, lai netiktu atklāta citu dalībnieku identitāte.">
 <!ENTITY event.attendees.disallowcounter.label "Neatļaut skaitītāju">
 <!ENTITY event.attendees.disallowcounter.accesskey "a">
 <!ENTITY event.attendees.disallowcounter.tooltip "Norāda, ka jūs nepieņemsiet pretpriekšlikumus">
@@ -132,9 +132,9 @@
 <!ENTITY event.menu.options.show.time.free.accesskey "F">
 <!ENTITY event.invite.attendees.label "Uzaicināt dalībniekus…">
 <!ENTITY event.invite.attendees.accesskey "I">
-<!ENTITY event.email.attendees.label "Rakstīt epastu visiem dalībniekiem…">
+<!ENTITY event.email.attendees.label "Sastādīt e-pasta ziņojumuu visiem dalībniekiem…">
 <!ENTITY event.email.attendees.accesskey "A">
-<!ENTITY event.email.tentative.attendees.label "Rakstīt epastu neizlēmušiem dalībniekiem…">
+<!ENTITY event.email.tentative.attendees.label "Sastādīt e-pasta ziņojumu dalībniekiem, kuri nav izlēmuši…">
 <!ENTITY event.email.tentative.attendees.accesskey "U">
 <!ENTITY event.remove.attendees.label2 "Noņemt visus dalībniekus">
 <!ENTITY event.remove.attendees.accesskey "r">

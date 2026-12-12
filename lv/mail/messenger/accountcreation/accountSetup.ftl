@@ -216,7 +216,7 @@ account-setup-confirm-advanced-description = Šis logs tiks aizvērts un tiks iz
 
 account-setup-addon-install-title = Uzstādīt
 account-setup-addon-install-intro = Trešās puses pievienojumprogramma var ļaut jums piekļūt savam epasta kontam šajā serverī:
-account-setup-addon-no-protocol = Šis epasta serveris diemžēl neatbalsta atvērtos protokolus. { account-setup-addon-install-intro }
+account-setup-addon-no-protocol = Šis e-pasta serveris diemžēl neatbalsta atvērtos protokolus. { account-setup-addon-install-intro }
 
 ## Success view
 
@@ -228,7 +228,7 @@ account-setup-address-book-carddav-button = Izveidot savienojumu ar CardDAV adre
 account-setup-address-book-ldap-button = Izveidot savienojumu ar LDAP adrešu grāmatu
 account-setup-calendar-button = Izveidot savienojumu ar attālo kalendāru
 account-setup-linked-services-title = Savienojiet savus saistītos pakalpojumus
-account-setup-linked-services-description = { -brand-short-name } atrada citus pakalpojumus, kas saistīti ar jūsu epasta kontu.
+account-setup-linked-services-description = { -brand-short-name } atrada citus pakalpojumus, kas saistīti ar Tavu e-pasta kontu.
 account-setup-no-linked-description = Iestatiet citus pakalpojumus, lai maksimāli izmantotu savu { -brand-short-name } pieredzi.
 # Variables:
 # $count (Number) - The number of address books found during autoconfig.
@@ -242,9 +242,9 @@ account-setup-found-address-books-description =
 # $count (Number) - The number of calendars found during autoconfig.
 account-setup-found-calendars-description =
     { $count ->
-        [one] { -brand-short-name } atrada vienu kalendāru, kas saistīts ar jūsu epasta kontu.
-        [zero] { -brand-short-name } atrada { $count } kalendārus, kas saistīti ar jūsu epasta kontu.
-       *[other] { -brand-short-name } atrada { $count } kalendārus, kas saistīti ar jūsu epasta kontu.
+        [one] { -brand-short-name } atrada { $count } kalendāru, kas saistīts ar Tavu e-pasta kontu.
+        [zero] { -brand-short-name } atrada { $count } kalendārus, kas saistīti ar Tavu e-pasta kontu.
+       *[other] { -brand-short-name } atrada { $count } kalendārus, kas saistīti ar Tavu e-pasta kontu.
     }
 account-setup-button-finish = Pabeigt
     .accesskey = P

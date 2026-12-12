@@ -27,8 +27,8 @@
      lightning.calendarproperties.forceEmailScheduling.label)
      These strings are used in the calendar wizard and the calendar properties dialog, but are only
      displayed when setting/using a caldav calendar -->
-<!ENTITY lightning.calendarproperties.email.label "Epasts:">
-<!ENTITY lightning.calendarproperties.forceEmailScheduling.label "Dodiet priekšroku klienta puses epasta plānošanai">
+<!ENTITY lightning.calendarproperties.email.label "E-pasta adrese:">
+<!ENTITY lightning.calendarproperties.forceEmailScheduling.label "Dot priekšroku klienta puses e-pasta plānošanai">
 <!-- LOCALIZATON NOTE(lightning.calendarproperties.forceEmailScheduling.tooltiptext1,
      lightning.calendarproperties.forceEmailScheduling.tooltiptext2)
      - tooltiptext1 is used in the calendar wizard when setting a new caldav calendar
@@ -36,7 +36,7 @@
 <!ENTITY lightning.calendarproperties.forceEmailScheduling.tooltiptext1 "Pagaidām šo funkciju var iespējot tikai pēc kalendāra iestatīšanas tā īpašību dialoglodziņā, ja kalendāra serveris rūpējas par plānošanu.">
 <!-- LOCALIZATON NOTE(lightning.calendarproperties.forceEmailScheduling.tooltiptext2)
      This is used in the calendar properties dialog for caldav calendars. -->
-<!ENTITY lightning.calendarproperties.forceEmailScheduling.tooltiptext2 "Šī opcija ir pieejama tikai tad, ja kalendāra serveris apstrādā plānošanu. Iespējojot to, varēsiet atgriezties pie standarta epasta plānošanas, nevis atstāt to servera ziņā.">
+<!ENTITY lightning.calendarproperties.forceEmailScheduling.tooltiptext2 "Šī iespēja ir pieejama tikai tad, ja kalendāra serveris apstrādā plānošanu. Iespējošana ļaus atgriezties pie ierastās e-pasta plānošanas, nevis atstāt to servera ziņā.">
 <!-- The notifications settings in the properties dialog -->
 <!ENTITY lightning.calendarproperties.notifications.label "Paziņojumi">
 <!ENTITY lightning.calendarproperties.globalNotifications.label "Visaptverošās paziņojumu izvēles…">

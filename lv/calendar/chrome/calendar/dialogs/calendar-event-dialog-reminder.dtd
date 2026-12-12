@@ -9,7 +9,7 @@
 <!ENTITY reminder.reminderDetails.label "Atgādinājuma detaļas">
 <!ENTITY reminder.action.label "Izvēlieties atgādinājuma darbību">
 <!ENTITY reminder.action.alert.label "Rādīt brīdinājumu">
-<!ENTITY reminder.action.email.label "Sūtīt epastu">
+<!ENTITY reminder.action.email.label "Nosūtīt e-pastu">
 <!ENTITY alarm.units.minutes "minūtes">
 <!ENTITY alarm.units.hours "stundas">
 <!ENTITY alarm.units.days "dienas">
