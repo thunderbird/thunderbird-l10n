@@ -124,6 +124,7 @@ use-document-fonts-checkbox =
 use-fixed-width-plain-checkbox =
     .label = Pismo z krutej šěrokosću za powěsće z luteho teksta wužiwać
     .accesskey = l
+message-font-permissions-legend = Prawa za powěsćowe pisma
 allow-incoming-fonts-checkbox =
     .label = Dochadźacym powěsćam dowolić, zo bychu swójske pisma wužiwali
     .accesskey = o
