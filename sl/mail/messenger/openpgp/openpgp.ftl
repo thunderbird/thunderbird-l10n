@@ -28,6 +28,11 @@ e2e-csr-include-email = V CSR vključi e-poštni naslov ({ $email }) (priporoče
 e2e-csr-success = CSR je bil uspešno shranjen v { $file }
 # $file A filename
 e2e-csr-failure = CSR ni bilo mogoče shraniti v datoteko { $file }
+account-settings-sign-unencrypted-heading = Digitalno podpisuj nešifrirana sporočila
+account-settings-sign-unencrypted =
+    .label = Digitalno podpisuj nešifrirana sporočila
+    .accesskey = u
+account-settings-sign-unencrypted-description = Prejemnikom jamči, da ste sporočilo poslali vi in da med prenosom ni bilo spremenjeno. Šifrirana sporočila so privzeto podpisana.
 account-settings-advanced-encryption = Napredne nastavitve šifriranja
 account-settings-encrypt-message-subject =
     .label = Šifriraj vrstico z zadevo sporočila
