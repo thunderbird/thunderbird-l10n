@@ -16,7 +16,7 @@ openpgp-key-assistant-recipients-issue-description =
         [one] Lai šifrētu, jums ir jāiegūst un jāpieņem izmantojamas atslēgas { $count } saņēmēja. <a data-l10n-name="openpgp-link">Uzziniet vairāk…</a>
        *[other] Lai šifrētu, jums ir jāiegūst un jāpieņem izmantojamas atslēgas { $count } saņēmējiem. <a data-l10n-name="openpgp-link">Uzziniet vairāk…</a>
     }
-openpgp-key-assistant-info-alias = { -brand-short-name } parasti pieprasa, lai saņēmēja publiskajā atslēgā būtu lietotāja ID ar atbilstošu epasta adresi. To var ignorēt, izmantojot OpenPGP saņēmēja aizstājvārda noteikumus. <a data-l10n-name="openpgp-link">Uzziniet vairāk…</a>
+openpgp-key-assistant-info-alias = { -brand-short-name } parasti pieprasa, lai saņēmēja publiskajā atslēgā būtu lietotāja ID ar atbilstošu e-pasta adresi. To var aizstāt ar OpenPGP saņēmēja aizstājvārda kārtulām. <a data-l10n-name="openpgp-link">Uzzināt vairāk…</a>
 # Variables:
 # $count (Number) - The number of recipients that need attention.
 openpgp-key-assistant-recipients-description =
