@@ -280,6 +280,8 @@ appmenu-save-as-file =
     .label = Datoteko …
 appmenu-settings =
     .label = Nastavitve
+appmenu-accounts =
+    .label = Računi
 appmenu-addons-and-themes =
     .label = Dodatki in teme
 
@@ -468,6 +470,12 @@ decrypt-and-copy-failures-multiple =
         [few] { $failures } od { $total } sporočil ni bilo mogoče dešifrirati, zato niso bila kopirana.
        *[other] { $failures } od { $total } sporočil ni bilo mogoče dešifrirati, zato niso bila kopirana.
     }
+# Shown once at the end of a filter run the user started from the message
+# list, when at least one filter or action failed.
+apply-filters-failed = Filtriranje se ni uspešno izvedlo. Za podrobnosti glejte dnevnik filtra.
+apply-filters-failed-open-log-button = Odpri dnevnik filtra
+archive-message-error-title = Napaka pri arhiviranju sporočila
+archive-message-error = Izbranih sporočil ni bilo mogoče arhivirati.
 
 ## Spaces toolbar
 
