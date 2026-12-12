@@ -183,6 +183,13 @@ calendar-event-category-choices =
     .aria-label = Kategorije na voljo
 calendar-event-selected-categories =
     .aria-label = Izbrane kategorije
+calendar-event-remaining-categories =
+    .aria-label = Preostale kategorije
+# Variables:
+#   $category (String): The name of the category to remove.
+calendar-event-remove-category =
+    .aria-label = Odstrani kategorijo { $category }
+    .title = Odstrani kategorijo { $category }
 
 ## Video row in the event create/edit dialog.
 
@@ -217,9 +224,16 @@ calendar-description-link =
 calendar-description-link-popup = Povezava
 calendar-description-link-address =
     .aria-label = Naslov povezave
+calendar-description-apply-link = Uporabi povezavo
+calendar-description-remove-link = Odstrani povezavo
 calendar-description-cancel-link = Prekliči
 calendar-description-input =
     .aria-label = Opis
+calendar-description-frame =
+    .title = Urejevalnik opisa
+calendar-description-strikethrough =
+    .aria-label = Prečrtano
+    .title = Prečrtano
 calendar-description-undo =
     .aria-label = Razveljavi
     .title = Razveljavi
@@ -229,6 +243,15 @@ calendar-description-redo =
 calendar-event-add-guests = Dodaj goste
 calendar-event-add-guests-expand-icon =
     .alt = Dodaj goste
+# Variables:
+#   $count (Number): Number of invited guests, including the organizer.
+calendar-event-guests-invited =
+    { $count ->
+        [one] { $count } povabljen gost
+        [two] { $count } povabljena gosta
+        [few] { $count } povabljeni gosti
+       *[other] { $count } povabljenih gostov
+    }
 
 ## These strings are formatted as a list using Intl.Listformat,
 ## resulting for example in "1 attending, 2 maybe, etc.".
