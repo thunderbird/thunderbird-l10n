@@ -1015,6 +1015,7 @@ email-e2ee-header = Uçtan Uca E-posta Şifreleme
 account-settings = Hesap ayarları
 email-e2ee-enable-accounts-info = Uçtan uca şifreleme için e-posta hesaplarını ve kimlikleri <a data-l10n-name="account-settings-url">Hesap ayarları</a>’ndan ayarlayabilirsiniz.
 email-e2ee-automatism = Otomatik Şifreleme Kullanımı
+email-e2ee-automatism-intro = Bir iletinin tüm alıcıları için geçerli ve kabul edilmiş anahtarlar veya sertifikalar varsa { -brand-short-name } şifrelemeyi etkinleştirebilir.
 email-e2ee-turn-on =
     .label = Mümkün olduğunda şifrelemeyi otomatik olarak aç
 email-e2ee-turn-off-notify =
@@ -1089,6 +1090,7 @@ preferences-doh-strict-detailed-desc-3 = Güvenli DNS kullanılamazsa siteler a�
 preferences-doh-setting-off =
     .label = Kapalı
     .accesskey = K
+preferences-doh-off-standard-desc = Web adreslerini bulmak için standart internet sağlayıcısını veya ağı kullanır
 preferences-doh-off-desc = Varsayılan DNS çözümleyicinizi kullanır
 preferences-doh-checkbox-warn =
     .label = Üçüncü bir taraf güvenli DNS’i engellerse beni uyar
