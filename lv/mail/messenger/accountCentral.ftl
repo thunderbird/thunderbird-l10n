@@ -40,7 +40,7 @@ import-paragraph2 = { -brand-short-name } ļauj importēt epasta ziņojumus, adr
 import-label = Ievietot
     .aria-label = Datu ievietošana no citām programmām
 about-paragraph = Thunderbird ir vadošais atvērtā pirmkoda, starpplatformu e-pasta un kalendāra klients, ko var bez maksas lietot gan personīgi, gan uzņēmējdarbībā. Mēs vēlamies, lai tas ir drošs un kļūst vēl labāks. Ziedojums ļaus mums pieņemt darbā izstrādātājus, maksāt par infrastruktūru un turpināt attīstīties.
-about-paragraph-consider-donation = <strong>Thunderbird finansē tādi paši lietotāji kā jūs! Ja jums patīk Thunderbird, lūdzu, apsveriet iespēju ziedot.</strong> Labākais veids, kā nodrošināt Thunderbird pastāvēšanu, ir <a class="more" href="%(donate)s">ziedošana</a>.
+about-paragraph-consider-donation = <strong>Thunderbird ar naudas līdzekļiem atbalsta tādi paši lietotāji kā Tu. Ja Tev patīk Thunderbird, Lūgums apsvērt iespēju ziedot.</strong> Labākais veids, kā nodrošināt Thunderbird pieejamību, ir <a class="more" href="%(donate)s">ziedošana</a>.
 support-link = Atbalsts
 involved-link = Iesaistieties
 developer-link = Izstrādātāja dokumentācija
