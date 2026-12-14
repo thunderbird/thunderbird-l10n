@@ -102,11 +102,11 @@ toolbar-undelete-button =
     .label = Verwijderen ongedaan maken
     .tooltiptext = Verwijdering van geselecteerde berichten ongedaan maken
 toolbar-spam-button =
-    .label = Ongewenst
-    .tooltiptext = De geselecteerde berichten als ongewenst markeren
+    .label = Spam
+    .tooltiptext = De geselecteerde berichten als spam markeren
 toolbar-not-spam-button =
-    .label = Niet ongewenst
-    .tooltiptext = De geselecteerde berichten als niet ongewenst markeren
+    .label = Geen spam
+    .tooltiptext = De geselecteerde berichten als geen spam markeren
 
 ## View
 

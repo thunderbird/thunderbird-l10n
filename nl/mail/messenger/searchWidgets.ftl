@@ -90,7 +90,7 @@ search-val-flag-forwarded =
 search-val-flag-starred =
     .label = Met ster
 search-val-spam =
-    .label = Ongewenst
+    .label = Spam
 search-val-spam-score-origin-plugin =
     .label = Plug-in
 search-val-spam-score-origin-filter =
@@ -175,9 +175,9 @@ rule-action-stop =
 ## Rule Action Targets
 
 rule-menuitem-spam =
-    .label = Ongewenst
+    .label = Spam
 rule-menuitem-not-spam =
-    .label = Niet ongewenst
+    .label = Geen spam
 rule-priority-highest =
     .label = Hoogst
 rule-priority-high =
