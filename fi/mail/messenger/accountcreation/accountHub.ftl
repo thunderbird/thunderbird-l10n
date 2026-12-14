@@ -266,7 +266,7 @@ account-hub-sync-accounts-found = { -brand-short-name } löysi joitain yhdistett
 account-hub-sync-accounts-not-found = { -brand-short-name } ei löytänyt yhdistettyjä palveluita
 account-hub-sync-accounts-failure = { -brand-short-name } ei voinut yhdistää valittuja palveluita
 account-hub-email-added-success = Sähköpostitilin yhdistäminen onnistui
-account-hub-config-test-success = Asetukset ovat kelvolliset
+account-hub-config-test-success = { -brand-short-name } löysi oikeat asetukset ja päivitti ne.
 account-hub-select-all = Valitse kaikki
 account-hub-deselect-all = Poista kaikkien valinta
 # $count (Number) - The number of sync accounts selected.

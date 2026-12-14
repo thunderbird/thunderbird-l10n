@@ -7,9 +7,7 @@ account-setup-tab-title = Tilin luominen
 ## Header
 
 account-setup-title = Määritä olemassa oleva sähköpostiosoite
-account-setup-description =
-    Täytä kirjautumistietosi käyttääksesi nykyistä sähköpostiosoitettasi.<br/>
-    { -brand-product-name } etsii automaattisesti toimivaa ja suositeltua palvelimen kokoonpanon määritystä.
+account-setup-description = Käyttääksesi nykyistä sähköpostiosoitettasi, täytä kirjautumistietosi.
 account-setup-secondary-description = { -brand-product-name } etsii automaattisesti toimivaa ja suositeltua palvelinkokoonpanoa.
 account-setup-success-title = Tili luotu onnistuneesti
 account-setup-success-description = Voit nyt käyttää tätä tiliä { -brand-short-name }in kanssa.
