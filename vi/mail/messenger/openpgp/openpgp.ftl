@@ -43,6 +43,7 @@ account-settings-encryption-default-on =
     .label = Mã hóa thư mới theo mặc định
     .accesskey = n
 account-settings-encryption-default-description = Bạn có thể tắt tính năng mã hóa cho từng thư riêng lẻ khi soạn email.
+account-settings-encryption-auto-controlled = Sử dụng mã hóa tự động hiện đang được quản lý trong <a data-l10n-name="e2e-settings-link">Cài đặt mã hóa đầu cuối email</a>.
 account-settings-sign-unencrypted-heading = Ký điện tử các thư chưa được mã hóa
 account-settings-sign-unencrypted =
     .label = Ký điện tử các thư chưa được mã hóa
@@ -52,6 +53,16 @@ account-settings-advanced-encryption = Cài đặt mã hoá nâng cao
 account-settings-attach-public-key-when-signing =
     .label = Đính kèm khóa công khai của danh tính này khi ký điện tử các thư
     .accesskey = p
+account-settings-encrypt-message-subject =
+    .label = Mã hóa dòng chủ đề thư
+    .accesskey = b
+account-settings-encrypt-draft-messages =
+    .label = Mã hoá thư nháp
+    .accesskey = r
+# Do not translate "Autocrypt", it's the name of a standard.
+account-settings-include-public-key-autocrypt =
+    .label = Thêm khóa công khai của tài khoản này vào header thư (để tương thích với Autocrypt)
+    .accesskey = I
 account-settings-preferred-encryption-type = Công nghệ mã hóa ưu tiên
 e2e-signing-description = Chữ ký điện tử cho phép người nhận xác minh rằng thư đã được bạn gửi và nội dung của nó không bị thay đổi. Các thư được mã hóa luôn được ký theo mặc định.
 e2e-sign-message =

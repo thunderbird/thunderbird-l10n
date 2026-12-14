@@ -15,6 +15,19 @@ messenger-save-message-failed = Không thể lưu thư. Vui lòng kiểm tra tê
 # Variables:
 # $filename (String) - Full path of the file that already exists.
 messenger-file-exists = { $filename } đã tồn tại. Bạn có muốn thay thế nó?
+# Variables:
+# $folder (String) - The path of the destination folder within its account.
+# $server (String) - The name of the account containing the folder.
+folder-file-not-found = Không tìm thấy tập tin cho “{ $folder }” trên { $server }. Hãy khôi phục hoặc chọn thư mục đích khác, sau đó thử lại.
+# Variables:
+# $folder (String) - The path of the destination folder within its account.
+# $server (String) - The name of the account containing the folder.
+folder-file-access-denied = Không thể truy cập “{ $folder }” trên { $server }. Vui lòng kiểm tra quyền truy cập tệp của thư mục, sau đó thử lại.
+# Variables:
+# $folder (String) - The path of the destination folder within its account.
+# $server (String) - The name of the account containing the folder.
+# $errorCode (String) - The hexadecimal filesystem error code.
+folder-file-error = Không thể truy cập “{ $folder }” trên { $server }. Hãy kiểm tra xem các tập tin trong thư mục có sẵn và có thể ghi được hay không, sau đó thử lại. Lỗi: { $errorCode }
 
 ## Window controls
 
@@ -264,6 +277,8 @@ appmenu-save-as-file =
     .label = Tập tin…
 appmenu-settings =
     .label = Cài đặt
+appmenu-accounts =
+    .label = Tài khoản
 appmenu-addons-and-themes =
     .label = Tiện ích mở rộng và chủ đề
 
@@ -429,6 +444,12 @@ decrypt-and-copy-failures-multiple = Không thể giải mã và sao chép { $fa
 # list, when at least one filter or action failed.
 apply-filters-failed = Quá trình lọc không thể hoàn tất. Vui lòng kiểm tra nhật ký lọc để biết thêm chi tiết.
 apply-filters-failed-open-log-button = Mở nhật ký bộ lọc
+archive-message-error-title = Lỗi khi lưu trữ thư
+archive-message-error = Không thể lưu trữ các thư đã chọn.
+archive-folder-missing = Không tìm thấy thư mục lưu trữ cho danh tính này. Vui lòng chọn thư mục khác và thử lại.
+save-template-error-title = Lỗi khi lưu mẫu
+save-template-error = Không thể lưu thư này dưới dạng mẫu.
+template-folder-missing = Không tìm thấy thư mục mẫu đã chọn. Vui lòng chọn thư mục khác và thử lại.
 
 ## Spaces toolbar
 
@@ -464,6 +485,8 @@ spaces-context-switch-tab-item =
     .label = Chuyển sang { $tabName }
 settings-context-open-settings-item2 =
     .label = Cài đặt
+settings-context-open-accounts-item =
+    .label = Tài khoản
 settings-context-open-account-settings-item2 =
     .label = Cài đặt tài khoản
 settings-context-open-addons-item2 =
@@ -679,6 +702,18 @@ attachment-view-attachment-count = { $count } đính kèm
 #    $origin - an IP address or other origin without subdomain inheritance
 allow-remote-content-resource =
     .label = Cho phép nội dung từ xa từ { $origin }
+# Variables:
+#    $origin - website origin, including scheme and port
+allow-remote-content-website =
+    .label = Cho phép nội dung từ xa từ { $origin } và các tên miền phụ của nó
+# Variables:
+#    $email - sender email address
+allow-remote-content-sender =
+    .label = Cho phép nội dung từ xa từ { $email }
+# Variables:
+#    $domain - the sender's email domain
+allow-remote-content-sender-domain =
+    .label = Cho phép nội dung từ xa từ tất cả người gửi tại { $domain } và các tên miền phụ của nó
 # Variables:
 #    $count - the number of origins to allow
 remote-content-option-allow-all =

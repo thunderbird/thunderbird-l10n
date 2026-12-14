@@ -102,6 +102,12 @@ compose-blocked-content-preferences-accesskey = P
 # $url - URL of the blocked resource
 compose-unblock-resource =
     .label = Bỏ chặn { $url }
+menuitem-resize-header-area =
+    .label = Thay đổi kích thước vùng header
+    .accesskey = R
+compose-header-area-splitter =
+    .aria-description = Sử dụng phím Lên và Xuống để thay đổi kích thước, nhấn Shift để thay đổi kích thước lớn hơn. Nhấn Tab để chuyển đến trình chỉnh sửa hoặc Shift+Tab để chuyển đến Chủ đề.
+    .aria-label = Vùng header
 
 ## Send Format
 
