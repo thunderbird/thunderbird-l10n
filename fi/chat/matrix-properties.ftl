@@ -208,6 +208,10 @@ message-unbanned = { $user } poisti käyttäjän { $userUnbanned } porttikiellon
 #    $user is the name of the user who kicked.
 #    $userGotKicked is the name of the user who got kicked.
 message-kicked = { $user } esti käyttäjän { $userGotKicked }.
+#    $user is the name of the user who kicked.
+#    $userGotKicked is the name of the user who got kicked.
+#    $reason is the reason for the kick.
+message-kicked-with-reason = { $user } poisti käyttäjän { $userGotKicked }. Syy: { $reason }
 #    $user is the name of the user who withdrew invitation.
 #    $userInvitationWithdrawn is the name of the user whose invitation has been withdrawn.
 message-withdrew-invite = { $user } peruutti käyttäjän { $userInvitationWithdrawn } kutsun.
