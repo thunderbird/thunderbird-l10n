@@ -140,6 +140,9 @@ calendar-event-prompt-edit-title = Chỉnh sửa sự kiện
 
 calendar-event-categories = Danh mục
 calendar-event-add-category = Thêm danh mục
+calendar-event-category-name =
+    .aria-label = Thêm một danh mục mới
+    .placeholder = Thêm một danh mục mới
 calendar-event-category-choices =
     .aria-label = Danh mục hiện có
 calendar-event-selected-categories =
@@ -165,6 +168,60 @@ calendar-event-video-url =
 calendar-event-video-url-clear =
     .aria-label = Xoá URL video
     .title = Xoá URL video
+
+## Description controls in the event create/edit dialog.
+
+calendar-event-add-description = Thêm mô tả
+calendar-description-formatting =
+    .aria-label = Định dạng văn bản
+calendar-description-bold =
+    .aria-label = Đậm
+    .title = Đậm
+calendar-description-italic =
+    .aria-label = Nghiêng
+    .title = Nghiêng
+calendar-description-bulleted-list =
+    .aria-label = Danh sách dấu đầu dòng
+    .title = Danh sách dấu đầu dòng
+calendar-description-numbered-list =
+    .aria-label = Danh sách số đầu dòng
+    .title = Danh sách số đầu dòng
+calendar-description-indent =
+    .aria-label = Tăng lề
+    .title = Tăng lề
+calendar-description-outdent =
+    .aria-label = Thụt lề
+    .title = Thụt lề
+calendar-description-link =
+    .aria-label = Liên kết
+    .title = Liên kết
+calendar-description-link-popup = Liên kết
+calendar-description-link-address =
+    .aria-label = Địa chỉ liên kết
+calendar-description-invalid-link = Nhập một liên kết hợp lệ.
+calendar-description-apply-link = Áp dụng liên kết
+calendar-description-remove-link = Xoá liên kết
+calendar-description-cancel-link = Huỷ bỏ
+calendar-description-input =
+    .aria-label = Mô tả
+calendar-description-frame =
+    .title = Trình soạn thảo mô tả
+calendar-description-strikethrough =
+    .aria-label = Gạch ngang
+    .title = Gạch ngang
+calendar-description-undo =
+    .aria-label = Hoàn tác
+    .title = Hoàn tác
+calendar-description-redo =
+    .aria-label = Làm lại
+    .title = Làm lại
+calendar-event-add-guests = Thêm khách
+calendar-event-add-guests-expand-icon =
+    .alt = Thêm khách
+# Variables:
+#   $count (Number): Number of invited guests, including the organizer.
+calendar-event-guests-invited = { $count } khách đã được mời
+calendar-event-create-edit-location-label = Địa chỉ
 
 ## These strings are formatted as a list using Intl.Listformat,
 ## resulting for example in "1 attending, 2 maybe, etc.".

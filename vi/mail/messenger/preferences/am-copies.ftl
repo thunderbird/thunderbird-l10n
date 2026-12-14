@@ -4,6 +4,7 @@
 
 account-prefs-show-address-row-description = Để trống trường địa chỉ để luôn hiển thị hàng địa chỉ khi bắt đầu một thư mới.
 account-prefs-sent-message-copies-description = Chọn nơi lưu bản sao thư đã gửi và thiết lập các quy tắc Cc/Bcc tự động
+account-prefs-sent-message-copies-graph-info = Lưu ý: Microsoft Graph tự động lưu các thư đã gửi vào thư mục Thư đã gửi được chỉ định trên máy chủ.
 account-prefs-automatic-cc-bcc-description = Lưu ý: Việc chọn các ô này sẽ tự động thêm dòng Cc/Bcc khi soạn thư mới.
 account-prefs-sent-folder-on =
     .label = Thư mục Thư đã gửi trên

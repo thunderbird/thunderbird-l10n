@@ -10,6 +10,7 @@ send-alert-followup-to-sender = Tác giả của tin nhắn này đã yêu cầu
 send-unable-to-save-template = Không thể lưu thư của bạn dưới dạng mẫu.
 send-unable-to-save-draft = Không thể lưu thư của bạn dưới dạng bản nháp.
 send-error-failed = Không thể gửi thư.
+send-error-configured-folder-missing = Không tìm thấy thư mục đã chọn cho thư đã gửi. Vui lòng chọn thư mục khác và thử lại.
 send-unable-to-send-later = Xin lỗi, chúng tôi không thể lưu thư của bạn để gửi sau.
 # Variables:
 # $hostname - outgoing server hostname
@@ -20,6 +21,7 @@ send-error-smtp-request-refused = Không thể gửi thư vì không kết nối
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-interrupted = Không thể gửi thư vì kết nối với máy chủ gửi thư (SMTP) { $hostname } bị mất khi đang giao dịch. Vui lòng thử lại.
+smtp-delivery-unconfirmed = Kết nối đã bị ngắt trước khi máy chủ gửi đi xác nhận đã nhận được thư của bạn. Việc gửi lại có thể dẫn đến việc gửi nhầm thư.
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-timeout = Không thể gửi thư vì đã hết thời gian chờ kết nối với máy chủ gửi thư (SMTP) { $hostname }. Vui lòng thử lại.
@@ -88,6 +90,13 @@ smtp-auth-hint-plain-to-encrypt = Máy chủ gửi thư (SMTP) { $hostname } kh�
 # Variables:
 # $hostname - outgoing server hostname
 smtp-auth-failure = Không thể xác thực với máy chủ gửi thư (SMTP) { $hostname }. Vui lòng kiểm tra mật khẩu và xác minh ‘Phương thức xác thực’ trong ‘Cài đặt tài khoản | Máy chủ gửi thư (SMTP)’.
+# Variables:
+# $hostname - outgoing server hostname
+# $serverResponse - server response
+smtp-auth-oauth2-failure = Không thể xác thực với máy chủ gửi đi (SMTP) { $hostname } bằng OAuth2. Máy chủ đã phản hồi: { $serverResponse }
+# Variables:
+# $hostname - outgoing server hostname
+smtp-auth-oauth2-failure-no-response = Không thể xác thực với máy chủ gửi đi (SMTP) { $hostname } bằng OAuth2.
 # Variables:
 # $hostname - outgoing server hostname
 smtp-auth-gssapi = Kerberos/GSSAPI không được máy chủ gửi thư (SMTP) { $hostname } chấp nhận. Vui lòng kiểm tra xem bạn đã đăng nhập vào Kerberos/GSSAPI chưa.
