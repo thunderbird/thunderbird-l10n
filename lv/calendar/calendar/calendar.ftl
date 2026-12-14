@@ -377,7 +377,7 @@ html-prefix-when = Kad
 html-prefix-location = Atrašanās vieta
 html-prefix-description = Apraksts
 # $task task
-html-task-completed = { $uzdevums } (pabeigts)
+html-task-completed = { $task } (pabeigts)
 # Categories
 add-category = Pievienot kategoriju
 multiple-categories = Vairākas kategorijas
@@ -518,7 +518,7 @@ several-calendar-weeks = KN: { $startIndex }-{ $endIndex }
 # be too long otherwise it will create confusion between the week number and
 # the day number other than a possible crop when the window is resized.
 #    $number is a number from 1 to 53 that represents the week number.
-multiweek-view-week = N { $skaitlis }
+multiweek-view-week = N { $number }
 # Shown after the items of a day in the calendar views, when the day has too
 # many items to display at once. Clicking it displays more of them.
 # Variables:
