@@ -197,15 +197,15 @@ menu-file-get-next-n-news-msgs =
 menu-file-compact =
     .label =
         { $count ->
-            [zero] Saspiestās mapes
-            [one] Saspiestā mape
-           *[other] Saspiestās mapes
+            [zero] Blīvēt mapes
+            [one] Blīvēt mapi
+           *[other] Blīvēt mapes
         }
     .accesskey = m
 # One or more servers selected for compacting all their folders. Only this or
 # menu-file-compact string will appear at a time, not both.
 menu-file-compact-all =
-    .label = Saspiest visas mapes
+    .label = Blīvēt visas mapes
     .accesskey = m
 
 ## Edit Menu
