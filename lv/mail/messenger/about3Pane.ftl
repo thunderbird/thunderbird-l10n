@@ -568,10 +568,10 @@ folder-pane-context-reset-sort =
 folder-pane-context-compact =
     .label =
         { $count ->
-            [1] Saspiesta mape
-            [zero] Saspiest mapes
-            [one] Saspiest mapi
-           *[other] Saspiest mapes
+            [1] Blīvēt mape
+            [zero] Blīvēt mapes
+            [one] Blīvēt mapi
+           *[other] Blīvēt mapes
         }
     .accesskey = a
 # One or more servers selected for compacting ALL their folders. Only this or
