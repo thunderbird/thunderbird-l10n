@@ -20,6 +20,7 @@ send-error-smtp-request-refused = { $hostname } giden sunucusu (SMTP) ile bağla
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-interrupted = İleti gönderilemedi çünkü işlem sırasında { $hostname } giden sunucusu (SMTP) ile bağlantı koptu. Lütfen yeniden deneyin.
+smtp-delivery-unconfirmed = Giden sunucusu iletinizi kabul ettiğini onaylamadan bağlantı kapandı. İletiyi yeniden göndermeniz iletinin alıcıya iki kez ulaşmasına neden olabilir.
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-timeout = İleti gönderilemedi çünkü { $hostname } giden sunucusu (SMTP) ile bağlantı zaman aşımına uğradı. Lütfen yeniden deneyin.
