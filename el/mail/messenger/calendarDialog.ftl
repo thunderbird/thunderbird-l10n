@@ -149,6 +149,7 @@ calendar-event-calendar-selector =
     .aria-label = Ημερολόγιο
 calendar-event-save = Αποθήκευση
 calendar-event-saving = Αποθήκευση…
+calendar-event-save-failed = Δεν ήταν δυνατή η αποθήκευση της εκδήλωσης. Δοκιμάστε ξανά.
 calendar-event-calendar-unavailable = Αυτό το ημερολόγιο δεν δέχεται νέες εκδηλώσεις. Επιλέξτε ένα άλλο ημερολόγιο και δοκιμάστε ξανά.
 # The status element announces Save progress and errors to screen readers.
 # Keep this message empty to clear the previous status text when Save is idle.
@@ -158,6 +159,7 @@ calendar-event-availability-selector =
 calendar-event-availability-default = Προεπιλογή
 calendar-event-availability-busy = Απασχολημένος/-η
 calendar-event-availability-free = Διαθέσιμος/-η
+calendar-event-prompt-edit-header = Επεξεργασία αυτής της εκδήλωσης ή όλων των συμβάντων της;
 calendar-prompt-edit-confirm-button = Επιβεβαίωση
 calendar-event-prompt-edit-title = Επεξεργασία εκδήλωσης
 
