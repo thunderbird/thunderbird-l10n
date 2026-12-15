@@ -12,3 +12,8 @@ extension-thunderbird-compact-light-name = Ανοιχτόχρωμο
 extension-thunderbird-compact-light-description = Ένα θέμα με ανοιχτόχρωμο σύνολο χρωμάτων.
 extension-thunderbird-compact-dark-name = Σκουρόχρωμο
 extension-thunderbird-compact-dark-description = Ένα θέμα με σκουρόχρωμο σύνολο χρωμάτων.
+
+## Do not translate following strings.
+
+extension-default-theme-description2 = { extension-default-theme-description }
+extension-default-theme-name2 = { extension-default-theme-name-auto }

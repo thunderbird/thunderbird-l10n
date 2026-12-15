@@ -254,6 +254,7 @@ calendar-event-guests-invited =
         [one] Προσκλήθηκε { $count } άτομο
        *[other] Προσκλήθηκαν { $count } άτομα
     }
+calendar-event-create-edit-location-label = Τοποθεσία
 
 ## These strings are formatted as a list using Intl.Listformat,
 ## resulting for example in "1 attending, 2 maybe, etc.".
