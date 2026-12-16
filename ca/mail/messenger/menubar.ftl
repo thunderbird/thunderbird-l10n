@@ -5,6 +5,7 @@
 toolbar-context-menu-menu-bar =
     .toolbarname = Barra de menú
     .accesskey = m
+system-tray-app-name = { -brand-full-name }
 
 ## Tools Menu
 

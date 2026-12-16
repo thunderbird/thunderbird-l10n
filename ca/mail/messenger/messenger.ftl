@@ -237,6 +237,8 @@ appmenu-save-as-file =
     .label = Fitxer…
 appmenu-settings =
     .label = Paràmetres
+appmenu-accounts =
+    .label = Comptes
 appmenu-addons-and-themes =
     .label = Complements i temes
 
@@ -433,6 +435,8 @@ spaces-context-switch-tab-item =
     .label = Canvia a { $tabName }
 settings-context-open-settings-item2 =
     .label = Paràmetres
+settings-context-open-accounts-item =
+    .label = Comptes
 settings-context-open-account-settings-item2 =
     .label = Paràmetres del compte
 settings-context-open-addons-item2 =
@@ -564,6 +568,10 @@ attachment-view-attachment-count =
 #    $origin - an IP address or other origin without subdomain inheritance
 allow-remote-content-resource =
     .label = Permet el contingut remot de { $origin }
+# Variables:
+#    $email - sender email address
+allow-remote-content-sender =
+    .label = Permet el contingut remot de { $email }
 # Variables:
 #    $count - the number of origins to allow
 remote-content-option-allow-all =

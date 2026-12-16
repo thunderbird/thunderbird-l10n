@@ -97,4 +97,5 @@ message-header-address-in-address-book-button =
     .title = Edita el contacte
 message-header-field-show-more = Més
     .title = Mostra tots els destinataris
+message-ids-field-show-more = Mostra'n més
 message-ids-field-show-all = Mostra-ho tot

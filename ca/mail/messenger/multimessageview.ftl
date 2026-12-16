@@ -10,6 +10,9 @@ multi-message-archive-button =
 multi-message-delete-button =
     .label = Suprimeix
     .tooltiptext = Suprimeix
+multi-message-flagged-button =
+    .aria-label = Destacat
+    .title = Destacat
 # Variables:
 #   $count - total number of conversations (threads or solitary messages) selected
 num-conversations =

@@ -38,6 +38,7 @@ folder-props-check-for-new-messages =
     .label = Quan miris si hi ha missatges nous per aquest compte, comprova sempre aquesta carpeta
     .accesskey = c
 folder-props-rebuild-summary-explanation = De vegades el fitxer de l'índex de la carpeta (.msf) s'espatlla i els missatges sembla que es perdin o bé els missatges esborrats tornen a aparèixer; si es repara la carpeta potser que s'arreglin aquests problemes.
+folder-props-rebuild-summary-confirm-title = Repara la carpeta
 
 ## Retention tab (see retention.ftl)
 ##

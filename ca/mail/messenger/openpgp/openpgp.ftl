@@ -17,6 +17,8 @@ openpgp-key-man-close =
     .label = Tanca
 openpgp-key-man-ignored-ids =
     .label = Adreces electròniques
+openpgp-key-details-version-label =
+    .label = Versió
 openpgp-passphrase-instruction-user-passphrase = Desbloca aquesta clau per canviar-ne la protecció.
 openpgp-passphrase-unlocked = La clau s'ha desblocat correctament.
 
@@ -49,3 +51,8 @@ passphrase-prompt2-sub = Introduïu la contrasenya per desblocar la clau secreta
 do-import-multiple =
     Voleu importar les claus següents?
     { $key }
+
+## Strings used in dialog.sys.mjs
+
+dlg-button-open = &Obre
+dlg-button-save = &Desa

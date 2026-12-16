@@ -10,6 +10,7 @@ category-list =
 pane-general-title = General
 category-general =
     .tooltiptext = { pane-general-title }
+pane-notifications-title = Notificacions
 pane-appearance-title = Aparença
 category-appearance =
     .tooltiptext = { pane-appearance-title }
@@ -31,6 +32,7 @@ category-sync =
 pane-qr-export-title = Exporta per al mòbil
 category-qr-export =
     .tooltiptext = Exporta per al mòbil
+experimental-features-legend = Funcions experimentals
 general-language-and-fonts-header = Llengua i tipus de lletra
 general-email-notifications-header = Notificacions via correu electrònic
 general-incoming-mail-header = Correu d'entrada
@@ -113,6 +115,7 @@ update-in-progress-ok-button = &Descarta
 # Continue is the cancel button so pressing escape or using a platform standard
 # method of closing the UI will not discard the update.
 update-in-progress-cancel-button = &Continua
+accounts-button = Comptes
 account-button = Paràmetres del compte
 open-addons-sidebar-button = Complements i temes
 manual-storage-limit-label =
@@ -175,6 +178,7 @@ close-to-tray-label =
 start-in-tray-label =
     .label = Inicia el { -brand-short-name } a la safata
     .accesskey = I
+notifications-mail-header = Notificacions
 new-message-arrival-legend = Quan arribi un missatge nou:
 minimize-to-tray-label =
     .label = En minimitzar el { -brand-short-name }, mou-lo a la safata
@@ -598,6 +602,7 @@ conversation-view-legend = Vista de conversa
 show-conversation-view-label =
     .label = Mostra la vista de conversa
     .accesskey = M
+conversation-view-beta-badge = Beta
 label-experiment = Experimental
 dark-message-mode-legend = Estil del lector de missatges
 dark-message-mode-checkbox-label =
@@ -883,6 +888,11 @@ email-e2ee-automatism-post =
     Les decisions automàtiques es poden alterar activant o desactivant manualment el xifratge en redactar un missatge.
     Nota: el xifratge sempre s'activa automàticament quan es respon a un missatge xifrat.
 
+## DoH Section
+
+preferences-doh-steering-status = Mitjançant un proveïdor local
+preferences-doh-status-disabled = Desactivat
+
 ## Chat Tab
 
 startup-label =
@@ -1040,3 +1050,20 @@ synced-acount-item-filters = Filtres
 synced-acount-item-keys = OpenPGP - S/MIME
 sync-disconnected-text = Sincronitzeu els vostres comptes de correu, llibretes d'adreces, calendaris i identitats en tots els vostres dispositius.
 sync-disconnected-turn-on-sync = Activa la sincronització…
+
+## Mobile QR Export Pane
+
+qr-export-passwords-legend = Contrasenyes
+
+## Appearance Tab
+
+accent-color-ink =
+    .label = Tinta
+default-message-list-legend = Llista de missatges
+default-sort-star =
+    .label = Destacat
+default-sort-received =
+    .label = Ordre de recepció
+default-sort-correspondents =
+    .label = Interlocutors
+default-order-label = Criteri d'ordenació per defecte

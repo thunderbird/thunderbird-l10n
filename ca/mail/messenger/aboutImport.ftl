@@ -94,6 +94,18 @@ addr-book-directories-pane-source = Fitxer font:
 
 calendar-items-title = Seleccioneu quins elements voleu importar.
 calendar-items-loading = S'estan carregant els elements…
+# Column headers of the list of calendar items to import.
+calendar-items-column-title-a11y =
+    .aria-label = Títol
+calendar-items-column-title = Títol
+    .title = Ordena per títol
+# The end date and time of each item.
+calendar-items-column-end-a11y =
+    .aria-label = Fi
+# The column of checkboxes, to choose which items to import.
+calendar-items-column-import-a11y =
+    .aria-label = Importa
+calendar-items-column-import = Importa
 calendar-items-filter-input2 =
     .label = Filtra elements
     .placeholder = Filtra elements…

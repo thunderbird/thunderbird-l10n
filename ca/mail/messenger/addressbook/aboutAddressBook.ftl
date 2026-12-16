@@ -31,6 +31,8 @@ about-addressbook-card-count = Nombre total de contactes en { $name }: { $count 
 # Variables:
 # $count (Number) - The number of contacts in all address books.
 about-addressbook-card-count-all = Nombre total de contactes en totes les llibretes d'adreces: { $count }
+about-addressbook-books-context-new-contact =
+    .label = Contacte nou
 about-addressbook-books-context-properties =
     .label = Propietats
 about-addressbook-books-context-edit-list =

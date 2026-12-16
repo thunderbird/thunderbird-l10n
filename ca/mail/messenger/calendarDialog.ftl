@@ -17,6 +17,7 @@ calendar-dialog-menu-button =
 calendar-dialog-back-button =
     .aria-label = Enrere
     .title = Enrere
+calendar-event-create-edit-dialog-back-button = Enrere
 calendar-dialog-date-row-icon =
     .alt = Dia i hora
 calendar-dialog-date-row-recurring-icon =
@@ -135,6 +136,63 @@ calendar-prompt-this-event =
 calendar-prompt-all-events =
     .label = Totes les cites
 calendar-prompt-delete-button = Suprimeix
+calendar-dialog-edit-button = Edita
+calendar-event-create-edit-save-button = Desa
+calendar-event-calendar-selector =
+    .aria-label = Calendari
+calendar-event-save = Desa
+calendar-event-saving = S'està desant…
+calendar-event-availability-selector =
+    .aria-label = Disponibilitat
+calendar-event-availability-default = Per defecte
+calendar-event-availability-busy = Ocupat
+calendar-event-availability-free = Lliure
+
+## Category controls in the event create/edit dialog.
+
+calendar-event-categories = Categories
+calendar-event-category-name =
+    .aria-label = Afegeix una categoria nova
+    .placeholder = Afegeix una categoria nova
+calendar-event-selected-categories =
+    .aria-label = Categories seleccionades
+
+## Video row in the event create/edit dialog.
+
+calendar-event-video-label = Vídeo
+
+## Description controls in the event create/edit dialog.
+
+calendar-description-bold =
+    .aria-label = Negreta
+    .title = Negreta
+calendar-description-italic =
+    .aria-label = Cursiva
+    .title = Cursiva
+calendar-description-numbered-list =
+    .aria-label = Llista numerada
+    .title = Llista numerada
+calendar-description-indent =
+    .aria-label = Sagna
+    .title = Sagna
+calendar-description-link =
+    .aria-label = Enllaç
+    .title = Enllaç
+calendar-description-link-popup = Enllaç
+calendar-description-remove-link = Elimina l'enllaç
+calendar-description-cancel-link = Cancel·la
+calendar-description-input =
+    .aria-label = Descripció
+calendar-description-strikethrough =
+    .aria-label = Barrat
+    .title = Barrat
+calendar-description-undo =
+    .aria-label = Desfés
+    .title = Desfés
+calendar-description-redo =
+    .aria-label = Refés
+    .title = Refés
+calendar-event-create-edit-location-label = Ubicació
 
 ## These strings are formatted as a list using Intl.Listformat,
 ## resulting for example in "1 attending, 2 maybe, etc.".
