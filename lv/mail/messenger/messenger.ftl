@@ -533,7 +533,7 @@ settings-context-open-accounts-item =
 settings-context-open-account-settings-item2 =
     .label = Konta iestatījumi
 settings-context-open-addons-item2 =
-    .label = Paplašinājumi un motīvi
+    .label = Papildinājumi un tēmas
 
 ## Spaces toolbar pinned tab menupopup
 

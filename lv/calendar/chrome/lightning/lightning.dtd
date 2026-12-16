@@ -55,7 +55,7 @@
 <!ENTITY lightning.imipbar.btnDeclineCounter.tooltiptext "Noraidīt pretpriekšlikumu">
 <!ENTITY lightning.imipbar.btnDelete.label "Izdzēst">
 <!ENTITY lightning.imipbar.btnDelete.tooltiptext "Izdzēst no kalendāra">
-<!ENTITY lightning.imipbar.btnDetails.label "Sīkāka informācija...">
+<!ENTITY lightning.imipbar.btnDetails.label "Informācija…">
 <!ENTITY lightning.imipbar.btnDetails.tooltiptext "Rādīt pasākuma informāciju">
 <!ENTITY lightning.imipbar.btnDoNotShowImipBar.label "Nerādīt man šos ziņojumus">
 <!ENTITY lightning.imipbar.btnGoToCalendar.label "Kalendārs">

@@ -3,7 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 open-preferences-sidebar-button2 = { -brand-short-name } Iestatījumi
-open-addons-sidebar-button = Papildinājumi un Motīvi
+open-addons-sidebar-button = Papildinājumi un tēmas
 account-tree-add-account-button = Pievienot kontu
 account-tree-add-mail-account =
     .label = Pasta konts…

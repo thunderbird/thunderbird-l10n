@@ -20,7 +20,7 @@ menu-accounts =
            *[other] K
         }
 menu-addons-and-themes =
-    .label = Papildinājumi un motīvi
+    .label = Papildinājumi un tēmas
     .accesskey = a
 menu-export-for-mobile =
     .label = Izgūt mobilajām ierīcēm…
