@@ -9,3 +9,5 @@ edit-vcard-dialog-accept-button = Desa
     .accesskey = D
 edit-vcard-dialog-cancel-button = Cancel·la
     .accesskey = C
+open-settings-sidebar-button = Paràmetres
+account-manager-document-title = Comptes

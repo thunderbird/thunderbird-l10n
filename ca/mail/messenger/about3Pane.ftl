@@ -279,6 +279,7 @@ threadpane-column-label-unread-button =
     .label = Estat de lectura
 threadpane-cell-read-status =
     .aria-label = Estat de lectura
+threadpane-new-cell-label = Nou
 threadpane-read-cell-label = Llegit
 threadpane-unread-cell-label = Per llegir
 threadpane-column-header-a11y-sender =
