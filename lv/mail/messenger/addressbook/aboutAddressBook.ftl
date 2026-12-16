@@ -231,7 +231,7 @@ about-addressbook-confirm-remove-contacts-title =
 # Variables:
 # $name (String) - The name of the contact to be removed.
 # $list (String) - The name of the list that contacts will be removed from.
-about-addressbook-confirm-remove-contacts-single = Vai tiešām izņemt { $name } no { $list }?
+about-addressbook-confirm-remove-contacts-single = Vai tiešām noņemt { $name } no { $list }?
 # Variables:
 # $count (Number) - The number of contacts to be removed.
 # $list (String) - The name of the list that contacts will be removed from.

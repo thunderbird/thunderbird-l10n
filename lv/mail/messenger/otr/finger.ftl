@@ -11,6 +11,6 @@ finger-verified =
 finger-fingerprint =
     .label = Pirkstu nospiedums
 finger-remove =
-    .label = Izņemt izvēlēto
+    .label = Noņemt atlasīto
 finger-remove-all =
     .label = Noņemt visu

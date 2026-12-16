@@ -27,7 +27,7 @@ e2e-csr-select-strength = Izvēlieties vēlamo šifrēšanas stiprumu (ātrāku 
 # $strength is a text that describes an additional property of the cryptographic parameter, such as a number for RSA, or the name of a cryptographic curve for ECC.
 # $file A filename
 # Do not translate: CSR
-e2e-csr-summary = { -brand-short-name } iestatījumos tiks ģenerēta jauna { $type } { $strength } slepenā atslēga. Šis process var aizņemt kādu laiku un izraisīt īslaicīgus nereaģēšanas gadījumus; lūdzu, esiet pacietīgi šīs darbības laikā. Pa to laiku tiks izveidots sertifikāta parakstīšanas pieprasījuma (CSR) fails, kas saglabāts kā { $file }.
+e2e-csr-summary = { -brand-short-name } iestatījumos tiks izveidota jauna { $type } { $strength } slepenā atslēga. Tas var aizņemt kādu laiku un izraisīt īslaicīgu neatsaukšanos. Lūgums paciesties šīs soļa laikā. Tajā laikā tiks izveidota sertifikāta parakstīšanas pieprasījuma (CSR) datne, kas saglabāta kā { $file }.
 # $email An email address
 # Do not translate: CSR
 e2e-csr-include-email = Iekļaut e-pasta adresi ({ $email }) CSR (ieteicams)
