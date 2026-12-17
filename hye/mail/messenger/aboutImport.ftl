@@ -22,6 +22,7 @@ button-back = Յետ
 button-continue = Շարունակել
 button-export = արտածել
 button-finish = Աւարտել
+button-cancel = Չեղարկել
 
 ## Import from app steps
 

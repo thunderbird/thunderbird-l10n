@@ -24,6 +24,7 @@ button-back = Quay lại
 button-continue = Tiếp tục
 button-export = Xuất
 button-finish = Hoàn thành
+button-cancel = Hủy bỏ
 
 ## Import from app steps
 

@@ -24,6 +24,7 @@ button-back = 上一步
 button-continue = 继续
 button-export = 导出
 button-finish = 完成
+button-cancel = 取消
 
 ## Import from app steps
 

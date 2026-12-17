@@ -24,6 +24,7 @@ button-back = Tilbage
 button-continue = Fortsæt
 button-export = Eksporter
 button-finish = Afslut
+button-cancel = Annuller
 
 ## Import from app steps
 

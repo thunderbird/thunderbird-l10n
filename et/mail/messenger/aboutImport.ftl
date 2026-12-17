@@ -24,6 +24,7 @@ button-back = Tagasi
 button-continue = Jätka
 button-export = Ekspordi
 button-finish = Lõpeta
+button-cancel = Loobu
 
 ## Import from app steps
 

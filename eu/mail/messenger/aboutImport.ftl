@@ -24,6 +24,7 @@ button-back = Atzera
 button-continue = Jarraitu
 button-export = Esportatu
 button-finish = Amaitu
+button-cancel = Utzi
 
 ## Import from app steps
 

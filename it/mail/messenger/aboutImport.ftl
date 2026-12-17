@@ -24,6 +24,7 @@ button-back = Indietro
 button-continue = Continua
 button-export = Esporta
 button-finish = Fine
+button-cancel = Annulla
 
 ## Import from app steps
 

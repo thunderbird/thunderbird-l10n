@@ -24,6 +24,7 @@ button-back = Tebek
 button-continue = Trochgean
 button-export = Eksportearje
 button-finish = Foltôgje
+button-cancel = Annulearje
 
 ## Import from app steps
 

@@ -24,6 +24,7 @@ button-back = Naspäť
 button-continue = Pokračovať
 button-export = Exportovať
 button-finish = Dokončiť
+button-cancel = Zrušiť
 
 ## Import from app steps
 

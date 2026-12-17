@@ -24,6 +24,7 @@ button-back = Nôl
 button-continue = Parhau
 button-export = Allforio
 button-finish = Gorffen
+button-cancel = Diddymu
 
 ## Import from app steps
 

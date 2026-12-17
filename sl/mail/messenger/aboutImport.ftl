@@ -24,6 +24,7 @@ button-back = Nazaj
 button-continue = Nadaljuj
 button-export = Izvozi
 button-finish = Dokončaj
+button-cancel = Prekliči
 
 ## Import from app steps
 

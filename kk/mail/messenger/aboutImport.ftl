@@ -24,6 +24,7 @@ button-back = Артқа
 button-continue = Жалғастыру
 button-export = Экспорттау
 button-finish = Дайын
+button-cancel = Бас тарту
 
 ## Import from app steps
 

@@ -22,6 +22,7 @@ button-back = Ɣer deffir
 button-continue = Kemmel
 button-export = Sifeḍ
 button-finish = Fak
+button-cancel = Sefsex
 
 ## Import from app steps
 

@@ -24,6 +24,7 @@ button-back = Edellinen
 button-continue = Jatka
 button-export = Vie
 button-finish = Valmis
+button-cancel = Peruuta
 
 ## Import from app steps
 

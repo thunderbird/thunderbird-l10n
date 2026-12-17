@@ -24,6 +24,7 @@ button-back = Wróćo
 button-continue = Dale
 button-export = Eksportować
 button-finish = Dokónčić
+button-cancel = Přetorhnyć
 
 ## Import from app steps
 

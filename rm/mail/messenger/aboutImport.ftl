@@ -24,6 +24,7 @@ button-back = Enavos
 button-continue = Cuntinuar
 button-export = Exportar
 button-finish = Finir
+button-cancel = Interrumper
 
 ## Import from app steps
 

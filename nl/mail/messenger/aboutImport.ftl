@@ -24,6 +24,7 @@ button-back = Terug
 button-continue = Doorgaan
 button-export = Exporteren
 button-finish = Voltooien
+button-cancel = Annuleren
 
 ## Import from app steps
 

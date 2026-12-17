@@ -169,6 +169,8 @@ calendar-event-save-idle = { "" }
 calendar-event-availability-selector =
     .aria-label = Razpoložljivost
 calendar-event-availability-default = Privzeto
+calendar-event-availability-busy = Zaseden
+calendar-event-availability-free = Prost
 calendar-prompt-edit-confirm-button = Potrdi
 calendar-event-prompt-edit-title = Uredi dogodek
 

@@ -24,6 +24,7 @@ button-back = Mbrapsht
 button-continue = Vazhdo
 button-export = Eksporto
 button-finish = Përfundoje
+button-cancel = Anuloje
 
 ## Import from app steps
 

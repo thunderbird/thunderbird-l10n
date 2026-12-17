@@ -24,6 +24,7 @@ button-back = Πίσω
 button-continue = Συνέχεια
 button-export = Εξαγωγή
 button-finish = Τέλος
+button-cancel = Ακύρωση
 
 ## Import from app steps
 

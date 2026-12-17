@@ -24,6 +24,7 @@ button-back = Vissza
 button-continue = Folytatás
 button-export = Exportálás
 button-finish = Befejezés
+button-cancel = Mégse
 
 ## Import from app steps
 

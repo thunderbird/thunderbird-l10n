@@ -24,6 +24,7 @@ button-back = Назад
 button-continue = Продовжити
 button-export = Експорт
 button-finish = Завершити
+button-cancel = Скасувати
 
 ## Import from app steps
 

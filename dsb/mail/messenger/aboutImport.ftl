@@ -24,6 +24,7 @@ button-back = Slědk
 button-continue = Dalej
 button-export = Eksportěrowaś
 button-finish = Dokóńcyś
+button-cancel = Pśetergnuś
 
 ## Import from app steps
 

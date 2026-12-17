@@ -24,6 +24,7 @@ button-back = უკან
 button-continue = განაგრძეთ
 button-export = გატანა
 button-finish = დასრულება
+button-cancel = გაუქმება
 
 ## Import from app steps
 

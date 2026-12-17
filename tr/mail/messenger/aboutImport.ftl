@@ -24,6 +24,7 @@ button-back = Geri
 button-continue = Devam et
 button-export = Dışa aktar
 button-finish = Bitir
+button-cancel = Vazgeç
 
 ## Import from app steps
 

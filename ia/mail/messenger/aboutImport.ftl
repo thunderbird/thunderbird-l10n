@@ -24,6 +24,7 @@ button-back = Retro
 button-continue = Continuar
 button-export = Exportar
 button-finish = Finir
+button-cancel = Cancellar
 
 ## Import from app steps
 

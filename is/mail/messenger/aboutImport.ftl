@@ -24,6 +24,7 @@ button-back = Til baka
 button-continue = Halda áfram
 button-export = Flytja út
 button-finish = Ljúka
+button-cancel = Hætta við
 
 ## Import from app steps
 
