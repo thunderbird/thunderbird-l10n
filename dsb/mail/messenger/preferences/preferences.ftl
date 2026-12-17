@@ -649,6 +649,10 @@ conversation-view-settings-link = Konwersaciski naglěd we funkcijach Beta konfi
 conversation-view-callout-description = Gromadu słušajuce powěsći do konwersacije zrědowaś
 conversation-view-beta-badge = Beta
 conversation-view-try-beta-link = We funkcijach beta wopytaś
+dark-mode-message-body-legend = Śamny modus za wopśimjeśe powěsći
+dark-mode-show-messages-checkbox =
+    .label = Powěsći w śamnem modusu pokazaś
+    .accesskey = m
 conversation-view-checkbox-label =
     .label = Rozgronowy naglěd zmóžniś
     .accesskey = R
@@ -1238,6 +1242,9 @@ no-preview-description = Toś ta drastwa njejo płaśiwa abo njejo tuchylu k dis
 chat-variant-label =
     .value = Warianta:
     .accesskey = W
+# Please keep the placeholder string short to avoid truncation.
+search-settings-input =
+    .placeholder = Pytańske nastajenja…
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
 #
@@ -1415,6 +1422,10 @@ accent-color-ink =
 accent-color-teal =
     .label = Módrozeleny
 accent-color-disabled-description = Akcentowe barwy se w modusu wusokego kontrasta njepódpěraju.
+appearance-themes-from-addons-legend = Drastwy z dodankow
+appearance-find-and-manage-themes-button =
+    .label = Drasty pytaś a zastojaś
+    .accesskey = D
 default-message-list-legend = Lisćina powěsćow
 appearance-view-style-select =
     .value = Stil pśedstajanja wubraś

@@ -23,6 +23,7 @@ policy-BlockAboutProfiles = Pśistup k bokoju about:profiles blokěrowaś.
 policy-BlockAboutSupport = Pśistup k bokoju about:support blokěrowaś.
 policy-CaptivePortal = Pódpěru za pśedboki zmóžniś abo znjemóžniś.
 policy-CertificatesDescription = Certifikaty pśidaś abo zatwarjone certifikaty wužywaś.
+policy-CompressionDictionaryTransportEnabled = Słowniki za kompresiju HTTP zmóžniś abo znjemóžniś
 policy-Cookies = Websedłam dowóliś abo zakazaś, cookieje nastajiś.
 policy-DisableBuiltinPDFViewer = PDF.js znjemóžniś, zatwarjony PDF-wobglědowak w { -brand-short-name }.
 policy-DisabledCiphers = Šyfry znjemóžniś.
@@ -58,6 +59,9 @@ policy-DownloadDirectory = Ześěgnjeński zarědnik nastajiś a zastajiś.
 policy-EnableTrackingProtection = Blokěrowanje wopśimjeśa zmóžniś abo znjemóžniś a na pśecej zastajiś.
 # “lock” means that the user won’t be able to change this setting
 policy-EncryptedMediaExtensions = Encrypted Media Extension zmóžniś abo znjemóžniś a jo na žycenje zastajiś.
+policy-ExtensionInstallAllowlist = ID rozšyrjenjow, kótarež su wót blokěrowanja wšych rozšyrjenjow pśez „*“ w lisćinje blokěrowanjow za instalěrowanje rozšyrjenjow wuwzete.
+policy-ExtensionInstallBlocklist = ID rozšyrjenjow, kótarež njedaju se instalěrowaś. Wužywajśo „*“, aby wšykne rozšyrjenja blokěrował.
+policy-ExtensionInstallForcelist = ID rozšyrjenjow, kótarež su se awtomatiski instalěrowali a njedaju se znjemóžniś abo wótwónoźeś.
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.

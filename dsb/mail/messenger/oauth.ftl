@@ -10,3 +10,7 @@ oauth-reauthorize-title = Pśistup znowego awtorizěrowaś
 # $hostname (String) - The hostname the reauthorization will be for.
 # $username (String) - The username that should be used in the reauthorization.
 oauth-reauthorize-description = { $hostname } se pomina, až pśistup znowego wobkšuśujośo, aby se ze synchronizaciju pókšacowało. Wužywaŕske mě: { $username }
+# $username (String) - The username of the account, usually an email address.
+oauth-signed-in = Ako { $username } pśizjawjony
+# $username (String) - The username of the account, usually an email address.
+oauth-sign-in-timed-out = Pśizjawjenje ako { $username } jo pśekšocyło cas.
