@@ -82,7 +82,7 @@ account-setup-success-addon = Papildinājums veiksmīgi uzstādīts.
 # Note: Do not translate or replace Mozilla. It stands for the public project mozilla.org, not Mozilla Corporation. The database is a generic, public domain facility usable by any client.
 account-setup-success-settings-db = Konfigurācija atrasta Mozilla ISP datubāzē.
 account-setup-success-settings-disk = Konfigurācija atrasta { -brand-short-name } instalācijā.
-account-setup-success-settings-isp = Konfigurācija atrasta pie epasta pakalpojumu sniedzēja.
+account-setup-success-settings-isp = Konfigurācija atrasta pie e-pasta pakalpojuma sniedzēja.
 # Note: Microsoft Exchange is a product name.
 account-setup-success-settings-exchange = Iestatījumi atrasti Microsoft Exchange serverī
 
@@ -139,7 +139,7 @@ account-setup-result-username-different = Ienākošais: { $incoming }, izejošai
 # Note: The reference to "janedoe" (Jane Doe) is the name of an example person. You will want to translate it to whatever example persons would be named in your language. In the example, AD is the name of the Windows domain, and this should usually not be translated.
 account-setup-credentials-incomplete = Autentifikācija neizdevās. Vai nu ievadītie akreditācijas dati ir nepareizi, vai arī pieteikšanās veikšanai ir nepieciešams atsevišķs lietotājvārds. Šis lietotājvārds parasti ir jūsu Windows domēna pieteikšanās vārds ar vai bez domēna (piemēram, janedoe vai AD\\janedoe).
 account-setup-credentials-wrong = Autentifikācija neizdevās. Lūdzu, pārbaudiet lietotājvārdu un paroli.
-account-setup-find-settings-failed = { -brand-short-name } neizdevās atrast jūsu epasta konta iestatījumus.
+account-setup-find-settings-failed = { -brand-short-name } neizdevās atrast Tava e-pasta konta iestatījumus
 account-setup-exchange-config-unverifiable = Iestatījumus nevarēja pārbaudīt. Ja lietotājvārds un parole ir pareiza, visticamāk, ka servera pārvaldītājs kontam ir atspējojis atlasītos iestatījumus. Jāmēģina atlasīt citu protokolu.
 
 ## Manual configuration area
