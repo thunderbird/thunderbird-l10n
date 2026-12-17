@@ -106,6 +106,15 @@ filter-continue-execution = Methwyd defnyddio'r hidlydd { $filterName }. Hoffech
 filter-list-backup-message = Dyw eich hidlau ddim yn gweithio oherwydd nad oes modd darllen ffeil msg.FilterRules.dat sy'n cynnwys eich hidlau. Bydd ffeil msg.FilterRules.dat newydd yn cael ei greu a bydd yr hen ffeil yn cael ei gadw ar ffurf rulesbackup.dat yn yr un cyfeiriadur.
 filter-invalid-custom-header = Mae un o'ch hidlwyr yn defnyddio pennyn cyfaddas sy'n cynnwys nod annilys, fel ':', nod nad oes modd ei argraffu, nod nad yw'n ascii, neu nod ascii wyth-did. Golygwch y ffeil msgFilterRules.dat, sy'n cynnwys eich hidlwyr, i dynnu nodau annilys o'ch penynnau cyfaddas.
 # Variables:
+# $folder (String) - The path of the moved folder within its account.
+# $server (String) - The name of the account containing the moved folder.
+# $errorName (String) - The name of the error, such as NS_ERROR_FILE_ACCESS_DENIED.
+filter-folder-update-failed = Nid oedd modd diweddaru na chadw rhai hidlyddion sy'n gysylltiedig â "{ $folder }" ar { $server } ({ $errorName }). Gwiriwch eich hidlyddion neges.
+# Variables:
+# $folder (String) - The path of the folder within its account, before it was moved to the trash.
+# $server (String) - The name of the account containing the folder.
+filter-folder-moved-to-trash = Mae hidlyddion sy'n gysylltiedig â "{ $folder }" ar { $server } wedi'u hanalluogi oherwydd bod y ffolder wedi'i symud i'r bin sbwriel.
+# Variables:
 #   $count - the number items
 filter-count-items =
     { $count ->

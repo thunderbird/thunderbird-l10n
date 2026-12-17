@@ -128,6 +128,13 @@ account-hub-address-book-login-simple-label =
     .label = 簡單
 account-hub-address-book-search-label = 搜尋篩選條件
 account-hub-simple-configuration-button = 簡易設定
+# Graph Address Book Form Labels
+account-hub-graph-form = 連結 Microsoft 365 通訊錄
+account-hub-address-book-graph-endpointuri-label = Microsoft Graph 網址
+account-hub-address-book-graph-endpointuri-error-text = 請輸入有效的 URI
+account-hub-address-book-graph-username-label = 使用者名稱
+account-hub-address-book-graph-username-error-text = 請輸入使用者名稱
+account-hub-address-book-graph-creation-error = 建立 Microsoft Graph 帳號時發生錯誤。
 address-book-finding-remote-address-books = 正在搜尋通訊錄…
 # $url (String) - URL of CardDAV endpoint we don't support.
 address-book-carddav-known-incompatible = 已知 { $url } 與 { -brand-short-name } 不相容。
@@ -325,6 +332,10 @@ address-book-add-ldap-icon =
     .alt = 連線到遠端 LDAP 通訊錄
 address-book-add-ldap = 新增 LDAP 通訊錄
 address-book-add-ldap-description = 連線到遠端 LDAP 通訊錄
+address-book-add-graph-icon =
+    .alt = 新增 Microsoft Graph 通訊錄
+address-book-add-graph-button = 新增 Microsoft Graph 通訊錄
+address-book-add-graph-description = 連結 Microsoft Graph 通訊錄
 # $addressBooks (Number) - The number of address books that can be synced from existing accounts.
 account-hub-address-book-sync-books-data =
     { $addressBooks ->

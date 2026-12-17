@@ -128,6 +128,10 @@ account-hub-address-book-login-simple-label =
     .label = Jednore
 account-hub-address-book-search-label = Pytanski filter
 account-hub-simple-configuration-button = Jednora konfiguracija
+account-hub-address-book-graph-endpointuri-label = URI Microsoft Graph
+account-hub-address-book-graph-endpointuri-error-text = Prošu zapodajće płaćiwy URI
+account-hub-address-book-graph-username-label = Wužiwarske mjeno
+account-hub-address-book-graph-username-error-text = Prošu zapodajće wužiwarske mjeno
 address-book-finding-remote-address-books = Adresniki so pytaja …
 # $url (String) - URL of CardDAV endpoint we don't support.
 address-book-carddav-known-incompatible = { $url } je za to znaty, zo je inkompatibelny z { -brand-short-name }.

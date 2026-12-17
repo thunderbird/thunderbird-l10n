@@ -649,6 +649,15 @@ conversation-view-settings-link = Configurar la vista de conversación en las fu
 conversation-view-callout-description = Agrupar mensajes relacionados en una conversación.
 conversation-view-beta-badge = Beta
 conversation-view-try-beta-link = Pruébelo en las funcionalidades beta
+dark-mode-message-body-legend = Modo oscuro para el cuerpo del mensaje
+dark-mode-show-messages-checkbox =
+    .label = Mostrar mensajes en modo oscuro
+    .accesskey = M
+dark-mode-show-messages-description = Muestra todos los mensajes sobre un fondo oscuro, incluso cuando el remitente usó colores claros.
+dark-mode-toggle-button-checkbox =
+    .label = Agregar un botón para alternar claro y oscuro a los mensajes
+    .accesskey = A
+dark-mode-toggle-button-description = Agrega un botón al encabezado del mensaje que cambia un mensaje entre claro y oscuro. La configuración anterior se mantiene igual.
 conversation-view-checkbox-label =
     .label = Habilitar vista de conversación
     .accesskey = c
@@ -1236,6 +1245,9 @@ no-preview-description = Este tema no es válido o actualmente no está disponib
 chat-variant-label =
     .value = Variante:
     .accesskey = V
+# Please keep the placeholder string short to avoid truncation.
+search-settings-input =
+    .placeholder = Configuración de búsqueda…
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
 #
@@ -1405,6 +1417,10 @@ accent-color-ink =
 accent-color-teal =
     .label = Verde azulado
 accent-color-disabled-description = Los colores de resaltado no son compatibles con el modo de contraste alto.
+appearance-themes-from-addons-legend = Temas de complementos
+appearance-find-and-manage-themes-button =
+    .label = Buscar y administrar temas
+    .accesskey = B
 default-message-list-legend = Lista de mensajes
 appearance-view-style-select =
     .value = Seleccionar estilo de vista:

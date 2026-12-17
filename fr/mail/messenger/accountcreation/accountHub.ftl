@@ -128,6 +128,13 @@ account-hub-address-book-login-simple-label =
     .label = Simple
 account-hub-address-book-search-label = Filtre de recherche
 account-hub-simple-configuration-button = Configuration simple
+# Graph Address Book Form Labels
+account-hub-graph-form = Se connecter à un carnet d’adresses Microsoft 365
+account-hub-address-book-graph-endpointuri-label = URI Microsoft Graph
+account-hub-address-book-graph-endpointuri-error-text = Veuillez saisir un URI valide
+account-hub-address-book-graph-username-label = Nom d’utilisateur
+account-hub-address-book-graph-username-error-text = Veuillez saisir un nom d’utilisateur
+account-hub-address-book-graph-creation-error = Une erreur s’est produite lors de la création du compte Microsoft Graph.
 address-book-finding-remote-address-books = Recherche de carnets d’adresses…
 # $url (String) - URL of CardDAV endpoint we don't support.
 address-book-carddav-known-incompatible = { $url } est connu pour être incompatible avec { -brand-short-name }.
@@ -326,6 +333,10 @@ address-book-add-ldap-icon =
     .alt = Se connecter à un carnet d’adresses LDAP distant
 address-book-add-ldap = Nouveau carnet d’adresses LDAP
 address-book-add-ldap-description = Se connecter à un carnet d’adresses LDAP distant
+address-book-add-graph-icon =
+    .alt = Ajouter un carnet d’adresses Microsoft Graph
+address-book-add-graph-button = Ajouter le carnet d’adresses Microsoft Graph
+address-book-add-graph-description = Se connecter à un carnet d’adresses Microsoft Graph
 # $addressBooks (Number) - The number of address books that can be synced from existing accounts.
 account-hub-address-book-sync-books-data =
     { $addressBooks ->

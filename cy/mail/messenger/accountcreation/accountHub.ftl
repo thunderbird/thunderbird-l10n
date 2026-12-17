@@ -128,6 +128,13 @@ account-hub-address-book-login-simple-label =
     .label = Syml
 account-hub-address-book-search-label = Hidlydd chwilio
 account-hub-simple-configuration-button = Ffurfweddiad Syml
+# Graph Address Book Form Labels
+account-hub-graph-form = Cysylltwch â llyfr cyfeiriadau Microsoft 365
+account-hub-address-book-graph-endpointuri-label = Microsoft Graff URI
+account-hub-address-book-graph-endpointuri-error-text = Rhowch URI dilys
+account-hub-address-book-graph-username-label = Enw Defnyddiwr
+account-hub-address-book-graph-username-error-text = Rhowch enw defnyddiwr
+account-hub-address-book-graph-creation-error = Digwyddodd gwall wrth greu cyfrif Microsoft Graph.
 address-book-finding-remote-address-books = Chwilio am lyfrau cyfeiriadau…
 # $url (String) - URL of CardDAV endpoint we don't support.
 address-book-carddav-known-incompatible = Mae'n hysbys bod { $url } yn anghydnaws â { -brand-short-name }.
@@ -330,6 +337,10 @@ address-book-add-ldap-icon =
     .alt = Cysylltwch â llyfr cyfeiriadau LDAP pell
 address-book-add-ldap = Llyfr Cyfeiriadau LDAP newydd
 address-book-add-ldap-description = Cysylltwch â llyfr cyfeiriadau LDAP pell
+address-book-add-graph-icon =
+    .alt = Ychwanegu llyfr cyfeiriadau Microsoft Graph
+address-book-add-graph-button = Ychwanegu Llyfr Cyfeiriadau Graff Microsoft
+address-book-add-graph-description = Cysylltwch â llyfr cyfeiriadau Microsoft Graph
 # $addressBooks (Number) - The number of address books that can be synced from existing accounts.
 account-hub-address-book-sync-books-data =
     { $addressBooks ->

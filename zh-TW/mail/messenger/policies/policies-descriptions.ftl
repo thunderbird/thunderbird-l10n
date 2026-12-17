@@ -23,6 +23,7 @@ policy-BlockAboutProfiles = 防止開啟 about:profiles 頁面。
 policy-BlockAboutSupport = 防止開啟 about:support 頁面。
 policy-CaptivePortal = 開啟或關閉支援 Captive portal。
 policy-CertificatesDescription = 新增憑證，或使用內建憑證。
+policy-CompressionDictionaryTransportEnabled = 開啟或關閉 HTTP 壓縮字典。
 policy-Cookies = 允許或拒絕網站設定 Cookie。
 policy-DisableBuiltinPDFViewer = 停用 { -brand-short-name } 內建的 PDF 閱讀器 PDF.js。
 policy-DisabledCiphers = 停用加密演算法。
@@ -58,6 +59,9 @@ policy-DownloadDirectory = 設定並鎖定下載資料夾。
 policy-EnableTrackingProtection = 開啟或關閉內容封鎖功能，並可選擇鎖定該功能。
 # “lock” means that the user won’t be able to change this setting
 policy-EncryptedMediaExtensions = 開啟或關閉加密媒體擴充功能，並可選擇鎖定該功能。
+policy-ExtensionInstallAllowlist = 使用「*」封鎖所有擴充套件時，可不被封鎖的擴充套件 ID。
+policy-ExtensionInstallBlocklist = 禁止安裝的擴充套件 ID。使用「*」封鎖所有擴充套件。
+policy-ExtensionInstallForcelist = 自動安裝且無法停用或移除的擴充套件 ID。
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.

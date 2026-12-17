@@ -649,6 +649,15 @@ conversation-view-settings-link = Configura la vista conversazione nelle funzion
 conversation-view-callout-description = Raggruppa i messaggi correlati in un’unica conversazione.
 conversation-view-beta-badge = Beta
 conversation-view-try-beta-link = Provala nelle funzionalità beta
+dark-mode-message-body-legend = Dark mode per il corpo del messaggio
+dark-mode-show-messages-checkbox =
+    .label = Mostra i messaggi in modalità scura
+    .accesskey = M
+dark-mode-show-messages-description = Visualizza tutti i messaggi su uno sfondo scuro, anche quando il mittente ha utilizzato colori chiari.
+dark-mode-toggle-button-checkbox =
+    .label = Aggiungi un pulsante di attivazione/disattivazione chiaro e scuro ai messaggi
+    .accesskey = A
+dark-mode-toggle-button-description = Aggiunge un pulsante all’intestazione del messaggio che alterna un messaggio tra chiaro e scuro. L’impostazione sopra rimane la stessa.
 conversation-view-checkbox-label =
     .label = Attiva vista conversazione
     .accesskey = A
@@ -1234,6 +1243,9 @@ no-preview-description = Questo tema non è valido o in questo momento non è di
 chat-variant-label =
     .value = Variante:
     .accesskey = V
+# Please keep the placeholder string short to avoid truncation.
+search-settings-input =
+    .placeholder = Impostazioni di ricerca…
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
 #
@@ -1399,6 +1411,10 @@ accent-color-ink =
 accent-color-teal =
     .label = Verde acqua
 accent-color-disabled-description = Le tonalità di accento non sono disponibili quando è attiva la modalità Contrasto elevato.
+appearance-themes-from-addons-legend = Temi da componenti aggiuntivi
+appearance-find-and-manage-themes-button =
+    .label = Trova e gestisci temi
+    .accesskey = T
 default-message-list-legend = Elenco messaggi
 appearance-view-style-select =
     .value = Seleziona lo stile di visualizzazione:

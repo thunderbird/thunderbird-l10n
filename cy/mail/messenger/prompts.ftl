@@ -1,0 +1,10 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+
+## Confirmation dialog when reloading content that was the result of a form
+## submission.
+
+confirm-repost-message = I ddangos y cynnwys hwn, rhaid i { -brand-short-name } anfon gwybodaeth a fydd yn ailadrodd unrhyw weithred (fel chwiliad neu gadarnhad archeb) a gyflawnwyd ynghynt.
+confirm-repost-resend-button = Ail anfon

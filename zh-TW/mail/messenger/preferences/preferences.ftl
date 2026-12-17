@@ -649,6 +649,15 @@ conversation-view-settings-link = 在「Beta 測試功能」設定對話畫面
 conversation-view-callout-description = 將相關訊息組合成對話。
 conversation-view-beta-badge = Beta 測試版
 conversation-view-try-beta-link = 以 Beta 測試功能試用
+dark-mode-message-body-legend = 郵件內文的暗色模式
+dark-mode-show-messages-checkbox =
+    .label = 以暗色模式顯示訊息
+    .accesskey = 以
+dark-mode-show-messages-description = 以暗色背景顯示每封郵件就算寄件者使用了亮色背景也一樣。
+dark-mode-toggle-button-checkbox =
+    .label = 為訊息加入亮暗色切換按鈕
+    .accesskey = 為
+dark-mode-toggle-button-description = 加入按鈕到訊息標題可切換訊息亮色與暗色。上述設定保持不變。
 conversation-view-checkbox-label =
     .label = 開啟對話畫面
     .accesskey = c
@@ -1234,6 +1243,9 @@ no-preview-description = 此佈景主題無效，或無法使用（停用了附�
 chat-variant-label =
     .value = 設計風格：
     .accesskey = V
+# Please keep the placeholder string short to avoid truncation.
+search-settings-input =
+    .placeholder = 搜尋設定…
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
 #
@@ -1399,6 +1411,10 @@ accent-color-ink =
 accent-color-teal =
     .label = 鴨綠色
 accent-color-disabled-description = 在高對比模式中不支援強調色彩。
+appearance-themes-from-addons-legend = 來自附加元件的佈景主題
+appearance-find-and-manage-themes-button =
+    .label = 尋找與管理佈景主題
+    .accesskey = 尋
 default-message-list-legend = 郵件清單
 appearance-view-style-select =
     .value = 選擇檢視樣式：

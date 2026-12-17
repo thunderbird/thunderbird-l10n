@@ -649,6 +649,15 @@ conversation-view-settings-link = Configurer le Mode conversation dans Fonctionn
 conversation-view-callout-description = Regrouper les messages associés dans une même conversation.
 conversation-view-beta-badge = Bêta
 conversation-view-try-beta-link = Essayez dans les fonctionnalités bêta
+dark-mode-message-body-legend = Mode sombre pour le corps du message
+dark-mode-show-messages-checkbox =
+    .label = Afficher les messages en mode sombre
+    .accesskey = A
+dark-mode-show-messages-description = Afficher tous les messages sur un fond sombre, même lorsque l’expéditeur a utilisé des couleurs claires.
+dark-mode-toggle-button-checkbox =
+    .label = Ajouter un bouton à bascule clair et sombre aux messages
+    .accesskey = A
+dark-mode-toggle-button-description = Ajoute un bouton dans l’en-tête du message qui permet de faire passer un message clair ou sombre. Le paramètre ci-dessus reste le même.
 conversation-view-checkbox-label =
     .label = Activer le mode conversation
     .accesskey = A
@@ -1236,6 +1245,9 @@ no-preview-description = Ce thème n’est plus valide ou est indisponible (modu
 chat-variant-label =
     .value = Variante :
     .accesskey = V
+# Please keep the placeholder string short to avoid truncation.
+search-settings-input =
+    .placeholder = Rechercher dans les paramètres…
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
 #
@@ -1401,6 +1413,10 @@ accent-color-ink =
 accent-color-teal =
     .label = Bleu sarcelle
 accent-color-disabled-description = Les couleurs d’accentuation ne sont pas prises en charge en mode Contraste élevé.
+appearance-themes-from-addons-legend = Thèmes des modules
+appearance-find-and-manage-themes-button =
+    .label = Recherche et gestion de thèmes
+    .accesskey = R
 default-message-list-legend = Liste des messages
 appearance-view-style-select =
     .value = Choisissez le mode d’affichage :

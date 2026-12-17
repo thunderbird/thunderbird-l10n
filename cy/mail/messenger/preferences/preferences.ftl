@@ -649,6 +649,15 @@ conversation-view-settings-link = Ffurfweddu Golwg Sgwrs yn Nodweddion Beta
 conversation-view-callout-description = Grwpio negeseuon cysylltiedig i mewn i sgwrs.
 conversation-view-beta-badge = Beta
 conversation-view-try-beta-link = Rhowch gynnig arni yn Nodweddion Beta
+dark-mode-message-body-legend = Modd tywyll ar gyfer corff neges
+dark-mode-show-messages-checkbox =
+    .label = Dangos negeseuon yn y modd tywyll
+    .accesskey = D
+dark-mode-show-messages-description = Yn arddangos pob neges ar gefndir tywyll, hyd yn oed pan ddefnyddiodd yr anfonwr liwiau golau.
+dark-mode-toggle-button-checkbox =
+    .label = Ychwanegu botwm togl golau a thywyll at negeseuon
+    .accesskey = Y
+dark-mode-toggle-button-description = Yn ychwanegu botwm i bennyn y neges sy'n newid un neges rhwng golau a thywyllwch. Mae'r gosodiad uchod yn aros yr un peth.
 conversation-view-checkbox-label =
     .label = Galluogi golwg sgwrs
     .accesskey = s
@@ -1236,6 +1245,9 @@ no-preview-description = Nid yw'r thema yma'n ddilys nac ar gael ar hyn o bryd (
 chat-variant-label =
     .value = Amrywiad:
     .accesskey = A
+# Please keep the placeholder string short to avoid truncation.
+search-settings-input =
+    .placeholder = Chwilio gosodiadau…
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
 #
@@ -1421,6 +1433,10 @@ accent-color-ink =
 accent-color-teal =
     .label = Gwyrddlas
 accent-color-disabled-description = Dyw lliwiau acennu ddim yn cael eu cefnogi yn y modd Cyferbyniad Uchel.
+appearance-themes-from-addons-legend = Themâu o ychwanegion
+appearance-find-and-manage-themes-button =
+    .label = Dod o hyd i themâu a'u rheoli
+    .accesskey = D
 default-message-list-legend = Rhestr Negeseuon
 appearance-view-style-select =
     .value = Dewis arddull gweld:

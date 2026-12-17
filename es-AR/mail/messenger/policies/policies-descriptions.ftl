@@ -23,6 +23,7 @@ policy-BlockAboutProfiles = Bloquear acceso a la página about:profiles.
 policy-BlockAboutSupport = Bloquear acceso a la página about:support.
 policy-CaptivePortal = Habilitar o deshabilitar el soporte de portal cautivo.
 policy-CertificatesDescription = Agregar certificados o usar los certificados integrados.
+policy-CompressionDictionaryTransportEnabled = Habilitar o deshabilitar los diccionarios de compresión HTTP.
 policy-Cookies = Permitir o denegar que los sitios web guarden cookies.
 policy-DisableBuiltinPDFViewer = Deshabilitar PDF.js, el visor de PDF integrado en { -brand-short-name }.
 policy-DisabledCiphers = Deshabilitar cifrados.
@@ -58,6 +59,9 @@ policy-DownloadDirectory = Establecer y bloquear el directorio de descarga.
 policy-EnableTrackingProtection = Habilitar o deshabilitar el bloqueo de contenido y, opcionalmente, bloquearlo.
 # “lock” means that the user won’t be able to change this setting
 policy-EncryptedMediaExtensions = Habilitar o deshabilitar extensiones de medios cifrados y, opcionalmente, bloquearlos.
+policy-ExtensionInstallAllowlist = IDs de extensiones que están exentas del bloqueo total con “*” en la lista de bloqueo de instalación de extensiones.
+policy-ExtensionInstallBlocklist = IDs de extensiones que no pueden ser instaladas. Use “*” para bloquear todas las extensiones.
+policy-ExtensionInstallForcelist = IDs de extensiones que se instalan automáticamente y no se pueden ser deshabilitadas ni eliminadas.
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.

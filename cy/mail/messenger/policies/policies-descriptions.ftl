@@ -23,6 +23,7 @@ policy-BlockAboutProfiles = Rhwystro mynediad at dudalen about:profiles.
 policy-BlockAboutSupport = Rhwystro mynediad at dudalen about:support.
 policy-CaptivePortal = Galluogi neu analluogi cefnogaeth porth caeth.
 policy-CertificatesDescription = Ychwanegu dystysgrifau neu ddefnyddio dystysgrifau mewnol.
+policy-CompressionDictionaryTransportEnabled = Galluogi neu analluogi geiriaduron cywasgu HTTP.
 policy-Cookies = Caniatáu neu rwystro gwefannau rhag gosod cwcis.
 policy-DisableBuiltinPDFViewer = Analluogi PDF.js, y dangosydd PDF mewnol yn { -brand-short-name }.
 policy-DisabledCiphers = Analluogi seifferau.
@@ -58,6 +59,9 @@ policy-DownloadDirectory = Gosod a chloi'r cyfeiriadur llwytho i lawr.
 policy-EnableTrackingProtection = Galluogi neu analluogi Rhwystro Cynnwys ac o ddewis ei gloi.
 # “lock” means that the user won’t be able to change this setting
 policy-EncryptedMediaExtensions = Galluogi neu analluogi Estyniadau Cyfryngau Amgryptiedig a'i gloi o ddewis.
+policy-ExtensionInstallAllowlist = IDau estyniadau sydd wedi'u heithrio rhag rhwystro pob estyniad gyda “*” yn y rhestr rhwystro gosod estyniad.
+policy-ExtensionInstallBlocklist = IDau estyniadau nad oes modd eu gosod. Defnyddio “*” i rwystro pob estyniad.
+policy-ExtensionInstallForcelist = IDau estyniadau sy'n cael eu gosod yn awtomatig ac nad oes modd eu hanalluogi na'u dileu.
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.

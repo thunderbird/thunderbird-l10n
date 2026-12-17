@@ -736,6 +736,13 @@ attachment-view-attachment-count =
         [one] { $count } pièce jointe
        *[other] { $count } pièces jointes
     }
+# Variables:
+# $count (Number) - Number of additional attachments that will be shown.
+attachment-view-show-more =
+    { $count ->
+        [one] Afficher { $count } pièce jointe supplémentaire
+       *[other] Afficher { $count } plus de pièces jointes
+    }
 
 ## Remote content blocking
 

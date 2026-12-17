@@ -93,6 +93,15 @@ filter-continue-execution = 無法套用篩選條件「{ $filterName }」。您�
 filter-list-backup-message = 程式無法讀取 msgFilterRuless.dat 檔（內含您的篩選條件），您的篩選條件無法作用。程式會備份舊檔案為 rulesbackup.dat，再建立新的檔案。
 filter-invalid-custom-header = 您有某條篩選條件使用了不正確的字元（如「:」、不可列印或非 ASCII 字元。）作為標頭，請編輯您的篩選條件設定檔「msgFilterRules.dat」以移除這些不正確的字元。
 # Variables:
+# $folder (String) - The path of the moved folder within its account.
+# $server (String) - The name of the account containing the moved folder.
+# $errorName (String) - The name of the error, such as NS_ERROR_FILE_ACCESS_DENIED.
+filter-folder-update-failed = 無法更新或儲存 { $server } 上某些與「{ $folder }」相關的篩選條件{ $errorName }。請檢查您的郵件篩選條件。
+# Variables:
+# $folder (String) - The path of the folder within its account, before it was moved to the trash.
+# $server (String) - The name of the account containing the folder.
+filter-folder-moved-to-trash = 由於資料夾已移動至垃圾桶{ $server } 上與「{ $folder }」相關的過濾器已被停用。
+# Variables:
 #   $count - the number items
 filter-count-items = { $count } 個項目
 # Variables:

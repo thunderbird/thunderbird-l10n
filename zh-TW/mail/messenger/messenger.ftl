@@ -712,6 +712,12 @@ ignored-subtheads-feedback =
 # Variables:
 #    $count - the number of attachments
 attachment-view-attachment-count = { $count } 個附件
+# Variables:
+# $count (Number) - Number of additional attachments that will be shown.
+attachment-view-show-more =
+    { $count ->
+       *[other] 顯示另外 { $count } 個附件
+    }
 
 ## Remote content blocking
 

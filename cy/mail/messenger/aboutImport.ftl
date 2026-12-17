@@ -67,6 +67,7 @@ profile-source = Mewnforio o broffil
 profile-source-named = Mewnforio o'r proffil <strong>"{ $profileName }"</strong>
 profile-file-picker-directory = Dewiswch ffolder proffil
 profile-file-picker-archive = Dewiswch ffeil <strong>ZIP</strong>
+profile-file-picker-archive-dialog-title = Dewiswch ffeil ZIP
 profile-file-picker-archive-description = Rhaid i'r ffeil ZIP fod yn llai na 2GB.
 profile-file-picker-archive-title = Dewiswch ffeil ZIP (llai na 2GB)
 items-pane-title2 = Dewiswch beth i'w fewnforio:
@@ -161,10 +162,24 @@ calendar-summary-description = Bydd calendr newydd o'r enw " { $targetCalendar }
 progress-pane-importing2 = Wrthi'n mewnforio… { $progressPercent }
 # $progressPercent (string) - percent formatted progress (for example "10%")
 progress-pane-exporting2 = Wrthi'n allforio… { $progressPercent }
+# $progressPercent (string) - percent formatted progress (for example "10%")
+# $minutesLeft (number) - estimated minutes left, 0 when less than a minute is left
+# $timeLeft (string) - estimated time left, formatted as a duration (for example "5 minutes" or "1 hour, 20 minutes")
+progress-pane-exporting-time-left =
+    { $minutesLeft ->
+        [0] Wrthi'n allforio… { $progressPercent }, llai na munud ar ôl
+        [zero] Wrthi'n allforio… { $progressPercent }, tua { $timeLeft } ar ôl
+        [one] Wrthi'n allforio… { $progressPercent }, tua { $timeLeft } ar ôl
+        [two] Wrthi'n allforio… { $progressPercent }, tua { $timeLeft } ar ôl
+        [few] Wrthi'n allforio… { $progressPercent }, tua { $timeLeft } ar ôl
+        [many] Wrthi'n allforio… { $progressPercent }, tua { $timeLeft } ar ôl
+       *[other] Wrthi'n allforio… { $progressPercent }, tua { $timeLeft } ar ôl
+    }
 progress-pane-finished-desc2 = Gorffen.
 error-pane-title = Gwall
 error-message-zip-file-too-big2 = Mae'r ffeil zip a ddewiswyd yn fwy na 2GB. Echdynnwch hi'n gyntaf, yna ei mewnforio o'r ffolder cafodd ei hechdynnu.
 error-message-extract-zip-file-failed2 = Wedi methu echdynnu'r ffeil zip. Echdynwch hi â llaw, yna ei mewnforio o'r ffolder wedi'i hechdynnu yn lle hynny.
+error-message-zip-file-truncated = Mae'r ffeil ZIP hon wedi'i difrodi. Mae'n fwy na 4 GB, ond fe'i cadwyd heb yr estyniadau sydd eu hangen ar gyfer ffeiliau o'r maint hwnnw, na ddefnyddiodd fersiynau hŷn o { -brand-product-name }. Mewnforio o'r ffolder proffil gwreiddiol yn lle hynny.
 error-message-failed = Methodd y mewnforio yn annisgwyl, efallai y bydd mwy o wybodaeth ar gael yn y Consol Gwallau.
 error-failed-to-parse-ics-file = Heb ganfod unrhyw eitemau i'w mewnforio yn y ffeil.
 error-export-failed = Methodd y mewnforio yn annisgwyl, efallai y bydd rhagor o wybodaeth ar gael yn y Consol Gwallau.
@@ -181,6 +196,7 @@ csv-target-field = Maes llyfr cyfeiriadau
 ## Export tab
 
 export-profile-title = Allforiwch gyfrifon, negeseuon, llyfrau cyfeiriadau, a gosodiadau i ffeil ZIP.
+export-profile-folder-backup-description = Fel arall, crëwch gopi wrth gefn trwy gopïo'r ffolder proffil.
 export-profile-description = Os yw eich proffil presennol yn fwy na 2GB, rydym yn awgrymu eich bod yn gwneud copi wrth gefn ohono ar eich cyfer chi eich hun.
 export-open-profile-folder = Agor ffolder proffil
 export-file-picker2 = Allforio i ffeil ZIP

@@ -85,6 +85,12 @@ account-hub-server-error-text = נא למלא כתובת תקנית
 account-hub-address-book-name-label = שם
 account-hub-address-book-name-error-text = נא למלא שם
 account-hub-advanced-configuration-button = הגדרות מתקדמות
+# Graph Address Book Form Labels
+account-hub-graph-form = חיבור לפנקס כתובות של Microsoft 365
+account-hub-address-book-graph-endpointuri-label = Microsoft Graph URI
+account-hub-address-book-graph-endpointuri-error-text = נא להכניס כתובת חוקית
+account-hub-address-book-graph-username-label = שם משתמש
+account-hub-address-book-graph-username-error-text = נא להכניס שם משתמש
 account-hub-email-setup-ews = הגדרות שרת
 account-hub-exchange-service-url-label = נא להכניס את כתובת האתר של השירות
 account-hub-email-credentials-confirmation = הגדרות חשבון

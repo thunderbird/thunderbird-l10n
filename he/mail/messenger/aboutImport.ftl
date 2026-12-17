@@ -60,6 +60,7 @@ profile-source = ייבוא מפרופיל
 profile-source-named = ייבוא מהפרופיל <strong>"{ $profileName }"</strong>
 profile-file-picker-directory = בחירת תיקיית פרופיל
 profile-file-picker-archive = בחירת קובץ <strong>ZIP</strong>
+profile-file-picker-archive-dialog-title = בחירת קובץ ZIP
 profile-file-picker-archive-description = קובץ ה־ZIP חייב להיות קטן מ־2GB.
 profile-file-picker-archive-title = בחירת קובץ ZIP (קטן מ־2GB)
 items-pane-title2 = נא לבחור בפריטים לייבוא:
@@ -110,6 +111,7 @@ progress-pane-finished-desc2 = הושלם.
 error-pane-title = שגיאה
 error-message-zip-file-too-big2 = קובץ ה־ZIP שנבחר גדול מ־2GB. נא לחלץ אותו קודם, ולאחר מכן לבצע ייבוא מהתיקייה שחולצה במקום זאת.
 error-message-extract-zip-file-failed2 = חילוץ קובץ ה־ZIP נכשל. נא לחלץ אותו באופן ידני, ולאחר מכן לבצע ייבוא מהתיקייה שחולצה במקום זאת.
+error-message-zip-file-truncated = קובץ ה־ZIP הזה פגום. הוא גדול מ־4 ג״ב, אך נשמר ללא הסיומות הנדרשות לקבצים בגודל זה, שגרסאות קודמות של { -brand-product-name } לא השתמשו בהן. יש לייבא במקום זאת מתיקיית הפרופיל המקורית.
 error-message-failed = הייבוא נכשל באופן בלתי צפוי, ייתכן שמידע נוסף זמין במסוף השגיאות.
 error-failed-to-parse-ics-file = לא נמצאו פריטים הניתנים לייבוא בקובץ.
 error-export-failed = הייצוא נכשל באופן בלתי צפוי, ייתכן שמידע נוסף זמין במסוף השגיאות.
@@ -122,6 +124,7 @@ csv-source-field = שדה המקור
 
 ## Export tab
 
+export-profile-folder-backup-description = לחלופין, ניתן ליצור גיבוי על־ידי העתקת תיקיית הפרופיל.
 export-profile-description = אם הפרופיל הנוכחי שלך גדול מ־2GB, אנו ממליצים לך לגבות אותו בעצמך.
 export-open-profile-folder = פתיחת תיקיית הפרופיל
 export-file-picker2 = ייצוא לקובץ ZIP

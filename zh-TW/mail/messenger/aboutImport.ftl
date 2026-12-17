@@ -67,6 +67,7 @@ profile-source = 從設定檔匯入
 profile-source-named = 從設定檔<strong>「{ $profileName }」</strong>匯入
 profile-file-picker-directory = 自行選擇設定檔資料夾
 profile-file-picker-archive = 自行選擇 <strong>ZIP</strong> 檔
+profile-file-picker-archive-dialog-title = 選擇 ZIP 檔
 profile-file-picker-archive-description = ZIP 檔必須小於 2GB。
 profile-file-picker-archive-title = 自行選擇 ZIP 檔（小於 2GB）
 items-pane-title2 = 請選擇要匯入的項目:
@@ -151,10 +152,19 @@ calendar-summary-description = 將建立名為「{ $targetCalendar }」的新行
 progress-pane-importing2 = 匯入中… { $progressPercent }
 # $progressPercent (string) - percent formatted progress (for example "10%")
 progress-pane-exporting2 = 匯出中… { $progressPercent }
+# $progressPercent (string) - percent formatted progress (for example "10%")
+# $minutesLeft (number) - estimated minutes left, 0 when less than a minute is left
+# $timeLeft (string) - estimated time left, formatted as a duration (for example "5 minutes" or "1 hour, 20 minutes")
+progress-pane-exporting-time-left =
+    { $minutesLeft ->
+        [0] 匯出中… { $progressPercent } 剩下不到一分鐘
+       *[other] 匯出中… { $progressPercent }剩下大約 { $timeLeft }
+    }
 progress-pane-finished-desc2 = 完成。
 error-pane-title = 錯誤
 error-message-zip-file-too-big2 = 選擇的 ZIP 檔案大小超過 2GB。請先解壓縮，然後改匯入解壓縮的資料夾。
 error-message-extract-zip-file-failed2 = ZIP 檔解壓縮失敗，請手動解壓縮，並重新匯入解開的資料夾。
+error-message-zip-file-truncated = ZIP 檔已毀損。超過 4 GB 的檔案但儲存的時候卻忽略了該大小檔案的擴充欄位。舊版的 { -brand-product-name } 不使用此功能。請改自原始設定檔資料夾匯入。
 error-message-failed = 發生未預期的匯入失敗，錯誤主控台中可能有更多資訊。
 error-failed-to-parse-ics-file = 檔案中找不到可匯入的項目。
 error-export-failed = 發生未預期的匯出失敗，錯誤主控台中可能有更多資訊。
@@ -171,6 +181,7 @@ csv-target-field = 通訊錄欄位
 ## Export tab
 
 export-profile-title = 將帳號、訊息、通訊錄、設定匯出成 ZIP 檔。
+export-profile-folder-backup-description = 或者您也可以復制設定檔資料夾來備份。
 export-profile-description = 若您目前的設定檔超過 2GB，建議您手動備份。
 export-open-profile-folder = 開啟設定檔目錄
 export-file-picker2 = 匯出成 ZIP 檔
