@@ -67,6 +67,7 @@ profile-source = Z profila importěrowaś
 profile-source-named = Z profila <strong>"{ $profileName }"</strong> importěrowaś
 profile-file-picker-directory = Profilowy zarědnik wubraś
 profile-file-picker-archive = <strong>ZIP</strong>-dataju wubraś
+profile-file-picker-archive-dialog-title = Wubjeŕśo dataju ZIP
 profile-file-picker-archive-description = ZIP-dataja musy mjeńša ako 2 GB byś.
 profile-file-picker-archive-title = Wubjeŕśo ZIP-dataju (mjeńšu ako 2 GB)
 items-pane-title2 = Wubjeŕśo, což ma se importěrowaś:

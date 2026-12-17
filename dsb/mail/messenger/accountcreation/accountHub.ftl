@@ -128,6 +128,12 @@ account-hub-address-book-login-simple-label =
     .label = Jadnore
 account-hub-address-book-search-label = Pytański filter
 account-hub-simple-configuration-button = Jadnora konfiguracija
+# Graph Address Book Form Labels
+account-hub-graph-form = Z adresnikom Microsoft 365 zwězaś
+account-hub-address-book-graph-endpointuri-label = URI Microsoft Graph
+account-hub-address-book-graph-endpointuri-error-text = Pšosym zapódajśo płaśiwy URI
+account-hub-address-book-graph-username-label = Wužywaŕske mě
+account-hub-address-book-graph-username-error-text = Pšosym zapódajśo wužywaŕske mě
 address-book-finding-remote-address-books = Adresniki se pytaju …
 # $url (String) - URL of CardDAV endpoint we don't support.
 address-book-carddav-known-incompatible = { $url } jo znaty za to, až jo inkompatibelny z { -brand-short-name }.
@@ -328,6 +334,10 @@ address-book-add-ldap-icon =
     .alt = Ze zdalonym LDAP-adresnikom zwězaś
 address-book-add-ldap = Nowy LDAP-adresnik
 address-book-add-ldap-description = Ze zdalonym LDAP-adresnikom zwězaś
+address-book-add-graph-icon =
+    .alt = Adresnik Microsoft Graph pśidaś
+address-book-add-graph-button = Adresnik Microsoft Graph pśidaś
+address-book-add-graph-description = Z adresnikom Microsoft Graph zwězaś
 # $addressBooks (Number) - The number of address books that can be synced from existing accounts.
 account-hub-address-book-sync-books-data =
     { $addressBooks ->

@@ -1242,6 +1242,9 @@ no-preview-description = Tuta drasta płaćiwa njeje abo njeje tuchwilu k dispoz
 chat-variant-label =
     .value = Warianta:
     .accesskey = W
+# Please keep the placeholder string short to avoid truncation.
+search-settings-input =
+    .placeholder = Pytanske nastajenja…
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
 #

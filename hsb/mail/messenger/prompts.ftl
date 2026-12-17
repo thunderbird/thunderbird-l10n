@@ -6,4 +6,5 @@
 ## Confirmation dialog when reloading content that was the result of a form
 ## submission.
 
+confirm-repost-message = Zo by tutón wobsah zwobraznił, { -brand-short-name } dyrbi informacije pósłać, kotrež budu akciju wospjetować (na přikład pytanje abo wobkrućenje nadawka), kotraž je so prjedy přewjedła.
 confirm-repost-resend-button = Znowa pósłać

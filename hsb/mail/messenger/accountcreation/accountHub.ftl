@@ -128,6 +128,8 @@ account-hub-address-book-login-simple-label =
     .label = Jednore
 account-hub-address-book-search-label = Pytanski filter
 account-hub-simple-configuration-button = Jednora konfiguracija
+# Graph Address Book Form Labels
+account-hub-graph-form = Z adresnikom Microsoft 365 zwjazać
 account-hub-address-book-graph-endpointuri-label = URI Microsoft Graph
 account-hub-address-book-graph-endpointuri-error-text = Prošu zapodajće płaćiwy URI
 account-hub-address-book-graph-username-label = Wužiwarske mjeno
@@ -332,6 +334,10 @@ address-book-add-ldap-icon =
     .alt = Ze zdalenym LDAP-adresnikom zwjazać
 address-book-add-ldap = Nowy LDAP-adresnik
 address-book-add-ldap-description = Ze zdalenym LDAP-adresnikom zwjazać
+address-book-add-graph-icon =
+    .alt = Adresnik Microsoft Graph přidać
+address-book-add-graph-button = Adresnik Microsoft Graph přidać
+address-book-add-graph-description = Z adresnikom Microsoft Graph zwjazać
 # $addressBooks (Number) - The number of address books that can be synced from existing accounts.
 account-hub-address-book-sync-books-data =
     { $addressBooks ->
