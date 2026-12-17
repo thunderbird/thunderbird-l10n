@@ -180,7 +180,7 @@ account-setup-warning-cleartext = <b>{ $server } </b> neizmanto šifrēšanu.
 account-setup-warning-cleartext-details = Nedroši pasta serveri neizmanto šifrētus savienojumus, lai aizsargātu jūsu paroles un privāto informāciju. Izveidojot savienojumu ar šo serveri, jūs varat atklāt savu paroli un privāto informāciju.
 account-setup-insecure-server-checkbox = Es apzinos riskus.
     .accesskey = a
-account-setup-insecure-description = { -brand-short-name } var ļaut piekļūt jūsu pastam, izmantojot sniegtos iestatījumus. Par šiem savienojumiem jums jāsazinās ar administratoru vai epasta pakalpojumu sniedzēju. Plašāku informāciju skatiet Thunderbird bieži uzdotajos jautājumos.
+account-setup-insecure-description = { -brand-short-name } var ļaut piekļūt Tavam astam ar sniegtajiem iestatījumiem. Tomēr par nepareiziem savienojumiem jāsazinās ar pārvaldītāju vai e-pasta pakalpojuma sniedzēju. Skatīt <a data-l10n-name="thunderbird-faq-link">Thunderbird BUJ</a>, lai iegūtu vairāk informācijas.
 insecure-dialog-cancel-button = Mainīt iestatījumus
     .accesskey = M
 insecure-dialog-confirm-button = Apstiprināt
@@ -196,10 +196,10 @@ exchange-dialog-cancel-button = Atcelt
 
 ## Dismiss account creation dialog
 
-exit-dialog-title = Nav konfigurēts epasta konts
+exit-dialog-title = Nav konfigurēts neviens e-pasta konts
 exit-dialog-description = Vai tiešām atcelt iestatīšanu? { -brand-short-name } joprojām var izmantot bez e-pasta konta, bet daudzas iespējas nebūs pieejamas.
-account-setup-no-account-checkbox = Izmantojiet { -brand-short-name } bez epasta konta
-    .accesskey = b
+account-setup-no-account-checkbox = Izmanto { -brand-short-name } bez e-pasta konta
+    .accesskey = I
 exit-dialog-cancel-button = Turpināt iestatīšanu
     .accesskey = T
 exit-dialog-confirm-button = Iziet no iestatīšanas
@@ -215,7 +215,7 @@ account-setup-confirm-advanced-description = Šis logs tiks aizvērts un tiks iz
 ## Addon installation section
 
 account-setup-addon-install-title = Uzstādīt
-account-setup-addon-install-intro = Trešās puses pievienojumprogramma var ļaut jums piekļūt savam epasta kontam šajā serverī:
+account-setup-addon-install-intro = Trešo pušu papildinājums var ļaut piekļūt savam e-pasta kontam šajā serverī:
 account-setup-addon-no-protocol = Šis e-pasta serveris diemžēl neatbalsta atvērtos protokolus. { account-setup-addon-install-intro }
 
 ## Success view
