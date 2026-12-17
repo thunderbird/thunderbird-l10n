@@ -68,6 +68,15 @@ filter-continue-execution = הפעלת המסנן { $filterName } נכשלה. ה
 filter-list-backup-message = המסננים שלך אינם פועלים משום שלא ניתן לקרוא את הקובץ msgFilterRules.dat, המכיל את המסננים שלך. קובץ msgFilterRules.dat חדש יווצר, וגיבוי של הקובץ המקורי, שיקרא rulesbackup.dat, יווצר באותה ספרייה.
 filter-invalid-custom-header = אחד מן המסננים שלך משתמש בכותרת מותאמת אישית, המכילה תו לא חוקי, כגון ‘:’, תו שאינו ניתן להדפסה, תו שאינו תו ASCII, או תו ASCII בן שמונה סיביות. נא לערוך את הקובץ msgFilterRules.dat, המכיל את המסננים שלך, כדי להסיר תווים בלתי חוקיים מן הכותרות המותאמות אישית שלך.
 # Variables:
+# $folder (String) - The path of the moved folder within its account.
+# $server (String) - The name of the account containing the moved folder.
+# $errorName (String) - The name of the error, such as NS_ERROR_FILE_ACCESS_DENIED.
+filter-folder-update-failed = לא ניתן היה לעדכן או לשמור חלק מהמסננים המשויכים ל־״{ $folder }״ ב־{ $server } ({ $errorName }). נא לבדוק את מסנני ההודעות שלך.
+# Variables:
+# $folder (String) - The path of the folder within its account, before it was moved to the trash.
+# $server (String) - The name of the account containing the folder.
+filter-folder-moved-to-trash = מסננים המשויכים ל־״{ $folder }״ ב־{ $server } הושבתו מכיוון שהתיקייה הועברה לאשפה.
+# Variables:
 #   $count - the number items
 filter-count-items =
     { $count ->

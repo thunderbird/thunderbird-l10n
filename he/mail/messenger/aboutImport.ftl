@@ -107,6 +107,14 @@ calendar-summary-description = ייווצר לוח שנה חדש בשם ״{ $tar
 progress-pane-importing2 = בתהליך ייבוא… { $progressPercent }
 # $progressPercent (string) - percent formatted progress (for example "10%")
 progress-pane-exporting2 = בתהליך ייצוא… { $progressPercent }
+# $progressPercent (string) - percent formatted progress (for example "10%")
+# $minutesLeft (number) - estimated minutes left, 0 when less than a minute is left
+# $timeLeft (string) - estimated time left, formatted as a duration (for example "5 minutes" or "1 hour, 20 minutes")
+progress-pane-exporting-time-left =
+    { $minutesLeft ->
+        [0] בתהליך ייצוא… { $progressPercent }, נשארה עוד דקה אחת
+       *[other] בתהליך ייצוא… { $progressPercent }, נשארו עוד { $timeLeft }
+    }
 progress-pane-finished-desc2 = הושלם.
 error-pane-title = שגיאה
 error-message-zip-file-too-big2 = קובץ ה־ZIP שנבחר גדול מ־2GB. נא לחלץ אותו קודם, ולאחר מכן לבצע ייבוא מהתיקייה שחולצה במקום זאת.

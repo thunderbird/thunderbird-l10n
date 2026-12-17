@@ -23,6 +23,7 @@ policy-BlockAboutProfiles = חסימת הגישה לעמוד about:profiles.
 policy-BlockAboutSupport = חסימת הגישה לעמוד about:support.
 policy-CaptivePortal = הפעלה או השבתה של תמיכה ב־Captive Portal.
 policy-CertificatesDescription = הוספת אישורים או שימוש באישורים מובנים.
+policy-CompressionDictionaryTransportEnabled = הפעלה או השבתה של ספריות דחיסה של HTTP.
 policy-Cookies = לאשר או לסרב להגדרת עוגיות מאתרים.
 policy-DefaultDownloadDirectory = הגדרת תיקיית ההורדות ברירת המחדל.
 policy-DisableAppUpdate = למנוע מ־{ -brand-short-name } להתעדכן.
@@ -41,6 +42,9 @@ policy-DNSOverHTTPS = הגדרת DNS על גבי HTTPS.
 policy-DownloadDirectory = הגדרה ונעילה של תיקיית ההורדה.
 # “lock” means that the user won’t be able to change this setting
 policy-EnableTrackingProtection = הפעלה או השבתה של חסימת תוכן עם אפשרות לנעול את הבחירה.
+policy-ExtensionInstallAllowlist = מזהי הרחבות הפטורים מחסימת כל ההרחבות המסומנים ב־״*״ ברשימת החסימות של התקנת ההרחבות.
+policy-ExtensionInstallBlocklist = מזהי הרחבות שלא ניתנים להתקנה. יש להשתמש ב־״*״ כדי לחסום את כל ההרחבות.
+policy-ExtensionInstallForcelist = מזהי הרחבות המותקנים באופן אוטומטי ולא ניתן להשבית או להסיר אותם.
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.

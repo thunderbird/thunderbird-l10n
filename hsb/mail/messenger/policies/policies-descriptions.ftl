@@ -23,6 +23,7 @@ policy-BlockAboutProfiles = Přistup k stronje about:profiles blokować.
 policy-BlockAboutSupport = Přistup k stronje about:support blokować.
 policy-CaptivePortal = Podpěru za předstrony zmóžnić abo znjemóžnić.
 policy-CertificatesDescription = Certifikaty přidać abo zatwarjene certifikaty wužiwać.
+policy-CompressionDictionaryTransportEnabled = Słowniki za kompresiju HTTP zmóžnić abo znjemóžnić
 policy-Cookies = Websydłam dowolić abo zakazać, placki nastajić.
 policy-DisableBuiltinPDFViewer = PDF.js znjemóžnić, zatwarjeny PDF-wobhladowak w { -brand-short-name }.
 policy-DisabledCiphers = Šifry znjemóžnić.
@@ -58,6 +59,9 @@ policy-DownloadDirectory = Sćehnjenski zapis nastajić a zawrěć.
 policy-EnableTrackingProtection = Blokowanje wobsaha zmóžnić abo znjemóžnić a na přeco zawrěć.
 # “lock” means that the user won’t be able to change this setting
 policy-EncryptedMediaExtensions = Encrypted Media Extensions zmóžnić abo znjemóžnić a je na přeće zawrěć.
+policy-ExtensionInstallAllowlist = ID rozšěrjenjow, kotrež su wot blokowanja wšěch rozšěrjenjow přez „*“ w lisćinje blokowanjow za instalowanje rozšěrjenjow wuwzate.
+policy-ExtensionInstallBlocklist = ID rozšěrjenjow, kotrež njedadźa so instalować. Wužiwajće „*“, zo byšće wšě rozšěrjenja blokował.
+policy-ExtensionInstallForcelist = ID rozšěrjenjow, kotrež su so awtomatisce instalowali a njedadźa so znjemóžnić abo wotstronić.
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.

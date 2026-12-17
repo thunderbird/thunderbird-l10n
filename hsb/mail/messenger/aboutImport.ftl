@@ -67,6 +67,7 @@ profile-source = Z profila importować
 profile-source-named = Z profila <strong>"{ $profileName }"</strong> importować
 profile-file-picker-directory = Profilowy rjadowak wubrać
 profile-file-picker-archive = <strong>ZIP</strong>-dataju wubrać
+profile-file-picker-archive-dialog-title = Wubjerće dataju ZIP
 profile-file-picker-archive-description = ZIP-dataja dyrbi mjeńša hač 2 GB być.
 profile-file-picker-archive-title = Wubjerće ZIP-dataju (mjeńšu hač 2 GB)
 items-pane-title2 = Wubjerće, štož ma so importować:

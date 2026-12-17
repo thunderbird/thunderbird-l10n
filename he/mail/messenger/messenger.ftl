@@ -258,6 +258,13 @@ attachment-view-attachment-count =
         [one] קובץ אחד מצורף
        *[other] { $count } קבצים מצורפים
     }
+# Variables:
+# $count (Number) - Number of additional attachments that will be shown.
+attachment-view-show-more =
+    { $count ->
+        [one] הצגת קובץ מצורף אחד נוסף
+       *[other] הצגת { $count } קבצים מצורפים נוספים
+    }
 
 ## Remote content blocking
 

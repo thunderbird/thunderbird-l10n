@@ -338,6 +338,15 @@ condensed-addresses-label =
     .accesskey = צ
 conversation-view-settings-link = הגדרת תצורה של תצוגת שיחה בתכונות Beta
 conversation-view-beta-badge = Beta
+dark-mode-message-body-legend = מצב כהה לגוף ההודעה
+dark-mode-show-messages-checkbox =
+    .label = הצגת הודעות במצב כהה
+    .accesskey = כ
+dark-mode-show-messages-description = הצגת כל הודעה על רקע כהה, גם כאשר השולח השתמש בצבעים בהירים.
+dark-mode-toggle-button-checkbox =
+    .label = הוספת כפתור למעבר בין מצב בהיר וכהה להודעות
+    .accesskey = מ
+dark-mode-toggle-button-description = מוסיף כפתור לכותרת ההודעה שמעביר הודעה אחת בין מצב בהיר לכהה. ההגדרה לעיל נשארת זהה.
 new-calendar-dialog-settings-link = הגדרת תצורה של תיבת דו־שיח חדשה לאירועי לוח שנה בתכונות Beta
 
 ## Compose Tab
@@ -570,6 +579,9 @@ no-preview-label = אין תצוגה מקדימה זמינה
 chat-variant-label =
     .value = הגוון:
     .accesskey = ג
+# Please keep the placeholder string short to avoid truncation.
+search-settings-input =
+    .placeholder = חיפוש בהגדרות…
 chat-theme-preview-default =
     .label = בררת מחדל
 chat-theme-preview-nick-1 = יסמין
@@ -583,3 +595,10 @@ chat-theme-preview-message-3 = עושה ניסוי עם { -brand-short-name }! ;
 ## Settings UI Search Results
 
 search-results-help-link = לעזרה נוספת, נא לפנות אל <a data-l10n-name="url">אתר התמיכה של { -brand-short-name }</a>
+
+## Appearance Tab
+
+appearance-themes-from-addons-legend = ערכות נושא מהתוספות
+appearance-find-and-manage-themes-button =
+    .label = חיפוש וניהול ערכות נושא
+    .accesskey = ח

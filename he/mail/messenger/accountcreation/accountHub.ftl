@@ -91,6 +91,7 @@ account-hub-address-book-graph-endpointuri-label = Microsoft Graph URI
 account-hub-address-book-graph-endpointuri-error-text = נא להכניס כתובת חוקית
 account-hub-address-book-graph-username-label = שם משתמש
 account-hub-address-book-graph-username-error-text = נא להכניס שם משתמש
+account-hub-address-book-graph-creation-error = אירעה שגיאה ביצירת חשבון Microsoft Graph.
 account-hub-email-setup-ews = הגדרות שרת
 account-hub-exchange-service-url-label = נא להכניס את כתובת האתר של השירות
 account-hub-email-credentials-confirmation = הגדרות חשבון
@@ -166,6 +167,10 @@ address-book-add-remote-carddav-description = חיבור לספר כתובות �
 address-book-add-ldap-icon2 =
     .alt = הוספת ספר כתובות של LDAP
 address-book-add-ldap-button = הוספת ספר כתובות של LDAP
+address-book-add-graph-icon =
+    .alt = הוספת פנקס כתובות של Microsoft Graph
+address-book-add-graph-button = הוספת פנקס כתובות של Microsoft Graph
+address-book-add-graph-description = חיבור לפנקס כתובות של Microsoft Graph
 
 ## Exchange Type Manual Config Step
 
