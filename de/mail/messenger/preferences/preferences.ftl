@@ -649,6 +649,15 @@ conversation-view-settings-link = Konversationsansicht in Beta-Funktionen konfig
 conversation-view-callout-description = Zusammengehörige Nachrichten zu einer Konversation bündeln.
 conversation-view-beta-badge = Beta
 conversation-view-try-beta-link = Unter Beta-Funktionen ausprobieren
+dark-mode-message-body-legend = Nachrichtentext im Dunkelmodus
+dark-mode-show-messages-checkbox =
+    .label = Nachrichten im Dunkelmodus anzeigen
+    .accesskey = d
+dark-mode-show-messages-description = Zeigt alle Nachrichten vor einem dunklen Hintergrund an, selbst wenn der Absender helle Farben verwendet hat.
+dark-mode-toggle-button-checkbox =
+    .label = Schaltfläche zum Umschalten zwischen Hell und Dunkel zu Nachrichten hinzufügen
+    .accesskey = m
+dark-mode-toggle-button-description = Fügt der Nachrichtenkopfzeile eine Schaltfläche hinzu, mit der eine einzelne Nachricht zwischen Hell und Dunkel umgeschaltet werden kann. Die Einstellung oben bleibt unverändert.
 conversation-view-checkbox-label =
     .label = Themenansicht aktivieren
     .accesskey = T
@@ -1240,6 +1249,9 @@ no-preview-description = Dieses Theme ist ungültig oder derzeit nicht verfügba
 chat-variant-label =
     .value = Variante:
     .accesskey = V
+# Please keep the placeholder string short to avoid truncation.
+search-settings-input =
+    .placeholder = Sucheinstellungen…
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
 #
@@ -1409,6 +1421,10 @@ accent-color-ink =
 accent-color-teal =
     .label = Türkisblau
 accent-color-disabled-description = Akzentfarben werden im Modus „Hoher Kontrast“ nicht unterstützt.
+appearance-themes-from-addons-legend = Add-on-Themes
+appearance-find-and-manage-themes-button =
+    .label = Themes finden und verwalten
+    .accesskey = f
 default-message-list-legend = Nachrichtenliste
 appearance-view-style-select =
     .value = Darstellungsart auswählen:

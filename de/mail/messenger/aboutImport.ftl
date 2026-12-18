@@ -154,10 +154,20 @@ calendar-summary-description = Es wird ein Kalender mit dem Namen "{ $targetCale
 progress-pane-importing2 = Import wird durchgeführt… { $progressPercent }
 # $progressPercent (string) - percent formatted progress (for example "10%")
 progress-pane-exporting2 = Export wird durchgeführt… { $progressPercent }
+# $progressPercent (string) - percent formatted progress (for example "10%")
+# $minutesLeft (number) - estimated minutes left, 0 when less than a minute is left
+# $timeLeft (string) - estimated time left, formatted as a duration (for example "5 minutes" or "1 hour, 20 minutes")
+progress-pane-exporting-time-left =
+    { $minutesLeft ->
+        [0] Export läuft… { $progressPercent }, noch weniger als eine Minute
+        [one] Export läuft… { $progressPercent }, noch etwa { $timeLeft }
+       *[other] Export läuft… { $progressPercent }, noch etwa { $timeLeft }
+    }
 progress-pane-finished-desc2 = Fertig
 error-pane-title = Fehler
 error-message-zip-file-too-big2 = Die ausgewählte .zip-Datei ist größer als 2 GB. Entpacken Sie diese zuerst und importieren Sie anschließend den entpackten Ordner.
 error-message-extract-zip-file-failed2 = Fehler beim Entpacken der .zip-Datei. Entpacken Sie diese erst und importieren Sie anschließend den entpackten Ordner.
+error-message-zip-file-truncated = Diese ZIP-Datei ist beschädigt. Sie ist größer als 4 GB, wurde jedoch ohne die für Dateien dieser Größe erforderlichen Erweiterungen gespeichert, da ältere Versionen von { -brand-product-name } diese nicht unterstützten. Importieren Sie stattdessen aus dem ursprünglichen Profilordner.
 error-message-failed = Der Import schlug unerwartet fehl. Weitere Informationen in der Fehlerkonsole.
 error-failed-to-parse-ics-file = Keine importierbaren Einträge in der Kalenderdatei erkannt.
 error-export-failed = Der Export schlug unerwartet fehl. Weitere Informationen in der Fehlerkonsole.
@@ -174,6 +184,7 @@ csv-target-field = Adressbuchfeld
 ## Export tab
 
 export-profile-title = Konten, Nachrichten, Adressbücher und Einstellungen in eine .zip-Datei exportieren
+export-profile-folder-backup-description = Alternativ lässt sich durch Kopieren des Profilordners eine Sicherung erstellen.
 export-profile-description = Falls Ihr Profilordner größer als 2 GB ist, wird das manuelle Erstellen der Sicherheitskopie empfohlen.
 export-open-profile-folder = Profilordner öffnen
 export-file-picker2 = In ZIP-Datei exportieren

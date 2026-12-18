@@ -733,6 +733,13 @@ attachment-view-attachment-count =
         [one] { $count } Anhang
        *[other] { $count } Anhänge
     }
+# Variables:
+# $count (Number) - Number of additional attachments that will be shown.
+attachment-view-show-more =
+    { $count ->
+        [one] { $count } weiteren Anhang anzeigen
+       *[other] { $count } weitere Anhänge anzeigen
+    }
 
 ## Remote content blocking
 

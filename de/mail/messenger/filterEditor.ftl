@@ -98,6 +98,15 @@ filter-continue-execution = Anwenden des Filters { $filterName } fehlgeschlagen.
 filter-list-backup-message = Ihre Filter funktionieren nicht, weil die Datei msgFilterRules.dat, die Ihre Filter enthält, nicht gelesen werden konnte. Eine neue Datei msgFilterRules.dat wird erstellt und ein Backup der alten Datei mit dem Namen rulesbackup.dat wird im gleichen Ordner erstellt.
 filter-invalid-custom-header = Einer Ihrer Filter verwendet eine benutzerdefinierte Kopfzeile, die ein ungültiges Zeichen wie ':' enthält, ein nicht druckbares Zeichen, ein Nicht-ASCII-Zeichen oder ein 8-Bit-ASCII-Zeichen. Bitte bearbeiten Sie die Datei msgFilterRules.dat, die Ihre Filter enthält, um ungültige Zeichen aus Ihren benutzerdefinierten Kopfzeilen zu entfernen.
 # Variables:
+# $folder (String) - The path of the moved folder within its account.
+# $server (String) - The name of the account containing the moved folder.
+# $errorName (String) - The name of the error, such as NS_ERROR_FILE_ACCESS_DENIED.
+filter-folder-update-failed = Einige mit „{ $folder }“ auf { $server } verknüpfte Filter konnten nicht aktualisiert oder gespeichert werden ({ $errorName }). Überprüfen Sie Ihre Nachrichtenfilter.
+# Variables:
+# $folder (String) - The path of the folder within its account, before it was moved to the trash.
+# $server (String) - The name of the account containing the folder.
+filter-folder-moved-to-trash = Die mit „{ $folder }“ auf { $server } verknüpften Filter wurden deaktiviert, da der Ordner in den Papierkorb verschoben wurde.
+# Variables:
 #   $count - the number items
 filter-count-items =
     { $count ->
