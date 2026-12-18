@@ -67,7 +67,7 @@ profile-source = Importer depuis un profil
 profile-source-named = Importer depuis le profil <strong>« { $profileName } »</strong>
 profile-file-picker-directory = Choisir un dossier de profil
 profile-file-picker-archive = Choisissez un fichier <strong>ZIP</strong>
-profile-file-picker-archive-dialog-title = Choisir un fichier ZIP
+profile-file-picker-archive-dialog-title = Sélectionner un fichier ZIP
 profile-file-picker-archive-description = Le fichier ZIP doit être inférieur à 2 Go.
 profile-file-picker-archive-title = Choisissez un fichier ZIP (inférieur à 2 Go)
 items-pane-title2 = Choisissez ce que vous souhaitez importer :
@@ -159,15 +159,14 @@ progress-pane-exporting2 = Exportation… { $progressPercent }
 # $timeLeft (string) - estimated time left, formatted as a duration (for example "5 minutes" or "1 hour, 20 minutes")
 progress-pane-exporting-time-left =
     { $minutesLeft ->
-        [0] Exportation… { $progressPercent }, moins d’une minute
-        [one] Exportation… { $progressPercent }, il reste environ { $timeLeft }
+        [0] Exportation… { $progressPercent }, il reste moins d’une minute
        *[other] Exportation… { $progressPercent }, il reste environ { $timeLeft }
     }
 progress-pane-finished-desc2 = Terminé.
 error-pane-title = Erreur
 error-message-zip-file-too-big2 = La taille du fichier ZIP sélectionné est supérieure à 2 Go. Veuillez d’abord l’extraire, puis importer les données à partir du dossier d’extraction.
 error-message-extract-zip-file-failed2 = Échec de l’extraction du fichier ZIP. Veuillez plutôt l’extraire manuellement, puis l’importer depuis le dossier extrait.
-error-message-zip-file-truncated = Ce fichier ZIP est endommagé. Il est supérieur à 4 Go, mais était enregistré sans les extensions nécessaires pour les fichiers de cette taille, que les anciennes versions de { -brand-product-name } n’utilisaient pas. Importer plutôt à partir du dossier du profil d’origine.
+error-message-zip-file-truncated = Ce fichier ZIP est endommagé. Sa taille dépasse 4 Go, mais il a été enregistré sans les extensions requises pour les fichiers de cette taille, qui n’étaient pas prises en charge par les anciennes versions de { -brand-product-name }. Importez plutôt les données depuis le dossier du profil d’origine.
 error-message-failed = L’importation a échoué de manière inattendue, des informations supplémentaires peuvent être disponibles dans la console d’erreurs.
 error-failed-to-parse-ics-file = Aucun élément importable trouvé dans le fichier.
 error-export-failed = L’exportation a échoué de manière inattendue, des informations supplémentaires peuvent être disponibles dans la console d’erreurs.
