@@ -129,7 +129,7 @@ account-hub-address-book-login-simple-label =
 account-hub-address-book-search-label = Filtro de búsqueda
 account-hub-simple-configuration-button = Configuración simple
 # Graph Address Book Form Labels
-account-hub-graph-form = Conectarse a una libreta de direcciones de Microsoft 365
+account-hub-graph-form = Conectar a una libreta de direcciones de Microsoft 365
 account-hub-address-book-graph-endpointuri-label = URI de Microsoft Graph
 account-hub-address-book-graph-endpointuri-error-text = Ingrese una URI válida
 account-hub-address-book-graph-username-label = Nombre de usuario
@@ -336,7 +336,7 @@ address-book-add-ldap-description = Conectar a una libreta de direcciones LDAP r
 address-book-add-graph-icon =
     .alt = Agregar una libreta de direcciones de Microsoft Graph
 address-book-add-graph-button = Agregar libreta de direcciones de Microsoft Graph
-address-book-add-graph-description = Conectarse a una libreta de direcciones de Microsoft Graph
+address-book-add-graph-description = Conectar a una libreta de direcciones de Microsoft Graph
 # $addressBooks (Number) - The number of address books that can be synced from existing accounts.
 account-hub-address-book-sync-books-data =
     { $addressBooks ->

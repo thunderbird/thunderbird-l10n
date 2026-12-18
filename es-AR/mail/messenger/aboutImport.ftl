@@ -160,14 +160,14 @@ progress-pane-exporting2 = Exportando… { $progressPercent }
 progress-pane-exporting-time-left =
     { $minutesLeft ->
         [0] Exportando… { $progressPercent }, queda menos de un minuto
-        [one] Exportando… { $progressPercent }, quedan alrededor de { $timeLeft }
+        [one] Exportando… { $progressPercent }, queda alrededor de { $timeLeft }
        *[other] Exportando… { $progressPercent }, quedan alrededor de { $timeLeft }
     }
 progress-pane-finished-desc2 = Completo.
 error-pane-title = Error
 error-message-zip-file-too-big2 = El archivo ZIP seleccionado tiene más de 2 GB. Primero extráigalo, luego impórtelo desde la carpeta extraída.
 error-message-extract-zip-file-failed2 = No se pudo extraer el archivo ZIP. Extráigalo manualmente, luego impórtelo desde la carpeta extraída.
-error-message-zip-file-truncated = Este archivo ZIP está dañado. Pesa más de 4 GB, pero se guardó sin las extensiones necesarias para archivos de ese tamaño, que no usaban las versiones anteriores de { -brand-product-name }. Importar desde la carpeta del perfil original en su lugar.
+error-message-zip-file-truncated = Este archivo ZIP está dañado. Pesa más de 4 GB, pero se guardó sin las extensiones necesarias para archivos de ese tamaño, que no usaban las versiones anteriores de { -brand-product-name }. Hay que importar desde la carpeta del perfil original en su lugar.
 error-message-failed = La importación falló inesperadamente, puede haber más información disponible en la consola de errores.
 error-failed-to-parse-ics-file = No se encontraron elementos importables en el archivo.
 error-export-failed = La exportación falló inesperadamente, puede haber más información disponible en la consola de errores.

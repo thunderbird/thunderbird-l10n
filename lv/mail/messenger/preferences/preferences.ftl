@@ -645,6 +645,15 @@ conversation-view-settings-link = Sarunu skata konfigurēšana Beta iespējās
 conversation-view-callout-description = Apkopo saistītus ziņojumus sarunā!
 conversation-view-beta-badge = Beta
 conversation-view-try-beta-link = Izmēģini to beta iespējās
+dark-mode-message-body-legend = Ziņojuma pamatteksta tumšais režīms
+dark-mode-show-messages-checkbox =
+    .label = Rādīt ziņojumus tumšajā režīmā
+    .accesskey = t
+dark-mode-show-messages-description = Parāda katru ziņojumu uz tumša fona, pat ja sūtītājs izmantoja gaišas krāsas.
+dark-mode-toggle-button-checkbox =
+    .label = Ziņojumiem pievienot gaišas un tumšas krāsas pārslēgšanas pogu
+    .accesskey = m
+dark-mode-toggle-button-description = Ziņojuma galvenē pievieno pogu, kas pārslēdz ziņojumu starp gaišu un tumšu krāsu. Iepriekš minētais iestatījums paliek nemainīgs.
 conversation-view-checkbox-label =
     .label = Iespējot sarunu skatu
     .accesskey = r
@@ -1237,6 +1246,9 @@ no-preview-description = Šī tēma nav derīga vai pašlaik nav pieejama (atsp�
 chat-variant-label =
     .value = Variants:
     .accesskey = V
+# Please keep the placeholder string short to avoid truncation.
+search-settings-input =
+    .placeholder = Meklēšanas iestatījumi…
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
 #
@@ -1410,6 +1422,10 @@ accent-color-ink =
 accent-color-teal =
     .label = Zilganzaļa
 accent-color-disabled-description = Akcenta krāsas netiek atbalstītas augsta kontrasta režīmā.
+appearance-themes-from-addons-legend = Motīvi no papildinājumiem
+appearance-find-and-manage-themes-button =
+    .label = Atrast un pārvaldīt motīvus
+    .accesskey = p
 default-message-list-legend = Vēstuļu saraksts
 appearance-view-style-select =
     .value = Izvēlieties skata stilu:

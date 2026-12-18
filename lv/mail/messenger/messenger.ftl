@@ -746,6 +746,14 @@ attachment-view-attachment-count =
         [one] { $count } pielikums
        *[other] { $count } pielikumi
     }
+# Variables:
+# $count (Number) - Number of additional attachments that will be shown.
+attachment-view-show-more =
+    { $count ->
+        [one] Rādīt vēl { $count } pielikumu
+        [zero] Rādīt vēl { $count } pielikumus
+       *[other] Rādīt vēl { $count } pielikumus
+    }
 
 ## Remote content blocking
 
