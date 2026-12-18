@@ -59,9 +59,9 @@ policy-DownloadDirectory = Iestatīt un noslēgt lejuplādes mapi.
 policy-EnableTrackingProtection = Iespējot vai atspējot satura aizturēšanu un pēc izvēles to noslēgt.
 # “lock” means that the user won’t be able to change this setting
 policy-EncryptedMediaExtensions = Ieslēgt vai atslēgt šifrētos multivides paplašinājumus un pēc izvēles tos noslēgt.
-policy-ExtensionInstallAllowlist = Paplašinājumu ID, kas ir atbrīvoti no visu paplašinājumu bloķēšanas ar zvaigznīti (“*”) paplašinājumu instalēšanas bloķēšanas sarakstā.
-policy-ExtensionInstallBlocklist = Paplašinājumu ID, kurus nevar instalēt. Izmantojiet “*”, lai bloķētu visus paplašinājumus.
-policy-ExtensionInstallForcelist = Automātiski instalējamo paplašinājumu ID, kurus nevar atspējot vai noņemt.
+policy-ExtensionInstallAllowlist = Paplašinājumu, kuri ir izņēmums visu paplašinājumu liegšanā ar “*” paplašinājumu izstādīšanas liegumu sarakstā, ID.
+policy-ExtensionInstallBlocklist = Paplašinājumu, kurus nedrīkst uzstādīt, ID. Izmantot “*”, lai liegtu visus paplašinājumus.
+policy-ExtensionInstallForcelist = Paplašinājumu, kuri ir automātiski uzstādīti un kurus nevar atspējot vai noņemt, ID
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.

@@ -7,4 +7,4 @@
 ## submission.
 
 confirm-repost-message = Lai parādītu šo saturu, { -brand-short-name } ir jānosūta informācija, kas atkārtos jebkuru iepriekš veikto darbību (piemēram, meklēšanu vai pasūtījuma apstiprināšanu).
-confirm-repost-resend-button = Sūtīt vēlreiz
+confirm-repost-resend-button = Nosūtīt atkārtoti
