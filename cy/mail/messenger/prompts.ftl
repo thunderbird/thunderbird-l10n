@@ -6,5 +6,5 @@
 ## Confirmation dialog when reloading content that was the result of a form
 ## submission.
 
-confirm-repost-message = I ddangos y cynnwys hwn, rhaid i { -brand-short-name } anfon gwybodaeth a fydd yn ailadrodd unrhyw weithred (fel chwiliad neu gadarnhad archeb) a gyflawnwyd ynghynt.
+confirm-repost-message = I ddangos y cynnwys hwn, rhaid i { -brand-short-name } anfon gwybodaeth fydd yn ailadrodd unrhyw weithred (fel chwilio neu gadarnhad archeb) wedi'i gyflawni ynghynt.
 confirm-repost-resend-button = Ail anfon

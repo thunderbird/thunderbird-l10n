@@ -798,7 +798,7 @@ attachment-view-attachment-count =
 attachment-view-show-more =
     { $count ->
         [one] Dangos { $count } atodiad arall
-        [zero] Dangos { $count } atodiad arall
+        [zero] Dangos { $count } atodiadau eraill
         [two] Dangos { $count } atodiad arall
         [few] Dangos { $count } atodiad arall
         [many] Dangos { $count } atodiad arall

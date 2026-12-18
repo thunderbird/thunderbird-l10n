@@ -109,7 +109,7 @@ filter-invalid-custom-header = Mae un o'ch hidlwyr yn defnyddio pennyn cyfaddas 
 # $folder (String) - The path of the moved folder within its account.
 # $server (String) - The name of the account containing the moved folder.
 # $errorName (String) - The name of the error, such as NS_ERROR_FILE_ACCESS_DENIED.
-filter-folder-update-failed = Nid oedd modd diweddaru na chadw rhai hidlyddion sy'n gysylltiedig â "{ $folder }" ar { $server } ({ $errorName }). Gwiriwch eich hidlyddion neges.
+filter-folder-update-failed = Doedd dim modd diweddaru na chadw rhai hidlyddion sy'n gysylltiedig â "{ $folder }" ar { $server } ({ $errorName }). Gwiriwch eich hidlyddion neges.
 # Variables:
 # $folder (String) - The path of the folder within its account, before it was moved to the trash.
 # $server (String) - The name of the account containing the folder.

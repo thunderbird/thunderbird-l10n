@@ -130,7 +130,7 @@ account-hub-address-book-search-label = Hidlydd chwilio
 account-hub-simple-configuration-button = Ffurfweddiad Syml
 # Graph Address Book Form Labels
 account-hub-graph-form = Cysylltwch â llyfr cyfeiriadau Microsoft 365
-account-hub-address-book-graph-endpointuri-label = Microsoft Graff URI
+account-hub-address-book-graph-endpointuri-label = URI Microsoft Graff
 account-hub-address-book-graph-endpointuri-error-text = Rhowch URI dilys
 account-hub-address-book-graph-username-label = Enw Defnyddiwr
 account-hub-address-book-graph-username-error-text = Rhowch enw defnyddiwr

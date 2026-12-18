@@ -12,7 +12,7 @@ oauth-reauthorize-title = Ail awdurdodi mynediad
 oauth-reauthorize-description = Mae { $hostname } angen i chi gadarnhau mynediad eto er mwyn parhau i gydweddu â'ch cyfrif. Enw defnyddiwr: { $username }
 # Status bar message while signing in in the external browser.
 # $username (String) - The username of the account, usually an email address.
-oauth-waiting-for-browser = Aros i chi fewngofnodi i { $username } yn eich porwr…
+oauth-waiting-for-browser = Yn aros i chi fewngofnodi i { $username } yn eich porwr…
 # $username (String) - The username of the account, usually an email address.
 oauth-signed-in = Wedi mewngofnodi i { $username }
 # $username (String) - The username of the account, usually an email address.

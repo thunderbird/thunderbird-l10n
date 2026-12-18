@@ -7,4 +7,4 @@
 ## generic neterror-short-desc-* messages from toolkit/neterror/netError.ftl
 ## for errors that can also occur outside of web content.
 
-mail-neterror-short-desc-net-offline = Mae { -brand-short-name } yn y modd all-lein ar hyn o bryd ac nid yw'n gallu cysylltu â'r rhyngrwyd.
+mail-neterror-short-desc-net-offline = Mae { -brand-short-name } yn y modd all-lein ar hyn o bryd a does dim modd cysylltu â'r rhyngrwyd.
