@@ -134,6 +134,7 @@ account-hub-address-book-graph-endpointuri-label = URI Microsoft Graph
 account-hub-address-book-graph-endpointuri-error-text = Pšosym zapódajśo płaśiwy URI
 account-hub-address-book-graph-username-label = Wužywaŕske mě
 account-hub-address-book-graph-username-error-text = Pšosym zapódajśo wužywaŕske mě
+account-hub-address-book-graph-creation-error = Pśi napóranju konta Microsoft Graph jo zmólka nastała.
 address-book-finding-remote-address-books = Adresniki se pytaju …
 # $url (String) - URL of CardDAV endpoint we don't support.
 address-book-carddav-known-incompatible = { $url } jo znaty za to, až jo inkompatibelny z { -brand-short-name }.

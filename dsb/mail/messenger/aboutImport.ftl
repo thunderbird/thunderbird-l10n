@@ -178,6 +178,7 @@ csv-target-field = Pólo adresnika
 ## Export tab
 
 export-profile-title = Konta, powěsći, adresniki a nastajenja do ZIP-dataje eksportěrowaś.
+export-profile-folder-backup-description = Abo napórajośo zawěsćenje pśez kopěrowanje profilowego zarědnika.
 export-profile-description = Jolic waš aktualny profil jo wětšy ako 2 GB, naraźujomy, až jen zawěsćujośo.
 export-open-profile-folder = Profilowy zarědnik wócyniś
 export-file-picker2 = Do ZIP-dataje eksportěrowaś
