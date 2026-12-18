@@ -102,6 +102,15 @@ filter-continue-execution = Nałožowanje filtra { $filterName } njeje poradźi�
 filter-list-backup-message = Waše filtry njefunguja, dokelž dataja rules.dat, kotraž waše filtry wobsahuje, njeda so čitać. Nowa dataja rules.dat so załoži a zawěsćenska kopija tuteje dataje, kotraž rulesbackup.dat rěka, so w samsnym rjadowaku załoži.
 filter-invalid-custom-header = Jedyn z filtrow wužiwarsku hłowu wužiwa, kotryž njepłaćiwe znamješko kaž ':', njećišćomne znamješko, nje-ascii-znamješko abo wosombitowe ascii-znamješko wobsahuje. Prošu wobdźěłajće dataju rules.dat, kotraž waše filtry wobsahuje, zo byšće njepłaćiwe znamješka z wašich wužiwarskich hłowow wotstronił.
 # Variables:
+# $folder (String) - The path of the moved folder within its account.
+# $server (String) - The name of the account containing the moved folder.
+# $errorName (String) - The name of the error, such as NS_ERROR_FILE_ACCESS_DENIED.
+filter-folder-update-failed = Někotre filtry, kotrež su z „{ $folder }“ na { $server } zwjazane, njedadźa so aktualizować abo składować ({ $errorName }). Přepruwujće swoje powěsćowe filtry.
+# Variables:
+# $folder (String) - The path of the folder within its account, before it was moved to the trash.
+# $server (String) - The name of the account containing the folder.
+filter-folder-moved-to-trash = Filtry, kotrež su z „{ $folder }“ na { $server } zwjazane, su so znjemóžnili, dokelž rjadowak je so do papjernika přesunył.
+# Variables:
 #   $count - the number items
 filter-count-items =
     { $count ->

@@ -10,6 +10,9 @@ oauth-reauthorize-title = Přistup znowa awtorizować
 # $hostname (String) - The hostname the reauthorization will be for.
 # $username (String) - The username that should be used in the reauthorization.
 oauth-reauthorize-description = { $hostname } sej žada, zo přistup znowa wobkrućeće, zo by so ze synchronizaciju pokročowało. Wužiwarske mjeno: { $username }
+# Status bar message while signing in in the external browser.
+# $username (String) - The username of the account, usually an email address.
+oauth-waiting-for-browser = Čaka so na was za přizjewjenje pola { $username } we wašim wobhladowaku…
 # $username (String) - The username of the account, usually an email address.
 oauth-signed-in = Jako { $username } přizjewjeny
 # $username (String) - The username of the account, usually an email address.
