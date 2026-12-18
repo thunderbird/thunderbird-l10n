@@ -154,10 +154,20 @@ calendar-summary-description = Létrejön egy új, „{ $targetCalendar }” né
 progress-pane-importing2 = Importálás… { $progressPercent }
 # $progressPercent (string) - percent formatted progress (for example "10%")
 progress-pane-exporting2 = Exportálás… { $progressPercent }
+# $progressPercent (string) - percent formatted progress (for example "10%")
+# $minutesLeft (number) - estimated minutes left, 0 when less than a minute is left
+# $timeLeft (string) - estimated time left, formatted as a duration (for example "5 minutes" or "1 hour, 20 minutes")
+progress-pane-exporting-time-left =
+    { $minutesLeft ->
+        [0] Exportálás… { $progressPercent }, kevesebb mint egy perc van hátra
+        [one] Exportálás… { $progressPercent }, körülbelül { $timeLeft } van hátra
+       *[other] Exportálás… { $progressPercent }, körülbelül { $timeLeft } van hátra
+    }
 progress-pane-finished-desc2 = Kész.
 error-pane-title = Hiba
 error-message-zip-file-too-big2 = A kiválasztott ZIP-fájl nagyobb, mint 2 GB. Először bontsa ki, majd importálja a kibontott mappából.
 error-message-extract-zip-file-failed2 = A ZIP-fájl kibontása sikertelen. Bontsa ki kézzel, majd importálja a kibontott mappából.
+error-message-zip-file-truncated = Ez a ZIP-fájl sérült. Nagyobb 4 GB-nál, de az ekkora fájlokhoz szükséges kiegészítések nélkül lett mentve, mivel ezeket a { -brand-product-name } régebbi verziói nem használták. Importáljon inkább az eredeti profilmappából.
 error-message-failed = Az importálás váratlanul meghiúsult, további információ lehet elérhető a Hibakonzolban.
 error-failed-to-parse-ics-file = Nem található importálható elem a fájlban.
 error-export-failed = Az exportálás váratlanul meghiúsult, további információ lehet elérhető a Hibakonzolban.
@@ -174,6 +184,7 @@ csv-target-field = Címjegyzékmező
 ## Export tab
 
 export-profile-title = Fiókok, levelek, címjegyzékek, beállítások ZIP-fájlba exportálása.
+export-profile-folder-backup-description = Vagy készítsen biztonsági mentést a profilmappa másolásával.
 export-profile-description = Ha a jelenlegi profilja nagyobb, mint 2 GB, javasoljuk, hogy saját kezűleg készítsen biztonsági másolatot.
 export-open-profile-folder = Profilmappa megnyitása
 export-file-picker2 = Exportálás ZIP-fájlba

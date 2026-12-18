@@ -98,6 +98,15 @@ filter-continue-execution = Nem sikerült alkalmazni ezt a szűrőt: { $filterNa
 filter-list-backup-message = A szűrők nem működnek, mert az msgFilterRules.dat fájl, amely a szűrőket tartalmazza, nem olvasható. Új msgFilterRules.dat fájl lesz létrehozva, és a régi fájlról biztonsági mentés készül rulesbackup.dat néven ugyanabban a könyvtárban.
 filter-invalid-custom-header = Az egyik szűrő olyan egyéni fejlécet használ, amely érvénytelen karaktert tartalmaz, például „:”, nem nyomtatható karakter, nem ASCII-karakter vagy 8 bites ASCII-karakter. Szerkessze az msgFilterRules.dat fájlt, amely a szűrőket tartalmazza, és távolítsa el az érvénytelen karaktereket az egyéni fejlécekből.
 # Variables:
+# $folder (String) - The path of the moved folder within its account.
+# $server (String) - The name of the account containing the moved folder.
+# $errorName (String) - The name of the error, such as NS_ERROR_FILE_ACCESS_DENIED.
+filter-folder-update-failed = A(z) { $server } „{ $folder }” mappájához társított egyes szűrőket nem sikerült frissíteni vagy menteni ({ $errorName }). Ellenőrizze az üzenetszűrőket.
+# Variables:
+# $folder (String) - The path of the folder within its account, before it was moved to the trash.
+# $server (String) - The name of the account containing the folder.
+filter-folder-moved-to-trash = A(z) { $server } „{ $folder }” mappájához társított szűrők le lettek tiltva, mert a mappa a kukába került.
+# Variables:
 #   $count - the number items
 filter-count-items =
     { $count ->

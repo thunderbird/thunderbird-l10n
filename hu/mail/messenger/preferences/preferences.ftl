@@ -649,6 +649,15 @@ conversation-view-settings-link = Beszélgetési nézet beállítása a béta fu
 conversation-view-callout-description = Kapcsolódó üzenetek beszélgetésbe csoportosítása.
 conversation-view-beta-badge = Béta
 conversation-view-try-beta-link = Próbálja ki a Béta funkciókban
+dark-mode-message-body-legend = Sötét mód az üzenettörzshöz
+dark-mode-show-messages-checkbox =
+    .label = Üzenetek megjelenítése sötét módban
+    .accesskey = s
+dark-mode-show-messages-description = Minden üzenetet sötét háttéren jelenít meg, akkor is, ha a feladó világos színeket használt.
+dark-mode-toggle-button-checkbox =
+    .label = Világos és sötét mód közötti váltógomb hozzáadása az üzenetekhez
+    .accesskey = v
+dark-mode-toggle-button-description = Hozzáad egy gombot az üzenetfejléchez, amely az üzenetekben a világos és a sötét mód között vált. A fenti beállítás változatlan marad.
 conversation-view-checkbox-label =
     .label = Beszélgetési nézet engedélyezése
     .accesskey = B
@@ -1240,6 +1249,9 @@ no-preview-description = Ez a téma nem érvényes, vagy jelenleg nem érhető e
 chat-variant-label =
     .value = Változat:
     .accesskey = V
+# Please keep the placeholder string short to avoid truncation.
+search-settings-input =
+    .placeholder = Keresési beállítások…
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
 #
@@ -1409,6 +1421,10 @@ accent-color-ink =
 accent-color-teal =
     .label = Kékeszöld
 accent-color-disabled-description = A kiemelő színek nem támogatottak magas kontrasztú mód használata esetén
+appearance-themes-from-addons-legend = Kiegészítőkből származó témák
+appearance-find-and-manage-themes-button =
+    .label = Témák keresése és kezelése
+    .accesskey = T
 default-message-list-legend = Üzenetlista
 appearance-view-style-select =
     .value = Válassza ki a nézet stílusát:

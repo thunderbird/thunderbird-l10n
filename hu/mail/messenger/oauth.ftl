@@ -15,3 +15,5 @@ oauth-reauthorize-description = A(z) { $hostname } számára szükséges, hogy �
 oauth-waiting-for-browser = Várakozás a(z) { $username } fiókba való böngészős bejelentkezésre…
 # $username (String) - The username of the account, usually an email address.
 oauth-signed-in = Bejelentkezve mint { $username }
+# $username (String) - The username of the account, usually an email address.
+oauth-sign-in-timed-out = A(z) { $username } fiókba való bejelentkezés túllépte az időkorlátot.

@@ -23,6 +23,7 @@ policy-BlockAboutProfiles = Hozzáférés blokkolása az about:profiles oldalhoz
 policy-BlockAboutSupport = Hozzáférés blokkolása az about:support oldalhoz.
 policy-CaptivePortal = Beléptető portál engedélyezése vagy letiltása.
 policy-CertificatesDescription = Tanúsítványok hozzáadása vagy a beépített tanúsítványok használata.
+policy-CompressionDictionaryTransportEnabled = A HTTP-tömörítési szótárak engedélyezése vagy letiltása.
 policy-Cookies = Engedélyezés vagy letiltás, hogy a weboldalak sütiket állítsanak be.
 policy-DisableBuiltinPDFViewer = A PDF.js-nek, a { -brand-short-name } beépített PDF-megjelenítőjének letiltása.
 policy-DisabledCiphers = Titkosítási módok letiltása.
@@ -58,6 +59,9 @@ policy-DownloadDirectory = A letöltési könyvtár megadása és zárolása.
 policy-EnableTrackingProtection = A tartalomblokkolás engedélyezése vagy letiltása, valamint adott esetben zárolása.
 # “lock” means that the user won’t be able to change this setting
 policy-EncryptedMediaExtensions = A Titkosított médiakiterjesztések engedélyezése vagy letiltása, és válaszható módon, annak zárolása.
+policy-ExtensionInstallAllowlist = Azon kiegészítők azonosítói, amelyek telepítése a tiltólistán szereplő „*” szabály ellenére is engedélyezett.
+policy-ExtensionInstallBlocklist = A nem telepíthető kiegészítők azonosítói. Az összes kiegészítő letiltásához használja a „*” karaktert.
+policy-ExtensionInstallForcelist = Az automatikusan telepített, le nem tiltható és el nem távolítható kiegészítők azonosítói.
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.
