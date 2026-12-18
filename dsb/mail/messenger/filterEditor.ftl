@@ -107,6 +107,10 @@ filter-invalid-custom-header = Jaden z wašych filtrow wužywa swójsku głowowu
 # $errorName (String) - The name of the error, such as NS_ERROR_FILE_ACCESS_DENIED.
 filter-folder-update-failed = Někotare filtry, kótarež su z „{ $folder }“ na { $server } zwězane, njedaju se aktualizěrowaś abo składowaś ({ $errorName }). Pśeglědajśo swóje powěsćowe filtry.
 # Variables:
+# $folder (String) - The path of the folder within its account, before it was moved to the trash.
+# $server (String) - The name of the account containing the folder.
+filter-folder-moved-to-trash = Filtry, kótarež su z „{ $folder }“ na { $server } zwězane, su se znjemóžnili, dokulaž zarědnik jo se pśesunuł do papjernika.
+# Variables:
 #   $count - the number items
 filter-count-items =
     { $count ->
