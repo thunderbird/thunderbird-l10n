@@ -173,6 +173,7 @@ progress-pane-finished-desc2 = Dokóńcone.
 error-pane-title = Zmólka
 error-message-zip-file-too-big2 = Wubrana ZIP-dataja jo wětša ako 2 GB. Pšosym rozpakujśo ju nejpjerwjej, a importěrujśo wopśimjeśe z rozpakowanego zarědnika město togo.
 error-message-extract-zip-file-failed2 = ZIP-dataja njedajo se rozpakowaś. Pšosym rozpakujśo ju manuelnje a importěrujśo ju pón město togo z ekstrahěrowanego zarědnika.
+error-message-zip-file-truncated = Toś ta dataja ZIP jo wobškóźona. Jo wětša ako 4 GB, ale jo se bźez kóńcowkow składła, kótarež su trjebne za dataje toś teje wjelikosći, kótarež starše wersije { -brand-product-name } njejsu wužyli. Importěrujśo město togo ze spócetnego zarědnika.
 error-message-failed = Importěrowanje njejo se njenaźejucy raźiło, dalšne informacije namakajośo snaź w zmólkowej konsoli.
 error-failed-to-parse-ics-file = Importěrujobne zapiski njejsu se namakali w dataji.
 error-export-failed = Eksportěrowanje njejo se njenaźejucy raźiło, dalšne informacije namakajośo snaź w zmólkowej konsoli.
