@@ -128,6 +128,9 @@ account-hub-address-book-login-simple-label =
     .label = Vienkāršs
 account-hub-address-book-search-label = Meklēšanas atsijātājs:
 account-hub-simple-configuration-button = Vienkārša konfigurācija
+# Graph Address Book Form Labels
+account-hub-graph-form = Izveidot savienojumu ar Microsoft 365 adrešu grāmatu
+account-hub-address-book-graph-endpointuri-label = Microsoft Graph URI
 account-hub-address-book-graph-endpointuri-error-text = Lūdzu, ievadiet derīgu URI
 account-hub-address-book-graph-username-label = Lietotājvārds
 account-hub-address-book-graph-username-error-text = Lūgums ievadīt lietotājvārdu

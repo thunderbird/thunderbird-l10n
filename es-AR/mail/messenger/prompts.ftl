@@ -6,5 +6,5 @@
 ## Confirmation dialog when reloading content that was the result of a form
 ## submission.
 
-confirm-repost-message = Para mostrar este contenido, { -brand-short-name } debe enviar información que repetirá cualquier acción (como una búsqueda o confirmación de pedido) que se realizó anteriormente.
+confirm-repost-message = Para mostrar este contenido, { -brand-short-name } debe enviar información que repetirá cualquier acción (como una búsqueda o compra) que haya sido realizada anteriormente.
 confirm-repost-resend-button = Reenviar
