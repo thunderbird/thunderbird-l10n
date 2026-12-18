@@ -649,6 +649,15 @@ conversation-view-settings-link = Nastaviť zobrazenie konverzácií v sekcii Be
 conversation-view-callout-description = Zoskupí súvisiace správy do jednej konverzácie.
 conversation-view-beta-badge = Beta
 conversation-view-try-beta-link = Vyskúšajte v sekcii Beta funkcie
+dark-mode-message-body-legend = Tmavý režim pre telo správy
+dark-mode-show-messages-checkbox =
+    .label = Zobrazovať správy v tmavom režime
+    .accesskey = t
+dark-mode-show-messages-description = Všetky správy zobrazuje na tmavom pozadí, aj keď odosielateľ použil svetlé farby.
+dark-mode-toggle-button-checkbox =
+    .label = Pridať do správ tlačidlo na prepínanie medzi svetlým a tmavým režimom
+    .accesskey = m
+dark-mode-toggle-button-description = Pridá do hlavičky správy tlačidlo na prepínanie jednej správy medzi svetlým a tmavým režimom. Nastavenie vyššie sa nezmení.
 conversation-view-checkbox-label =
     .label = Povoliť zobrazenie Konverzácie
     .accesskey = K
@@ -1240,6 +1249,9 @@ no-preview-description = Táto téma vzhľadu nie je platná alebo je momentáln
 chat-variant-label =
     .value = Variant:
     .accesskey = V
+# Please keep the placeholder string short to avoid truncation.
+search-settings-input =
+    .placeholder = Hľadať v nastaveniach…
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
 #
@@ -1413,6 +1425,10 @@ accent-color-ink =
 accent-color-teal =
     .label = Tyrkysová
 accent-color-disabled-description = Vylepšené motívy vzhľadu nie sú v režime vysokého kontrastu podporované.
+appearance-themes-from-addons-legend = Témy vzhľadu z doplnkov
+appearance-find-and-manage-themes-button =
+    .label = Nájsť a spravovať témy vzhľadu
+    .accesskey = N
 default-message-list-legend = Zoznam správ
 appearance-view-style-select =
     .value = Vyberte štýl zobrazenia:

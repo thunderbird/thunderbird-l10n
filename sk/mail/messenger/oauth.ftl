@@ -15,3 +15,5 @@ oauth-reauthorize-description = { $hostname } vyžaduje opätovné potvrdenie pr
 oauth-waiting-for-browser = Čaká sa na prihlásenie do účtu { $username } v prehliadači…
 # $username (String) - The username of the account, usually an email address.
 oauth-signed-in = Prihlásenie do účtu { $username } bolo úspešné
+# $username (String) - The username of the account, usually an email address.
+oauth-sign-in-timed-out = Časový limit pre prihlásenie do účtu { $username } vypršal.
