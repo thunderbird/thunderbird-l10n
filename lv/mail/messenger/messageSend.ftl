@@ -32,7 +32,7 @@ send-progress-creating-mail-message = Izveidoju vēstuli…
 # Variables:
 # $filename - name or URL of the file that could not be attached
 send-error-attaching-file = Pievienojot { $filename }, radās kļūda. Lūdzu, pārbaudiet, vai jums ir piekļuve failam.
-send-progress-assembling-message-done = Montēju vēstuli…Gatavs
+send-progress-assembling-message-done = Saliek ziņojumu…Darīts
 send-progress-copy-complete = Kopēšana pabeigta.
 send-progress-copy-failed = Kopēšana neizdevās.
 # Variables:

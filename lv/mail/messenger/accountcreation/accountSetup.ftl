@@ -59,7 +59,7 @@ account-setup-button-retest = Pārbaudīt vēlreiz
 account-setup-button-continue = Turpināt
     .accesskey = T
 account-setup-button-done = Gatavs
-    .accesskey = a
+    .accesskey = G
 
 ## Notifications
 

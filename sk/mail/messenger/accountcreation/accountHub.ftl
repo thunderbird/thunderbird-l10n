@@ -128,6 +128,13 @@ account-hub-address-book-login-simple-label =
     .label = Jednoduché
 account-hub-address-book-search-label = Prehľadávací filter
 account-hub-simple-configuration-button = Jednoduchá konfigurácia
+# Graph Address Book Form Labels
+account-hub-graph-form = Pripojiť adresár Microsoft 365
+account-hub-address-book-graph-endpointuri-label = URI služby Microsoft Graph
+account-hub-address-book-graph-endpointuri-error-text = Zadajte platný identifikátor URI
+account-hub-address-book-graph-username-label = Používateľské meno
+account-hub-address-book-graph-username-error-text = Zadajte používateľské meno
+account-hub-address-book-graph-creation-error = Počas vytvárania účtu Microsoft Graph došlo k chybe.
 address-book-finding-remote-address-books = Vyhľadávajú sa adresáre…
 # $url (String) - URL of CardDAV endpoint we don't support.
 address-book-carddav-known-incompatible = Je známe, že adresa { $url } nie je kompatibilná s aplikáciou { -brand-short-name }.
@@ -327,6 +334,10 @@ address-book-add-ldap-icon =
     .alt = Pripojenie k vzdialenému adresáru LDAP
 address-book-add-ldap = Nový adresár typu LDAP
 address-book-add-ldap-description = Pripojenie k vzdialenému adresáru LDAP
+address-book-add-graph-icon =
+    .alt = Pridať adresár Microsoft Graph
+address-book-add-graph-button = Pridať adresár služby Microsoft Graph
+address-book-add-graph-description = Pripojenie k adresáru Microsoft Graph
 # $addressBooks (Number) - The number of address books that can be synced from existing accounts.
 account-hub-address-book-sync-books-data =
     { $addressBooks ->

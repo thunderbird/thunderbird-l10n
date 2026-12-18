@@ -748,6 +748,14 @@ attachment-view-attachment-count =
         [few] { $count } prílohy
        *[other] { $count } príloh
     }
+# Variables:
+# $count (Number) - Number of additional attachments that will be shown.
+attachment-view-show-more =
+    { $count ->
+        [one] Zobraziť { $count } ďalšiu prílohu
+        [few] Zobraziť ďalšie { $count } prílohy
+       *[other] Zobraziť ďalších { $count } príloh
+    }
 
 ## Remote content blocking
 

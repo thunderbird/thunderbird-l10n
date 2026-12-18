@@ -100,6 +100,15 @@ filter-continue-execution = Použitie filtra { $filterName } zlyhalo. Chcete pok
 filter-list-backup-message = Vaše filtre nefungujú, pretože súbor msgFilterRules.dat, ktorý obsahuje vaše filtre, sa nepodarilo prečítať. Vytvorí sa nový súbor msgFilterRules.dat a v rovnakom priečinku sa vytvorí záloha starého súboru s názvom rulesbackup.dat.
 filter-invalid-custom-header = Jeden z vašich filtrov používa vlastnú hlavičku, ktorá obsahuje neplatný znak, ako napríklad ":", netlačiteľný znak, nie-ascii alebo osembitový ascii znak. Upravte súbor msgFilterRules.dat, ktorý obsahuje vaše filtre tak, aby ste odstránili neplatné znaky z hlavičiek.
 # Variables:
+# $folder (String) - The path of the moved folder within its account.
+# $server (String) - The name of the account containing the moved folder.
+# $errorName (String) - The name of the error, such as NS_ERROR_FILE_ACCESS_DENIED.
+filter-folder-update-failed = Niektoré filtre priradené k priečinku “{ $folder }” v účte { $server } sa nepodarilo aktualizovať alebo uložiť ({ $errorName }). Skontrolujte filtre správ.
+# Variables:
+# $folder (String) - The path of the folder within its account, before it was moved to the trash.
+# $server (String) - The name of the account containing the folder.
+filter-folder-moved-to-trash = Filtre priradené k priečinku “{ $folder }” v účte { $server } boli deaktivované, pretože priečinok bol presunutý do koša.
+# Variables:
 #   $count - the number items
 filter-count-items =
     { $count ->

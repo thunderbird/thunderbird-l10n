@@ -75,6 +75,7 @@ profile-source = Import z profilu
 profile-source-named = Importovať z profilu <strong>"{ $profileName }"</strong>
 profile-file-picker-directory = Zvoliť priečinok profilu
 profile-file-picker-archive = Zvoliť súbor <strong>ZIP</strong>
+profile-file-picker-archive-dialog-title = Vyberte súbor ZIP
 profile-file-picker-archive-description = Súbor ZIP musí byť menší ako 2 GB.
 profile-file-picker-archive-title = Vyberte súbor ZIP (menší ako 2 GB)
 items-pane-title2 = Zvoľte, čo chcete importovať:
@@ -163,10 +164,21 @@ calendar-summary-description = Vytvorí sa nový kalendár s názvom "{ $targetC
 progress-pane-importing2 = Importuje sa… { $progressPercent }
 # $progressPercent (string) - percent formatted progress (for example "10%")
 progress-pane-exporting2 = Exportuje sa… { $progressPercent }
+# $progressPercent (string) - percent formatted progress (for example "10%")
+# $minutesLeft (number) - estimated minutes left, 0 when less than a minute is left
+# $timeLeft (string) - estimated time left, formatted as a duration (for example "5 minutes" or "1 hour, 20 minutes")
+progress-pane-exporting-time-left =
+    { $minutesLeft ->
+        [0] Exportuje sa… { $progressPercent }, zostáva menej ako minúta
+        [one] Exportuje sa… { $progressPercent }, zostáva približne { $timeLeft }
+        [few] Exportuje sa… { $progressPercent }, zostávajú približne { $timeLeft }
+       *[other] Exportuje sa… { $progressPercent }, zostáva približne { $timeLeft }
+    }
 progress-pane-finished-desc2 = Hotovo
 error-pane-title = Chyba
 error-message-zip-file-too-big2 = Zvolený súbor ZIP je väčší ako 2 GB. Najprv ho rozbaľte a potom importujte z extrahovaného priečinka.
 error-message-extract-zip-file-failed2 = Nepodarilo sa extrahovať súbor ZIP. Rozbaľte ho ručne a potom ho importujte z extrahovaného priečinka.
+error-message-zip-file-truncated = Tento súbor ZIP je poškodený. Je väčší ako 4 GB, no bol uložený bez rozšírení potrebných pre súbory tejto veľkosti, ktoré staršie verzie aplikácie { -brand-product-name } nepoužívali. Namiesto toho importujte údaje z pôvodného priečinka profilu.
 error-message-failed = Import neočakávane zlyhal, ďalšie informácie môžu byť k dispozícii v Chybovej konzole.
 error-failed-to-parse-ics-file = V súbore sa nenašli žiadne importovateľné položky.
 error-export-failed = Export neočakávane zlyhal, ďalšie informácie môžu byť k dispozícii v Chybovej konzole.
@@ -183,6 +195,7 @@ csv-target-field = Pole adresára
 ## Export tab
 
 export-profile-title = Exportujte účty, správy, adresáre a nastavenia do súboru ZIP.
+export-profile-folder-backup-description = Prípadne zálohujte údaje skopírovaním priečinka profilu.
 export-profile-description = Ak je váš aktuálny profil väčší ako 2 GB, odporúčame vám, aby ste si ho zálohovali sami.
 export-open-profile-folder = Otvoriť priečinok profilu
 export-file-picker2 = Exportovať do súboru ZIP
