@@ -657,6 +657,7 @@ dark-mode-show-messages-description = Pokazujo kuždu powěsć na śamnej slězy
 dark-mode-toggle-button-checkbox =
     .label = Powěsćam tłocašk za pśešaltowanje mjazy swětły a śamny pśidaś
     .accesskey = t
+dark-mode-toggle-button-description = Pśidawa głowje powěsći tłocašk, kótaryž jadnu powěsć mjazy swětłu a śamnu pśešaltujo. Nastajenje górjejce to samske wóstanjo.
 conversation-view-checkbox-label =
     .label = Rozgronowy naglěd zmóžniś
     .accesskey = R
