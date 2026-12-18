@@ -100,6 +100,15 @@ filter-continue-execution = Neizdevās pielietot filtru { $filterName }. Vai vē
 filter-list-backup-message = Atsijātāji nedarbojas, jo datni msgFilterRules.dat, kas satur atsijātājus, nevarēja nolasīt. Tiks izveidota jauna msgFilterRules.dat datni un vecās datnes dublējums ar nosaukumu rulesbackup.dat tajā pašā mapē.
 filter-invalid-custom-header = Viens no atsijātājiem izmanto pielāgotu galveni, kas satur nederīgu rakstzīmi, piemēram, ‘:’, nedrukājamu rakstzīmi, ne ASCII rakstzīmi vai astoņu bit ASCII rakstzīmi. Lūgums labot datni msgFilterRules.dat, kas satur atsijātājus, lai no pielāgotajām galvenēm noņemtu nederīgās rakstzīmes.
 # Variables:
+# $folder (String) - The path of the moved folder within its account.
+# $server (String) - The name of the account containing the moved folder.
+# $errorName (String) - The name of the error, such as NS_ERROR_FILE_ACCESS_DENIED.
+filter-folder-update-failed = Dažus ar mapi “{ $folder }” serverī { $server } saistītos filtrus nevarēja atjaunināt vai saglabāt ({ $errorName }). Pārbaudiet ziņojumu filtrus.
+# Variables:
+# $folder (String) - The path of the folder within its account, before it was moved to the trash.
+# $server (String) - The name of the account containing the folder.
+filter-folder-moved-to-trash = Ar mapi “{ $folder }” saistītie filtri serverī { $server } ir atspējoti, jo mape tika pārvietota uz miskasti.
+# Variables:
 #   $count - the number items
 filter-count-items =
     { $count ->

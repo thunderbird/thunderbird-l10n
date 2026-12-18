@@ -128,6 +128,10 @@ account-hub-address-book-login-simple-label =
     .label = Vienkāršs
 account-hub-address-book-search-label = Meklēšanas atsijātājs:
 account-hub-simple-configuration-button = Vienkārša konfigurācija
+account-hub-address-book-graph-endpointuri-error-text = Lūdzu, ievadiet derīgu URI
+account-hub-address-book-graph-username-label = Lietotājvārds
+account-hub-address-book-graph-username-error-text = Lūgums ievadīt lietotājvārdu
+account-hub-address-book-graph-creation-error = Veidojot Microsoft Graph kontu, radās kļūda.
 address-book-finding-remote-address-books = Meklē adrešu grāmatas…
 # $url (String) - URL of CardDAV endpoint we don't support.
 address-book-carddav-known-incompatible = Ir zināms, ka { $url } nav saderīgs ar { -brand-short-name }.
@@ -327,6 +331,10 @@ address-book-add-ldap-icon =
     .alt = Izveidot savienojumu ar attālo LDAP adrešu grāmatu
 address-book-add-ldap = Jauna LDAP adrešu grāmata
 address-book-add-ldap-description = Izveidot savienojumu ar attālo LDAP adrešu grāmatu
+address-book-add-graph-icon =
+    .alt = Pievienot Microsoft Graph adrešu grāmatu
+address-book-add-graph-button = Pievienot Microsoft Graph adrešu grāmatu
+address-book-add-graph-description = Izveidot savienojumu ar Microsoft Graph adrešu grāmatu
 # $addressBooks (Number) - The number of address books that can be synced from existing accounts.
 account-hub-address-book-sync-books-data =
     { $addressBooks ->
