@@ -131,10 +131,10 @@ account-hub-simple-configuration-button = Vienkārša konfigurācija
 # Graph Address Book Form Labels
 account-hub-graph-form = Izveidot savienojumu ar Microsoft 365 adrešu grāmatu
 account-hub-address-book-graph-endpointuri-label = Microsoft Graph URI
-account-hub-address-book-graph-endpointuri-error-text = Lūdzu, ievadiet derīgu URI
+account-hub-address-book-graph-endpointuri-error-text = Lūgums ievadīt derīgu URI
 account-hub-address-book-graph-username-label = Lietotājvārds
 account-hub-address-book-graph-username-error-text = Lūgums ievadīt lietotājvārdu
-account-hub-address-book-graph-creation-error = Veidojot Microsoft Graph kontu, radās kļūda.
+account-hub-address-book-graph-creation-error = Atgadījās kļūda Microsoft Graph konta izveidošanā.
 address-book-finding-remote-address-books = Meklē adrešu grāmatas…
 # $url (String) - URL of CardDAV endpoint we don't support.
 address-book-carddav-known-incompatible = Ir zināms, ka { $url } nav saderīgs ar { -brand-short-name }.

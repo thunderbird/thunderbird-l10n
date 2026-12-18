@@ -67,7 +67,7 @@ profile-source = Ievietot no profila
 profile-source-named = Ievietot no profila <strong>“{ $profileName }”</strong>
 profile-file-picker-directory = Atlasiet profila mapi
 profile-file-picker-archive = Atlasiet <strong>ZIP</strong> failu
-profile-file-picker-archive-dialog-title = Izvēlieties ZIP failu
+profile-file-picker-archive-dialog-title = Izvēlies ZIP datni
 profile-file-picker-archive-description = ZIP datnei jābūt mazākam par 2 GB.
 profile-file-picker-archive-title = Izvēlieties ZIP datni (mazāku par 2 GB)
 items-pane-title2 = Izvēlieties, ko importēt:
@@ -161,16 +161,16 @@ progress-pane-exporting2 = Izgūst… { $progressPercent }
 # $timeLeft (string) - estimated time left, formatted as a duration (for example "5 minutes" or "1 hour, 20 minutes")
 progress-pane-exporting-time-left =
     { $minutesLeft ->
-        [0] Eksportē… { $progressPercent }, atlikusi mazāk nekā minūte
-        [zero] Eksportē… { $progressPercent }, atlikušas aptuveni { $timeLeft } minūtes
-        [one] Eksportē… { $progressPercent }, atlikušas aptuveni { $timeLeft } minūtes
-       *[other] Eksportē… { $progressPercent }, atlikušas aptuveni { $timeLeft } minūtes
+        [0] Izgūst… { $progressPercent }, atlikusi mazāk nekā minūte
+        [one] Izgūst… { $progressPercent }, atlikusi aptuveni { $timeLeft } minūte
+        [zero] Izgūst… { $progressPercent }, atlikušas aptuveni { $timeLeft } minūtes
+       *[other] Izgūst… { $progressPercent }, atlikušas aptuveni { $timeLeft } minūtes
     }
 progress-pane-finished-desc2 = Pabeigts.
 error-pane-title = Kļūda
 error-message-zip-file-too-big2 = Atlasītā ZIP datne ir lielāka nekā 2 GB. Lūgums vispirms to atspiest, tad ievietot no izvilktās mapes.
 error-message-extract-zip-file-failed2 = Neizdevās atspiest ZIP failu. Lūdzu, atspiediet to manuāli un pēc tam ievietojiet saturu no atspiestās mapes.
-error-message-zip-file-truncated = Šī ZIP datne ir bojāta. Tā ir lielāka par 4 GB, un tika saglabāta bez šāda lieluma datnei nepieciešamajiem paplašinājumiem, kurus vecākās { -brand-product-name } versijās neizmantoja. Tā vietā importējiet no sākotnējās profila mapes.
+error-message-zip-file-truncated = Šī ZIP datne ir bojāta. Tā ir lielāka par 4 GB, bet tika saglabāta bez šāda lieluma datnei nepieciešamajiem paplašinājumiem, kurus vecākās { -brand-product-name } versijās neizmantoja. Tā vietā jāievieto no sākotnējās profila mapes.
 error-message-failed = Ievietošana neparedzēti neizdevās, vairāk informācijas var būt pieejama kļūdu konsolē.
 error-failed-to-parse-ics-file = Datnē nav atrasts nekas ievietojams.
 error-export-failed = Izgūšana neparedzēti neizdevās, vairāk informācijas var būt pieejama kļūdu konsolē.
@@ -187,7 +187,7 @@ csv-target-field = Adrešu grāmatas lauks
 ## Export tab
 
 export-profile-title = Saglabājiet kontus, ziņojumus, adrešu grāmatas un iestatījumus ZIP failā.
-export-profile-folder-backup-description = Dublējumu var izveidot arī, nokopējot profila mapi.
+export-profile-folder-backup-description = Tā vietā var arī izveidot dublējumu ar profila mapes kopēšanu.
 export-profile-description = Ja pašreizējā profila apjoms pārsniedz 2 GB, iesakām izveidot tā dublējumkopiju patstāvīgi.
 export-open-profile-folder = Atvērt profila mapi
 export-file-picker2 = Izgūt ZIP datnē

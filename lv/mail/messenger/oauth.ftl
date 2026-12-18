@@ -12,8 +12,8 @@ oauth-reauthorize-title = Atkārtoti autorizēt piekļuvi
 oauth-reauthorize-description = Lai turpinātu vienādošanu ar savu kontu, pakalpojumam { $hostname } ir nepieciešams, lai jūs vēlreiz apstiprinātu piekļuvi. Lietotājvārds: { $username }
 # Status bar message while signing in in the external browser.
 # $username (String) - The username of the account, usually an email address.
-oauth-waiting-for-browser = Gaidām, kad pierakstīsieties savā pārlūkprogrammā, izmantojot { $username }…
+oauth-waiting-for-browser = Gaida, kad pārlūkā pieteiksies ar { $username }…
 # $username (String) - The username of the account, usually an email address.
-oauth-signed-in = Pierakstījies lietotnē { $username }
+oauth-signed-in = Pieteicies ar { $username }
 # $username (String) - The username of the account, usually an email address.
-oauth-sign-in-timed-out = Pieteikšanās kontā { $username } noildza.
+oauth-sign-in-timed-out = Pieteikšanās ar { $username } noilga.

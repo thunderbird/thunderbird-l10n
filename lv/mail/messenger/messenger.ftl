@@ -751,7 +751,7 @@ attachment-view-attachment-count =
 attachment-view-show-more =
     { $count ->
         [one] Rādīt vēl { $count } pielikumu
-        [zero] Rādīt vēl { $count } pielikumus
+        [zero] Rādīt vēl { $count } pielikumu
        *[other] Rādīt vēl { $count } pielikumus
     }
 

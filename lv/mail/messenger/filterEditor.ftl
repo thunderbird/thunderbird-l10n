@@ -103,11 +103,11 @@ filter-invalid-custom-header = Viens no atsijātājiem izmanto pielāgotu galven
 # $folder (String) - The path of the moved folder within its account.
 # $server (String) - The name of the account containing the moved folder.
 # $errorName (String) - The name of the error, such as NS_ERROR_FILE_ACCESS_DENIED.
-filter-folder-update-failed = Dažus ar mapi “{ $folder }” serverī { $server } saistītos filtrus nevarēja atjaunināt vai saglabāt ({ $errorName }). Pārbaudiet ziņojumu filtrus.
+filter-folder-update-failed = Dažus ar { $server } “{ $folder }” saistītos atsijātājus nevarēja atjaunināt vai saglabāt ({ $errorName }). Jāpārbauda ziņojumu atsijātāji.
 # Variables:
 # $folder (String) - The path of the folder within its account, before it was moved to the trash.
 # $server (String) - The name of the account containing the folder.
-filter-folder-moved-to-trash = Ar mapi “{ $folder }” saistītie filtri serverī { $server } ir atspējoti, jo mape tika pārvietota uz miskasti.
+filter-folder-moved-to-trash = Ar { $server } “{ $folder }” saistītie atsijātāji ir atspējoti, jo mape tika pārvietota uz atkritni.
 # Variables:
 #   $count - the number items
 filter-count-items =
