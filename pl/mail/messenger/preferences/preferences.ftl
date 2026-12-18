@@ -649,6 +649,15 @@ conversation-view-settings-link = Konfigurowanie widoku konwersacji w funkcjach
 conversation-view-callout-description = Grupuj powiązane ze sobą wiadomości w konwersację.
 conversation-view-beta-badge = Beta
 conversation-view-try-beta-link = Wypróbuj w funkcjach wersji beta
+dark-mode-message-body-legend = Tryb ciemny dla treści wiadomości
+dark-mode-show-messages-checkbox =
+    .label = Pokaż wiadomości w trybie ciemnym
+    .accesskey = c
+dark-mode-show-messages-description = Wyświetla każdą wiadomość na ciemnym tle, nawet jeśli nadawca użył jasnych kolorów.
+dark-mode-toggle-button-checkbox =
+    .label = Dodaj do wiadomości przycisk przełączania między trybem jasnym a ciemnym
+    .accesskey = m
+dark-mode-toggle-button-description = Dodaje do nagłówka wiadomości przycisk, który przełącza jej wygląd między jasnym a ciemnym. Powyższe ustawienie pozostaje bez zmian.
 conversation-view-checkbox-label =
     .label = Widok rozmowy
     .accesskey = r
@@ -1240,6 +1249,9 @@ no-preview-description = Ten motyw jest nieprawidłowy lub obecnie niedostępny 
 chat-variant-label =
     .value = Wariant:
     .accesskey = W
+# Please keep the placeholder string short to avoid truncation.
+search-settings-input =
+    .placeholder = Ustawienia wyszukiwania…
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
 #
@@ -1412,6 +1424,10 @@ accent-color-ink =
 accent-color-teal =
     .label = Morski
 accent-color-disabled-description = Kolory wiodące nie są obsługiwane w trybie wysokiego kontrastu.
+appearance-themes-from-addons-legend = Motywy z dodatków
+appearance-find-and-manage-themes-button =
+    .label = Znajdź i zarządzaj motywami
+    .accesskey = Z
 default-message-list-legend = Lista wiadomości
 appearance-view-style-select =
     .value = Wybierz styl widoku:
