@@ -67,6 +67,7 @@ profile-source = Import from profile
 profile-source-named = Import from profile <strong>"{ $profileName }"</strong>
 profile-file-picker-directory = Choose a profile folder
 profile-file-picker-archive = Choose a <strong>ZIP</strong> file
+profile-file-picker-archive-dialog-title = Choose a ZIP file
 profile-file-picker-archive-description = The ZIP file must be smaller than 2GB.
 profile-file-picker-archive-title = Choose a ZIP file (smaller than 2GB)
 items-pane-title2 = Choose what to import:
@@ -153,10 +154,19 @@ calendar-summary-description = A new calendar called "{ $targetCalendar }" will 
 progress-pane-importing2 = Importing… { $progressPercent }
 # $progressPercent (string) - percent formatted progress (for example "10%")
 progress-pane-exporting2 = Exporting… { $progressPercent }
+# $progressPercent (string) - percent formatted progress (for example "10%")
+# $minutesLeft (number) - estimated minutes left, 0 when less than a minute is left
+# $timeLeft (string) - estimated time left, formatted as a duration (for example "5 minutes" or "1 hour, 20 minutes")
+progress-pane-exporting-time-left =
+    { $minutesLeft ->
+        [0] Exporting… { $progressPercent }, less than a minute left
+       *[other] Exporting… { $progressPercent }, about { $timeLeft } left
+    }
 progress-pane-finished-desc2 = Complete.
 error-pane-title = Error
 error-message-zip-file-too-big2 = The selected ZIP file is larger than 2GB. Please extract it first, then import from the extracted folder instead.
 error-message-extract-zip-file-failed2 = Failed to extract the ZIP file. Please extract it manually, then import from the extracted folder instead.
+error-message-zip-file-truncated = This ZIP file is damaged. It is larger than 4 GB, but was saved without the extensions needed for files of that size, which older versions of { -brand-product-name } did not use. Import from the original profile folder instead.
 error-message-failed = Import failed unexpectedly, more information may be available in the Error Console.
 error-failed-to-parse-ics-file = No importable items found in the file.
 error-export-failed = Export failed unexpectedly, more information may be available in the Error Console.
@@ -173,6 +183,7 @@ csv-target-field = Address book field
 ## Export tab
 
 export-profile-title = Export accounts, messages, address books, and settings to a ZIP file.
+export-profile-folder-backup-description = Alternatively, create a backup by copying the profile folder.
 export-profile-description = If your current profile is larger than 2GB, we suggest you back it up by yourself.
 export-open-profile-folder = Open profile folder
 export-file-picker2 = Export to a ZIP file
