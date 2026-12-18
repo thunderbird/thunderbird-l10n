@@ -5,7 +5,7 @@
 smime-test-cert-button =
     .label = Tests
 configured-cert-not-found = Sertifikātu nevar atrast.
-configured-cert-ok-enc = Sertifikāts ir izturējis pārbaudi un to var izmantot epasta šifrēšanai.
+configured-cert-ok-enc = Sertifikāts izturēja pārbaudi un to var izmantot e-pasta šifrēšanai.
 configured-cert-ok-sig = Sertifikāts izturēja pārbaudi un var tikt izmantots e-pasta parakstīšanai.
 # $errorMsg A sentence that explains the error.
 # $errorCodeStr A human readable error code, e.g. SEC_ERROR_UNKNOWN_ISSUER

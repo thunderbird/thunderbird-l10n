@@ -50,5 +50,5 @@ other-cases-text-label =
     .accesskey = a
 read-receipts-dialog-title = Lasīšanas apliecinājumi
 return-receipt-request-control =
-    .label = Sūtot epasta ziņojumus, vienmēr pieprasīt saņemšanas apstiprinājumu
-    .accesskey = š
+    .label = Vienmēr pieprasīt saņemšanas apstiprināšanu, kad nosūta e-pasta ziņojumus
+    .accesskey = m

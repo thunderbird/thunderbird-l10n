@@ -5,7 +5,7 @@
 
 ## These strings are shown in a desktop notification after the user requests we resend a verification email.
 
-sync-verification-sent-title = Apstiprinājuma epasts nosūtīts
+sync-verification-sent-title = Apliecinājums nosūtīts
 # Variables:
 # $userEmail (String) - Email address of the account used for sync.
 sync-verification-sent-body = Apstiprināšanas saite nosūtīta uz { $userEmail }.

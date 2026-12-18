@@ -1059,8 +1059,8 @@ email-e2ee-turn-off-notify =
 email-e2ee-automatism-note2 = Piezīme: šifrēšanu var arī pašrocīgi ieslēgt vai izslēgt ziņojuma rakstīšanas laikā. Atbildēšana uz šifrētu ziņojumu vienmēr ieslēdz šifrēšanu.
 email-e2ee-automatism-note = Piezīme. Šifrēšanu var ieslēgt vai izslēgt arī ziņojuma rakstīšanas laikā. Atbildot uz šifrētu ziņojumu, šifrēšana vienmēr tiek ieslēgta.
 email-e2ee-automatism-pre =
-    { -brand-short-name } var palīdzēt, automātiski iespējojot vai atspējojot šifrēšanu epasta rakstīšanas laikā.
-    Automātiskā iespējošana/atspējošana ir atkarīga no derīgu un pieņemtu korespondentu atslēgu vai sertifikātu pieejamības.
+    { -brand-short-name } e-pasta sastādīšanas laikā var palīdzēt ar automātisku šifrēšanas iespējošanu.
+    Automātiskā iespējošana/atspējošana ir atkarīga no derīgu un pieņemtu sarakstes dalībnieku atslēgu vai sertifikātu pieejamības.
 email-e2ee-auto-on =
     .label = Automātiski iespējot šifrēšanu, kad tas ir iespējams
 email-e2ee-auto-off =
@@ -1313,7 +1313,7 @@ sync-pane-sync-now = Vienādot tūlīt
 sync-panel-sync-now-syncing = Vienādo...
 show-synced-list-heading = Pašlaik tiek vienādoti šie vienumi:
 show-synced-learn-more = Uzzināt vairāk…
-show-synced-item-account = Epasta konti
+show-synced-item-account = E-pasta konti
 show-synced-item-address = Adrešu grāmatas
 show-synced-item-calendar = Kalendāri
 show-synced-item-identity = Identitātes
