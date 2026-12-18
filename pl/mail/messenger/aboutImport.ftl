@@ -67,6 +67,7 @@ profile-source = Importuj z profilu
 profile-source-named = Importuj z profilu <strong>„{ $profileName }”</strong>
 profile-file-picker-directory = Wybierz folder profilu
 profile-file-picker-archive = Wybierz plik <strong>ZIP</strong>
+profile-file-picker-archive-dialog-title = Wybierz plik ZIP
 profile-file-picker-archive-description = Plik ZIP musi być mniejszy niż 2 GB.
 profile-file-picker-archive-title = Wybierz plik ZIP (mniejszy niż 2 GB)
 items-pane-title2 = Wybierz, co zaimportować:
@@ -155,10 +156,21 @@ calendar-summary-description = Zostanie utworzony nowy kalendarz o nazwie „{ 
 progress-pane-importing2 = Importowanie… { $progressPercent }
 # $progressPercent (string) - percent formatted progress (for example "10%")
 progress-pane-exporting2 = Eksportowanie… { $progressPercent }
+# $progressPercent (string) - percent formatted progress (for example "10%")
+# $minutesLeft (number) - estimated minutes left, 0 when less than a minute is left
+# $timeLeft (string) - estimated time left, formatted as a duration (for example "5 minutes" or "1 hour, 20 minutes")
+progress-pane-exporting-time-left =
+    { $minutesLeft ->
+        [0] Eksportowanie… { $progressPercent }, pozostała mniej niż minuta
+        [one] Eksportowanie… { $progressPercent }, pozostała około { $timeLeft }
+        [few] Eksportowanie… { $progressPercent }, pozostało około { $timeLeft }
+       *[many] Eksportowanie… { $progressPercent }, pozostało około { $timeLeft }
+    }
 progress-pane-finished-desc2 = Ukończono.
 error-pane-title = Błąd
 error-message-zip-file-too-big2 = Wybrany plik ZIP jest większy niż 2 GB. Najpierw go rozpakuj, a następnie zaimportuj z rozpakowanego folderu.
 error-message-extract-zip-file-failed2 = Rozpakowanie pliku ZIP się nie powiodło. Rozpakuj go ręcznie, a następnie zaimportuj z rozpakowanego folderu.
+error-message-zip-file-truncated = Ten plik ZIP jest uszkodzony. Ma ponad 4 GB, ale został zapisany bez rozszerzeń wymaganych dla plików o takim rozmiarze, których starsze wersje programu { -brand-product-name } nie obsługiwały. Zamiast tego zaimportuj z oryginalnego folderu profilu.
 error-message-failed = Import nieoczekiwanie się nie powiódł. Więcej informacji może być dostępnych w konsoli błędów.
 error-failed-to-parse-ics-file = W pliku nie znaleziono elementów możliwych do zaimportowania.
 error-export-failed = Eksport nieoczekiwanie się nie powiódł. Więcej informacji może być dostępnych w konsoli błędów.
@@ -175,6 +187,7 @@ csv-target-field = Pole książki adresowej
 ## Export tab
 
 export-profile-title = Eksportuj konta, wiadomości, książki adresowe i ustawienia do pliku ZIP.
+export-profile-folder-backup-description = Można również utworzyć kopię zapasową, kopiując folder profilu.
 export-profile-description = Jeśli obecny profil jest większy niż 2 GB, sugerujemy samodzielne utworzenie kopii zapasowej.
 export-open-profile-folder = Otwórz folder profilu
 export-file-picker2 = Eksportuj do pliku ZIP
