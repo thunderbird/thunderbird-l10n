@@ -158,10 +158,22 @@ calendar-summary-description = Nowa protyka z mjenom „{ $targetCalendar }“ s
 progress-pane-importing2 = Importuje so… { $progressPercent }
 # $progressPercent (string) - percent formatted progress (for example "10%")
 progress-pane-exporting2 = Eksportuje so… { $progressPercent }
+# $progressPercent (string) - percent formatted progress (for example "10%")
+# $minutesLeft (number) - estimated minutes left, 0 when less than a minute is left
+# $timeLeft (string) - estimated time left, formatted as a duration (for example "5 minutes" or "1 hour, 20 minutes")
+progress-pane-exporting-time-left =
+    { $minutesLeft ->
+        [0] Eksportuje so… { $progressPercent }, mjenje hač jedna mjeńšina wyše
+        [one] Eksportuje so… { $progressPercent }, mjenje hač wokoło { $timeLeft } wyše
+        [two] Eksportuje so… { $progressPercent }, mjenje hač wokoło { $timeLeft } wyše
+        [few] Eksportuje so… { $progressPercent }, mjenje hač wokoło { $timeLeft } wyše
+       *[other] Eksportuje so… { $progressPercent }, mjenje hač wokoło { $timeLeft } wyše
+    }
 progress-pane-finished-desc2 = Dokónčene.
 error-pane-title = Zmylk
 error-message-zip-file-too-big2 = Wubrana ZIP-dataja je wjetša hač 2 GB. Prošu rozpakujće ju najprjedy, a importujće wobsah z rozpakowaneho rjadowaka město toho.
 error-message-extract-zip-file-failed2 = ZIP-dataja njeda so rozbalić. Prošu wupakujće ju manuelnje a importujće ju potom město toho z ekstrahowaneho rjadowaka.
+error-message-zip-file-truncated = Tuta dataja ZIP je wobškodźena. Je wjetša hač 4 GB, ale je so bjez kóncowkow składowała, kotrež su trěbne za dataje tuteje wulkosće, kotrež starše wersije { -brand-product-name } njejsu wužili. Importujće město toho z prěnjotneho rjadowaka.
 error-message-failed = Importowanje je so njenadźicy nimokuliło, dalše informacije namakaće snano w zmylkowej konsoli.
 error-failed-to-parse-ics-file = Importujomne zapiski njejsu so w dataji namakali.
 error-export-failed = Eksportowanje je so njenadźicy nimokuliło, dalše informacije namakaće snano w zmylkowej konsoli.
@@ -178,6 +190,7 @@ csv-target-field = Polo adresnika
 ## Export tab
 
 export-profile-title = Konta, powěsće, adresniki a nastajenja do ZIP-dataje eksportować.
+export-profile-folder-backup-description = Abo wutworće zawěsćenje přez kopěrowanje profiloweho rjadowaka.
 export-profile-description = Jeli waš aktualny profil je wjetši hač 2 GB, namjetujemy, zo jón zawěsćeće.
 export-open-profile-folder = Profilowy rjadowak wočinić
 export-file-picker2 = Do ZIP-dataje eksportować
