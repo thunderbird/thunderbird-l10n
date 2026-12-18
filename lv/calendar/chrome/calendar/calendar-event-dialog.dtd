@@ -284,7 +284,7 @@
 <!ENTITY event.recurrence.range.label "Atkārtošanās diapazons">
 <!ENTITY event.recurrence.forever.label "Nav beigu datuma">
 <!ENTITY event.recurrence.repeat.for.label "Izveidot">
-<!ENTITY event.recurrence.appointments.label "Tikšanos(-as)">
+<!ENTITY event.recurrence.appointments.label "Tikšanās">
 <!ENTITY event.repeat.until.label "Atkārtojiet, līdz">
 <!-- Attendees dialog -->
 <!ENTITY invite.title.label "Uzaicināt dalībniekus">
