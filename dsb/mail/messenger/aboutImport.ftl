@@ -158,6 +158,17 @@ calendar-summary-description = Nowy kalender z mjenim „{ $targetCalendar }“ 
 progress-pane-importing2 = Importěrujo se… { $progressPercent }
 # $progressPercent (string) - percent formatted progress (for example "10%")
 progress-pane-exporting2 = Eksportěrujo se… { $progressPercent }
+# $progressPercent (string) - percent formatted progress (for example "10%")
+# $minutesLeft (number) - estimated minutes left, 0 when less than a minute is left
+# $timeLeft (string) - estimated time left, formatted as a duration (for example "5 minutes" or "1 hour, 20 minutes")
+progress-pane-exporting-time-left =
+    { $minutesLeft ->
+        [0] Eksportěrujo se… { $progressPercent }, mjenjej ako jadna minuta wušej
+        [one] Eksportěrujo se… { $progressPercent }, mjenjej ako wokoło { $timeLeft } wušej
+        [two] Eksportěrujo se… { $progressPercent }, mjenjej ako wokoło { $timeLeft } wušej
+        [few] Eksportěrujo se… { $progressPercent }, mjenjej ako wokoło { $timeLeft } wušej
+       *[other] Eksportěrujo se… { $progressPercent }, mjenjej ako wokoło { $timeLeft } wušej
+    }
 progress-pane-finished-desc2 = Dokóńcone.
 error-pane-title = Zmólka
 error-message-zip-file-too-big2 = Wubrana ZIP-dataja jo wětša ako 2 GB. Pšosym rozpakujśo ju nejpjerwjej, a importěrujśo wopśimjeśe z rozpakowanego zarědnika město togo.
