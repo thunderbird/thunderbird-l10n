@@ -163,7 +163,7 @@ progress-pane-exporting-time-left =
     { $minutesLeft ->
         [0] Eksportowanie… { $progressPercent }, pozostała mniej niż minuta
         [one] Eksportowanie… { $progressPercent }, pozostała około { $timeLeft }
-        [few] Eksportowanie… { $progressPercent }, pozostało około { $timeLeft }
+        [few] Eksportowanie… { $progressPercent }, pozostały około { $timeLeft }
        *[many] Eksportowanie… { $progressPercent }, pozostało około { $timeLeft }
     }
 progress-pane-finished-desc2 = Ukończono.
