@@ -67,7 +67,7 @@ profile-source = 從設定檔匯入
 profile-source-named = 從設定檔<strong>「{ $profileName }」</strong>匯入
 profile-file-picker-directory = 自行選擇設定檔資料夾
 profile-file-picker-archive = 自行選擇 <strong>ZIP</strong> 檔
-profile-file-picker-archive-dialog-title = 選擇 ZIP 檔
+profile-file-picker-archive-dialog-title = 選擇 ZIP 檔案
 profile-file-picker-archive-description = ZIP 檔必須小於 2GB。
 profile-file-picker-archive-title = 自行選擇 ZIP 檔（小於 2GB）
 items-pane-title2 = 請選擇要匯入的項目:
@@ -157,8 +157,8 @@ progress-pane-exporting2 = 匯出中… { $progressPercent }
 # $timeLeft (string) - estimated time left, formatted as a duration (for example "5 minutes" or "1 hour, 20 minutes")
 progress-pane-exporting-time-left =
     { $minutesLeft ->
-        [0] 匯出中… { $progressPercent } 剩下不到一分鐘
-       *[other] 匯出中… { $progressPercent }剩下大約 { $timeLeft }
+        [0] 匯出中… { $progressPercent }，剩下不到一分鐘
+       *[other] 匯出中… { $progressPercent }，剩下大約 { $timeLeft }
     }
 progress-pane-finished-desc2 = 完成。
 error-pane-title = 錯誤

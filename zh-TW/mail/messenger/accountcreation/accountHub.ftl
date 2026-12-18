@@ -131,7 +131,7 @@ account-hub-simple-configuration-button = 簡易設定
 # Graph Address Book Form Labels
 account-hub-graph-form = 連結 Microsoft 365 通訊錄
 account-hub-address-book-graph-endpointuri-label = Microsoft Graph 網址
-account-hub-address-book-graph-endpointuri-error-text = 請輸入有效的 URI
+account-hub-address-book-graph-endpointuri-error-text = 請輸入有效網址
 account-hub-address-book-graph-username-label = 使用者名稱
 account-hub-address-book-graph-username-error-text = 請輸入使用者名稱
 account-hub-address-book-graph-creation-error = 建立 Microsoft Graph 帳號時發生錯誤。
