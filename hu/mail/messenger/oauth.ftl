@@ -10,3 +10,8 @@ oauth-reauthorize-title = Hozzáférés újbóli engedélyezése
 # $hostname (String) - The hostname the reauthorization will be for.
 # $username (String) - The username that should be used in the reauthorization.
 oauth-reauthorize-description = A(z) { $hostname } számára szükséges, hogy újból megerősítse a hozzáférését, hogy szinkronizáljon a fiókjával. Felhasználónév: { $username }
+# Status bar message while signing in in the external browser.
+# $username (String) - The username of the account, usually an email address.
+oauth-waiting-for-browser = Várakozás a(z) { $username } fiókba való böngészős bejelentkezésre…
+# $username (String) - The username of the account, usually an email address.
+oauth-signed-in = Bejelentkezve mint { $username }

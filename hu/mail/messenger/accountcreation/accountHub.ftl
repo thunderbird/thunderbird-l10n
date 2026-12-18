@@ -128,6 +128,13 @@ account-hub-address-book-login-simple-label =
     .label = Egyszerű
 account-hub-address-book-search-label = Keresési szűrő
 account-hub-simple-configuration-button = Egyszerű konfiguráció
+# Graph Address Book Form Labels
+account-hub-graph-form = Kapcsolódás egy Microsoft 365-címjegyzékhez
+account-hub-address-book-graph-endpointuri-label = Microsoft Graph URI
+account-hub-address-book-graph-endpointuri-error-text = Adjon meg egy érvényes URI-t
+account-hub-address-book-graph-username-label = Felhasználónév
+account-hub-address-book-graph-username-error-text = Adjon meg egy felhasználónevet
+account-hub-address-book-graph-creation-error = Hiba történt a Microsoft Graph-fiók létrehozásakor.
 address-book-finding-remote-address-books = Címjegyzékek keresése…
 # $url (String) - URL of CardDAV endpoint we don't support.
 address-book-carddav-known-incompatible = A(z) { $url } nem kompatibilis a { -brand-short-name }del.
@@ -326,6 +333,10 @@ address-book-add-ldap-icon =
     .alt = Kapcsolódás egy távoli LDAP-címjegyzékhez
 address-book-add-ldap = Új LDAP-címjegyzék
 address-book-add-ldap-description = Kapcsolódás egy távoli LDAP-címjegyzékhez
+address-book-add-graph-icon =
+    .alt = Microsoft Graph-címjegyzék hozzáadása
+address-book-add-graph-button = Microsoft Graph-címjegyzék hozzáadása
+address-book-add-graph-description = Kapcsolódás egy Microsoft Graph-címjegyzékhez
 # $addressBooks (Number) - The number of address books that can be synced from existing accounts.
 account-hub-address-book-sync-books-data =
     { $addressBooks ->

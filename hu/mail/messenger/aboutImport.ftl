@@ -67,6 +67,7 @@ profile-source = Importálás profilból
 profile-source-named = Importálás a(z) <strong>„{ $profileName }”</strong> profilból
 profile-file-picker-directory = Válasszon profilmappát
 profile-file-picker-archive = Válasszon egy <strong>ZIP</strong>-fájlt
+profile-file-picker-archive-dialog-title = Válasszon egy ZIP-fájlt
 profile-file-picker-archive-description = A ZIP-fájlnak 2 GB-nál kisebbnek kell lennie.
 profile-file-picker-archive-title = Válasszon egy ZIP-fájlt (2 GB-nál kisebbet)
 items-pane-title2 = Importálandó adatok kiválasztása:

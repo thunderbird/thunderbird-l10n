@@ -733,6 +733,13 @@ attachment-view-attachment-count =
         [one] { $count } melléklet
        *[other] { $count } melléklet
     }
+# Variables:
+# $count (Number) - Number of additional attachments that will be shown.
+attachment-view-show-more =
+    { $count ->
+        [one] { $count } további melléklet megjelenítése
+       *[other] { $count } további melléklet megjelenítése
+    }
 
 ## Remote content blocking
 
