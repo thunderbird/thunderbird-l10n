@@ -152,6 +152,9 @@ calendar-event-save = Ruaje
 calendar-event-saving = Po ruhet…
 calendar-event-save-failed = Veprimtaria s’u ruajt dot. Riprovoni.
 calendar-event-calendar-unavailable = Ky kalendar s’pranon veprimtari të reja. Përzgjidhni një tjetër kalendar dhe riprovoni.
+# The status element announces Save progress and errors to screen readers.
+# Keep this message empty to clear the previous status text when Save is idle.
+calendar-event-save-idle = { "" }
 calendar-event-availability-default = Parazgjedhje
 calendar-event-availability-busy = I zënë
 calendar-event-availability-free = I lirë
@@ -250,6 +253,7 @@ calendar-description-redo =
 calendar-event-add-guests = Shtoni të ftuar
 calendar-event-add-guests-expand-icon =
     .alt = Shtoni të ftuar
+calendar-event-create-edit-location-label = Vendndodhje
 
 ## These strings are formatted as a list using Intl.Listformat,
 ## resulting for example in "1 attending, 2 maybe, etc.".

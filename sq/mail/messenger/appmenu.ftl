@@ -45,6 +45,11 @@ appmenu-new-feed =
 appmenu-new-newsgroup =
     .label = Grup Lajmesh
     .accesskey = G
+appmenu-add-account-panel-title =
+    .title = Shtoni Llogari
+appmenu-add-account-panel =
+    .label = Shtoni Llogari
+    .accesskey = S
 
 ## New Account / Address Book
 
@@ -56,6 +61,11 @@ appmenu-new-carddav =
     .accesskey = C
 appmenu-new-ldap =
     .label = Libër Adresash LDAP
+    .accesskey = L
+appmenu-add-address-book-panel-title =
+    .title = Shtoni Libër Adresash
+appmenu-add-address-book =
+    .label = Libër Adresash
     .accesskey = L
 
 ## Create

@@ -12,3 +12,8 @@ extension-thunderbird-compact-light-name = E çelët
 extension-thunderbird-compact-light-description = Temë me skemë ngjyrash të çelëta.
 extension-thunderbird-compact-dark-name = E errët
 extension-thunderbird-compact-dark-description = Temë me skemë ngjyrash të errëta.
+
+## Do not translate following strings.
+
+extension-default-theme-description2 = { extension-default-theme-description }
+extension-default-theme-name2 = { extension-default-theme-name-auto }

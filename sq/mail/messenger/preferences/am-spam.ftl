@@ -33,6 +33,7 @@ isp-headers-checkbox =
     .label = Beso krye të padëshiruarish të treguar nga:
     .accesskey = B
 isp-warning-description = Në u aktivizoftë, { -brand-short-name }-i do t’i konsiderojë automatikisht si të padëshiruar mesazhet e shënuar nga ky klasifikues i jashtëm.
+spam-detecting-legend = Pikasje të padëshiruarish
 spam-storage-deletion-legend = Depozitim dhe fshirje
 spam-classification-legend = Përzgjedhje
 spam-actions-legend = Vendmbërritje dhe Mbajtje

@@ -5,12 +5,20 @@
 toolbar-context-menu-menu-bar =
     .toolbarname = Shtyllë Menush
     .accesskey = S
+system-tray-app-name = { -brand-full-name }
 
 ## Tools Menu
 
 menu-tools-settings =
     .label = Rregullime
     .accesskey = e
+menu-accounts =
+    .label = Llogari
+    .accesskey =
+        { PLATFORM() ->
+            [linux] L
+           *[other] L
+        }
 menu-addons-and-themes =
     .label = Shtesa dhe Tema
     .accesskey = S
@@ -153,6 +161,9 @@ file-new-newsgroup-account =
 file-new-addressbook =
     .label = Libër Adresash
     .accesskey = A
+file-new-mailing-list =
+    .label = Listë Postimesh…
+    .accesskey = L
 file-new-local-addressbook =
     .label = Libër Vendor Adresash
     .accesskey = A

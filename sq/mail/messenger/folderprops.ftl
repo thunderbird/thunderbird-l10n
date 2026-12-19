@@ -38,6 +38,7 @@ folder-props-check-for-new-messages =
     .label = Kur merren mesazhe të rinj për këtë llogari, kontrolloje përherë këtë dosje
     .accesskey = K
 folder-props-rebuild-summary-explanation = Ndonjëherë kartela e treguesit të dosjes (.msf) dëmtohet dhe mesazhet mund të duken sikur mungojnë, ose mesazhe të fshirë të vazhdojnë të duken; riparimi i dosjes mund ta ndreqë këtë punë.
+folder-props-rebuild-summary-confirm-title = Riparoje Dosjen
 
 ## Retention tab (see retention.ftl)
 ##

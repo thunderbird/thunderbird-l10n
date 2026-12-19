@@ -281,6 +281,7 @@ threadpane-column-label-unread-button =
     .label = Gjendje leximi
 threadpane-cell-read-status =
     .aria-label = Gjendje leximi
+threadpane-new-cell-label = I ri
 threadpane-read-cell-label = Të lexuar
 threadpane-unread-cell-label = Të palexuar
 threadpane-column-header-a11y-sender =

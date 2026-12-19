@@ -14,6 +14,8 @@ about-addressbook-toolbar-add-ldap-address-book =
     .label = Shtoni Libër Adresash LDAP
 books-pane-create-contact-button = Kontakt i Ri
     .title = Krijoni një kontakt të ri
+books-pane-add-book-button =
+    .title = Shtoni libër adresash
 books-pane-create-list-button =
     .title = Krijoni një listë të re postimesh
 books-pane-import-button = Importo
@@ -31,6 +33,10 @@ about-addressbook-card-count = Kontakte gjithsej në { $name }: { $count }
 # Variables:
 # $count (Number) - The number of contacts in all address books.
 about-addressbook-card-count-all = Kontakte gjithsej në krejt librat e adresave: { $count }
+about-addressbook-books-context-new-contact =
+    .label = Kontakt i Ri
+about-addressbook-books-context-new-list =
+    .label = Listë e Re
 about-addressbook-books-context-properties =
     .label = Veti
 about-addressbook-books-context-edit-list =
@@ -57,6 +63,8 @@ about-addressbook-confirm-remove-remote-book-title = Hiqni Libër Adresash
 # Variables:
 # $name (String) - Name of the remote address book to be removed.
 about-addressbook-confirm-remove-remote-book = Jeni i sigurt se doni të hiqet { $name }?
+address-book-list =
+    .aria-label = Listë librash adresash
 
 ## Cards
 
@@ -319,6 +327,8 @@ about-addressbook-entry-name-custom3 = Vetjake 3
 about-addressbook-entry-name-custom4 = Vetjake 4
 about-addressbook-unsaved-changes-prompt-title = Ndryshime të Paruajtura
 about-addressbook-unsaved-changes-prompt = Doni të ruhen ndryshimet tuaja, para se të braktiset skena e përpunimeve?
+about-addressbook-photo-dialog-title =
+    .aria-label = Administroni foton për këtë kontakt.
 about-addressbook-photo-drop-target = Hidhni ose ngjitni këtu një foto, ose klikoni që të përzgjidhni një kartelë.
 about-addressbook-photo-drop-loading = Po ngarkohet foto…
 about-addressbook-photo-drop-error = S’u arrit të ngarkohet foto.

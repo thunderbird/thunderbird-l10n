@@ -105,6 +105,27 @@ addr-book-summary-description = Do të krijohet një libër i ri adresash, i qua
 import-from-calendar-file-desc = Përzgjidhni kartelën iCalendar (.ics) që doni të importohet.
 calendar-items-title = Përzgjidhni cilët objekte të importohen.
 calendar-items-loading = Po ngarkohen zëra…
+# $count (Number) - The number of items in the calendar file.
+calendar-items-count =
+    { $count ->
+        [one] Kartela përmban { $count } objekt.
+       *[other] Kartela përmban { $count } objekte.
+    }
+# Column headers of the list of calendar items to import.
+calendar-items-column-title-a11y =
+    .aria-label = Titull
+calendar-items-column-title = Titull
+    .title = Renditini sipas titujsh
+# The start date and time of each item.
+calendar-items-column-start-a11y =
+    .aria-label = Fillim
+# The end date and time of each item.
+calendar-items-column-end-a11y =
+    .aria-label = Fund
+# The column of checkboxes, to choose which items to import.
+calendar-items-column-import-a11y =
+    .aria-label = Importo
+calendar-items-column-import = Importo
 calendar-items-filter-input2 =
     .label = Filtroni objekte
     .placeholder = Filtroni objekte…
