@@ -279,6 +279,7 @@ html-task-completed = { $task } (klokaet)
 # Categories
 add-category = Ouzhpennañ ur rummad
 multiple-categories = Lies rummad
+no-categories = Hini ebet
 calendar-today = Hiziv
 calendar-tomorrow = Warc'hoazh
 yesterday = Dec'h
@@ -491,6 +492,8 @@ unit-minutes =
         [two] { $count } a vunutennoù
        *[other] { $count } a vunutennoù
     }
+event-duration-menuitem-count-minutes =
+    .label = { unit-minutes }
 # Variables:
 # $count (Number) - Number of hours, also used to determine the correct plural form.
 unit-hours =
@@ -499,6 +502,8 @@ unit-hours =
         [two] { $count } eur
        *[other] { $count } eur
     }
+event-duration-menuitem-count-hours =
+    .label = { unit-hours }
 # Variables:
 # $count (Number) - Number of days, also used to determine the correct plural form.
 unit-days =
@@ -507,6 +512,8 @@ unit-days =
         [two] { $count } a zevezhioù
        *[other] { $count } a zevezhioù
     }
+event-duration-menuitem-count-days =
+    .label = { unit-days }
 # Variables:
 # $count (Number) - Number of weeks, also used to determine the correct plural form.
 unit-weeks =
@@ -515,6 +522,60 @@ unit-weeks =
         [two] { $count } sizhun
        *[other] { $count } sizhun
     }
+event-duration-menuitem-count-weeks =
+    .label = { unit-weeks }
+# Variables:
+# $count (Number) - Number of minutes used to determine the correct plural form.
+event-duration-menuitem-minutes =
+    .label =
+        { $count ->
+            [one] munutenn
+            [two] vunutenn
+            [few] munutenn
+            [many] munutenn
+           *[other] munutenn
+        }
+event-duration-label-minutes =
+    .value = { event-duration-menuitem-minutes.label }
+# Variables:
+# $count (Number) - Number of hours used to determine the correct plural form.
+event-duration-menuitem-hours =
+    .label =
+        { $count ->
+            [one] eur
+            [two] eur
+            [few] eur
+            [many] eur
+           *[other] eur
+        }
+event-duration-label-hours =
+    .value = { event-duration-menuitem-hours.label }
+# Variables:
+# $count (Number) - Number of days used to determine the correct plural form.
+event-duration-menuitem-days =
+    .label =
+        { $count ->
+            [one] deiz
+            [two] zeiz
+            [few] deiz
+            [many] deiz
+           *[other] deiz
+        }
+event-duration-label-days =
+    .value = { event-duration-menuitem-days.label }
+# Variables:
+# $count (Number) - Number of weeks used to determine the correct plural form.
+event-duration-menuitem-weeks =
+    .label =
+        { $count ->
+            [one] sizhun
+            [two] sizhun
+            [few] sizhun
+            [many] sizhun
+           *[other] sizhun
+        }
+event-duration-label-weeks =
+    .value = { event-duration-menuitem-weeks.label }
 # LOCALIZATION NOTE (show-calendar)
 # Used in calendar list context menu
 #    $name will be replaced with the calendar name
@@ -820,6 +881,39 @@ calendar-alarm-snooze-for =
     .label = Lakaat da ad-seniñ a-benn
 calendar-alarm-snooze-all-for =
     .label = Lakaat da ad-seniñ an holl a-benn
+# Variables:
+# $count (Number) - The number of minutes to snooze.
+calendar-alarm-snooze-preset-minutes =
+    .label =
+        { $count ->
+            [one] { $count } munutenn
+            [two] { $count } vunutenn
+            [few] { $count } munutenn
+            [many] { $count } munutenn
+           *[other] { $count } munutenn
+        }
+# Variables:
+# $count (Number) - The number of hours to snooze.
+calendar-alarm-snooze-preset-hours =
+    .label =
+        { $count ->
+            [one] { $count } eur
+            [two] { $count } eur
+            [few] { $count } eur
+            [many] { $count } eur
+           *[other] { $count } eur
+        }
+# Variables:
+# $count (Number) - The number of days to snooze.
+calendar-alarm-snooze-preset-days =
+    .label =
+        { $count ->
+            [one] { $count } deiz
+            [two] { $count } zeiz
+            [few] { $count } deiz
+            [many] { $count } deiz
+           *[other] { $count } deiz
+        }
 # LOCALIZATION NOTE (calendar-alarm-snooze-cancel):
 # This string is not visible in the UI. It is read by screen readers when the
 # user focuses the "Cancel" button in the "Snooze for..." popup of the alarm dialog.
@@ -915,3 +1009,7 @@ event-recurrence-forever =
 attendees-tab-label = Perzhidi ({ $count }):
 # $count - the number of attachments
 attachments-tab-label = Kenstagadurioù ({ $count }):
+# Variables:
+#   $docTitle (String) - The date or view label for the current calendar view.
+calendar-window-title = { $docTitle } - { -brand-full-name }
+calendar-window-title-base = { -brand-full-name }

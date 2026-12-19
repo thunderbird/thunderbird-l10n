@@ -2,6 +2,8 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+select-all-calendars = Diuzañ pep tra
+calendar-creation-dialog-title = Ouzhpennañ un deiziataer
 calendar-creation-initial-description = Gallout a ra ho teiziataer bezañ kadavet war hoc'h urzhiataer pe war un dafariad evit e haeziñ a-bell pe rannañ anezhañ gant ho mignoned pe genseurted.
 calendar-creation-initial-computer =
     .label = War va urzhiataer

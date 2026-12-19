@@ -643,4 +643,5 @@ chat-theme-preview-message-3 = Emaon oc’h esaeañ { -brand-short-name }! ;-)
 
 ## Sync Tab
 
+sync-pane-sign-in = Kennaskañ
 sync-pane-cancel = Dilezel

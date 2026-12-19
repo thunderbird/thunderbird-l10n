@@ -4,6 +4,10 @@
 
 import-page-title = Enporzhiañ
 
+## Buttons
+
+button-cancel = Nullañ
+
 ## Import from app steps
 
 source-outlook = Enporzhiañ diouzh { app-name-outlook }
