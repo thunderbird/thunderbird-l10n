@@ -67,6 +67,7 @@ profile-source = Importovat z profilu
 profile-source-named = Importovat z profilu <strong>„{ $profileName }“</strong>
 profile-file-picker-directory = Vyberte složku s profilem
 profile-file-picker-archive = Vyberte soubor <strong>ZIP</strong>
+profile-file-picker-archive-dialog-title = Vyberte soubor ZIP
 profile-file-picker-archive-description = Soubor ZIP musí být menší než 2 GB.
 profile-file-picker-archive-title = Vyberte soubor ZIP (menší než 2 GB)
 items-pane-title2 = Vyberte, co chcete importovat:
