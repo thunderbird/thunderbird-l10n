@@ -67,6 +67,7 @@ profile-source = Importera från profil
 profile-source-named = Importera från profilen <strong>"{ $profileName }"</strong>
 profile-file-picker-directory = Välj en profilmapp
 profile-file-picker-archive = Välj en <strong>ZIP</strong>-fil
+profile-file-picker-archive-dialog-title = Välj en zip-fil
 profile-file-picker-archive-description = ZIP-filen måste vara mindre än 2 GB.
 profile-file-picker-archive-title = Välj en ZIP-fil (mindre än 2 GB)
 items-pane-title2 = Välj vad som ska importeras:
