@@ -128,6 +128,13 @@ account-hub-address-book-login-simple-label =
     .label = Enkel
 account-hub-address-book-search-label = Sökfilter
 account-hub-simple-configuration-button = Enkel konfiguration
+# Graph Address Book Form Labels
+account-hub-graph-form = Anslut till en adressbok i Microsoft 365
+account-hub-address-book-graph-endpointuri-label = Microsoft Graph URI
+account-hub-address-book-graph-endpointuri-error-text = Ange en giltig URI
+account-hub-address-book-graph-username-label = Användarnamn
+account-hub-address-book-graph-username-error-text = Ange ett användarnamn
+account-hub-address-book-graph-creation-error = Det gick inte att skapa Microsoft Graph-kontot.
 address-book-finding-remote-address-books = Söker efter adressböcker…
 # $url (String) - URL of CardDAV endpoint we don't support.
 address-book-carddav-known-incompatible = { $url } är känt för att vara inkompatibelt med { -brand-short-name }.
@@ -326,6 +333,8 @@ address-book-add-ldap-icon =
     .alt = Anslut till en fjärransluten LDAP-adressbok
 address-book-add-ldap = Ny LDAP-adressbok
 address-book-add-ldap-description = Anslut till en fjärransluten LDAP-adressbok
+address-book-add-graph-icon =
+    .alt = Lägg till en adressbok för Microsoft Graph
 # $addressBooks (Number) - The number of address books that can be synced from existing accounts.
 account-hub-address-book-sync-books-data =
     { $addressBooks ->

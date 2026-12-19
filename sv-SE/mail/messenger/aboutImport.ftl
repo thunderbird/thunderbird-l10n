@@ -154,10 +154,19 @@ calendar-summary-description = En ny kalender som heter "{ $targetCalendar }" ko
 progress-pane-importing2 = Importerar… { $progressPercent }
 # $progressPercent (string) - percent formatted progress (for example "10%")
 progress-pane-exporting2 = Exporterar… { $progressPercent }
+# $progressPercent (string) - percent formatted progress (for example "10%")
+# $minutesLeft (number) - estimated minutes left, 0 when less than a minute is left
+# $timeLeft (string) - estimated time left, formatted as a duration (for example "5 minutes" or "1 hour, 20 minutes")
+progress-pane-exporting-time-left =
+    { $minutesLeft ->
+        [0] Exporterar… { $progressPercent }, mindre än en minut kvar
+       *[other] Exporterar… { $progressPercent }, ungefär { $timeLeft } återstår
+    }
 progress-pane-finished-desc2 = Slutförd.
 error-pane-title = Fel
 error-message-zip-file-too-big2 = Den valda ZIP-filen är större än 2 GB. Extrahera det först och importera sedan från den extraherade mappen istället.
 error-message-extract-zip-file-failed2 = Det gick inte att extrahera ZIP-filen. Extrahera det manuellt och importera sedan från den extraherade mappen istället.
+error-message-zip-file-truncated = ZIP-filen är skadad. Den är större än 4 GB men sparades utan de tillägg som krävs för så stora filer och som äldre versioner av { -brand-product-name } inte använde. Importera från den ursprungliga profilmappen i stället.
 error-message-failed = Importen misslyckades oväntat, mer information kan finnas tillgänglig i felkonsolen.
 error-failed-to-parse-ics-file = Inga importerbara objekt hittades i filen.
 error-export-failed = Exporten misslyckades oväntat, mer information kan finnas tillgänglig i felkonsolen.
@@ -174,6 +183,7 @@ csv-target-field = Adressboksfält
 ## Export tab
 
 export-profile-title = Exportera konton, meddelanden, adressböcker och inställningar till en ZIP-fil.
+export-profile-folder-backup-description = Du kan också säkerhetskopiera genom att kopiera profilmappen.
 export-profile-description = Om din nuvarande profil är större än 2 GB föreslår vi att du säkerhetskopierar den själv.
 export-open-profile-folder = Öppna profilmapp
 export-file-picker2 = Exportera till en ZIP-fil
