@@ -335,6 +335,8 @@ address-book-add-ldap = Ny LDAP-adressbok
 address-book-add-ldap-description = Anslut till en fjärransluten LDAP-adressbok
 address-book-add-graph-icon =
     .alt = Lägg till en adressbok för Microsoft Graph
+address-book-add-graph-button = Lägg till Microsoft Graph-adressbok
+address-book-add-graph-description = Anslut till en Microsoft Graph-adressbok
 # $addressBooks (Number) - The number of address books that can be synced from existing accounts.
 account-hub-address-book-sync-books-data =
     { $addressBooks ->
