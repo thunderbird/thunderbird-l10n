@@ -67,6 +67,7 @@ profile-source = Импорт из профиля
 profile-source-named = Импорт из профиля <strong>«{ $profileName }»</strong>
 profile-file-picker-directory = Выберите папку профиля
 profile-file-picker-archive = Выберите <strong>ZIP</strong>-файл.
+profile-file-picker-archive-dialog-title = Выбрать ZIP-файл
 profile-file-picker-archive-description = Размнер ZIP-файла не должен превышать 2 ГБ.
 profile-file-picker-archive-title = Выберите ZIP-файл (до 2ГБ)
 items-pane-title2 = Выберите, что импортировать:
@@ -155,10 +156,21 @@ calendar-summary-description = Будет создан новый календа
 progress-pane-importing2 = Импорт… { $progressPercent }
 # $progressPercent (string) - percent formatted progress (for example "10%")
 progress-pane-exporting2 = Экспорт… { $progressPercent }
+# $progressPercent (string) - percent formatted progress (for example "10%")
+# $minutesLeft (number) - estimated minutes left, 0 when less than a minute is left
+# $timeLeft (string) - estimated time left, formatted as a duration (for example "5 minutes" or "1 hour, 20 minutes")
+progress-pane-exporting-time-left =
+    { $minutesLeft ->
+        [0] Экспорт… { $progressPercent }, осталось менее минуты
+        [one] Экспорт… { $progressPercent }, осталось около { $timeLeft }
+        [few] Экспорт… { $progressPercent }, осталось около { $timeLeft }
+       *[many] Экспорт… { $progressPercent }, осталось около { $timeLeft }
+    }
 progress-pane-finished-desc2 = Завершен.
 error-pane-title = Ошибка
 error-message-zip-file-too-big2 = Размер выбранного ZIP-файла превышает 2 ГБ. Пожалуйста, сначала распакуйте его, а затем импортируйте из распакованной папки.
 error-message-extract-zip-file-failed2 = Не удалось распаковать ZIP-файл. Распакуйте его вручную, а затем импортируйте из распакованной папки.
+error-message-zip-file-truncated = Этот ZIP-файл повреждён. Его размер превышает 4 ГБ, но он был сохранён без расширений, необходимых для файлов такого объёма: старые версии { -brand-product-name } их не поддерживали. Вместо этого импортируйте данные из исходной папки профиля.
 error-message-failed = В процессе импорта произошёл непредвиденный сбой. Более подробная информация может быть доступна в Консоли ошибок.
 error-failed-to-parse-ics-file = В файле не найдены элементы для импорта.
 error-export-failed = В процессе экспорта произошёл непредвиденный сбой. Более подробная информация может быть доступна в Консоли ошибок.
@@ -175,6 +187,7 @@ csv-target-field = Поле адресной книги
 ## Export tab
 
 export-profile-title = Экспорт учётных записей, сообщений, адресных книг и настроек в ZIP-файл.
+export-profile-folder-backup-description = Кроме того, вы можете создать резервную копию, скопировав папку профиля.
 export-profile-description = Если размер вашего текущего профиля превышает 2ГБ, мы рекомендуем вам создать его резервную копию самостоятельно.
 export-open-profile-folder = Открыть папку профиля
 export-file-picker2 = Экспорт в ZIP-файл
