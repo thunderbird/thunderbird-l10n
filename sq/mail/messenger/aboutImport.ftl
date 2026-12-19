@@ -119,9 +119,13 @@ calendar-items-column-title = Titull
 # The start date and time of each item.
 calendar-items-column-start-a11y =
     .aria-label = Fillim
+calendar-items-column-start = Fillim
+    .title = Renditini sipas fillimesh
 # The end date and time of each item.
 calendar-items-column-end-a11y =
     .aria-label = Fund
+calendar-items-column-end = Përfundim
+    .title = Renditini sipas përfundimesh
 # The column of checkboxes, to choose which items to import.
 calendar-items-column-import-a11y =
     .aria-label = Importo
@@ -150,6 +154,14 @@ calendar-summary-description = Do të krijohet një kalendar i ri i quajtur “{
 progress-pane-importing2 = Po importohet… { $progressPercent }
 # $progressPercent (string) - percent formatted progress (for example "10%")
 progress-pane-exporting2 = Po eksportohet… { $progressPercent }
+# $progressPercent (string) - percent formatted progress (for example "10%")
+# $minutesLeft (number) - estimated minutes left, 0 when less than a minute is left
+# $timeLeft (string) - estimated time left, formatted as a duration (for example "5 minutes" or "1 hour, 20 minutes")
+progress-pane-exporting-time-left =
+    { $minutesLeft ->
+        [0] Po eksportohet… { $progressPercent }, ka mbetur më pak se një minutë
+       *[other] Po eksportohet… { $progressPercent }, ende rreth { $timeLeft }
+    }
 progress-pane-finished-desc2 = I plotësuar.
 error-pane-title = Gabim
 error-message-zip-file-too-big2 = Kartela ZIP e përzgjedhur është më e madhe se 2GB. Ju lutemi, së pari çngjisheni, mandej bëni importim prej dosjes së përftuar.

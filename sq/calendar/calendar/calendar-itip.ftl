@@ -97,6 +97,7 @@ imip-bar-disallowed-counter-text = Ky mesazh përmban një kundërpropozim, edhe
 imip-bar-decline-counter-text = Ky mesazh përmban një përgjigje ndaj kundërpropozimit tuaj.
 imip-bar-refresh-text = Ky mesazh kërkon përditësim veprimtarie.
 imip-bar-refresh-not-attendee-text = Ky mesazh pyet për një përditësim veprimtarie, por s’qe dërguar nga ndonjë pjesëmarrës në veprimtari.
+imip-bar-refresh-not-organizer-text = Ky mesazh pyet për një përditësim veprimtarie, por vetëm organizatori mund të dërgojë një të tillë.
 imip-bar-publish-text = Ky mesazh përmban veprimtari.
 imip-bar-request-text = Ky mesazh përmban ftesë për një veprimtari.
 imip-bar-sent-text = Ky mesazh përmban një veprimtari të dërguar.

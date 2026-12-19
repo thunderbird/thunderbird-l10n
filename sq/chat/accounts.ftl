@@ -14,6 +14,7 @@ account-manager-close-command =
     .key = a
 # This title must be short, displayed with a big font size
 account-manager-no-account-title = Ende pa ndonjë llogari të formësuar
+account-manager-no-accounts-description = Klikoni te butoni { add-account-label } që ta lini { -brand-short-name }-in t’ju udhëheqë përmes procesit të formësimit të të një të tilli.
 account-auto-sign-on =
     .label = Regjistrim gjatë nisjes
     .accesskey = H

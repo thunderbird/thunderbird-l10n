@@ -267,6 +267,7 @@ message-verification-request2 = { $user } dëshiron të verifikojë { $userRecei
 #    $reason is the reason given why the verification was cancelled.
 message-verification-cancel2 = { $user } anuloi verifikimin me arsyen: { $reason }
 message-verification-done = Verifikimi u plotësua.
+message-decryption-error2 = S’u shfshehtëzua dot lënda e këtij mesazhi. Kyçet e fshehtëzimit do të rikërkohen automatikisht.
 message-decryption-error = S’u shfshehtëzua dot lënda e këtij mesazhi. Që të kërkohen kyçe fshehtëzimi prej pajisjeve tuaja të tjera, djathtasklikoni mbi këtë mesazh.
 message-decrypting = Po shfshehtëzohet…
 message-redacted = Mesazhi u redaktua.
