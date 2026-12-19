@@ -85,6 +85,7 @@ profile-source = Importar ab un profilo
 profile-source-named = Importar ab le profilo <strong>"{ $profileName }"</strong>
 profile-file-picker-directory = Elige un dossier de profilo
 profile-file-picker-archive = Elige un file <strong>ZIP</strong>
+profile-file-picker-archive-dialog-title = Eliger un file ZIP
 profile-file-picker-archive-description = Le file ZIP debe esser minor de 2GB.
 profile-file-picker-archive-title = Elige un file ZIP (minor de 2GB)
 items-pane-title2 = Selige lo que importar:
