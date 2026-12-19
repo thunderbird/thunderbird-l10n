@@ -67,6 +67,7 @@ profile-source = Importoni prej profili
 profile-source-named = Importoni prej profili <strong>"{ $profileName }"</strong>
 profile-file-picker-directory = Zgjidhni dosje profili
 profile-file-picker-archive = Zgjidhni një kartelë <strong>ZIP</strong>
+profile-file-picker-archive-dialog-title = Zgjidhni një kartelë ZIP
 profile-file-picker-archive-description = Kartela ZIP duhet të jetë më e vogël se 2GB.
 profile-file-picker-archive-title = Zgjidhni një kartelë ZIP (më të vogël se 2GB)
 items-pane-title2 = Zgjidhni ç’të importohet:
@@ -148,6 +149,7 @@ csv-target-field = Fushë libri adresash
 ## Export tab
 
 export-profile-title = Eksportoni si një kartelë ZIP llogari, mesazhe, libra adresash dhe rregullime.
+export-profile-folder-backup-description = Ndryshe, krijoni një kopjeruajtje duke kopjuar dosjen e profilit.
 export-profile-description = Nëse profili juaj i tanishëm është më i madh se 2GB, këshillojmë ta kopjeruani vetë.
 export-open-profile-folder = Hapni dosje profili
 export-file-picker2 = Eksportoje si një kartelë ZIP

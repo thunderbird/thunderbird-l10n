@@ -127,6 +127,10 @@ account-hub-address-book-login-simple-label =
     .label = E thjeshtë
 account-hub-address-book-search-label = Filtër kërkimesh
 account-hub-simple-configuration-button = Formësim i Thjeshtë
+account-hub-address-book-graph-endpointuri-error-text = Ju lutemi, jepni një URI të vlefshme
+account-hub-address-book-graph-username-label = Emër përdoruesi
+account-hub-address-book-graph-username-error-text = Ju lutemi, jepni një emër përdoruesi
+account-hub-address-book-graph-creation-error = Ndodhi një gabim teksa krijohej llogaria Microsoft Graph.
 address-book-finding-remote-address-books = Po kërkohet për libra adresash…
 # $url (String) - URL of CardDAV endpoint we don't support.
 address-book-carddav-known-incompatible = { $url } dihet se është i papërputhshëm me { -brand-short-name }-in.
