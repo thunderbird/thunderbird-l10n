@@ -100,6 +100,15 @@ filter-continue-execution = Не удалось применить фильтр 
 filter-list-backup-message = Фильтры не работают, потому что файл msgFilterRules.dat, содержащий их, не может быть прочтён. В том же самом каталоге будут созданы новый файл msgFilterRules.dat и резервная копия старого с названием rulesbackup.dat.
 filter-invalid-custom-header = В одном из фильтров используется дополнительный заголовок, содержащий недействительный символ, например, «:»; непечатаемый символ; символ, не входящий в таблицу ASCII, или восьмибитный ASCII-символ. Отредактируйте файл msgFilterRules.dat, содержащий фильтры, так, чтобы удалить недействительные символы из дополнительных заголовков.
 # Variables:
+# $folder (String) - The path of the moved folder within its account.
+# $server (String) - The name of the account containing the moved folder.
+# $errorName (String) - The name of the error, such as NS_ERROR_FILE_ACCESS_DENIED.
+filter-folder-update-failed = Некоторые фильтры, связанные с «{ $folder }» на { $server }, не могут быть обновлены или сохранены ({ $errorName }). Проверьте фильтры сообщений.
+# Variables:
+# $folder (String) - The path of the folder within its account, before it was moved to the trash.
+# $server (String) - The name of the account containing the folder.
+filter-folder-moved-to-trash = Фильтры, связанные с «{ $folder }» на { $server }, были отключены, так как папка была перемещена в корзину.
+# Variables:
 #   $count - the number items
 filter-count-items =
     { $count ->

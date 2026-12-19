@@ -649,6 +649,15 @@ conversation-view-settings-link = Настроить вид бесед в раз
 conversation-view-callout-description = Группировать связанные сообщения в разговор.
 conversation-view-beta-badge = Бета
 conversation-view-try-beta-link = Попробуйте это в бета-возможностях
+dark-mode-message-body-legend = Тёмная тема для тела сообщения
+dark-mode-show-messages-checkbox =
+    .label = Показывать сообщения в тёмном режиме
+    .accesskey = в
+dark-mode-show-messages-description = Отображать каждое сообщение на тёмном фоне, даже если отправитель использовал светлые цвета.
+dark-mode-toggle-button-checkbox =
+    .label = Добавить кнопку переключения между светлой и тёмной в сообщениях
+    .accesskey = ь
+dark-mode-toggle-button-description = Добавляет кнопку в заголовок сообщения, которая переключает одно сообщение между светлым и тёмным. Вышеупомянутая настройка остаётся прежней.
 conversation-view-checkbox-label =
     .label = Включить просмотр разговоров
     .accesskey = с
@@ -1240,6 +1249,9 @@ no-preview-description = Эта тема повреждена или в наст
 chat-variant-label =
     .value = Вариант:
     .accesskey = а
+# Please keep the placeholder string short to avoid truncation.
+search-settings-input =
+    .placeholder = Поиск по настройкам…
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
 #
@@ -1413,6 +1425,10 @@ accent-color-ink =
 accent-color-teal =
     .label = Бирюзовый
 accent-color-disabled-description = Акцентные цвета не поддерживаются в высококонтрастном режиме.
+appearance-themes-from-addons-legend = Темы из дополнений
+appearance-find-and-manage-themes-button =
+    .label = Поиск и управление темами
+    .accesskey = А
 default-message-list-legend = Список сообщений
 appearance-view-style-select =
     .value = Выберите стиль просмотра:
