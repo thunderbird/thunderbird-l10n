@@ -250,7 +250,7 @@ account-hub-sync-accounts-found = { -brand-short-name }-i gjeti disa pajisje të
 account-hub-sync-accounts-not-found = { -brand-short-name }-i s’qe në gjendje të gjente shërbime të lidhura
 account-hub-sync-accounts-failure = { -brand-short-name }-i s’qe në gjendje të lidhte shërbimet e përzgjedhura
 account-hub-email-added-success = Llogaria email u lidh me sukses
-account-hub-config-test-success = { "" }
+account-hub-config-test-success = { -brand-short-name }-i gjeti rregullimet e sakta dhe i përditësoi.
 account-hub-select-all = Përzgjidhe krejt
 account-hub-deselect-all = Shpërzgjidhi krejt
 # $count (Number) - The number of sync accounts selected.

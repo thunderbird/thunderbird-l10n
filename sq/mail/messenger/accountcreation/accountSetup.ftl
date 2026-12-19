@@ -7,9 +7,7 @@ account-setup-tab-title = Ujdisje Llogarie
 ## Header
 
 account-setup-title = Ujdisni Adresën Tuaj Email Ekzistuese
-account-setup-description =
-    Që të përdoret adresa juaj e tanishme email, plotësoni kredencialet tuaja.<br/>
-    { -brand-product-name }-i do të kërkojë automatikisht për një formësim funksional dhe të rekomanduar shërbyesi.
+account-setup-description = Që të përdoret adresa juaj e tanishme email, plotësoni kredencialet tuaja.
 account-setup-secondary-description = { -brand-product-name } do të kërkojë automatikisht për një formësim funksional dhe të rekomanduar shërbyesi.
 account-setup-success-title = Llogaria u krijua me sukses
 account-setup-success-description = Tani mund ta përdorni këtë llogari me { -brand-short-name }-in.
