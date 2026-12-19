@@ -23,6 +23,7 @@ policy-BlockAboutProfiles = Blockera åtkomst till sidan about:profiles.
 policy-BlockAboutSupport = Blockera åtkomst till sidan about:support.
 policy-CaptivePortal = Aktivera eller inaktivera stöd för infångstportal.
 policy-CertificatesDescription = Lägg till certifikat eller använd inbyggda certifikat.
+policy-CompressionDictionaryTransportEnabled = Aktivera eller inaktivera HTTP-komprimeringsordlistor.
 policy-Cookies = Tillåt eller neka webbplatser att ställa in kakor.
 policy-DisableBuiltinPDFViewer = Inaktivera PDF.js, den inbyggda PDF-visaren i { -brand-short-name }.
 policy-DisabledCiphers = Inaktivera chiffer.
@@ -58,6 +59,9 @@ policy-DownloadDirectory = Ställa in och låsa nedladdningskatalogen.
 policy-EnableTrackingProtection = Aktivera eller inaktivera innehållsblockering och eventuellt låsa den.
 # “lock” means that the user won’t be able to change this setting
 policy-EncryptedMediaExtensions = Aktivera eller inaktivera krypterade medieutökningar och lås den eventuellt.
+policy-ExtensionInstallAllowlist = Tilläggs-ID:n som undantas när ”*” i blockeringslistan för tilläggsinstallationer blockerar alla tillägg.
+policy-ExtensionInstallBlocklist = ID:n för tillägg som inte får installeras. Använd ”*” för att blockera alla tillägg.
+policy-ExtensionInstallForcelist = ID:n för tillägg som installeras automatiskt och inte kan inaktiveras eller tas bort.
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.

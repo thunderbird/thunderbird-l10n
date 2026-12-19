@@ -645,6 +645,15 @@ conversation-view-settings-link = Konfigurera konversationsvy i betafunktioner
 conversation-view-callout-description = Samla relaterade meddelanden i en konversation.
 conversation-view-beta-badge = Beta
 conversation-view-try-beta-link = Testa den i Betafunktioner
+dark-mode-message-body-legend = Mörkt läge för meddelandetext
+dark-mode-show-messages-checkbox =
+    .label = Visa meddelanden i mörkt läge
+    .accesskey = m
+dark-mode-show-messages-description = Visar alla meddelanden mot en mörk bakgrund, även om avsändaren har använt ljusa färger.
+dark-mode-toggle-button-checkbox =
+    .label = Lägg till en knapp för att växla mellan ljust och mörkt läge i meddelanden
+    .accesskey = v
+dark-mode-toggle-button-description = Lägger till en knapp i meddelandehuvudet som växlar det aktuella meddelandet mellan ljust och mörkt läge. Inställningen ovan påverkas inte.
 conversation-view-checkbox-label =
     .label = Aktivera konversationsvy
     .accesskey = k
@@ -1236,6 +1245,9 @@ no-preview-description = Det här temat är inte giltigt eller är för närvara
 chat-variant-label =
     .value = Variant:
     .accesskey = V
+# Please keep the placeholder string short to avoid truncation.
+search-settings-input =
+    .placeholder = Sökinställningar…
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
 #
@@ -1405,6 +1417,10 @@ accent-color-ink =
 accent-color-teal =
     .label = Blågrön
 accent-color-disabled-description = Accentfärger stöds inte i läget hög kontrast.
+appearance-themes-from-addons-legend = Teman från tillägg
+appearance-find-and-manage-themes-button =
+    .label = Sök och hantera teman
+    .accesskey = S
 default-message-list-legend = Meddelandelista
 appearance-view-style-select =
     .value = Välj visningsläge:
