@@ -678,6 +678,10 @@ attachment-view-attachment-count = 첨부 파일 { $count }개
 allow-remote-content-resource =
     .label = { $origin }로 부터의 원격 콘텐츠 허용
 # Variables:
+#    $email - sender email address
+allow-remote-content-sender =
+    .label = { $email }으로 부터의 원격 콘텐츠 허용
+# Variables:
 #    $count - the number of origins to allow
 remote-content-option-allow-all =
     .label = 위에 나열된 { $count } 출처의 원격 콘텐츠 허용

@@ -66,6 +66,7 @@ profile-source = 프로필에서 가져오기
 profile-source-named = <strong>"{ $profileName }"</strong> 프로필에서 가져오기
 profile-file-picker-directory = 프로필 폴더 선택
 profile-file-picker-archive = <strong>ZIP</strong> 파일 선택
+profile-file-picker-archive-dialog-title = ZIP 파일 선택
 profile-file-picker-archive-description = ZIP 파일은 2GB보다 작아야 합니다.
 profile-file-picker-archive-title = ZIP 파일 선택(2GB 미만)
 items-pane-title2 = 가져올 대상 선택:
