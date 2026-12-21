@@ -654,6 +654,10 @@ dark-mode-show-messages-checkbox =
     .label = Mostrar mensagens no modo escuro
     .accesskey = d
 dark-mode-show-messages-description = Mostra todas as mensagens com um fundo escuro, mesmo quando o remetente utilizou cores claras.
+dark-mode-toggle-button-checkbox =
+    .label = Adicionar um botão às mensagens para alternar entre claro e escuro
+    .accesskey = A
+dark-mode-toggle-button-description = Adiciona um botão ao cabeçalho da mensagem que alterna uma mensagem entre claro e escuro. A definição acima permanece a mesma.
 conversation-view-checkbox-label =
     .label = Ativar vista de conversação
     .accesskey = c
@@ -1245,6 +1249,9 @@ no-preview-description = Este tema não é válido ou está atualmente indispon�
 chat-variant-label =
     .value = Variante:
     .accesskey = V
+# Please keep the placeholder string short to avoid truncation.
+search-settings-input =
+    .placeholder = Definições de pesquisa...
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
 #
@@ -1414,6 +1421,10 @@ accent-color-ink =
 accent-color-teal =
     .label = Verde-azulado
 accent-color-disabled-description = Cores de destaque não são suportadas no modo de alto contraste.
+appearance-themes-from-addons-legend = Temas de complementos
+appearance-find-and-manage-themes-button =
+    .label = Procurar e gerir temas
+    .accesskey = P
 default-message-list-legend = Lista de mensagens
 appearance-view-style-select =
     .value = Selecione o estilo de visualização:
