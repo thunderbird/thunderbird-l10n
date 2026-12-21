@@ -84,7 +84,7 @@ account-setup-success-settings-db = Konfigurācija atrasta Mozilla ISP datubāz�
 account-setup-success-settings-disk = Konfigurācija atrasta { -brand-short-name } instalācijā.
 account-setup-success-settings-isp = Konfigurācija atrasta pie e-pasta pakalpojuma sniedzēja.
 # Note: Microsoft Exchange is a product name.
-account-setup-success-settings-exchange = Iestatījumi atrasti Microsoft Exchange serverī
+account-setup-success-settings-exchange = Atrasta Microsoft Exchange servera konfigurācija.
 
 ## Illustrations
 
