@@ -384,7 +384,7 @@ context-menu-decrypt-to-folder2 =
 ## Message header pane
 
 other-action-redirect-msg =
-    .label = Pāradresācija
+    .label = Pārvirzīšana
 other-action-copy-message-link =
     .label = Ievietot ziņojuma saiti starpliktuvē
 other-action-copy-news-link =

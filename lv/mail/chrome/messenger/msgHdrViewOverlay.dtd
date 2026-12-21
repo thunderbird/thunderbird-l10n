@@ -57,7 +57,7 @@
 <!ENTITY markAsUnreadMenuItem1.accesskey "n">
 <!ENTITY saveAsMenuItem1.label "Saglabāt kā…">
 <!ENTITY saveAsMenuItem1.accesskey "S">
-<!ENTITY viewSourceMenuItem1.label "Skatīt avotu">
+<!ENTITY viewSourceMenuItem1.label "Apskatīt avotu">
 <!ENTITY viewSourceMenuItem1.accesskey "a">
 <!ENTITY otherActionsPrint1.label "Drukāt…">
 <!ENTITY otherActionsPrint1.accesskey "D">
