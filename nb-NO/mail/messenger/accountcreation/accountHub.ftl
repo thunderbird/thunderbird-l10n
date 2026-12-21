@@ -277,7 +277,7 @@ account-hub-sync-accounts-found = { -brand-short-name } fant noen tilkoblede tje
 account-hub-sync-accounts-not-found = { -brand-short-name } fant ikke tilkoblede tjenester
 account-hub-sync-accounts-failure = { -brand-short-name } kunne ikke koble til de valgte tjenestene
 account-hub-email-added-success = E-postkonto tilkoblet
-account-hub-config-test-success = Gyldige konfigurasjonsinnstillinger
+account-hub-config-test-success = { -brand-short-name } fant de riktige innstillingene og oppdaterte dem.
 account-hub-select-all = Merk alle
 account-hub-deselect-all = Velg ingen
 # $count (Number) - The number of sync accounts selected.
