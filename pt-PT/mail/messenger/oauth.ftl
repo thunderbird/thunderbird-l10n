@@ -10,3 +10,10 @@ oauth-reauthorize-title = Reautorizar acesso
 # $hostname (String) - The hostname the reauthorization will be for.
 # $username (String) - The username that should be used in the reauthorization.
 oauth-reauthorize-description = { $hostname } precisa que confirme o acesso novamente para continuar a sincronizar com a sua conta. Nome de utilizador: { $username }
+# Status bar message while signing in in the external browser.
+# $username (String) - The username of the account, usually an email address.
+oauth-waiting-for-browser = A aguardar que inicie sessão em { $username } no seu navegador…
+# $username (String) - The username of the account, usually an email address.
+oauth-signed-in = Sessão iniciada em { $username }
+# $username (String) - The username of the account, usually an email address.
+oauth-sign-in-timed-out = O tempo para iniciar sessão em { $username } esgotou-se.
