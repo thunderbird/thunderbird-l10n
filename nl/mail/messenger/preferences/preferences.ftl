@@ -1256,6 +1256,9 @@ no-preview-description = Dit thema is ongeldig of momenteel niet beschikbaar (ui
 chat-variant-label =
     .value = Variant:
     .accesskey = V
+# Please keep the placeholder string short to avoid truncation.
+search-settings-input =
+    .placeholder = Zoekinstellingen…
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
 #
@@ -1425,6 +1428,10 @@ accent-color-ink =
 accent-color-teal =
     .label = Blauwgroen
 accent-color-disabled-description = Accentkleuren worden niet ondersteund in de modus Hoog contrast.
+appearance-themes-from-addons-legend = Thema’s van add-ons
+appearance-find-and-manage-themes-button =
+    .label = Thema’s zoeken en beheren
+    .accesskey = T
 default-message-list-legend = Berichtenlijst
 appearance-view-style-select =
     .value = Selecteer weergavestijl:
