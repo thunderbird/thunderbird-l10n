@@ -23,6 +23,7 @@ policy-BlockAboutProfiles = Toegang tot de about:profiles-pagina blokkeren.
 policy-BlockAboutSupport = Toegang tot de about:support-pagina blokkeren.
 policy-CaptivePortal = Ondersteuning voor hotspot-aanmeldingspagina inschakelen of uitschakelen.
 policy-CertificatesDescription = Certificaten toevoegen of ingebouwde certificaten gebruiken.
+policy-CompressionDictionaryTransportEnabled = HTTP-compressiewoordenboeken in- of uitschakelen.
 policy-Cookies = Toestaan of weigeren dat websites cookies instellen.
 policy-DisableBuiltinPDFViewer = PDF.js uitschakelen, de ingebouwde PDF-viewer in { -brand-short-name }.
 policy-DisabledCiphers = Coderingssuites uitschakelen.
@@ -58,6 +59,9 @@ policy-DownloadDirectory = De downloadmap instellen en vergrendelen.
 policy-EnableTrackingProtection = Inhoudsblokkering inschakelen of uitschakelen en optioneel vergrendelen.
 # “lock” means that the user won’t be able to change this setting
 policy-EncryptedMediaExtensions = Versleutelde media-extensies in- of uitschakelen en optioneel vergrendelen.
+policy-ExtensionInstallAllowlist = Extensie-ID’s die zijn uitgezonderd van de blokkering van alle extensies middels ‘*’ in de blokkeerlijst voor extensie-installatie.
+policy-ExtensionInstallBlocklist = Extensie-ID’s die niet kunnen worden geïnstalleerd. Gebruik ‘*’ om alle extensies te blokkeren.
+policy-ExtensionInstallForcelist = Extensie-ID’s die automatisch worden geïnstalleerd en niet kunnen worden uitgeschakeld of verwijderd.
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.
