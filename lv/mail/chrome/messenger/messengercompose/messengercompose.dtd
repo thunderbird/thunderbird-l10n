@@ -274,7 +274,7 @@
 <!ENTITY customizeFromAddress.label "Pielāgot no adreses…">
 <!ENTITY customizeFromAddress.accesskey "P">
 <!-- Accessibility name for the document -->
-<!ENTITY aria.message.bodyName "Vēstules pamatteksts">
+<!ENTITY aria.message.bodyName "Ziņojuma saturs">
 <!-- Status Bar -->
 <!ENTITY languageStatusButton.tooltip "Rakstības pārbaudes valoda">
 <!ENTITY encodingStatusPanel.tooltip "Teksta kodējums">

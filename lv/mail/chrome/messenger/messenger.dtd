@@ -194,11 +194,11 @@
 <!ENTITY headersAllCmd.accesskey "V">
 <!ENTITY headersNormalCmd.label "Normāls">
 <!ENTITY headersNormalCmd.accesskey "N">
-<!ENTITY bodyMenu.label "Vēstules pamatteksts kā">
+<!ENTITY bodyMenu.label "Ziņojuma saturs kā">
 <!ENTITY bodyMenu.accesskey "V">
-<!ENTITY bodyAllowHTML.label "Oriģinālais HTML">
+<!ENTITY bodyAllowHTML.label "sākotnējais HTML">
 <!ENTITY bodyAllowHTML.accesskey "H">
-<!ENTITY bodySanitized.label "Vienkāršs HTML">
+<!ENTITY bodySanitized.label "vienkāršs HTML">
 <!ENTITY bodySanitized.accesskey "V">
 <!ENTITY bodyAsPlaintext.label "Vienkāršs teksts">
 <!ENTITY bodyAsPlaintext.accesskey "T">

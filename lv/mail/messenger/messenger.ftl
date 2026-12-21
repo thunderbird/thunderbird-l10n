@@ -386,7 +386,7 @@ context-menu-decrypt-to-folder2 =
 other-action-redirect-msg =
     .label = Pāradresācija
 other-action-copy-message-link =
-    .label = Kopēt ziņojuma saiti
+    .label = Ievietot ziņojuma saiti starpliktuvē
 other-action-copy-news-link =
     .label = Kopēt ziņu saiti
 message-header-msg-flagged =
@@ -461,7 +461,7 @@ caret-browsing-prompt-text = Nospiežot taustiņu F7, tiek ieslēgta vai izslēg
 caret-browsing-prompt-check-text = Nejautājiet vēlreiz.
 repair-text-encoding-button =
     .label = Labot teksta kodējumu
-    .tooltiptext = Uzminiet pareizo teksta kodējumu no ziņojuma satura
+    .tooltiptext = Uzminēt pareizo teksta kodējumu no ziņojuma satura
 
 ## no-reply handling
 
