@@ -147,7 +147,7 @@ quick-filter-bar-tag-mode-none =
 # filter box) with the list of tags when the tag filter is active, and the
 # tag sub-bar wants as much space as possible. (Overflow is handled by an
 # arrow scroll box.)
-quick-filter-bar-text-filter-explanation = Filtrēt vēstules pēc:
+quick-filter-bar-text-filter-explanation = Atsijāt ziņojumus pēc:
 # The button label that toggles whether the text filter searches the message
 # sender for the string.
 quick-filter-bar-text-filter-sender = Sūtītāja
