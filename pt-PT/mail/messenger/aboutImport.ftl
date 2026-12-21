@@ -154,10 +154,20 @@ calendar-summary-description = Será criado um novo calendário denominado "{ $t
 progress-pane-importing2 = A importar... { $progressPercent }
 # $progressPercent (string) - percent formatted progress (for example "10%")
 progress-pane-exporting2 = A exportar... { $progressPercent }
+# $progressPercent (string) - percent formatted progress (for example "10%")
+# $minutesLeft (number) - estimated minutes left, 0 when less than a minute is left
+# $timeLeft (string) - estimated time left, formatted as a duration (for example "5 minutes" or "1 hour, 20 minutes")
+progress-pane-exporting-time-left =
+    { $minutesLeft ->
+        [0] A exportar... { $progressPercent }, falta menos de um minuto
+        [one] A exportar... { $progressPercent }, falta menos de um minuto
+       *[other] A exportar... { $progressPercent }, faltam cerca de { $timeLeft }
+    }
 progress-pane-finished-desc2 = Concluída.
 error-pane-title = Erro
 error-message-zip-file-too-big2 = O ficheiro ZIP selecionado tem mais de 2GB. Comece por extrair o mesmo e depois importe a partir da pasta extraída.
 error-message-extract-zip-file-failed2 = A extração do ficheiro ZIP falhou. Comece por extrair o mesmo e depois importe da pasta extraída.
+error-message-zip-file-truncated = Este ficheiro ZIP está danificado. É maior do que 4 GB, mas foi guardado sem as extensões necessárias para ficheiros com esse tamanho, que as versões mais antigas do { -brand-product-name } não usavam. Em alternativa, importe da pasta de perfil original.
 error-message-failed = A importação falhou inesperadamente. Podem estar disponíveis mais informações na Consola de Erros
 error-failed-to-parse-ics-file = Não foram encontrados itens que possam ser importados.
 error-export-failed = A exportação falhou inesperadamente. Podem estar disponíveis mais informações na Consola de Erros
@@ -174,6 +184,7 @@ csv-target-field = Campo do livro de endereços
 ## Export tab
 
 export-profile-title = Exporte contas, mensagens, catálogos de endereços, e definições para um ficheiro ZIP.
+export-profile-folder-backup-description = Em alternativa, crie uma cópia de segurança copiando a pasta de perfil.
 export-profile-description = O perfil atual é maior que 2GB. Sugerimos que faça um backup manual.
 export-open-profile-folder = Abrir pasta de perfil
 export-file-picker2 = Exportar para um ficheiro ZIP

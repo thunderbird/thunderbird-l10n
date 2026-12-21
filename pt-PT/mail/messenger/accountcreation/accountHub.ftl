@@ -128,6 +128,12 @@ account-hub-address-book-login-simple-label =
     .label = Simples
 account-hub-address-book-search-label = Filtro de procura
 account-hub-simple-configuration-button = Configuração simples
+# Graph Address Book Form Labels
+account-hub-graph-form = Ligar a um livro de endereços do Microsoft 365
+account-hub-address-book-graph-endpointuri-label = URI do Microsoft Graph
+account-hub-address-book-graph-endpointuri-error-text = Por favor introduza um URI válido
+account-hub-address-book-graph-username-label = Nome de utilizador
+account-hub-address-book-graph-username-error-text = Por favor introduza o nome de utilizador
 address-book-finding-remote-address-books = A procurar por livros de endereços…
 # $url (String) - URL of CardDAV endpoint we don't support.
 address-book-carddav-known-incompatible = { $url } é conhecido por ser incompatível com o { -brand-short-name }.
