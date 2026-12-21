@@ -10,6 +10,7 @@ send-alert-followup-to-sender = Bu iletinin yazarı yanıtların yalnızca kendi
 send-unable-to-save-template = İletiniz şablon olarak kaydedilemedi.
 send-unable-to-save-draft = İletiniz taslak olarak kaydedilemedi.
 send-error-failed = İletinin gönderilmesi başarısız oldu.
+send-error-configured-folder-missing = Gönderilen iletiler için seçilen klasör bulunamadı. Başka bir klasör seçip yeniden deneyin.
 send-unable-to-send-later = Üzgünüz, iletinizi daha sonra gönderilmek üzere kaydedemedik.
 # Variables:
 # $hostname - outgoing server hostname
