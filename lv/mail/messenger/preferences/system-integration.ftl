@@ -11,20 +11,20 @@ default-app-intro = Izmantojiet { -brand-short-name } kā noklusējuma lietotni 
 default-client-intro = Izmantot { -brand-short-name } kā noklusējuma klientu:
 unset-default-tooltip = { -brand-short-name } nav iespējams noņemt { -brand-short-name } kā noklusējuma klientu. Lai citu lietotni padarītu par noklusējuma, jāizmanto tās dialoglogs “Iestatīt kā noklusējumu”.
 checkbox-email-label =
-    .label = E-pasts
+    .label = e-pastam
     .tooltiptext = { unset-default-tooltip }
 checkbox-newsgroups-label =
-    .label = Ziņu kopas
+    .label = ziņu kopām
     .tooltiptext = { unset-default-tooltip }
 checkbox-feeds-label =
-    .label = Plūsmas
+    .label = barotnēm
     .tooltiptext = { unset-default-tooltip }
 checkbox-calendar-label =
-    .label = Kalendārs
+    .label = kalendāram
     .tooltiptext = { unset-default-tooltip }
 # Note: "net.thunderbird://" must not be translated.
 checkbox-net-thunderbird-url-label =
-    .label = Pielāgotas Thunderbird saites (net.thunderbird://)
+    .label = pielāgotām Thunderbird saitēm (net.thunderbird://)
     .tooltiptext = { unset-default-tooltip }
 # Note: This is the search engine name for all the different platforms.
 # Platforms that don't support it should be left blank.
