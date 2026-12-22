@@ -24,7 +24,7 @@ checkbox-calendar-label =
     .tooltiptext = { unset-default-tooltip }
 # Note: "net.thunderbird://" must not be translated.
 checkbox-net-thunderbird-url-label =
-    .label = Pielāgotās Thunderbird saites (net.thunderbird://)
+    .label = Pielāgotas Thunderbird saites (net.thunderbird://)
     .tooltiptext = { unset-default-tooltip }
 # Note: This is the search engine name for all the different platforms.
 # Platforms that don't support it should be left blank.
