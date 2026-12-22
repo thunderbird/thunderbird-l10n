@@ -128,6 +128,8 @@ account-hub-address-book-login-simple-label =
     .label = Eenvoudig
 account-hub-address-book-search-label = Zoekfilter
 account-hub-simple-configuration-button = Eenvoudige configuratie
+account-hub-address-book-graph-username-label = Gebruikersnaam
+account-hub-address-book-graph-username-error-text = Voer een gebruikersnaam in
 address-book-finding-remote-address-books = Zoeken naar adresboeken…
 # $url (String) - URL of CardDAV endpoint we don't support.
 address-book-carddav-known-incompatible = Het is bekend dat { $url } niet compatibel is met { -brand-short-name }.
