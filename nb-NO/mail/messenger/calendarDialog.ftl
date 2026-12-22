@@ -12,8 +12,11 @@ calendar-dialog-close-button =
 calendar-event-create-edit-dialog =
     .aria-label = Hendelse
 calendar-event-title-input-new =
-    .aria-label = Tittel på hendelse
+    .aria-label = Hendelsestittel
     .placeholder = Ny hendelse
+calendar-event-title-input-untitled =
+    .aria-label = Hendelsestittel
+    .placeholder = Hendelse uten tittel
 calendar-event-title-required = Nødvendig
 calendar-event-title-too-long = Tittelen må ikke overskride 180 tegn
 calendar-dialog-menu-button =
@@ -151,6 +154,77 @@ calendar-event-save = Lagre
 calendar-event-saving = Lagrer …
 calendar-event-save-failed = Kunne ikke lagre hendelsen. Prøv på nytt.
 calendar-event-calendar-unavailable = Denne kalenderen godtar ikke nye hendelser. Velg en annen kalender og prøv på nytt.
+# The status element announces Save progress and errors to screen readers.
+# Keep this message empty to clear the previous status text when Save is idle.
+calendar-event-save-idle = { "" }
+calendar-event-availability-selector =
+    .aria-label = Tilgjengelighet
+calendar-event-availability-default = Standard
+calendar-event-availability-busy = Opptatt
+calendar-event-availability-free = Ledig
+calendar-event-privacy-selector =
+    .aria-label = Personvern
+calendar-event-privacy-public = Offentlig
+calendar-event-privacy-datetime = Vis dato og tid
+calendar-event-privacy-private = Privat
+calendar-event-prompt-edit-header = Redigere denne hendelsen eller alle forekomster av denne hendelsen?
+calendar-prompt-edit-confirm-button = Bekreft
+calendar-event-prompt-edit-title = Rediger hendelse
+
+## Category controls in the event create/edit dialog.
+
+calendar-event-categories = Kategorier
+calendar-event-add-category = Legg til kategori
+calendar-event-category-name =
+    .aria-label = Legg til ny kategori
+    .placeholder = Legg til ny kategori
+calendar-event-category-choices =
+    .aria-label = Tilgjengelige kategorier
+calendar-event-selected-categories =
+    .aria-label = Valgte kategorier
+calendar-event-remaining-categories =
+    .aria-label = Gjenværende kategorier
+# Variables:
+#   $category (String): The name of the category to remove.
+calendar-event-remove-category =
+    .aria-label = Fjern kategori { $category }
+    .title = Fjern kategori { $category }
+# Variables:
+#   $count (Number): The number of categories not shown in the summary.
+calendar-event-more-categories = +{ $count } til
+    .aria-label =
+        { $count ->
+            [one] +{ $count } kategori til
+           *[other] +{ $count } kategorier til
+        }
+
+## Video row in the event create/edit dialog.
+
+calendar-event-video-label = Video
+calendar-event-video-url =
+    .aria-label = Video-nettadresse
+    .placeholder = Skriv inn nettadresseen for videoen
+calendar-event-video-url-clear =
+    .aria-label = Fjern video-nettadresse
+    .title = Fjern video-nettadresse
+
+## Description controls in the event create/edit dialog.
+
+calendar-event-add-description = Legg til beskrivelse
+calendar-description-formatting =
+    .aria-label = Tekstformatering
+calendar-description-bold =
+    .aria-label = Halvfet
+    .title = Halvfet
+calendar-description-italic =
+    .aria-label = Kursiv
+    .title = Kursiv
+calendar-description-bulleted-list =
+    .aria-label = Punktliste
+    .title = Punktliste
+calendar-description-numbered-list =
+    .aria-label = Nummerert liste
+    .title = Nummerert liste
 
 ## These strings are formatted as a list using Intl.Listformat,
 ## resulting for example in "1 attending, 2 maybe, etc.".

@@ -182,8 +182,8 @@ calendar-event-video-label = Video
 ## Description controls in the event create/edit dialog.
 
 calendar-description-bold =
-    .aria-label = Feit
-    .title = Feit
+    .aria-label = Halvfeit
+    .title = Halvfeit
 calendar-description-italic =
     .aria-label = Kursiv
     .title = Kursiv

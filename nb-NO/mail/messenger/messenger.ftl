@@ -459,6 +459,8 @@ decrypt-and-copy-failures-multiple =
         [one] { $failures } av { $total } meldinger kunne ikke dekrypteres og ble ikke kopiert.
        *[other] { $failures } av { $total } meldinger kunne ikke dekrypteres og ble ikke kopiert.
     }
+save-template-error-title = Feil ved lagring av mal
+save-template-error = Meldingen kunne ikke lagres som en mal.
 
 ## Spaces toolbar
 
