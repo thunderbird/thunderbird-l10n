@@ -154,10 +154,19 @@ calendar-summary-description = En ny kalender kalt «{ $targetCalendar }» vil b
 progress-pane-importing2 = Importerer … { $progressPercent }
 # $progressPercent (string) - percent formatted progress (for example "10%")
 progress-pane-exporting2 = Eksporterer … { $progressPercent }
+# $progressPercent (string) - percent formatted progress (for example "10%")
+# $minutesLeft (number) - estimated minutes left, 0 when less than a minute is left
+# $timeLeft (string) - estimated time left, formatted as a duration (for example "5 minutes" or "1 hour, 20 minutes")
+progress-pane-exporting-time-left =
+    { $minutesLeft ->
+        [0] Eksporterer… { $progressPercent }, mindre enn ett minutt igjen
+       *[other] Eksporterer… { $progressPercent }, omtrent { $timeLeft } igjen
+    }
 progress-pane-finished-desc2 = Fullført.
 error-pane-title = Feil
 error-message-zip-file-too-big2 = Den valgte ZIP-filen er større enn 2GB. Pakk den ut først, og importer deretter fra den utpakkede mappen i stedet.
 error-message-extract-zip-file-failed2 = Kunne ikke pakke ut ZIP-filen. Pakk den ut manuelt, og importer den deretter fra den utpakkede mappen i stedet.
+error-message-zip-file-truncated = Denne ZIP-filen er skadet. Den er større enn 4 GB, men ble lagret uten utvidelsene som kreves for filer av denne størrelsen, og som eldre versjoner av { -brand-product-name } ikke brukte. Importer fra den opprinnelige profilmappen i stedet.
 error-message-failed = Importen mislyktes uventet. Mer informasjon kan være tilgjengelig i feilkonsollen.
 error-failed-to-parse-ics-file = Ingen importerbare elementer funnet i filen.
 error-export-failed = Eksporten mislyktes uventet. Mer informasjon kan være tilgjengelig i feilkonsollen.
@@ -174,6 +183,7 @@ csv-target-field = Adressebokfelt
 ## Export tab
 
 export-profile-title = Eksporter kontoer, meldinger, adressebøker og innstillinger til en ZIP-fil.
+export-profile-folder-backup-description = Alternativt kan du opprette en sikkerhetskopi ved å kopiere profilmappen.
 export-profile-description = Hvis den nåværende profilen din er større enn 2 GB, foreslår vi at du sikkerhetskopierer den selv.
 export-open-profile-folder = Åpne profilmappen
 export-file-picker2 = Eksporter til en ZIP-fil
