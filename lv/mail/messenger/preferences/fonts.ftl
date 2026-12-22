@@ -135,7 +135,7 @@ display-fixed-width-plain-checkbox =
 ## Language settings
 
 text-encoding-legend = Teksta kodējums
-text-encoding-description = Iestatīt noklusēto teksta kodējumu pasta sūtīšanai un saņemšanai
+text-encoding-description = Iestatīt noklusējuma teksta kodējumu pasta sūtīšanai un saņemšanai
 font-outgoing-email-label =
     .value = Izejošais pasts:
     .accesskey = e
@@ -143,5 +143,5 @@ font-incoming-email-label =
     .value = Ienākošais pasts:
     .accesskey = I
 default-font-reply-checkbox =
-    .label = Ja iespējams, atbildēs izmantot noklusēto teksta kodējumu
+    .label = Kad iespējams, atbildēs izmantot noklusējuma teksta kodējumu
     .accesskey = n
