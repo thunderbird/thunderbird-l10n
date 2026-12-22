@@ -15,5 +15,5 @@
 <!ENTITY setupNewAcct.label "Izveidot kontu:">
 <!ENTITY advFeaturesSectionHdr.label "Papildu iespējas">
 <!ENTITY searchMsgsLink.label "Meklēt ziņojumus">
-<!ENTITY filtersLink.label "Pārvaldīt vēstuļu filtrus">
+<!ENTITY filtersLink.label "Pārvaldīt ziņojumu atsijātājus">
 <!ENTITY offlineLink.label "Bezsaistes iestatījumi">

@@ -53,9 +53,9 @@ send-error-save-template-locally =
 send-dialog-save-title = Saglabāt vēstuli
 send-dialog-retry = &Atkārtot
 send-error-save-to-local-folders = Nevar saglabāt ziņojumu vietējās mapēs. Iespējams, ka datņu krātuvē nepietiek vietas.
-send-progress-filter-complete = Filtrs ir pabeigts.
-send-progress-filter-failed = Filtrs neizdevās.
-send-error-filtering-message = Jūsu vēstulei ir nosūtīta un saglabāta, taču radās kļūda, pielietojot tai filtrus.
+send-progress-filter-complete = Atsijātāja izpilde pabeigta.
+send-progress-filter-failed = Atsijātāja izpilde neizdevās.
+send-error-filtering-message = Ziņojums tika nosūtīts un saglabāts, bet ziņojumu atsijātāju izpildē bija kļūda.
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-security-issue = Ir jāizlabo ar { $hostname } saistītie iestatījumi.

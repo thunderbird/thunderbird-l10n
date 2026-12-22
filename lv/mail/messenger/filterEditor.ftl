@@ -211,7 +211,7 @@ filter-editor-action-order-link =
     .value = Skatīt izpildīšanas secību
 filter-editor-duplicate-title = Atsijātāja nosaukums atkārtojas
 filter-editor-duplicate-msg = Ievadītais atsijātāja nosaukums jau pastāv. Lūgums ievadīt citu nosaukumu.
-filter-editor-no-event-title = Nav izvēlēts neviens filtrēšanas notikums
+filter-editor-no-event-title = Nav atlasīts neviens atsijāšanas notikums
 filter-editor-no-event-msg = Ir jāatlasa vismaz viens notikums, kad tiek pielietots šis atsijātājs. Ja īslaicīgi ir vēlēšanās atsijātāju neizmantot nevienā notikumā, dialogloga “Ziņojumu atsijātāji” tā iespējošanas rūtiņā jānoņem atzīme.
 filter-editor-match-all-name = Atbilst visām vēstulēm
 # Variables:
