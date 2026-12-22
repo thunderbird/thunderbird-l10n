@@ -716,7 +716,7 @@ attachment-view-attachment-count = { $count } 個附件
 # $count (Number) - Number of additional attachments that will be shown.
 attachment-view-show-more =
     { $count ->
-       *[other] 顯示另外 { $count } 個附件
+       *[other] 顯示另 { $count } 個附件
     }
 
 ## Remote content blocking

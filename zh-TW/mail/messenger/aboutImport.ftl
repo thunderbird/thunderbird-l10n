@@ -164,7 +164,7 @@ progress-pane-finished-desc2 = 完成。
 error-pane-title = 錯誤
 error-message-zip-file-too-big2 = 選擇的 ZIP 檔案大小超過 2GB。請先解壓縮，然後改匯入解壓縮的資料夾。
 error-message-extract-zip-file-failed2 = ZIP 檔解壓縮失敗，請手動解壓縮，並重新匯入解開的資料夾。
-error-message-zip-file-truncated = ZIP 檔已毀損。超過 4 GB 的檔案但儲存的時候卻忽略了該大小檔案的擴充欄位。舊版的 { -brand-product-name } 不使用此功能。請改自原始設定檔資料夾匯入。
+error-message-zip-file-truncated = 此 ZIP 檔已損毀。檔案大小超過 4 GB，卻未使用此大小所需的擴充格式儲存，舊版 { -brand-product-name } 並不支援。請改從原始設定檔資料夾匯入。
 error-message-failed = 發生未預期的匯入失敗，錯誤主控台中可能有更多資訊。
 error-failed-to-parse-ics-file = 檔案中找不到可匯入的項目。
 error-export-failed = 發生未預期的匯出失敗，錯誤主控台中可能有更多資訊。
@@ -181,7 +181,7 @@ csv-target-field = 通訊錄欄位
 ## Export tab
 
 export-profile-title = 將帳號、訊息、通訊錄、設定匯出成 ZIP 檔。
-export-profile-folder-backup-description = 或者您也可以復制設定檔資料夾來備份。
+export-profile-folder-backup-description = 或者也可以複製設定檔資料夾來備份。
 export-profile-description = 若您目前的設定檔超過 2GB，建議您手動備份。
 export-open-profile-folder = 開啟設定檔目錄
 export-file-picker2 = 匯出成 ZIP 檔

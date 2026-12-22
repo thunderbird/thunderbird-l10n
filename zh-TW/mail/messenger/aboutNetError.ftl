@@ -7,4 +7,4 @@
 ## generic neterror-short-desc-* messages from toolkit/neterror/netError.ftl
 ## for errors that can also occur outside of web content.
 
-mail-neterror-short-desc-net-offline = { -brand-short-name } 目前處於離線模式無法連線到網際網路。
+mail-neterror-short-desc-net-offline = { -brand-short-name } 目前處於離線模式，無法連上網際網路。

@@ -96,11 +96,11 @@ filter-invalid-custom-header = 您有某條篩選條件使用了不正確的字�
 # $folder (String) - The path of the moved folder within its account.
 # $server (String) - The name of the account containing the moved folder.
 # $errorName (String) - The name of the error, such as NS_ERROR_FILE_ACCESS_DENIED.
-filter-folder-update-failed = 無法更新或儲存 { $server } 上某些與「{ $folder }」相關的篩選條件{ $errorName }。請檢查您的郵件篩選條件。
+filter-folder-update-failed = 無法更新或儲存 { $server } 上與「{ $folder }」相關的部分篩選器（{ $errorName }）。請檢查您的郵件篩選器。
 # Variables:
 # $folder (String) - The path of the folder within its account, before it was moved to the trash.
 # $server (String) - The name of the account containing the folder.
-filter-folder-moved-to-trash = 由於資料夾已移動至垃圾桶{ $server } 上與「{ $folder }」相關的過濾器已被停用。
+filter-folder-moved-to-trash = 由於「{ $folder }」信件匣已移至垃圾桶，已停用 { $server } 上與該信件匣相關的篩選器。
 # Variables:
 #   $count - the number items
 filter-count-items = { $count } 個項目
