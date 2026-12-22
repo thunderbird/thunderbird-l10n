@@ -24,6 +24,7 @@ button-back = Tilbake
 button-continue = Fortsett
 button-export = Eksporter
 button-finish = Fullfør
+button-cancel = Avbryt
 
 ## Import from app steps
 
@@ -66,6 +67,7 @@ profile-source = Importer fra profil
 profile-source-named = Importer fra profil <strong>«{ $profileName }»</strong>
 profile-file-picker-directory = Velg en profilmappe
 profile-file-picker-archive = Velg en <strong>ZIP</strong>-fil
+profile-file-picker-archive-dialog-title = Velg en ZIP-fil
 profile-file-picker-archive-description = ZIP-filen må være mindre enn 2GB.
 profile-file-picker-archive-title = Velg en ZIP-fil (mindre enn 2GB)
 items-pane-title2 = Velg hva du vil importere:

@@ -128,6 +128,8 @@ account-hub-address-book-login-simple-label =
     .label = Enkel
 account-hub-address-book-search-label = Søkefilter
 account-hub-simple-configuration-button = Enkel konfigurasjon
+# Graph Address Book Form Labels
+account-hub-graph-form = Koble til en Microsoft 365-adressebok
 address-book-finding-remote-address-books = Søker etter adressebøker …
 # $url (String) - URL of CardDAV endpoint we don't support.
 address-book-carddav-known-incompatible = { $url } er kjent for å være inkompatibel med { -brand-short-name }.
