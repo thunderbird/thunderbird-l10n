@@ -11,7 +11,7 @@ message-header-sender-list-name = Sūtītājs
 message-header-reply-to-list-name = Atbildēt uz
 message-header-cc-list-name = Kopija
 message-header-bcc-list-name = Slēpta kopija
-message-header-newsgroups-list-name = Ziņu grupas
+message-header-newsgroups-list-name = Ziņu kopas
 message-header-followup-to-list-name = Sekot
 message-header-tags-list-name = Birkas
 # List management header - RFC 2369.

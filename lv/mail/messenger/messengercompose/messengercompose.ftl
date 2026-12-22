@@ -34,8 +34,8 @@ compose-attachment-reminder-title = Pielikuma atgādinājums
 compose-attachment-reminder-prompt = Vai aizmirsāt pievienot pielikumu?
 compose-attachment-reminder-send-button = Nē, sūtīt tagad
 compose-attachment-reminder-add-button = Jā, es aizmirsu!
-compose-newsgroups-not-supported-title = Ziņu grupas nav atbalstītas
-compose-newsgroups-not-supported = Šis konts atbalsta tikai e-pasta adresātus. Turpināšana ignorēs ziņu grupas.
+compose-newsgroups-not-supported-title = Ziņu kopas nav atbalstītas
+compose-newsgroups-not-supported = Šis konts atbalsta tikai e-pasta saņēmējus. Turpināšana neņems vērā ziņu kopas.
 compose-invalid-address-title = Nepareiza saņēmēja adrese
 compose-no-recipients = Nav norādīti adresāti. Lūdzu, adreses laukā ievadiet adresātu vai ziņu grupu.
 # Variables:

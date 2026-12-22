@@ -92,9 +92,9 @@ news-error-title = Lādējot rakstu, radās problēma
 # The main heading for the news error page.
 article-not-found-title = Raksts nav atrasts
 # A longer description for the news error page.
-article-not-found-desc = Ziņu grupas serveris ziņo, ka nevar atrast rakstu.
+article-not-found-desc = Ziņu kopas serveris ziņo, ka nevar atrast rakstu.
 # A string preceding the text response from the newsgroup server describing the error.
-news-server-responded-prefix = Ziņu grupas serveris atbildēja:
+news-server-responded-prefix = Ziņu kopas serveris atbildēja:
 # A string explaining that the article may have expired.
 article-may-have-expired = Varbūt ir beidzies raksta derīgums?
 # A string preceding the message's ID.

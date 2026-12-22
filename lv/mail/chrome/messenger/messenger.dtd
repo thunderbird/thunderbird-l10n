@@ -374,7 +374,7 @@
 <!-- Tools Menu -->
 <!ENTITY tasksMenu.label "Rīki">
 <!ENTITY tasksMenu.accesskey "R">
-<!ENTITY messengerCmd.label "Pasts &amp; Ziņu grupas">
+<!ENTITY messengerCmd.label "Pasts un ziņu kopas">
 <!ENTITY messengerCmd.accesskey "P">
 <!ENTITY addressBookCmd.label "Adrešu grāmata">
 <!ENTITY addressBookCmd.accesskey "g">
@@ -735,9 +735,9 @@
 <!ENTITY CopyEmailAddress.accesskey "K">
 <!ENTITY CopyNameAndEmailAddress.label "Kopēt vārdu un e-pasta adresi">
 <!ENTITY CopyNameAndEmailAddress.accesskey "N">
-<!ENTITY CopyNewsgroupName.label "Kopēt ziņu grupas nosaukumu">
+<!ENTITY CopyNewsgroupName.label "Ievietot starpliktuvē ziņu kopas nosaukumu">
 <!ENTITY CopyNewsgroupName.accesskey "C">
-<!ENTITY CopyNewsgroupURL.label "Kopēt ziņu grupas URL">
+<!ENTITY CopyNewsgroupURL.label "Ievietot starpliktuvē ziņu kopas URL">
 <!ENTITY CopyNewsgroupURL.accesskey "U">
 <!ENTITY CreateFilterFrom.label "Izveidot atsijātāju no…">
 <!ENTITY CreateFilterFrom.accesskey "F">

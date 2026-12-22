@@ -6,7 +6,7 @@
 ## Message sending
 
 send-alert-queued-delivery-failed = Nenosūtīto ziņojumu piegādes laikā atgadījās kļūda
-send-alert-followup-to-sender = Šīs vēstules autors ir pieprasījis atbildi nosūtīt tikai autoram. Ja vēlaties arī atbildēt uz ziņu grupu, adresēšanas apgabalā pievienojiet jaunu rindu, adresātu sarakstā izvēlieties Ziņu grupa un ievadiet ziņu grupas nosaukumu.
+send-alert-followup-to-sender = Šī ziņojuma autors ir pieprasījis nosūtīt atbildi tikai autoram. Ja Tu arī vēlies atbildēt uz ziņu kopu, adrešu apgabalā jāpievieno jauna rinda, saņēmēju sarakstā jāizvēlas “Ziņu kopa” un jāievada ziņu kopas nosaukums.
 send-unable-to-save-template = Ziņojumu neizdevās saglabāt kā sagatavi.
 send-unable-to-save-draft = Ziņojumu neizdevās saglabāt kā melnrakstu.
 send-error-failed = Ziņojuma nosūtīšana neizdevās.

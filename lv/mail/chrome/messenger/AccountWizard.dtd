@@ -19,7 +19,7 @@
 <!ENTITY incomingUsername.label "Lietotājvārds:">
 <!-- LOCALIZATION NOTE (newsServerNameDesc.label) : Do not translate "NNTP" or the "&quot;" entities in below line -->
 <!ENTITY newsServerNameDesc.label "Ievadiet jūsu ziņu servera (NNTP) nosaukumu (piemēram, &quot;news.example.net&quot;).">
-<!ENTITY newsServerLabel.label "Ziņu grupas serveris:">
+<!ENTITY newsServerLabel.label "Ziņu kopas serveris:">
 <!ENTITY newsServerLabel.accesskey "Z">
 <!ENTITY accnameTitle.label "Konta nosaukums">
 <!-- LOCALIZATION NOTE (accnameDesc.label) : do not translate any "&quot;" in below line -->

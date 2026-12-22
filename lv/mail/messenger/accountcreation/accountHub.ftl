@@ -31,8 +31,8 @@ account-hub-chat-setup-button = Tērzēšana
     .title = Izveidojiet tērzēšanas kontu
 account-hub-feed-setup-button = RSS plūsma
     .title = RSS plūsmas konta iestatīšana
-account-hub-newsgroup-setup-button = Ziņu grupa
-    .title = Izveidojiet ziņu grupas kontu
+account-hub-newsgroup-setup-button = Ziņu kopa
+    .title = Ziņu kopas konta iestatīšana
 account-hub-import-setup-button = Ievietot
     .title = Ievietot dublētu profilu
 # Note: "Sync" represents the Firefox Sync product so it shouldn't be translated.

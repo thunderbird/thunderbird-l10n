@@ -157,7 +157,7 @@
 <!-- Tools Menu -->
 <!ENTITY tasksMenu.label "Rīki">
 <!ENTITY tasksMenu.accesskey "R">
-<!ENTITY messengerCmd.label "Pasts &amp; Ziņu grupas">
+<!ENTITY messengerCmd.label "Pasts un ziņu kopas">
 <!ENTITY messengerCmd.accesskey "P">
 <!ENTITY messengerCmd.commandkey "1">
 <!ENTITY addressBookCmd.label "Adrešu grāmata">
