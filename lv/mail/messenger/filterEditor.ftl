@@ -27,12 +27,12 @@ spam-message-detection-log = Konstatēts surogātpasts no { $author } - { $subje
 # Variables:
 # $errorMsg (String) - The error message about the action that failed.
 # $errorCode (String) - The hexadecimal error code.
-filter-failure-warning-prefix = Filtrēšanas darbība "{ $errorMsg }" neizdevās ar kļūdas kodu={ $errorCode }, mēģinot:
+filter-failure-warning-prefix = Atsijāšanas darbība "{ $errorMsg }" neizdevās ar kļūdas kodu={ $errorCode }, kamēr tika mēģināts:
 filter-failure-sending-reply-error = Atbildes sūtīšanas kļūda
 filter-failure-sending-reply-aborted = Atbildes sūtīšana tika pārtraukta
 filter-failure-move-failed = Pārvietošana neizdevās
 filter-failure-copy-failed = Kopēšana neizdevās
-filter-failure-action = Neizdevās pielietot filtrēšanas darbību
+filter-failure-action = Neizdevās pielietot atsijāšanas darbību
 # Variables:
 # $folder (String) - The URI of the destination folder.
 # $errorCode (String) - The hexadecimal error code for the batch.
@@ -174,8 +174,8 @@ filter-dont-warn-delete-checkbox = Turpmāk vairs nejautāt
 filter-cannot-enable-incompatible = Šo filtru, iespējams, izveidoja jaunāka vai nesaderīga { -brand-product-name } versija. Jūs nevarat iespējot šo filtru, jo mēs nezinām, kā to lietot.
 filter-running-title = Darbojošies atsijātāji
 filter-running-message =
-    Jūs šobrīd filtrējat ziņojumus.
-    Vai vēlaties turpināt filtrēšanu?
+    Šobrīd notiek ziņojumu atsijāšana.
+    Vai turpināt atsijātāju pielietošanu?
 filter-stop-button = Apturēt
 filter-continue-button = Turpināt
 # Shown once at the end of a filter run the user started, when at least one
@@ -185,11 +185,11 @@ filter-run-failed-open-log-button = Atvērt atsijātāju žurnālu
 
 ## Filter Editor
 
-filter-editor-window-title = Filtrēšanas likumi
+filter-editor-window-title = Atsijāšanas kārtulas
 filter-editor-name =
-    .value = Filtra nosaukums:
-    .accesskey = F
-filter-editor-context-desc = Lietot filtru, kad:
+    .value = Atsijātāja nosaukums:
+    .accesskey = i
+filter-editor-context-desc = Pielietot atsijātāju, kad:
 filter-editor-context-incoming =
     .label = Saņem jauna pastu:
     .accesskey = S
@@ -206,7 +206,7 @@ filter-editor-action-desc =
     .value = Veikt šīs darbības:
     .accesskey = V
 filter-editor-action-order-warning =
-    .value = Piezīme: Filtrēšanas darbības tiks izpildītas citā secībā.
+    .value = Piezīme: atsijāšanas darbības tiks izpildītas citā secībā.
 filter-editor-action-order-link =
     .value = Skatīt izpildīšanas secību
 filter-editor-duplicate-title = Atsijātāja nosaukums atkārtojas
@@ -221,13 +221,13 @@ filter-editor-invalid-search-title = Nederīgi meklējumi
 # Variables:
 #   $attribute (String) - The search attribute name from the invalid rule.
 #   $operator (String) - The search operator from the bad rule.
-filter-editor-invalid-search-rule = Šo filtru nevar saglabāt, jo meklēšanas likums "{ $attribute }{ $operator }" pašreizējā kontekstā nav pareizs.
+filter-editor-invalid-search-rule = Šo atsijātāju nevar saglabāt, jo meklēšanas vaicājums "{ $attribute } { $operator }" ir nederīgs pašreizējā kontekstā.
 filter-editor-missing-value-title = Trūkst meklēšanas vērtības
 # Variables:
 #   $attribute (String) - The search attribute name from the incomplete rule.
 #   $operator (String) - The search operator from the incomplete rule.
 filter-editor-missing-value-rule = Šo atsijātāju nevar saglabāt, jo meklēšanas vērtībai “{ $attribute } { $operator }” netika ievadīta vērtība.
-filter-editor-action-order-explanation = Kad ziņojums atbilst šim filtram, darbības tiks veiktas šādā secībā:
+filter-editor-action-order-explanation = Kad ziņojums atbilst šim atsijātājam, darbības tiks izpildītas šādā secībā:
 filter-editor-action-order-title = Patiesā darbību kārtība
 # Variables:
 #   $number (Number) - The sequence number of the action

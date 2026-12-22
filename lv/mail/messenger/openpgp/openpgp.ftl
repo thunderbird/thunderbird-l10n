@@ -509,8 +509,8 @@ filter-key-not-found = Neizdevās atrast '{ $desc }' šifrēšanas atslēgu.
 # Variables:
 # $desc (String) - The ID of a secret key that is required to read the email after the user executes the current action.
 filter-warn-key-not-secret =
-    Brīdinājums - filtrēšanas darbība "Šifrēt uz atslēgu" aizstāj adresātus.
-    Ja jums nav slepenās atslēgas priekš '{ $desc }', jūs vairs nevarēsiet lasīt šos e-pastus.
+    Brīdinājums - atsijāšanas darbība “Šifrēt uz atslēgu” aizstāj adresātus.
+    Ja Tev nav “{ $desc }” slepenās, Tu vairs nevarēsi lasīt šos e-pasta ziņojumus.
 
 ## Strings filtersWrapper.sys.mjs
 
