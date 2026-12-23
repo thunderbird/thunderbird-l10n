@@ -16,7 +16,7 @@
 <!ENTITY directoriesNone.label "Nekas">
 <!ENTITY compositionGroupTitle.label "Sastādīšana">
 <!-- LOCALIZATION NOTE (useHtml.label) : do not translate "html" in below line -->
-<!ENTITY useHtml.label "Salikt vēstules HTML formātā">
+<!ENTITY useHtml.label "Sastādīt ziņojumus HTML veidolā">
 <!ENTITY useHtml.accesskey "S">
 <!ENTITY autoQuote.label "Atbildot, automātiski citēt sākotnējo vēstuli">
 <!ENTITY autoQuote.accesskey "a">

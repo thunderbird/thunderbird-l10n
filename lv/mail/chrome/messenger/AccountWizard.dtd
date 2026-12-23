@@ -6,7 +6,7 @@
 <!ENTITY identityTitle.label "Identitāte">
 <!ENTITY identityDesc.label "Katram kontam ir identitāte, kas ir Tevi aprakstoša informācija citiem, kad viņi saņem Tavus ziņojumus.">
 <!-- LOCALIZATION NOTE (fullnameDesc.label) : do not translate two of "&quot;" in below line -->
-<!ENTITY fullnameDesc.label "Ievadiet vārdu, kuru vēlaties parādīt &quot;No&quot; izejošās vēstules laukā">
+<!ENTITY fullnameDesc.label "Ievadi vārdu, kuru vēlies, lai tas parādītos izejošo ziņojumu laukā &quot;No&quot;">
 <!-- LOCALIZATION NOTE (fullnameExample.label) : use following directions for below line
   1, do not translate two of "&quot;"
   2, Use localized full name instead of "John Smith" -->
