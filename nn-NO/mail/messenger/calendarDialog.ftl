@@ -152,7 +152,7 @@ calendar-event-availability-selector =
     .aria-label = Tilgjengelegheit
 calendar-event-availability-default = Standard
 calendar-event-availability-busy = Oppteken
-calendar-event-availability-free = Gratis
+calendar-event-availability-free = Ledig
 calendar-prompt-edit-confirm-button = Stadfest
 calendar-event-prompt-edit-title = Rediger hending
 
