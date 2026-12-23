@@ -35,6 +35,14 @@ e2e-csr-include-email = Inkluder e-postadresse ({ $email }) i CSR (anbefales)
 e2e-csr-success = CSR-en ble lagret i { $file }
 # $file A filename
 e2e-csr-failure = Kunne ikke lagre CSR til filen { $file }
+e2e-default-message-encryption = Standard meldingskryptering
+account-settings-encryption-default-off =
+    .label = Ikke krypter nye meldinger som standard
+    .accesskey = k
+account-settings-encryption-default-on =
+    .label = Krypter nye meldinger som standard
+    .accesskey = K
+account-settings-encryption-default-description = Kryptering kan slås av for individuelle meldinger mens du skriver e-poster.
 e2e-signing-description = En digital signatur lar mottakerne bekrefte at meldingen ble sendt av deg og at innholdet ikke ble endret. Krypterte meldinger signeres alltid som standard.
 e2e-sign-message =
     .label = Signer ukrypterte meldinger
