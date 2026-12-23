@@ -217,7 +217,7 @@ other-put-error =
 # LOCALIZATION NOTE (read-only-mode):
 # used for an message like 'There has been an error reading data for calendar: Home. It has been...'
 #    $name will be replaced with the name of a calendar
-read-only-mode = Lasot datus kalendāram { $name }, radās kļūda. Tas ir ievietots tikai lasīšanas režīmā, jo izmaiņas šajā kalendārā, visticamāk, izraisīs datu zudumu. Šo iestatījumu var mainīt, izvēloties “Rediģēt kalendāru”.
+read-only-mode = Kalendāra datu lasīšanā bija kļūda: { $name }. Tas ir pārslēgts tikai lasāms, jo ļoti iespējas, ka izmaiņas šajā kalendārā izraisīs datu zudumu.  Šo iestatījumu var mainīt ar “Labot kalendāru” izvēlēšanos.
 # LOCALIZATION NOTE (disabled-mode):
 # used for an message like 'There has been an error reading data for calendar: Home. It has been...'
 #    $name will be replaced with the name of a calendar

@@ -18,7 +18,7 @@
 <!-- LOCALIZATION NOTE (useHtml.label) : do not translate "html" in below line -->
 <!ENTITY useHtml.label "Sastādīt ziņojumus HTML veidolā">
 <!ENTITY useHtml.accesskey "S">
-<!ENTITY autoQuote.label "Atbildot, automātiski citēt sākotnējo vēstuli">
+<!ENTITY autoQuote.label "Atbildot automātiski citēt sākotnējo ziņojumu">
 <!ENTITY autoQuote.accesskey "a">
 <!-- LOCALIZATION NOTE (quoting.label): This will concatenate with the 4 strings that follow. -->
 <!ENTITY quoting.label "Citējot,">

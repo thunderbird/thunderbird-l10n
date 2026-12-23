@@ -3,10 +3,10 @@
    - file, You can obtain one at http://mozilla.org/MPL/2.0/. -->
 
 <!ENTITY copyAndFolderTitle.label "Kopijas un mapes">
-<!ENTITY sendingPrefix.label "Sūtot vēstuli, automātiski:">
+<!ENTITY sendingPrefix.label "Kad nosūta ziņojumu, automātiski: ">
 <!ENTITY fccMailFolder.label "Ievietot kopiju:">
 <!ENTITY fccMailFolder.accesskey "I">
-<!ENTITY fccReplyFollowsParent.label "Ievietot atbildes vēstules mapē, uz kuru tiek atbildēts">
+<!ENTITY fccReplyFollowsParent.label "Ievietot atbildes ziņojuma, uz kuru tiek atbildēts, mapē">
 <!ENTITY fccReplyFollowsParent.accesskey "a">
 <!-- LOCALIZATION NOTE (ccAddress.label): do not translate "Cc" in below line -->
 <!ENTITY ccAddress.label "Cc kopija šīm e-pasta adresēm:">
@@ -16,7 +16,7 @@
 <!ENTITY bccAddress.label "Bcc kopiju šīm e-pasta adresēm:">
 <!ENTITY bccAddress.accesskey "S">
 <!ENTITY bccAddressList.placeholder "Atdalīt adreses ar komatiem">
-<!ENTITY saveMessageDlg.label "Kad vēstules ir saglabātas, rādīt apstiprinājuma dialogu">
+<!ENTITY saveMessageDlg.label "Rādīt apstiprināšanas dialoglogu, kad tiek saglabāti ziņojumi">
 <!ENTITY saveMessageDlg.accesskey "k">
 <!-- LOCALIZATION NOTE (sentFolderOn.label): OK to translate this, bug #57440 -->
 <!ENTITY sentFolderOn.label "&quot;Nosūtīts&quot; mape:">
