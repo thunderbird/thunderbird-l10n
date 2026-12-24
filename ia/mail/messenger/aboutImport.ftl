@@ -201,6 +201,7 @@ csv-target-field = Campo del libro de adresses
 ## Export tab
 
 export-profile-title = Exportar contos, messages, libros de adresses e parametros a in un file ZIP.
+export-profile-folder-backup-description = In alternativa, crear un copia de salveguarda copiante le plica de profilo.
 export-profile-description = Si tu profilo actual es major de 2GB, nos te suggere de facer un copia de securitate de illo tu mesme.
 export-open-profile-folder = Aperir le dossier del profilo
 export-file-picker2 = Exportar a in un file ZIP
