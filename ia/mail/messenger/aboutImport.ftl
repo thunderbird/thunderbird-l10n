@@ -185,6 +185,7 @@ progress-pane-finished-desc2 = Complete.
 error-pane-title = Error
 error-message-zip-file-too-big2 = Le file ZIP seligite es plus grande de 2GB. Per favor extrahe le contento primo, alora face le importation desde le dossier extrahite.
 error-message-extract-zip-file-failed2 = Le extraction del contento del file ZIP ha fallite. Per favor extrahe lo manualmente, alora face le importation desde le dossier extrahite.
+error-message-zip-file-truncated = Iste file ZIP es damnificate. Illo es plus grande que 4 GB, ma era salvate sin le extensiones necessari pro files de ille dimension, que le versiones plus vetere de { -brand-product-name } non usava. Importa ab le plica de profilo original plus tosto.
 error-message-failed = Le importation falleva inspectatemente, Altere informationes pote esser disponibile in le Consola de error.
 error-failed-to-parse-ics-file = Elemento non importabile trovate in le file.
 error-export-failed = Le exportation falleva inspectatemente, altere informationes pote esser disponibile in le Consola de error.
