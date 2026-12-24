@@ -128,6 +128,10 @@ account-hub-address-book-login-simple-label =
     .label = Simple
 account-hub-address-book-search-label = Filtro de recerca
 account-hub-simple-configuration-button = Configuration simple
+# Graph Address Book Form Labels
+account-hub-graph-form = Connecter se a un libro de adresses de Microsoft 365
+account-hub-address-book-graph-endpointuri-label = URI Microsoft Graph
+account-hub-address-book-graph-endpointuri-error-text = Insere un URI valide
 account-hub-address-book-graph-username-label = Nomine de usator
 account-hub-address-book-graph-username-error-text = Insere un nomine de usator
 address-book-finding-remote-address-books = Cercante libros de adresses…
