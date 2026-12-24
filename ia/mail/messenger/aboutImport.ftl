@@ -172,6 +172,15 @@ calendar-summary-description = Un nove agenda appellate "{ $targetCalendar }" se
 progress-pane-importing2 = Importation de… { $progressPercent }
 # $progressPercent (string) - percent formatted progress (for example "10%")
 progress-pane-exporting2 = Exportante… { $progressPercent }
+# $progressPercent (string) - percent formatted progress (for example "10%")
+# $minutesLeft (number) - estimated minutes left, 0 when less than a minute is left
+# $timeLeft (string) - estimated time left, formatted as a duration (for example "5 minutes" or "1 hour, 20 minutes")
+progress-pane-exporting-time-left =
+    { $minutesLeft ->
+        [0] Exportante… { $progressPercent }, minus que un minuta restante
+        [one] Exportante… { $progressPercent }, minus que un minuta restante
+       *[other] Exportante… { $progressPercent }, circa { $timeLeft } restante
+    }
 progress-pane-finished-desc2 = Complete.
 error-pane-title = Error
 error-message-zip-file-too-big2 = Le file ZIP seligite es plus grande de 2GB. Per favor extrahe le contento primo, alora face le importation desde le dossier extrahite.
