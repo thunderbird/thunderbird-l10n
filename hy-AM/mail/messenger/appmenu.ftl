@@ -7,6 +7,26 @@
 
 appmenu-sync-panel-title =
     .title = Համաժամեցում
+appmenu-signin-panel =
+    .label = Մուտք գործեք՝ համաժամեցնելու համար
+    .accesskey = Մ
+appmenu-sync-sync =
+    .value = Հաշվի համաժամեցում
+    .accesskey = Հ
+appmenu-sync-manage =
+    .value = Կառավարել հաշիվը
+    .accesskey = Կ
+appmenu-sync-account =
+    .value = example@example.com
+appmenu-sync-now =
+    .label = Համաժամեցնել
+    .accesskey = Հ
+appmenu-sync-settings =
+    .label = Համաժամեցման կարգավորումներ
+    .accesskey = Ս
+appmenu-sync-sign-out =
+    .label = Դուրս գալ…
+    .accesskey = Դ
 
 ## Add Account
 
@@ -19,12 +39,23 @@ appmenu-new-calendar =
 appmenu-new-chat-account =
     .label = Զրույց
     .accesskey = h
+appmenu-new-feed =
+    .label = Լրահոս
+    .accesskey = F
+appmenu-new-newsgroup =
+    .label = Լուրախումբ
+    .accesskey = Լ
+appmenu-add-account-panel-title =
+    .title = Հաշվի ավելացում
 appmenu-add-account-panel =
     .label = Հաշվի ավելացում
     .accesskey = Հ
 
 ## New Account / Address Book
 
+appmenu-new-addressbook =
+    .label = Տեղական հասցեագիրք
+    .accesskey = Տ
 appmenu-add-address-book =
     .label = Հասցեագիրք
     .accesskey = Հ

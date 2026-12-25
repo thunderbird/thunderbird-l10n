@@ -113,6 +113,7 @@ account-setup-exchange-title = Սպասարկիչ
 account-setup-result-no-encryption = Չկա կոդավորում
 account-setup-result-ssl = SSL/TLS
 account-setup-result-starttls = STARTTLS
+account-setup-result-outgoing-existing = Օգտագործել առկա ելքային SMTP սերվերը
 # Variables:
 #  $incoming (String): The email/username used to log into the incoming server
 #  $outgoing (String): The email/username used to log into the outgoing server

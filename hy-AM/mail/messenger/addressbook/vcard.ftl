@@ -90,6 +90,7 @@ vcard-org-org-unit-input =
     .placeholder = Բաժին
     .title = Կազմակերպչական միավորի անվանումը
 vcard-custom-header = Հատուկ հատկություններ
+vcard-custom-add = Ավելացնել հատուկ հատկություններ
 vcard-remove-button-title =
     .title = Հեռացնել
 vcard-remove-button = Հեռացնել

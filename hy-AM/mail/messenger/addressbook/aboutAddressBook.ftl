@@ -23,6 +23,8 @@ about-addressbook-card-count = Ընդհանուր կոնտակտները { $name
 # Variables:
 # $count (Number) - The number of contacts in all address books.
 about-addressbook-card-count-all = Ընդհանուր կոնտակտները բոլոր հասցեագրքերում՝ { $count }
+about-addressbook-books-context-new-list =
+    .label = Նոր ցանկ
 about-addressbook-books-context-properties =
     .label = Հատկություններ
 about-addressbook-books-context-edit-list =
@@ -43,6 +45,8 @@ about-addressbook-books-context-startup-default =
     .label = Լռելյայն ինքնամեկնարկի գրացուցակ
 about-addressbook-confirm-delete-book-title = Ջնջել Հասցեագիրքը
 about-addressbook-confirm-remove-remote-book-title = Հեռացնել Հասցեագիրքը
+address-book-list =
+    .aria-label = Հասցեների գրքերի ցանկ
 
 ## Cards
 
@@ -135,12 +139,33 @@ about-addressbook-cell-title2 =
     .title = { $title }
 about-addressbook-column-header-a11y-department2 =
     .aria-label = Բաժին
+about-addressbook-column-header-a11y-organization2 =
+    .aria-label = Կազմակերպություն
+about-addressbook-column-header-organization2 = Կազմակերպություն
+    .title = Տեսակավորել ըստ կազմակերպության
+about-addressbook-column-label-organization2 =
+    .label = Կազմակերպություն
+# Variables:
+# $title (String) - Contact organization for tooltip.
+about-addressbook-cell-organization2 =
+    .aria-label = Կազմակերպություն
+    .title = { $title }
 about-addressbook-column-header-a11y-addrbook2 =
     .aria-label = Հասցեագիրք
+about-addressbook-column-header-addrbook2 = Հասցեագիրք
+    .title = Տեսակավորել ըստ հասցեագրքի
 about-addressbook-column-label-addrbook2 =
     .label = Հասցեագիրք
+# Variables:
+# $title (String) - Contact address for tooltip.
+about-addressbook-cell-addrbook2 =
+    .aria-label = Հասցեագիրք
+    .title = { $title }
 about-addressbook-cards-context-write =
     .label = Գրել
+# A suggested file name (without extension) for when the user exports multiple contacts.
+about-addressbook-export-selected-filename = Կոնտակտներ
+about-addressbook-confirm-delete-mixed-title = Ջնջել կոնտակտները և ցուցակները
 # Variables:
 # $count (Number) - The number of contacts to be removed.
 about-addressbook-confirm-remove-contacts-title =

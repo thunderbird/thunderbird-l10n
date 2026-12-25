@@ -43,6 +43,7 @@ account-settings-encryption-default-on =
     .label = Nové zprávy ve výchozím nastavení šifrovat
     .accesskey = z
 account-settings-encryption-default-description = Při psaní e-mailu lze šifrování u jednotlivých zpráv vypnout.
+account-settings-encryption-auto-controlled = Automatické používání šifrování se nyní spravuje v <a data-l10n-name="e2e-settings-link">nastavení koncového šifrování e-mailů</a>.
 account-settings-sign-unencrypted-heading = Digitálně podepisovat nezašifrované zprávy
 account-settings-sign-unencrypted =
     .label = Digitálně podepisovat nezašifrované zprávy

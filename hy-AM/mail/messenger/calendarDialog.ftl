@@ -87,6 +87,8 @@ calendar-dialog-join-meeting-row-icon =
 calendar-dialog-attachments-row-icon =
     .alt = Կցորդներ
 calendar-dialog-attachments-label = Կցորդներ
+calendar-event-add-attachment = Ավելացնել կցորդներ
+calendar-event-prompt-delete-title = Ջնջել իրադարձությունը
 calendar-event-prompt-edit-title = Խմբագրել միջոցառումը
 
 ## Category controls in the event create/edit dialog.

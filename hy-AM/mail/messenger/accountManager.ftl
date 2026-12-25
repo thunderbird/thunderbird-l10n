@@ -32,3 +32,4 @@ outgoing-server-type = Սպասարկիչի տեսակը.
 panel-manage-spam = Կառավարել սպամը
 panel-settings-spam = Թափոնի կարգավորումներ
 open-settings-sidebar-button = Կարգավորումներ
+account-manager-document-title = Փոստարկղեր

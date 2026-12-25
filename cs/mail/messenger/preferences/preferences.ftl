@@ -736,6 +736,15 @@ conversation-view-settings-link = Nastavení zobrazení konverzace v sekci Beta 
 conversation-view-callout-description = Seskupí související zprávy do konverzace.
 conversation-view-beta-badge = Beta
 conversation-view-try-beta-link = Vyzkoušejte v sekci Beta funkce
+dark-mode-message-body-legend = Tmavý režim pro tělo zprávy
+dark-mode-show-messages-checkbox =
+    .label = Zobrazit zprávy v tmavém režimu
+    .accesskey = Z
+dark-mode-show-messages-description = Zobrazí každou zprávu na tmavém pozadí, i když odesílatel použil světlé pozadí.
+dark-mode-toggle-button-checkbox =
+    .label = Přidat ke zprávám tlačítko pro přepínání mezi světlým a tmavým režimem
+    .accesskey = P
+dark-mode-toggle-button-description = Přidá do hlavičky zprávy tlačítko, které přepne mezi světlým a tmavým režimem. Výše uvedené nastavení zůstává stejné.
 conversation-view-checkbox-label =
     .label = Povolit zobrazení Konverzace
     .accesskey = k
@@ -1138,6 +1147,7 @@ email-e2ee-turn-off =
     .label = Automaticky vypnout šifrování, když se změní příjemci a šifrování už není možné
 email-e2ee-turn-off-notify =
     .label = Upozornit pokaždé, když se šifrování automaticky vypne
+email-e2ee-automatism-note2 = Poznámka: Šifrování můžete ručně zapnout nebo vypnout i během psaní zprávy. Při odpovědi na šifrovanou zprávu se šifrování zapne vždy.
 email-e2ee-automatism-note = Poznámka: Při psaní zprávy můžete šifrování také ručně zapnout nebo vypnout. Při odpovědi na zašifrovanou zprávu se šifrování vždy zapne.
 email-e2ee-automatism-pre =
     { -brand-short-name } pomůže tak, že při psaní e-mailu automaticky zapne nebo vypne šifrování.
@@ -1330,6 +1340,9 @@ no-preview-description = Tento motiv vzhledu není platný, nebo je momentálně
 chat-variant-label =
     .value = Varianta:
     .accesskey = V
+# Please keep the placeholder string short to avoid truncation.
+search-settings-input =
+    .placeholder = Hledat v nastavení…
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
 #
@@ -1519,6 +1532,10 @@ accent-color-ink =
 accent-color-teal =
     .label = Šedozelená
 accent-color-disabled-description = Zvýrazňující barvy nejsou v režimu Vysoký kontrast podporovány.
+appearance-themes-from-addons-legend = Motivy vzhledu z doplňků
+appearance-find-and-manage-themes-button =
+    .label = Najít a spravovat motivy vzhledu
+    .accesskey = N
 default-message-list-legend = Seznam zpráv
 appearance-view-style-select =
     .value = Vyberte styl zobrazení:

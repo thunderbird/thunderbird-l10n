@@ -59,6 +59,7 @@ profile-source = Ներմուծել պրոֆիլից
 profile-source-named = Ներմուծել <strong>«{ $profileName }»</strong> պրոֆիլից
 profile-file-picker-directory = Ընտրել պրոֆիլի պանակ
 profile-file-picker-archive = Ընտրեք <strong>ZIP</strong> ֆայլ
+profile-file-picker-archive-dialog-title = Ընտրեք ZIP ֆայլ
 profile-file-picker-archive-description = ZIP ֆայլը պետք է լինի 2 ԳԲ-ից փոքր:
 profile-file-picker-archive-title = Ընտրեք ZIP ֆայլ (2 ԳԲ-ից փոքր)
 items-pane-title2 = Ընտրեք, թե ինչ ներմուծել՝
@@ -159,6 +160,7 @@ csv-target-field = Հասցեագրքի դաշտերը
 ## Export tab
 
 export-profile-title = Արտահանեք հաշիվները, հաղորդագրությունները, հասցեագրքերը և կարգավորումները ZIP ֆայլի մեջ։
+export-profile-folder-backup-description = Այլընտրանքորեն, կարող եք ստեղծել պահուստային պատճեն՝ պատճենելով պրոֆիլի պանակը։
 export-profile-description = Եթե ձեր ներկայիս պրոֆիլի չափը 2 ԳԲ-ից մեծ է, խորհուրդ ենք տալիս ինքներդ պահուստավորել այն։
 export-open-profile-folder = Բացել պրոֆիլի թղթապանակը
 export-file-picker2 = Արտահանել ZIP ֆայլ

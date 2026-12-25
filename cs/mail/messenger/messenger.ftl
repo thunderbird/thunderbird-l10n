@@ -759,6 +759,14 @@ attachment-view-attachment-count =
         [few] { $count } přílohy
        *[other] { $count } příloh
     }
+# Variables:
+# $count (Number) - Number of additional attachments that will be shown.
+attachment-view-show-more =
+    { $count ->
+        [one] Zobrazit { $count } další přílohu
+        [few] Zobrazit { $count } další přílohy
+       *[other] Zobrazit { $count } dalších příloh
+    }
 
 ## Remote content blocking
 
@@ -766,6 +774,18 @@ attachment-view-attachment-count =
 #    $origin - an IP address or other origin without subdomain inheritance
 allow-remote-content-resource =
     .label = Povolit vzdálený obsah z { $origin }
+# Variables:
+#    $origin - website origin, including scheme and port
+allow-remote-content-website =
+    .label = Povolit vzdálený obsah z webové stránky { $origin } a jejich subdomén
+# Variables:
+#    $email - sender email address
+allow-remote-content-sender =
+    .label = Povolit vzdálený obsah od odesílatele { $email }
+# Variables:
+#    $domain - the sender's email domain
+allow-remote-content-sender-domain =
+    .label = Povolit vzdálený obsah od všech odesílatelů z domény { $domain } a jejích subdomén
 # Variables:
 #    $count - the number of origins to allow
 remote-content-option-allow-all =

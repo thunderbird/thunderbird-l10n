@@ -128,6 +128,8 @@ account-hub-address-book-login-simple-label =
     .label = Jednoduché
 account-hub-address-book-search-label = Vyhledávací filtr
 account-hub-simple-configuration-button = Jednoduchá konfigurace
+# Graph Address Book Form Labels
+account-hub-graph-form = Připojit adresář Microsoft 365
 account-hub-address-book-graph-endpointuri-label = URI služby Microsoft Graph
 account-hub-address-book-graph-endpointuri-error-text = Zadejte platný identifikátor URI
 account-hub-address-book-graph-username-label = Uživatelské jméno

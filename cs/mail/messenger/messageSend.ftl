@@ -21,6 +21,7 @@ send-error-smtp-request-refused = Zprávu nelze odeslat, protože se nepodařilo
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-interrupted = Zprávu se nepodařilo odeslat, protože spojení se SMTP serverem { $hostname } bylo ztraceno uprostřed transakce. Zkuste to znovu, nebo kontaktujte správce sítě.
+smtp-delivery-unconfirmed = Spojení se ukončilo dříve, než odchozí server potvrdil přijetí zprávy. Při opětovném odeslání může být zpráva doručena dvakrát.
 # Variables:
 # $hostname - outgoing server hostname
 send-error-smtp-timeout = Zprávu se nepodařilo odeslat, protože spojení se SMTP serverem { $hostname } vypršelo. Zkuste to znovu, nebo kontaktujte správce sítě.
