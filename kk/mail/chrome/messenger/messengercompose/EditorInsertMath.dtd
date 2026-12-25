@@ -3,16 +3,16 @@
    - file, You can obtain one at http://mozilla.org/MPL/2.0/. -->
 
 <!-- Window title -->
-<!ENTITY windowTitle.label "Математикалық таңбаларды енгізу">
-<!ENTITY sourceEditField.label "LaTeX бастапқы кодын енгізу:">
+<!ENTITY windowTitle.label "Математикалық өрнекті кірістіру">
+<!ENTITY sourceEditField.label "LaTeX бастапқы кодын енгізіңіз:">
 <!ENTITY options.label "Баптаулар">
-<!ENTITY optionInline.label "Мәтін ішіндегі режимі">
-<!ENTITY optionInline.accesskey "т">
+<!ENTITY optionInline.label "Жолішілік режим">
+<!ENTITY optionInline.accesskey "ж">
 <!ENTITY optionDisplay.label "Көрсету режимі">
 <!ENTITY optionDisplay.accesskey "р">
-<!ENTITY optionLTR.label "Солдан оңға мәтін">
+<!ENTITY optionLTR.label "Солдан оңға қарай">
 <!ENTITY optionLTR.accesskey "о">
-<!ENTITY optionRTL.label "Оңнан солға мәтін">
+<!ENTITY optionRTL.label "Оңнан солға қарай">
 <!ENTITY optionRTL.accesskey "л">
-<!ENTITY insertButton.label "Енгізу">
-<!ENTITY insertButton.accesskey "Е">
+<!ENTITY insertButton.label "Кірістіру">
+<!ENTITY insertButton.accesskey "к">

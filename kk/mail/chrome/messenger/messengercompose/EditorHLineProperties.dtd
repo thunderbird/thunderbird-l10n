@@ -3,7 +3,7 @@
    - file, You can obtain one at http://mozilla.org/MPL/2.0/. -->
 
 <!-- Window title -->
-<!ENTITY windowTitle.label "Горизонталды сызық қасиеттері">
+<!ENTITY windowTitle.label "Көлденең сызықтың қасиеттері">
 <!ENTITY dimensionsBox.label "Өлшемдері">
 <!ENTITY heightEditField.label "Биіктігі:">
 <!ENTITY heightEditField.accessKey "и">
@@ -19,6 +19,6 @@
 <!ENTITY rightRadio.accessKey "О">
 <!ENTITY threeDShading.label "3D көлеңке">
 <!ENTITY threeDShading.accessKey "е">
-<!ENTITY saveSettings.label "Бастапқы ретінде қолдану">
-<!ENTITY saveSettings.accessKey "т">
-<!ENTITY saveSettings.tooltip "Жаңа горизонталды сызықтарды кірістіру кезінде қолдану үшін бұл баптауларды сақтау">
+<!ENTITY saveSettings.label "Әдепкі ретінде қолдану">
+<!ENTITY saveSettings.accessKey "д">
+<!ENTITY saveSettings.tooltip "Бұл баптауларды жаңа көлденең сызықтарды кірістіргенде қолдану үшін сақтау">

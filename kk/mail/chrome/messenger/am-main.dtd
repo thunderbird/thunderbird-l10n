@@ -5,24 +5,24 @@
 <!ENTITY accountTitle.label "Тіркелгі баптаулары">
 <!ENTITY accountName.label "Тіркелгі атауы:">
 <!ENTITY accountName.accesskey "а">
-<!ENTITY identityTitle.label "Негізгі жеке мәліметтер">
-<!ENTITY identityDesc.label "Әр тіркелгінің жеке мәліметтері бар, ол деген басқа адамдар сіздің хабарламаларыңызды оқыған кезде көретін ақпараты.">
+<!ENTITY identityTitle.label "Әдепкі жеке мәліметтер">
+<!ENTITY identityDesc.label "Әр тіркелгінің жеке мәліметтері бар. Басқа адамдар хабарламаларыңызды оқығанда осы мәліметтерді көреді.">
 <!ENTITY name.label "Сіздің атыңыз:">
 <!ENTITY name.accesskey "ы">
 <!ENTITY email.label "Эл. пошта адресі:">
 <!ENTITY email.accesskey "Э">
-<!ENTITY catchAll.label "Жеткізу тақырыптамалары сәйкес болған кезде, мына жеке мәліметтерден жауап беру:">
+<!ENTITY catchAll.label "Хабарламаның жеткізу тақырыптары сәйкес келсе, осы жеке мәліметтерді қолданып жауап беру:">
 <!ENTITY catchAll.accesskey "д">
 <!ENTITY replyTo.label "Жауап беру адресі:">
 <!ENTITY replyTo.accesskey "Ж">
-<!ENTITY replyTo.placeholder "Алушылар бұл басқа адреске жауап береді">
-<!ENTITY organization.label "Мекеме:">
-<!ENTITY organization.accesskey "М">
+<!ENTITY replyTo.placeholder "Алушылар жауапты осы адреске жібереді">
+<!ENTITY organization.label "Ұйым:">
+<!ENTITY organization.accesskey "й">
 <!ENTITY signatureText.label "Қолтаңба мәтіні:">
 <!ENTITY signatureText.accesskey "т">
-<!ENTITY signatureHtml.label "HTML қолдану (мыс., &lt;b&gt;bold&lt;/b&gt;)">
+<!ENTITY signatureHtml.label "HTML қолдану (мысалы, &lt;b&gt;қалың мәтін&lt;/b&gt;)">
 <!ENTITY signatureHtml.accesskey "л">
-<!ENTITY signatureFile.label "Орнына файлдан қолтаңбаны тіркеу (мәтін, HTML немесе сурет):">
+<!ENTITY signatureFile.label "Қолтаңбаны файлдан тіркеу (мәтін, HTML немесе сурет):">
 <!ENTITY signatureFile.accesskey "т">
 <!ENTITY edit.label "Түзету…">
 <!ENTITY choose.label "Таңдау…">
@@ -30,8 +30,8 @@
 <!ENTITY editVCard.label "Картаны түзету…">
 <!ENTITY editVCard.accesskey "е">
 <!-- LOCALIZATION NOTE (attachVCard.label) : do not translate "vCard" in below line -->
-<!ENTITY attachVCard.label "Хабарламаларға менің vCard-ты қосу">
+<!ENTITY attachVCard.label "vCard картамды хабарламаларға тіркеу">
 <!ENTITY attachVCard.accesskey "м">
 <!ENTITY manageIdentities.label "Жеке мәліметтерді басқару…">
 <!ENTITY manageIdentities.accesskey "б">
-<!ENTITY smtpDefaultServer.label "Негізгі серверді қолдану">
+<!ENTITY smtpDefaultServer.label "Әдепкі серверді қолдану">

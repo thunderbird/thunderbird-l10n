@@ -21,35 +21,35 @@
 <!ENTITY moveToNewWindow.accesskey "е">
 <!ENTITY newVirtualFolderCmd.label "Сақталған іздеу…">
 <!ENTITY newVirtualFolderCmd.accesskey "С">
-<!ENTITY newIMAccountCmd.label "Чат тіркелгі…">
+<!ENTITY newIMAccountCmd.label "Чат тіркелгісі…">
 <!ENTITY newIMAccountCmd.accesskey "Ч">
-<!ENTITY newFeedAccountCmd.label "Жаңалықтар таспасы тіркелгісі…">
+<!ENTITY newFeedAccountCmd.label "Таспа тіркелгісі…">
 <!ENTITY newFeedAccountCmd.accesskey "л">
-<!ENTITY newIMContactCmd.label "Чат контакты…">
+<!ENTITY newIMContactCmd.label "Чат контактісі…">
 <!ENTITY newIMContactCmd.accesskey "Ч">
 <!ENTITY newMessageCmd2.key "N">
 <!ENTITY newMessageCmd.key "M">
 <!ENTITY newMessageCmd.label "Хабарлама">
 <!ENTITY newMessageCmd.accesskey "м">
-<!ENTITY newContactCmd.label "Адрестік кітапша контакты…">
+<!ENTITY newContactCmd.label "Адрестік кітапшадағы контакт…">
 <!ENTITY newContactCmd.accesskey "к">
 <!ENTITY openMenuCmd.label "Ашу">
 <!ENTITY openMenuCmd.accesskey "ш">
-<!ENTITY openMessageFileCmd.label "Сақталған хабарламаны ашу…">
+<!ENTITY openMessageFileCmd.label "Сақталған хабарлама…">
 <!ENTITY openMessageFileCmd.accesskey "а">
-<!ENTITY saveAsMenu.label "Қалайша сақтау">
+<!ENTITY saveAsMenu.label "Басқаша сақтау">
 <!ENTITY saveAsMenu.accesskey "с">
 <!ENTITY saveAsFileCmd.key "с">
 <!ENTITY saveAsTemplateCmd.label "Үлгі">
 <!ENTITY saveAsTemplateCmd.accesskey "л">
-<!ENTITY getNewMsgForCmd.label "Келесі үшін жаңа хабарламаларды алу">
+<!ENTITY getNewMsgForCmd.label "Тіркелгі бойынша жаңа хабарламаларды алу">
 <!ENTITY getNewMsgForCmd.accesskey "ж">
 <!ENTITY getAllNewMsgCmdPopupMenu.label "Барлық тіркелгілер">
 <!ENTITY getAllNewMsgCmdPopupMenu.accesskey "а">
 <!ENTITY getNewMsgCurrentAccountCmdPopupMenu.label "Ағымдағы тіркелгі">
 <!ENTITY getNewMsgCurrentAccountCmdPopupMenu.accesskey "ы">
 <!ENTITY sendUnsentCmd.label "Жіберілмеген хабарламаларды жіберу">
-<!ENTITY sendUnsentCmd.accesskey "б">
+<!ENTITY sendUnsentCmd.accesskey "ж">
 <!ENTITY subscribeCmd.label "Жазылу…">
 <!ENTITY subscribeCmd.accesskey "з">
 <!ENTITY deleteFolder.label "Буманы өшіру">
@@ -61,11 +61,11 @@
 <!ENTITY emptyTrashCmd.accesskey "а">
 <!ENTITY offlineMenu.label "Желіден тыс">
 <!ENTITY offlineMenu.accesskey "т">
-<!ENTITY offlineGoOfflineCmd.label "Желіден тыс істеу">
+<!ENTITY offlineGoOfflineCmd.label "Желіден тыс жұмыс істеу">
 <!ENTITY offlineGoOfflineCmd.accesskey "Ж">
-<!ENTITY synchronizeOfflineCmd.label "Жүктеп алу/Қазір синхрондау…">
+<!ENTITY synchronizeOfflineCmd.label "Қазір жүктеп алу немесе синхрондау…">
 <!ENTITY synchronizeOfflineCmd.accesskey "с">
-<!ENTITY settingsOfflineCmd2.label "Желіден тыс режимінің баптаулары">
+<!ENTITY settingsOfflineCmd2.label "Желіден тыс режим баптаулары">
 <!ENTITY settingsOfflineCmd2.accesskey "е">
 <!ENTITY downloadSelectedCmd.label "Таңдалған хабарламаларды алу">
 <!ENTITY downloadSelectedCmd.accesskey "л">
@@ -79,8 +79,8 @@
 <!ENTITY selectMenu.accesskey "а">
 <!ENTITY all.label "Барлығы">
 <!ENTITY all.accesskey "Б">
-<!ENTITY selectThreadCmd.label "Ағын">
-<!ENTITY selectThreadCmd.accesskey "А">
+<!ENTITY selectThreadCmd.label "Хаттар тізбегі">
+<!ENTITY selectThreadCmd.accesskey "т">
 <!ENTITY selectThreadCmd.key "а">
 <!ENTITY selectFlaggedCmd.label "Жұлдызшалы хабарламалар">
 <!ENTITY selectFlaggedCmd.accesskey "Ж">
@@ -90,8 +90,8 @@
 <!ENTITY redoDeleteMsgCmd.label "Хабарламаны өшіруді қайталау">
 <!ENTITY undoMoveMsgCmd.label "Хабарламаны жылжытуды болдырмау">
 <!ENTITY redoMoveMsgCmd.label "Хабарламаны жылжытуды қайталау">
-<!ENTITY undoCopyMsgCmd.label "Хабарламаны көшіріп алуды болдырмау">
-<!ENTITY redoCopyMsgCmd.label "Хабарламаны көшіріп алуды қайталау">
+<!ENTITY undoCopyMsgCmd.label "Хабарламаны көшіруді болдырмау">
+<!ENTITY redoCopyMsgCmd.label "Хабарламаны көшіруді қайталау">
 <!ENTITY undoMarkAllCmd.label "Барлығын оқылған етіп белгілеуді болдырмау">
 <!ENTITY redoMarkAllCmd.label "Барлығын оқылған етіп белгілеуді қайталау">
 <!ENTITY undoDefaultCmd.label "Болдырмау">
@@ -101,7 +101,7 @@
 <!-- View Menu -->
 <!ENTITY menubarCmd.label "Мәзір жолағы">
 <!ENTITY menubarCmd.accesskey "М">
-<!ENTITY showMessengerToolbarCmd.label "Басты саймандар панелі">
+<!ENTITY showMessengerToolbarCmd.label "Поштаның саймандар панелі">
 <!ENTITY showMessengerToolbarCmd.accesskey "м">
 <!ENTITY customizeToolbar.label "Баптау…">
 <!ENTITY customizeToolbar.accesskey "а">
@@ -111,8 +111,8 @@
 <!ENTITY messagePaneClassic.accesskey "К">
 <!ENTITY messagePaneWide.label "Кең көрініс">
 <!ENTITY messagePaneWide.accesskey "е">
-<!ENTITY messagePaneVertical.label "Вертикалды көрініс">
-<!ENTITY messagePaneVertical.accesskey "В">
+<!ENTITY messagePaneVertical.label "Тік көрініс">
+<!ENTITY messagePaneVertical.accesskey "т">
 <!ENTITY showFolderPaneCmd.label "Бума панелі">
 <!ENTITY showFolderPaneCmd.accesskey "Б">
 <!ENTITY showMessageCmd.label "Хабарлама панелі">
@@ -128,33 +128,33 @@
 <!ENTITY compactVersion.label "Ықшам көрініс">
 <!ENTITY compactVersion.accesskey "Ы">
 <!-- Sort Menu -->
-<!ENTITY sortMenu.label "Бойынша сұрыптау">
-<!ENTITY sortMenu.accesskey "Б">
+<!ENTITY sortMenu.label "Сұрыптау">
+<!ENTITY sortMenu.accesskey "с">
 <!ENTITY sortByDateCmd.label "Күні">
 <!ENTITY sortByDateCmd.accesskey "н">
 <!ENTITY sortByReceivedCmd.label "Алынған">
 <!ENTITY sortByReceivedCmd.accesskey "н">
 <!ENTITY sortByStarCmd.label "Жұлдызша">
 <!ENTITY sortByStarCmd.accesskey "Ж">
-<!ENTITY sortByAttachmentsCmd.label "Салынымдар">
+<!ENTITY sortByAttachmentsCmd.label "Тіркемелер">
 <!ENTITY sortByAttachmentsCmd.accesskey "м">
-<!ENTITY sortByPriorityCmd.label "Приоритеті">
-<!ENTITY sortByPriorityCmd.accesskey "П">
+<!ENTITY sortByPriorityCmd.label "Басымдық">
+<!ENTITY sortByPriorityCmd.accesskey "Б">
 <!ENTITY sortBySizeCmd.label "Өлшемі">
 <!ENTITY sortBySizeCmd.accesskey "ш">
 <!ENTITY sortByStatusCmd.label "Қалып-күйі">
-<!ENTITY sortByStatusCmd.accesskey "ж">
+<!ENTITY sortByStatusCmd.accesskey "к">
 <!ENTITY sortByTagsCmd.label "Тегтер">
 <!ENTITY sortByTagsCmd.accesskey "г">
-<!ENTITY sortBySubjectCmd.label "Тегтер">
+<!ENTITY sortBySubjectCmd.label "Тақырыбы">
 <!ENTITY sortBySubjectCmd.accesskey "т">
 <!ENTITY sortByFromCmd.label "Кімнен">
 <!ENTITY sortByFromCmd.accesskey "м">
 <!ENTITY sortByRecipientCmd.label "Алушы">
 <!ENTITY sortByRecipientCmd.accesskey "л">
-<!ENTITY sortByCorrespondentCmd.label "Алушылар">
-<!ENTITY sortByCorrespondentCmd.accesskey "ы">
-<!ENTITY sortByUnreadCmd.label "Оқу">
+<!ENTITY sortByCorrespondentCmd.label "Хат алмасқандар">
+<!ENTITY sortByCorrespondentCmd.accesskey "х">
+<!ENTITY sortByUnreadCmd.label "Оқылғаны">
 <!ENTITY sortByUnreadCmd.accesskey "О">
 <!ENTITY sortByOrderReceivedCmd.label "Алынған реті">
 <!ENTITY sortByOrderReceivedCmd.accesskey "е">
@@ -162,57 +162,57 @@
 <!ENTITY sortAscending.accesskey "с">
 <!ENTITY sortDescending.label "Кему ретімен">
 <!ENTITY sortDescending.accesskey "К">
-<!ENTITY sortThreaded.label "Ағындық">
-<!ENTITY sortThreaded.accesskey "А">
-<!ENTITY sortUnthreaded.label "Ағындық емес">
-<!ENTITY sortUnthreaded.accesskey "А">
-<!ENTITY groupBySort.label "Сұрыптаумен топталған">
+<!ENTITY sortThreaded.label "Тізбекке топталған">
+<!ENTITY sortThreaded.accesskey "т">
+<!ENTITY sortUnthreaded.label "Тізбекке топталмаған">
+<!ENTITY sortUnthreaded.accesskey "л">
+<!ENTITY groupBySort.label "Сұрыптау ретімен топталған">
 <!ENTITY groupBySort.accesskey "т">
 <!ENTITY msgsMenu.label "Хабарламалар">
 <!ENTITY msgsMenu.accesskey "Х">
-<!ENTITY threads.label "Ағындар">
-<!ENTITY threads.accesskey "н">
+<!ENTITY threads.label "Хаттар тізбектері">
+<!ENTITY threads.accesskey "т">
 <!ENTITY allMsgsCmd.label "Барлығы">
 <!ENTITY allMsgsCmd.accesskey "Б">
-<!ENTITY expandAllThreadsCmd.label "Барлық ағындарды жазық қылу">
+<!ENTITY expandAllThreadsCmd.label "Барлық тізбекті жаю">
 <!ENTITY expandAllThreadsCmd.accesskey "з">
 <!ENTITY expandAllThreadsCmd.key "*">
-<!ENTITY collapseAllThreadsCmd.label "Барлық ағындарды жинау">
+<!ENTITY collapseAllThreadsCmd.label "Барлық тізбекті жинау">
 <!ENTITY collapseAllThreadsCmd.accesskey "ж">
 <!ENTITY collapseAllThreadsCmd.key "\">
 <!ENTITY unreadMsgsCmd.label "Оқылмаған">
 <!ENTITY unreadMsgsCmd.accesskey "м">
-<!ENTITY threadsWithUnreadCmd.label "Оқылмағаны бар ағындар">
+<!ENTITY threadsWithUnreadCmd.label "Оқылмаған хабарламалары бар тізбектер">
 <!ENTITY threadsWithUnreadCmd.accesskey "а">
-<!ENTITY watchedThreadsWithUnreadCmd.label "Оқылмағаны бар бақыланатын ағындар">
+<!ENTITY watchedThreadsWithUnreadCmd.label "Оқылмаған хабарламалары бар бақыланатын тізбектер">
 <!ENTITY watchedThreadsWithUnreadCmd.accesskey "ы">
-<!ENTITY ignoredThreadsCmd.label "Елемейтін ағындар">
+<!ENTITY ignoredThreadsCmd.label "Еленбейтін тізбектер">
 <!ENTITY ignoredThreadsCmd.accesskey "й">
-<!ENTITY headersMenu.label "Тақырыптамалар">
+<!ENTITY headersMenu.label "Тақырып өрістері">
 <!ENTITY headersMenu.accesskey "Т">
 <!ENTITY headersAllCmd.label "Барлығы">
 <!ENTITY headersAllCmd.accesskey "Б">
 <!ENTITY headersNormalCmd.label "Қалыпты">
 <!ENTITY headersNormalCmd.accesskey "Қ">
-<!ENTITY bodyMenu.label "Хабарлама денесі">
-<!ENTITY bodyMenu.accesskey "е">
+<!ENTITY bodyMenu.label "Хабарлама мазмұнының пішімі">
+<!ENTITY bodyMenu.accesskey "м">
 <!ENTITY bodyAllowHTML.label "Бастапқы HTML">
 <!ENTITY bodyAllowHTML.accesskey "а">
 <!ENTITY bodySanitized.label "Қарапайым HTML">
 <!ENTITY bodySanitized.accesskey "п">
-<!ENTITY bodyAsPlaintext.label "Ашық мәтін">
-<!ENTITY bodyAsPlaintext.accesskey "ш">
-<!ENTITY bodyAllParts.label "Барлық дене бөліктері">
+<!ENTITY bodyAsPlaintext.label "Пішімделмеген мәтін">
+<!ENTITY bodyAsPlaintext.accesskey "м">
+<!ENTITY bodyAllParts.label "Хабарламаның барлық бөлігі">
 <!ENTITY bodyAllParts.accesskey "а">
-<!ENTITY bodyMenuFeed.label "Таспа хабарламасының денесі">
-<!ENTITY bodyMenuFeed.accesskey "е">
-<!ENTITY viewFeedWebPage.label "Веб парағы">
+<!ENTITY bodyMenuFeed.label "Таспа хабарламасының пішімі">
+<!ENTITY bodyMenuFeed.accesskey "п">
+<!ENTITY viewFeedWebPage.label "Веб-бет">
 <!ENTITY viewFeedWebPage.accesskey "В">
-<!ENTITY viewFeedSummary.label "Жиынды мәлімет">
+<!ENTITY viewFeedSummary.label "Қысқаша мазмұны">
 <!ENTITY viewFeedSummary.accesskey "м">
-<!ENTITY viewFeedSummaryFeedPropsPref.label "Бастапқы пішім">
-<!ENTITY viewFeedSummaryFeedPropsPref.accesskey "Б">
-<!ENTITY viewAttachmentsInlineCmd.label "Салынымдарды хабарлама денесінде көрсету">
+<!ENTITY viewFeedSummaryFeedPropsPref.label "Әдепкі пішім">
+<!ENTITY viewFeedSummaryFeedPropsPref.accesskey "п">
+<!ENTITY viewAttachmentsInlineCmd.label "Тіркемелерді хабарлама мәтінінің ішінде көрсету">
 <!ENTITY viewAttachmentsInlineCmd.accesskey "а">
 <!ENTITY pageSourceCmd.label "Хабарламаның бастапқы коды">
 <!ENTITY pageSourceCmd.accesskey "б">
@@ -222,8 +222,8 @@
 <!-- Search Menu -->
 <!ENTITY findMenu.label "Іздеу">
 <!ENTITY findMenu.accesskey "з">
-<!ENTITY findCmd.label "Бұл хабарламадан табу…">
-<!ENTITY findCmd.accesskey "т">
+<!ENTITY findCmd.label "Осы хабарламадан іздеу…">
+<!ENTITY findCmd.accesskey "з">
 <!ENTITY findCmd.key "f">
 <!ENTITY findAgainCmd.label "Іздеуді қайталау">
 <!ENTITY findAgainCmd.accesskey "з">
@@ -233,8 +233,8 @@
 <!ENTITY findPrevCmd.key2 "VK_F3">
 <!ENTITY searchMailCmd.label "Хабарламаларды іздеу…">
 <!ENTITY searchMailCmd.accesskey "м">
-<!ENTITY glodaSearchCmd.label "Глобалды іздеу…">
-<!ENTITY glodaSearchCmd.accesskey "Г">
+<!ENTITY glodaSearchCmd.label "Жалпы іздеу…">
+<!ENTITY glodaSearchCmd.accesskey "ж">
 <!ENTITY searchAddressesCmd.label "Адрестерді іздеу…">
 <!ENTITY searchAddressesCmd.accesskey "з">
 <!-- Go Menu -->
@@ -250,8 +250,8 @@
 <!ENTITY nextUnreadMsgCmd.key "n">
 <!ENTITY nextStarredMsgCmd.label "Жұлдызшалы хабарлама">
 <!ENTITY nextStarredMsgCmd.accesskey "Ж">
-<!ENTITY nextUnreadThread.label "Оқылмаған ағын">
-<!ENTITY nextUnreadThread.accesskey "ы">
+<!ENTITY nextUnreadThread.label "Оқылмаған хаттар тізбегі">
+<!ENTITY nextUnreadThread.accesskey "т">
 <!ENTITY nextUnreadThread.key "t">
 <!ENTITY prevMenu.label "Алдыңғы">
 <!ENTITY prevMenu.accesskey "А">
@@ -275,7 +275,7 @@
 <!ENTITY folderMenu.accesskey "м">
 <!ENTITY goRecentlyClosedTabs.label "Жақында жабылған беттер">
 <!ENTITY goRecentlyClosedTabs.accesskey "ы">
-<!ENTITY startPageCmd.label "Бастапқы бет">
+<!ENTITY startPageCmd.label "Поштаның бастапқы беті">
 <!ENTITY startPageCmd.accesskey "с">
 <!-- Message Menu -->
 <!ENTITY msgMenu.label "Хабарлама">
@@ -287,7 +287,7 @@
 <!ENTITY archiveMsgCmd.label "Архивтеу">
 <!ENTITY archiveMsgCmd.accesskey "А">
 <!ENTITY archiveMsgCmd.key "a">
-<!ENTITY cancelNewsMsgCmd.label "Хабарламаны болдырмау">
+<!ENTITY cancelNewsMsgCmd.label "Хабарламаны кері қайтару">
 <!ENTITY cancelNewsMsgCmd.accesskey "ы">
 <!ENTITY replyMsgCmd.label "Жауап беру">
 <!ENTITY replyMsgCmd.accesskey "Ж">
@@ -299,37 +299,37 @@
 <!ENTITY replyToAllMsgCmd.label "Барлығына жауап беру">
 <!ENTITY replyToAllMsgCmd.accesskey "п">
 <!ENTITY replyToAllMsgCmd.key "r">
-<!ENTITY replyToListMsgCmd.label "Тізімге жауап беру">
+<!ENTITY replyToListMsgCmd.label "Тарату тізіміне жауап беру">
 <!ENTITY replyToListMsgCmd.accesskey "Т">
 <!ENTITY replyToListMsgCmd.key "l">
 <!ENTITY forwardMsgCmd.label "Әрі қарай жіберу">
 <!ENTITY forwardMsgCmd.accesskey "й">
 <!ENTITY forwardMsgCmd.key "l">
-<!ENTITY forwardAsMenu.label "Қалайша әрі қарай жіберу">
+<!ENTITY forwardAsMenu.label "Әрі қарай жіберу пішімі">
 <!ENTITY forwardAsMenu.accesskey "й">
-<!ENTITY forwardAsInline.label "Мәтін бетінде">
+<!ENTITY forwardAsInline.label "Мәтін ішінде">
 <!ENTITY forwardAsInline.accesskey "М">
-<!ENTITY forwardAsAttachmentCmd.label "Салыным">
-<!ENTITY forwardAsAttachmentCmd.accesskey "а">
+<!ENTITY forwardAsAttachmentCmd.label "Тіркеме">
+<!ENTITY forwardAsAttachmentCmd.accesskey "т">
 <!ENTITY editAsNewMsgCmd.label "Жаңа хабарлама ретінде түзету">
 <!ENTITY editAsNewMsgCmd.accesskey "е">
 <!ENTITY editAsNewMsgCmd.key "e">
-<!ENTITY editDraftMsgCmd.label "Шимай қағаз хабарламасын түзету">
-<!ENTITY editDraftMsgCmd.accesskey "Ш">
+<!ENTITY editDraftMsgCmd.label "Нобайды түзету">
+<!ENTITY editDraftMsgCmd.accesskey "н">
 <!ENTITY editTemplateMsgCmd.label "Үлгіні түзету">
 <!ENTITY editTemplateMsgCmd.accesskey "т">
 <!ENTITY newMsgFromTemplateCmd.label "Үлгіден жаңа хабарлама">
 <!-- do not change "VK_RETURN" -->
 <!ENTITY newMsgFromTemplateCmd.keycode "VK_RETURN">
-<!ENTITY createFilter.label "Хабарламадан сүзгіні жасау…">
+<!ENTITY createFilter.label "Хабарламадан сүзгі жасау…">
 <!ENTITY createFilter.accesskey "а">
-<!ENTITY killThreadMenu.label "Ағынды елемеу">
+<!ENTITY killThreadMenu.label "Тізбекті елемеу">
 <!ENTITY killThreadMenu.accesskey "м">
 <!ENTITY killThreadMenu.key "k">
-<!ENTITY killSubthreadMenu.label "Ішкі ағынды елемеу">
+<!ENTITY killSubthreadMenu.label "Ішкі тізбекті елемеу">
 <!ENTITY killSubthreadMenu.accesskey "ш">
 <!ENTITY killSubthreadMenu.key "k">
-<!ENTITY watchThreadMenu.label "Ағынды бақылау">
+<!ENTITY watchThreadMenu.label "Тізбекті бақылау">
 <!ENTITY watchThreadMenu.accesskey "ы">
 <!ENTITY watchThreadMenu.key "w">
 <!ENTITY tagMenu.label "Тег">
@@ -337,20 +337,20 @@
 <!ENTITY markMenu.label "Белгілеу">
 <!ENTITY markMenu.accesskey "у">
 <!ENTITY toggleReadCmd.key "m">
-<!ENTITY markAsReadCmd.label "Оқылған ретінде">
-<!ENTITY markAsReadCmd.accesskey "ы">
-<!ENTITY markAsUnreadCmd.label "Оқылмаған ретінде">
+<!ENTITY markAsReadCmd.label "Оқылды деп">
+<!ENTITY markAsReadCmd.accesskey "д">
+<!ENTITY markAsUnreadCmd.label "Оқылмады деп">
 <!ENTITY markAsUnreadCmd.accesskey "м">
-<!ENTITY markThreadAsReadCmd.label "Ағынды оқылған ретінде">
-<!ENTITY markThreadAsReadCmd.accesskey "А">
+<!ENTITY markThreadAsReadCmd.label "Тізбекті оқылды деп">
+<!ENTITY markThreadAsReadCmd.accesskey "т">
 <!ENTITY markThreadAsReadCmd.key "r">
-<!ENTITY markReadByDateCmd.label "Күн бойынша оқылған ретінде…">
+<!ENTITY markReadByDateCmd.label "Күні бойынша оқылды деп…">
 <!ENTITY markReadByDateCmd.accesskey "К">
 <!ENTITY markReadByDateCmd.key "c">
-<!ENTITY markAllReadCmd.label "Барлығын оқылған ретінде">
+<!ENTITY markAllReadCmd.label "Барлығын оқылды деп">
 <!ENTITY markAllReadCmd.accesskey "а">
 <!ENTITY markAllReadCmd.key "c">
-<!ENTITY markStarredCmd.label "Жұлдызшаны қосу">
+<!ENTITY markStarredCmd.label "Жұлдызша қою">
 <!ENTITY markStarredCmd.accesskey "Ж">
 <!ENTITY markStarredCmd.key "S">
 <!ENTITY openMessageWindowCmd.label "Хабарламаны ашу">
@@ -359,16 +359,16 @@
 <!ENTITY openInConversationCmd.label "Сөйлесуде ашу">
 <!ENTITY openInConversationCmd.accesskey "с">
 <!ENTITY openInConversationCmd.key "o">
-<!ENTITY openAttachmentListCmd.label "Салынымдар">
+<!ENTITY openAttachmentListCmd.label "Тіркемелер">
 <!ENTITY openAttachmentListCmd.accesskey "м">
-<!ENTITY openFeedMessage1.label "Жаңалықтар таспасынан хабарламаны ашу кезінде">
+<!ENTITY openFeedMessage1.label "Таспа хабарламаларын ашқанда">
 <!ENTITY openFeedMessage1.accesskey "ш">
-<!ENTITY openFeedWebPage.label "Веб парағы ретінде ашу">
+<!ENTITY openFeedWebPage.label "Веб-бет ретінде ашу">
 <!ENTITY openFeedWebPage.accesskey "В">
-<!ENTITY openFeedSummary.label "Жинақы ақпарат ретінде ашу">
-<!ENTITY openFeedSummary.accesskey "и">
-<!ENTITY openFeedWebPageInMP.label "Хабарламаны қарау панелінде веб парағы және жинақы ақпарат арасында ауысу">
-<!ENTITY openFeedWebPageInMP.accesskey "ы">
+<!ENTITY openFeedSummary.label "Қысқаша мазмұны ретінде ашу">
+<!ENTITY openFeedSummary.accesskey "м">
+<!ENTITY openFeedWebPageInMP.label "Хабарлама панелінде веб-бет пен қысқаша мазмұн арасында ауысу">
+<!ENTITY openFeedWebPageInMP.accesskey "м">
 <!-- Windows Menu -->
 <!ENTITY windowMenu.label "Терезе">
 <!-- Tools Menu -->
@@ -380,13 +380,13 @@
 <!ENTITY addressBookCmd.accesskey "к">
 <!ENTITY addressBookCmd.key "B">
 <!ENTITY addonNoPrefs.label "Қосымшаның баптаулары табылмады.">
-<!ENTITY activitymanager.label "Белсенділік басқарушысы">
-<!ENTITY activitymanager.accesskey "д">
-<!ENTITY imAccountsStatus.label "Чат қалып-күйі">
+<!ENTITY activitymanager.label "Әрекеттер басқарушысы">
+<!ENTITY activitymanager.accesskey "р">
+<!ENTITY imAccountsStatus.label "Чат тіркелгілерінің қалып-күйі">
 <!ENTITY imAccountsStatus.accesskey "Ч">
 <!ENTITY imStatus.available "Қолжетімді">
 <!ENTITY imStatus.unavailable "Қолжетімсіз">
-<!ENTITY imStatus.offline "Желіде емес">
+<!ENTITY imStatus.offline "Офлайн">
 <!ENTITY imStatus.showAccounts "Тіркелгілерді көрсету…">
 <!ENTITY joinChatCmd.label "Чатқа кіру…">
 <!ENTITY joinChatCmd.accesskey "т">
@@ -395,11 +395,11 @@
 <!ENTITY savedFiles.key "j">
 <!ENTITY filtersCmd2.label "Хабарламалар сүзгілері">
 <!ENTITY filtersCmd2.accesskey "з">
-<!ENTITY filtersApply.label "Бумаға сүзгілерді жөнелту">
+<!ENTITY filtersApply.label "Сүзгілерді бумаға қолдану">
 <!ENTITY filtersApply.accesskey "н">
-<!ENTITY filtersApplyToSelection.label "Таңдалған хабарламаларға сүзгілерді жөнелту">
+<!ENTITY filtersApplyToSelection.label "Сүзгілерді таңдалған хабарламаларға қолдану">
 <!ENTITY filtersApplyToSelection.accesskey "е">
-<!ENTITY filtersApplyToMessage.label "Хабарламаларға сүзгілерді жөнелту">
+<!ENTITY filtersApplyToMessage.label "Сүзгілерді хабарламаға қолдану">
 <!ENTITY filtersApplyToMessage.accesskey "е">
 <!ENTITY importCmd.label "Импорттау…">
 <!ENTITY importCmd.accesskey "м">
@@ -416,8 +416,8 @@
 <!-- Developer Tools Submenu -->
 <!ENTITY devtoolsMenu.label "Әзірлеуші құралдары">
 <!ENTITY devtoolsMenu.accesskey "д">
-<!ENTITY devToolboxCmd.label "Өндірушінің саймандар панелі">
-<!ENTITY devToolboxCmd.accesskey "п">
+<!ENTITY devToolboxCmd.label "Әзірлеуші құралдарының жинағы">
+<!ENTITY devToolboxCmd.accesskey "ж">
 <!ENTITY devToolboxCmd.commandkey "i">
 <!ENTITY debugAddonsCmd.label "Қосымшаларды жөндеу">
 <!ENTITY debugAddonsCmd.accesskey "а">
@@ -435,10 +435,10 @@
 <!ENTITY archiveButton.label "Архивтеу">
 <!ENTITY openConversationButton.label "Сөйлесу">
 <!ENTITY nextButton.label "Келесі">
-<!ENTITY nextButtonToolbarItem.label "Келесі оқылмаған">
+<!ENTITY nextButtonToolbarItem.label "Келесі оқылмаған хабарлама">
 <!ENTITY nextMsgButton.label "Келесі">
 <!ENTITY previousButton.label "Алдыңғы">
-<!ENTITY previousButtonToolbarItem.label "Алдыңғы оқылмаған">
+<!ENTITY previousButtonToolbarItem.label "Алдыңғы оқылмаған хабарлама">
 <!ENTITY previousMsgButton.label "Алдыңғы">
 <!ENTITY backButton1.label "Артқа">
 <!ENTITY goForwardButton1.label "Алға">
@@ -446,10 +446,10 @@
 <!ENTITY markButton.label "Белгілеу">
 <!ENTITY printButton.label "Баспаға шығару">
 <!ENTITY stopButton.label "Тоқтату">
-<!ENTITY throbberItem.title "Активтілік айқындағышы">
+<!ENTITY throbberItem.title "Әрекет индикаторы">
 <!ENTITY addressBookButton.label "Адрестік кітапша">
 <!ENTITY chatButton.label "Чат">
-<!ENTITY glodaSearch.title "Глобалды іздеу">
+<!ENTITY glodaSearch.title "Жалпы іздеу">
 <!ENTITY searchItem.title "Жылдам іздеу">
 <!ENTITY mailViewsToolbarItem.title "Пошта көріністері">
 <!ENTITY folderLocationToolbarItem.title "Буманың орналасуы">
@@ -464,14 +464,14 @@
 <!ENTITY getAllNewMsgCmd.accesskey "л">
 <!ENTITY newMsgButton.tooltip "Жаңа хабарламаны жасау">
 <!ENTITY replyButton.tooltip "Хабарламаға жауап беру">
-<!ENTITY replyAllButton.tooltip "Жіберуші және барлық алушыларға жауап беру">
-<!ENTITY replyListButton.tooltip "Эл. поштаны тарату тізіміне жауап беру">
+<!ENTITY replyAllButton.tooltip "Жіберушіге және барлық алушыға жауап беру">
+<!ENTITY replyListButton.tooltip "Тарату тізіміне жауап беру">
 <!ENTITY forwardButton.tooltip "Таңдалған хабарламаны әрі қарай жіберу">
-<!ENTITY forwardAsInline.tooltip "Таңдалған хабарламаны құрамындағы мәтін ретінде әрі қарай жіберу">
-<!ENTITY forwardAsAttachment.tooltip "Таңдалған хабарламаны салыным ретінде әрі қарай жіберу">
-<!ENTITY fileButton.tooltip "Таңдалған хабарламаны керек бумаға салу">
-<!ENTITY archiveButton.tooltip "Таңдалған хабарламаны архивтеу">
-<!ENTITY openMsgConversationButton.tooltip "Таңдалған хабарламаның сөйлесуін көрсету">
+<!ENTITY forwardAsInline.tooltip "Таңдалған хабарламаны мәтін ішінде әрі қарай жіберу">
+<!ENTITY forwardAsAttachment.tooltip "Таңдалған хабарламаны тіркеме ретінде әрі қарай жіберу">
+<!ENTITY fileButton.tooltip "Таңдалған хабарламаны бумаға орналастыру">
+<!ENTITY archiveButton.tooltip "Таңдалған хабарламаларды архивтеу">
+<!ENTITY openMsgConversationButton.tooltip "Таңдалған хабарламаға қатысты сөйлесуді көрсету">
 <!ENTITY nextButton.tooltip "Келесі оқылмаған хабарламаға өту">
 <!ENTITY nextMsgButton.tooltip "Келесі хабарламаға өту">
 <!ENTITY previousButton.tooltip "Алдыңғы оқылмаған хабарламаға өту">
@@ -484,30 +484,30 @@
 <!ENTITY addressBookButton.tooltip "Адрестік кітапшаға өту">
 <!ENTITY chatButton.tooltip "Чат бетін көрсету">
 <!ENTITY tagButton.tooltip "Хабарламаларға тег қою">
-<!ENTITY compactButton.tooltip "Таңдалған бумадан өшірілген хабарламаларды жою">
+<!ENTITY compactButton.tooltip "Таңдалған бумадан өшірілген хабарламаларды біржола өшіру">
 <!ENTITY appmenuButton1.tooltip "&brandShortName; мәзірін көрсету">
 <!-- Toolbar Button Popup -->
-<!ENTITY buttonMenuForwardAsInline.label "Хабарлама ішінде әрі қарай жіберу">
-<!ENTITY buttonMenuForwardAsAttachment.label "Салыным ретінде әрі қарай жіберу">
+<!ENTITY buttonMenuForwardAsInline.label "Мәтін ішінде әрі қарай жіберу">
+<!ENTITY buttonMenuForwardAsAttachment.label "Тіркеме ретінде әрі қарай жіберу">
 <!-- Remote Content Button Popup -->
-<!ENTITY remoteContentOptionsAllowForMsg.label "Бұл хабарламадағы қашықтағы құраманы көрсету">
+<!ENTITY remoteContentOptionsAllowForMsg.label "Бұл хабарламадағы қашықтағы мазмұнды көрсету">
 <!ENTITY remoteContentOptionsAllowForMsg.accesskey "с">
-<!ENTITY editRemoteContentSettings.label "Қашықтағы құраманы баптауларын түзету…">
+<!ENTITY editRemoteContentSettings.label "Қашықтағы мазмұн баптауларын түзету…">
 <!ENTITY editRemoteContentSettings.accesskey "е">
-<!ENTITY editRemoteContentSettingsUnix.label "Қашықтағы құраманы баптауларын түзету…">
+<!ENTITY editRemoteContentSettingsUnix.label "Қашықтағы мазмұн баптауларын түзету…">
 <!ENTITY editRemoteContentSettingsUnix.accesskey "е">
 <!-- Phishing Button Popup -->
 <!ENTITY phishingOptionIgnore.label "Бұл хабарлама үшін ескертуді елемеу">
 <!ENTITY phishingOptionIgnore.accesskey "м">
-<!ENTITY phishingOptionSettings.label "Алаяқты хабарламаларды анықтау баптауларын түзету…">
+<!ENTITY phishingOptionSettings.label "Алаяқтық хабарламаларды анықтау баптауларын түзету…">
 <!ENTITY phishingOptionSettings.accesskey "з">
-<!ENTITY phishingOptionSettingsUnix.label "Алаяқты хабарламаларды анықтау баптауларын түзету…">
+<!ENTITY phishingOptionSettingsUnix.label "Алаяқтық хабарламаларды анықтау баптауларын түзету…">
 <!ENTITY phishingOptionSettingsUnix.accesskey "з">
 <!-- AppMenu Popup -->
 <!ENTITY appmenuNewMsgCmd.label "Жаңа хабарлама">
-<!ENTITY appmenuNewContactCmd.label "Адрестік кітапша контакты…">
+<!ENTITY appmenuNewContactCmd.label "Адрестік кітапшадағы контакт…">
 <!-- AppMenu Popup -->
-<!ENTITY appmenuToolbarLayout.label "Панельдер орналасуы…">
+<!ENTITY appmenuToolbarLayout.label "Саймандар панелінің жаймасы…">
 <!-- Folder Pane -->
 <!ENTITY folderNameColumn.label "Аты">
 <!ENTITY folderUnreadColumn.label "Оқылмаған">
@@ -516,8 +516,8 @@
 <!-- Folder Pane Context Menu -->
 <!ENTITY folderContextGetMessages.label "Хабарламаларды алу">
 <!ENTITY folderContextGetMessages.accesskey "л">
-<!ENTITY folderContextMarkAllFoldersRead.label "Барлық бумаларды оқылған ретінде белгілеу">
-<!ENTITY folderContextPauseAllUpdates.label "Барлық жаңартуларды аялдату">
+<!ENTITY folderContextMarkAllFoldersRead.label "Барлық бумадағы хабарламаларды оқылды деп белгілеу">
+<!ENTITY folderContextPauseAllUpdates.label "Барлық жаңартуды аялдату">
 <!ENTITY folderContextPauseUpdates.label "Жаңартуларды аялдату">
 <!ENTITY folderContextPauseUpdates.accesskey "а">
 <!ENTITY folderContextOpenInNewWindow.label "Жаңа терезеде ашу">
@@ -526,7 +526,7 @@
 <!ENTITY folderContextOpenNewTab.accesskey "т">
 <!ENTITY folderContextNew.label "Жаңа ішкі бума…">
 <!ENTITY folderContextNew.accesskey "Ж">
-<!ENTITY folderContextRename.label "Атын ауыстыру">
+<!ENTITY folderContextRename.label "Атауын өзгерту">
 <!ENTITY folderContextRename.accesskey "А">
 <!ENTITY folderContextRemove.label "Өшіру">
 <!ENTITY folderContextRemove.accesskey "ш">
@@ -536,7 +536,7 @@
 <!ENTITY folderContextSendUnsentMessages.accesskey "б">
 <!ENTITY folderContextUnsubscribe.label "Жазылудан бас тарту">
 <!ENTITY folderContextUnsubscribe.accesskey "б">
-<!ENTITY folderContextMarkNewsgroupRead.label "Жаңалықтар тобын оқылған ретінде белгілеу">
+<!ENTITY folderContextMarkNewsgroupRead.label "Жаңалықтар тобындағы хабарламаларды оқылды деп белгілеу">
 <!ENTITY folderContextMarkNewsgroupRead.accesskey "г">
 <!ENTITY folderContextSubscribe.label "Жазылу…">
 <!ENTITY folderContextSubscribe.accesskey "з">
@@ -549,7 +549,7 @@
 <!ENTITY folderContextSettings2.label "Баптаулар">
 <!ENTITY folderContextSettings2.accesskey "а">
 <!-- Search Bar -->
-<!ENTITY SearchNameOrEmail.label "Аты не эл. пошта адресінде бар:">
+<!ENTITY SearchNameOrEmail.label "Аты немесе эл. пошта адресі құрамында:">
 <!ENTITY SearchNameOrEmail.accesskey "А">
 <!-- Gloda Search Bar -->
 <!ENTITY glodaSearchBar.placeholder "Хабарламаларды іздеу…">
@@ -563,48 +563,48 @@
 <!ENTITY saveAsVirtualFolderMenu.label "Іздеуді бума ретінде сақтау…">
 <!-- Thread Pane -->
 <!ENTITY selectColumn.label "Хабарламаларды таңдау">
-<!ENTITY threadColumn.label "Ағын">
+<!ENTITY threadColumn.label "Тізбек">
 <!ENTITY fromColumn.label "Кімнен">
-<!ENTITY recipientColumn.label "Қабылдаушысы">
-<!ENTITY correspondentColumn.label "Алушылар">
+<!ENTITY recipientColumn.label "Алушы">
+<!ENTITY correspondentColumn.label "Хат алмасқандар">
 <!ENTITY subjectColumn.label "Тақырыбы">
 <!ENTITY dateColumn.label "Күні">
-<!ENTITY priorityColumn.label "Приоритеті">
-<!ENTITY tagsColumn.label "Белгі">
+<!ENTITY priorityColumn.label "Басымдығы">
+<!ENTITY tagsColumn.label "Тег">
 <!ENTITY accountColumn.label "Тіркелгі">
-<!ENTITY statusColumn.label "Күйі">
+<!ENTITY statusColumn.label "Қалып-күйі">
 <!ENTITY sizeColumn.label "Өлшемі">
 <!ENTITY unreadColumn.label "Оқылмаған">
 <!ENTITY totalColumn.label "Жалпы">
-<!ENTITY readColumn.label "Оқу">
+<!ENTITY readColumn.label "Оқылған">
 <!ENTITY receivedColumn.label "Алынған">
 <!ENTITY starredColumn.label "Жұлдызы бар">
 <!ENTITY locationColumn.label "Орналасуы">
 <!ENTITY idColumn.label "Алынған реті">
-<!ENTITY attachmentColumn.label "Салынымдар">
+<!ENTITY attachmentColumn.label "Тіркемелер">
 <!ENTITY deleteColumn.label "Өшіру">
 <!-- Thread Pane Tooltips -->
 <!ENTITY columnChooser2.tooltip "Көрсетілетін бағандарды таңдаңыз">
-<!ENTITY selectColumn.tooltip "Барлық хабарламаларды таңдау/таңдауды алып тастау">
-<!ENTITY threadColumn2.tooltip "Хабарлама ағындарын көрсету">
+<!ENTITY selectColumn.tooltip "Барлық хабарламаны таңдау немесе таңдаудан бас тарту">
+<!ENTITY threadColumn2.tooltip "Хаттар тізбектерін көрсету">
 <!ENTITY fromColumn2.tooltip "Жіберуші бойынша сұрыптау">
 <!ENTITY recipientColumn2.tooltip "Алушы бойынша сұрыптау">
-<!ENTITY correspondentColumn2.tooltip "Алушылар бойынша сұрыптау">
+<!ENTITY correspondentColumn2.tooltip "Хат алмасқандар бойынша сұрыптау">
 <!ENTITY subjectColumn2.tooltip "Тақырыбы бойынша сұрыптау">
 <!ENTITY dateColumn2.tooltip "Күні бойынша сұрыптау">
-<!ENTITY priorityColumn2.tooltip "Приоритеті бойынша сұрыптау">
+<!ENTITY priorityColumn2.tooltip "Басымдығы бойынша сұрыптау">
 <!ENTITY tagsColumn2.tooltip "Тегтер бойынша сұрыптау">
 <!ENTITY accountColumn2.tooltip "Тіркелгі бойынша сұрыптау">
 <!ENTITY statusColumn2.tooltip "Қалып-күйі бойынша сұрыптау">
 <!ENTITY sizeColumn2.tooltip "Өлшемі бойынша сұрыптау">
-<!ENTITY unreadColumn2.tooltip "Ағындағы оқылмаған хабарламалар саны">
-<!ENTITY totalColumn2.tooltip "Ағындағы барлық хабарламалар саны">
+<!ENTITY unreadColumn2.tooltip "Тізбектегі оқылмаған хабарламалар саны">
+<!ENTITY totalColumn2.tooltip "Тізбектегі хабарламалардың жалпы саны">
 <!ENTITY readColumn2.tooltip "Оқылғаны бойынша сұрыптау">
 <!ENTITY receivedColumn2.tooltip "Алынған күні бойынша сұрыптау">
 <!ENTITY starredColumn2.tooltip "Жұлдызша бойынша сұрыптау">
 <!ENTITY locationColumn2.tooltip "Орналасуы бойынша сұрыптау">
 <!ENTITY idColumn2.tooltip "Алынған реті бойынша сұрыптау">
-<!ENTITY attachmentColumn2.tooltip "Салынымдары бойынша сұрыптау">
+<!ENTITY attachmentColumn2.tooltip "Тіркемелері бойынша сұрыптау">
 <!ENTITY deleteColumn.tooltip "Хабарламаны өшіру">
 <!-- Thread Pane Context Menu -->
 <!ENTITY contextNewMsgFromTemplate.label "Үлгіден жаңа хабарлама">
@@ -618,11 +618,11 @@
 <!ENTITY contextOpenNewTab.accesskey "т">
 <!ENTITY contextOpenConversation.label "Хабарламаны сөйлесуде ашу">
 <!ENTITY contextOpenConversation.accesskey "ш">
-<!ENTITY contextOpenContainingFolder.label "Хабарламаны орналасқан бумасында ашу">
+<!ENTITY contextOpenContainingFolder.label "Хабарламаны өзі орналасқан бумада ашу">
 <!ENTITY contextOpenContainingFolder.accesskey "ш">
 <!ENTITY contextEditMsgAsNew.label "Жаңа хабарлама ретінде түзету">
 <!ENTITY contextEditMsgAsNew.accesskey "е">
-<!ENTITY contextEditDraftMsg.label "Шимай қағаз хабарламасын түзету">
+<!ENTITY contextEditDraftMsg.label "Нобайды түзету">
 <!ENTITY contextEditTemplate.label "Үлгіні түзету">
 <!ENTITY contextEditTemplate.accesskey "т">
 <!ENTITY contextArchive.label "Архивтеу">
@@ -633,22 +633,22 @@
 <!ENTITY contextReplyNewsgroup2.accesskey "у">
 <!ENTITY contextReplyAll.label "Барлығына жауап беру">
 <!ENTITY contextReplyAll.accesskey "а">
-<!ENTITY contextReplyList.label "Тізімге жауап беру">
+<!ENTITY contextReplyList.label "Тарату тізіміне жауап беру">
 <!ENTITY contextReplyList.accesskey "Т">
-<!ENTITY contextKillThreadMenu.label "Ағынды елемеу">
+<!ENTITY contextKillThreadMenu.label "Тізбекті елемеу">
 <!ENTITY contextKillSubthreadMenu.accesskey "ш">
 <!ENTITY contextKillThreadMenu.accesskey "м">
-<!ENTITY contextKillSubthreadMenu.label "Ішкі ағынды елемеу">
-<!ENTITY contextWatchThreadMenu.label "Ағынды бақылау">
+<!ENTITY contextKillSubthreadMenu.label "Ішкі тізбекті елемеу">
+<!ENTITY contextWatchThreadMenu.label "Тізбекті бақылау">
 <!-- LOCALIZATION NOTE (contextWatchThreadMenu.accesskey):
      In the en-US locale we ran out of access keys, so there is an empty access key for
      Watch Thread. Localizers can pick a suitable key -->
 <!ENTITY contextWatchThreadMenu.accesskey "">
-<!ENTITY contextSaveAs.label "Қалайша сақтау…">
-<!ENTITY contextSaveAs.accesskey "й">
+<!ENTITY contextSaveAs.label "Басқаша сақтау…">
+<!ENTITY contextSaveAs.accesskey "с">
 <!ENTITY contextPrint.label "Баспаға шығару…">
 <!ENTITY contextPrint.accesskey "ш">
-<!ENTITY contextPrintPreview.label "Алдын-ала қарау">
+<!ENTITY contextPrintPreview.label "Басып шығаруды алдын ала қарау">
 <!ENTITY contextPrintPreview.accesskey "А">
 <!-- LOCALIZATION NOTE (columnPicker.applyTo.label):
      This option in the thread pane column picker pops up a sub-menu containing
@@ -657,7 +657,7 @@
      a desire to apply the currently displayed set of columns to some other
      folder(s). The sub-menu items indicate whether we want to apply it to just
      a folder or also its children. -->
-<!ENTITY columnPicker.applyTo.label "Бағандарды іске асыру…">
+<!ENTITY columnPicker.applyTo.label "Бағандарды қолдану…">
 <!-- LOCALIZATION NOTE (columnPicker.applyToFolder.label):
      This option in the thread pane column picker is found on a sub-menu beneath
      the "columnPicker.applyTo.label" alongside
@@ -673,7 +673,7 @@
      apply the currently display thread pane column settings to a folder and all
      of its descendents. The user selects the folder using the same widget as the
      move to/copy to mechanism (via a series of popups). -->
-<!ENTITY columnPicker.applyToFolderAndChildren.label "Бума және оның ішкі бумалары…">
+<!ENTITY columnPicker.applyToFolderAndChildren.label "Бума мен оның ішкі бумалары…">
 <!-- LOCALIZATION NOTE (columnPicker.thisFolder.label):
      This is used in the folder selection widget for the
      "columnPicker.applyToFolder.label" and
@@ -686,13 +686,13 @@
      "File here" option for the move to/copy to widget. -->
 <!ENTITY columnPicker.thisFolder.label "Бұл бума">
 <!-- Media (video/audio) controls -->
-<!ENTITY contextPlay.label "Ойнау">
+<!ENTITY contextPlay.label "Ойнату">
 <!ENTITY contextPlay.accesskey "О">
 <!ENTITY contextPause.label "Аялдату">
 <!ENTITY contextPause.accesskey "А">
 <!ENTITY contextMute.label "Дыбысын сөндіру">
 <!ENTITY contextMute.accesskey "Д">
-<!ENTITY contextUnmute.label "Даусын шығару">
+<!ENTITY contextUnmute.label "Дыбысын қосу">
 <!ENTITY contextUnmute.accesskey "Д">
 <!-- Quick Search Bar
      LOCALIZATION NOTE (quickSearchCmd.key):
@@ -723,39 +723,39 @@
 <!ENTITY AddToAddressBook.accesskey "т">
 <!ENTITY AddDirectlyToAddressBook.label "Адрестік кітапшаға қосу">
 <!ENTITY AddDirectlyToAddressBook.accesskey "т">
-<!ENTITY EditContact1.label "Контактты түзету">
+<!ENTITY EditContact1.label "Контактіні түзету">
 <!ENTITY EditContact1.accesskey "е">
-<!ENTITY ViewContact.label "Контактты қарау">
+<!ENTITY ViewContact.label "Контактіні қарау">
 <!ENTITY ViewContact.accesskey "К">
 <!ENTITY SubscribeToNewsgroup.label "Жаңалықтар тобына жазылу">
 <!ENTITY SubscribeToNewsgroup.accesskey "Ж">
-<!ENTITY SendMessageTo.label "Оған хабарламаны жазу">
+<!ENTITY SendMessageTo.label "Осы адреске хат жазу">
 <!ENTITY SendMessageTo.accesskey "О">
-<!ENTITY CopyEmailAddress.label "Эл.пошта адресін көшіріп алу">
+<!ENTITY CopyEmailAddress.label "Эл. пошта адресін көшіру">
 <!ENTITY CopyEmailAddress.accesskey "к">
-<!ENTITY CopyNameAndEmailAddress.label "Атын және эл. пошта адресін көшіріп алу">
+<!ENTITY CopyNameAndEmailAddress.label "Аты мен эл. пошта адресін көшіру">
 <!ENTITY CopyNameAndEmailAddress.accesskey "н">
-<!ENTITY CopyNewsgroupName.label "Жаңалықтар тобының атын көшіріп алу">
+<!ENTITY CopyNewsgroupName.label "Жаңалықтар тобының атауын көшіру">
 <!ENTITY CopyNewsgroupName.accesskey "к">
-<!ENTITY CopyNewsgroupURL.label "Жаңалықтар тобының сілтемесін көшіріп алу">
-<!ENTITY CopyNewsgroupURL.accesskey "л">
-<!ENTITY CreateFilterFrom.label "Алушы бойынша сүзгіні жасау…">
+<!ENTITY CopyNewsgroupURL.label "Жаңалықтар тобының URL адресін көшіру">
+<!ENTITY CopyNewsgroupURL.accesskey "д">
+<!ENTITY CreateFilterFrom.label "Осы адрес бойынша сүзгі жасау…">
 <!ENTITY CreateFilterFrom.accesskey "с">
-<!ENTITY reportPhishingURL.label "Алаяқты хат жөнінде хабарлау">
+<!ENTITY reportPhishingURL.label "Алаяқтық хат туралы хабарлау">
 <!ENTITY reportPhishingURL.accesskey "б">
 <!-- Spell checker context menu items -->
 <!ENTITY spellAddDictionaries.label "Сөздіктерді қосу…">
 <!ENTITY spellAddDictionaries.accesskey "С">
 <!-- Content Pane Context Menu -->
-<!ENTITY saveLinkAsCmd.label "Сілтемені қалайша сақтау…">
-<!ENTITY saveLinkAsCmd.accesskey "м">
-<!ENTITY saveImageAsCmd.label "Суретті қалайша сақтау…">
+<!ENTITY saveLinkAsCmd.label "Сілтемені басқаша сақтау…">
+<!ENTITY saveLinkAsCmd.accesskey "с">
+<!ENTITY saveImageAsCmd.label "Суретті басқаша сақтау…">
 <!ENTITY saveImageAsCmd.accesskey "у">
-<!ENTITY copyLinkCmd.label "Сілтемені көшіріп алу">
+<!ENTITY copyLinkCmd.label "Сілтеме адресін көшіру">
 <!ENTITY copyLinkCmd.accesskey "С">
 <!ENTITY copyImageAllCmd.label "Суретті көшіру">
 <!ENTITY copyImageAllCmd.accesskey "р">
-<!ENTITY copyEmailCmd.label "Электронды пошта адресін көшіріп алу">
+<!ENTITY copyEmailCmd.label "Эл. пошта адресін көшіру">
 <!ENTITY copyEmailCmd.accesskey "п">
 <!ENTITY openInBrowser.label "Браузерде ашу">
 <!ENTITY openInBrowser.accesskey "ш">
@@ -764,9 +764,9 @@
 <!-- Statusbar -->
 <!ENTITY statusText.label "Дайын">
 <!-- Mac OS X Window Menu -->
-<!ENTITY minimizeWindow.label "Қайыру">
+<!ENTITY minimizeWindow.label "Терезені жинау">
 <!ENTITY minimizeWindow.key "m">
-<!ENTITY bringAllToFront.label "Барлығын алдына қою">
+<!ENTITY bringAllToFront.label "Барлық терезені алға шығару">
 <!ENTITY zoomWindow.label "Үлкейту">
 <!-- Mac OS X Application Menu (Cocoa widgets) -->
 <!ENTITY preferencesCmdMac2.label "Баптаулар">
@@ -774,7 +774,7 @@
 <!ENTITY preferencesCmdMac.commandkey ",">
 <!ENTITY preferencesCmdMac.modifiers "accel">
 <!ENTITY servicesMenuMac.label "Қызметтер">
-<!ENTITY hideThisAppCmdMac.label "&brandShortName; жасыру">
+<!ENTITY hideThisAppCmdMac.label "&brandShortName; қолданбасын жасыру">
 <!ENTITY hideThisAppCmdMac.commandkey "H">
 <!ENTITY hideThisAppCmdMac.modifiers "accel">
 <!ENTITY hideOtherAppsCmdMac.label "Басқаларын жасыру">
@@ -783,7 +783,7 @@
 <!ENTITY showAllAppsCmdMac.label "Барлығын көрсету">
 <!-- Mac OS X Dock Icon pop-up menu -->
 <!ENTITY dockOptions.label "Қолданба таңбашасының баптаулары…">
-<!ENTITY writeNewMessageDock.label "Жаңа хабарламаны жазу">
+<!ENTITY writeNewMessageDock.label "Жаңа хабарлама жазу">
 <!ENTITY openAddressBookDock.label "Адрестік кітапшаны ашу">
 <!-- Content tab Navigation buttons -->
 <!ENTITY browseBackButton.tooltip "Алдыңғы бетке қайту">

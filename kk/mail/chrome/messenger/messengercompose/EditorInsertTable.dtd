@@ -11,7 +11,7 @@
 <!ENTITY numColumnsEditField.accessKey "Б">
 <!ENTITY widthEditField.label "Ені:">
 <!ENTITY widthEditField.accessKey "Е">
-<!ENTITY borderEditField.label "Шек:">
-<!ENTITY borderEditField.accessKey "Ш">
-<!ENTITY borderEditField.tooltip "Кесте шекарасы үшін санды енгізіңіз, немесе шекарасыз болу үшін нөлді (0) енгізіңіз">
+<!ENTITY borderEditField.label "Жиек:">
+<!ENTITY borderEditField.accessKey "ж">
+<!ENTITY borderEditField.tooltip "Кесте жиегінің қалыңдығын енгізіңіз. Жиексіз кесте үшін 0 енгізіңіз">
 <!ENTITY pixels.label "пиксель">

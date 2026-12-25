@@ -7,10 +7,10 @@
      file names and tall enough to hint that there are more activities in the list -->
 <!ENTITY window.width2 "485">
 <!ENTITY window.height "300">
-<!ENTITY activity.title "Белсенділік басқарушысы">
+<!ENTITY activity.title "Әрекеттер басқарушысы">
 <!ENTITY cmd.close.commandkey "w">
 <!ENTITY cmd.close2.commandkey "j">
 <!ENTITY cmd.close2Unix.commandkey "y">
 <!ENTITY cmd.clearList.label "Тізімді тазарту">
-<!ENTITY cmd.clearList.tooltip "Тізімнен аяқталған, бас тартылған және сәтсіз нәрселерді өшіру">
+<!ENTITY cmd.clearList.tooltip "Аяқталған, тоқтатылған және сәтсіз аяқталған әрекеттерді тізімнен өшіреді">
 <!ENTITY cmd.clearList.accesskey "м">

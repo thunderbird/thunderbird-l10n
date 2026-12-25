@@ -3,21 +3,21 @@
    - file, You can obtain one at http://mozilla.org/MPL/2.0/. -->
 
 <!ENTITY folderProps.windowtitle.label "Қасиеттері">
-<!ENTITY generalInfo.label "Жалпы мәлімет">
-<!ENTITY folderRebuildSummaryFileTip2.label "Қорытынды файл индексін қайта құрастыру">
+<!ENTITY generalInfo.label "Жалпы ақпарат">
+<!ENTITY folderRebuildSummaryFileTip2.label "Жиынтық файлдың индексін қайта құру">
 <!ENTITY folderRebuildSummaryFile2.label "Буманы жөндеу">
 <!ENTITY folderRebuildSummaryFile2.accesskey "н">
-<!ENTITY folderRebuildSummaryFile.explanation "Кейде бума индексі файлдары (.msf) зақымдалады, және хабарламалар жоғалған ретінде, немесе өшірілген хабарламалар қайта көрсетілуі мүмкін; буманы жөндеу осындай мәселелелерді шеше алады.">
-<!ENTITY folderIncludeInGlobalSearch.label "Бұл бумадағы хабарламаларды Глобалды іздеу нәтижелеріне қосу">
-<!ENTITY folderIncludeInGlobalSearch.accesskey "Г">
+<!ENTITY folderRebuildSummaryFile.explanation "Кейде буманың индекс файлы (.msf) зақымдалып, хабарламалар жоғалғандай көрінуі немесе өшірілген хабарламалар көрсетіле беруі мүмкін. Буманы жөндеу осы мәселелерді шешуге көмектесуі мүмкін.">
+<!ENTITY folderIncludeInGlobalSearch.label "Бұл бумадағы хабарламаларды жалпы іздеу нәтижелеріне қосу">
+<!ENTITY folderIncludeInGlobalSearch.accesskey "ж">
 <!ENTITY folderSynchronizationTab.label "Синхрондау">
-<!ENTITY folderCheckForNewMessages2.label "Бұл тіркелгі үшін жаңа хабарламаларды алу кезінде, бұл буманы әрқашан тексеру">
+<!ENTITY folderCheckForNewMessages2.label "Осы тіркелгідегі жаңа хабарламаларды алғанда, бұл буманы әрқашан тексеру">
 <!ENTITY folderCheckForNewMessages2.accesskey "к">
-<!ENTITY offlineFolder.check.label "Бұл буманы желіден тыс қолдану үшін таңдау">
+<!ENTITY offlineFolder.check.label "Бұл буманы офлайн қолдануға таңдау">
 <!ENTITY offlineFolder.check.accesskey "т">
 <!ENTITY offlineFolder.button.label "Қазір жүктеп алу">
 <!ENTITY offlineFolder.button.accesskey "ж">
-<!ENTITY selectofflineNewsgroup.check.label "Бұл жаңалықтар тобын желіден тыс қолдану үшін таңдау">
+<!ENTITY selectofflineNewsgroup.check.label "Бұл жаңалықтар тобын офлайн қолдануға таңдау">
 <!ENTITY selectofflineNewsgroup.check.accesskey "ы">
 <!ENTITY offlineNewsgroup.button.label "Қазір жүктеп алу">
 <!ENTITY offlineNewsgroup.button.accesskey "ж">
@@ -25,18 +25,18 @@
 <!ENTITY folderProps.name.accesskey "А">
 <!ENTITY folderProps.color.label "Таңбаша түсі:">
 <!ENTITY folderProps.color.accesskey "а">
-<!ENTITY folderProps.reset.tooltip "Бастапқы түсін қалпына келтіру">
+<!ENTITY folderProps.reset.tooltip "Әдепкі түсті қалпына келтіру">
 <!ENTITY folderProps.location.label "Орналасуы:">
 <!ENTITY folderProps.location.accesskey "О">
 <!ENTITY folderSharingTab.label "Бөлісу">
-<!ENTITY privileges.button.label "Привилегиялар…">
-<!ENTITY privileges.button.accesskey "П">
-<!ENTITY permissionsDesc.label "Сізде келесі рұқсаттар бар:">
-<!ENTITY folderOtherUsers.label "Бұл бумаға қатынай алатын басқа адамдар:">
+<!ENTITY privileges.button.label "Рұқсаттар…">
+<!ENTITY privileges.button.accesskey "р">
+<!ENTITY permissionsDesc.label "Сізде мына рұқсаттар бар:">
+<!ENTITY folderOtherUsers.label "Бұл бумаға қол жеткізе алатын басқа пайдаланушылар:">
 <!ENTITY folderType.label "Бума түрі:">
 <!ENTITY folderQuotaTab.label "Квота">
-<!ENTITY folderQuotaUsage.label "Қолданылуы:">
-<!ENTITY folderQuotaStatus.label "Күйі:">
+<!ENTITY folderQuotaUsage.label "Пайдаланылғаны:">
+<!ENTITY folderQuotaStatus.label "Қалып-күйі:">
 <!ENTITY numberOfMessages.label "Хабарламалар саны:">
 <!-- LOCALIZATION NOTE: When the number of messages can't be determined, this string is displayed as the number -->
 <!ENTITY numberUnknown.label "белгісіз">

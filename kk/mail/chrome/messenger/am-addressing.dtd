@@ -4,37 +4,37 @@
 
 <!ENTITY addressing.label "Құрастыру және адрестеу">
 <!ENTITY addressingGroupTitle.label "Адрестеу">
-<!ENTITY addressingText.label "Адрестерді қарау кезінде:">
+<!ENTITY addressingText.label "Адрестерді іздеу кезінде:">
 <!-- LOCALIZATION NOTE (override.label) : do not translate "LDAP" in below line -->
-<!ENTITY useGlobal.label "Бұл тіркелгі үшін менің глобалды LDAP сервер баптауларымды қолдану">
+<!ENTITY useGlobal.label "Бұл тіркелгі үшін LDAP серверінің жалпы баптауларын қолдану">
 <!ENTITY useGlobal.accesskey "о">
-<!ENTITY editDirectories.label "Бумаларды түзету…">
+<!ENTITY editDirectories.label "Каталогтарды түзету…">
 <!ENTITY editDirectories.accesskey "е">
 <!-- LOCALIZATION NOTE (directories.label) : do not translate "LDAP" in below line -->
 <!ENTITY directories.label "Басқа LDAP серверін қолдану:">
 <!ENTITY directories.accesskey "Б">
-<!ENTITY directoriesNone.label "Ешнәрсе">
-<!ENTITY compositionGroupTitle.label "Құрылымы">
+<!ENTITY directoriesNone.label "Ештеңе">
+<!ENTITY compositionGroupTitle.label "Хабарлама құрастыру">
 <!-- LOCALIZATION NOTE (useHtml.label) : do not translate "html" in below line -->
 <!ENTITY useHtml.label "Хабарламаларды HTML пішімінде құрастыру">
 <!ENTITY useHtml.accesskey "с">
-<!ENTITY autoQuote.label "Жауап берге кезде түпнұсқа хабарламасын дәйексөз ретінде алу">
+<!ENTITY autoQuote.label "Жауап бергенде түпнұсқа хабарламаны автоматты түрде дәйексөзге алу">
 <!ENTITY autoQuote.accesskey "а">
 <!-- LOCALIZATION NOTE (quoting.label): This will concatenate with the 4 strings that follow. -->
-<!ENTITY quoting.label "Дәйексөз ретінде алу кезінде,">
+<!ENTITY quoting.label "Дәйексөз келтіргенде,">
 <!ENTITY quoting.accesskey "к">
-<!ENTITY aboveQuote.label "менің жауабымды дәйексөзге дейін бастау">
-<!ENTITY belowQuote.label "менің жауабымды дәйексөзден кейін бастау">
+<!ENTITY aboveQuote.label "жауабымды дәйексөздің үстінен бастау">
+<!ENTITY belowQuote.label "жауабымды дәйексөздің астынан бастау">
 <!ENTITY selectAndQuote.label "дәйексөзді таңдау">
-<!ENTITY place.label "және менің қолтаңбамды орналастыру">
+<!ENTITY place.label "және қолтаңбамды орналастыру">
 <!ENTITY place.accesskey "т">
-<!ENTITY belowText.label "дәйексөзден кейін (ұсынылады)">
-<!ENTITY aboveText.label "жауабымнан кейін (дәйексөзге дейін)">
-<!ENTITY includeSigOnReply.label "Жауаптар үшін қолтаңбамды іске қосу">
-<!ENTITY includeSigOnReply.accesskey "к">
-<!ENTITY includeSigOnForward.label "Қайта бағдарлаулар үшін қолтаңбамды іске қосу">
-<!ENTITY includeSigOnForward.accesskey "д">
-<!ENTITY globalComposingPrefs.label "Глобалды хаттарды құрастыру баптаулары…">
-<!ENTITY globalComposingPrefs.accesskey "Г">
-<!ENTITY globalAddressingPrefs.label "Глобалды адрестеу баптаулары…">
+<!ENTITY belowText.label "дәйексөздің астына (ұсынылады)">
+<!ENTITY aboveText.label "жауабымның астына (дәйексөздің үстіне)">
+<!ENTITY includeSigOnReply.label "Жауаптарға қолтаңба қосу">
+<!ENTITY includeSigOnReply.accesskey "с">
+<!ENTITY includeSigOnForward.label "Әрі қарай жіберілетін хаттарға қолтаңба қосу">
+<!ENTITY includeSigOnForward.accesskey "ж">
+<!ENTITY globalComposingPrefs.label "Хабарлама құрастырудың жалпы баптаулары…">
+<!ENTITY globalComposingPrefs.accesskey "ж">
+<!ENTITY globalAddressingPrefs.label "Адрестеудің жалпы баптаулары…">
 <!ENTITY globalAddressingPrefs.accesskey "п">

@@ -5,5 +5,5 @@
 <!ENTITY converterDialog.continueButton "Жалғастыру">
 <!ENTITY converterDialog.cancelButton "Бас тарту">
 <!ENTITY converterDialog.finishButton "Аяқтау">
-<!ENTITY converterDialog.complete "Түрлердіру аяқталды. &brandShortName; қазір қайта іске қосылады.">
+<!ENTITY converterDialog.complete "Түрлендіру аяқталды. &brandShortName; қазір қайта іске қосылады.">
 <!ENTITY converterDialog.error "Түрлендіру сәтсіз аяқталды.">

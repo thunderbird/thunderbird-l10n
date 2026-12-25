@@ -15,9 +15,9 @@
 <!ENTITY redoCmd.accesskey "й">
 <!ENTITY customizeCmd.label "Баптау">
 <!ENTITY customizeCmd.accesskey "т">
-<!ENTITY viewMenu.label "Түрі">
+<!ENTITY viewMenu.label "Көрініс">
 <!ENTITY viewMenu.accesskey "р">
-<!ENTITY viewToolbarsMenu.label "Саймандар панелдері">
+<!ENTITY viewToolbarsMenu.label "Саймандар панельдері">
 <!ENTITY viewToolbarsMenu.accesskey "С">
 <!ENTITY showTaskbarCmd.label "Қалып-күй жолағы">
 <!ENTITY showTaskbarCmd.accesskey "ы">

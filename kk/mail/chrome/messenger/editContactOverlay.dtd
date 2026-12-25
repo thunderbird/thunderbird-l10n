@@ -5,10 +5,10 @@
 <!ENTITY editContactPanelDeleteContact.accesskey "і">
 <!ENTITY editContactName.label "Аты:">
 <!ENTITY editContactName.accesskey "А">
-<!ENTITY editContactEmail.label "Эл.пошта:">
+<!ENTITY editContactEmail.label "Эл. пошта:">
 <!ENTITY editContactEmail.accesskey "Э">
 <!ENTITY editContactAddressBook.label "Адрестік кітапша:">
 <!ENTITY editContactAddressBook.accesskey "А">
 <!ENTITY editContactPanelDone.label "Дайын">
 <!ENTITY editContactPanelDone.accesskey "Д">
-<!ENTITY contactMoveDisabledWarning.description "Сіз адрестік кітапшаны өзгерте алмайсыз, өйткені контакт хаттарды тарату тізімінде болып тұр.">
+<!ENTITY contactMoveDisabledWarning.description "Контакт тарату тізімінде болғандықтан, оның адрестік кітапшасын өзгерту мүмкін емес.">

@@ -3,15 +3,15 @@
    - file, You can obtain one at http://mozilla.org/MPL/2.0/. -->
 
 <!-- LOCALIZATION NOTE (window.title) : do not translate "LDAP" in below line -->
-<!ENTITY pref.ldap.window.title "LDAP каталогтар серверлері">
+<!ENTITY pref.ldap.window.title "LDAP каталог серверлері">
 <!-- LOCALIZATION NOTE (directories.label) : do not translate "LDAP" in below line -->
-<!ENTITY directories.label "LDAP каталогтар сервері:">
+<!ENTITY directories.label "LDAP каталог сервері:">
 <!-- LOCALIZATION NOTE (directoriesText.label) : do not translate "LDAP" in below line -->
-<!ENTITY directoriesText.label "LDAP каталогтар серверін таңдау:">
+<!ENTITY directoriesText.label "LDAP каталог серверін таңдаңыз:">
 <!ENTITY directoriesText.accesskey "т">
 <!ENTITY addDirectory.label "Қосу">
 <!ENTITY addDirectory.accesskey "о">
-<!ENTITY editDirectory.label "Өзгерту">
-<!ENTITY editDirectory.accesskey "Ө">
+<!ENTITY editDirectory.label "Түзету">
+<!ENTITY editDirectory.accesskey "т">
 <!ENTITY deleteDirectory.label "Өшіру">
 <!ENTITY deleteDirectory.accesskey "Ө">

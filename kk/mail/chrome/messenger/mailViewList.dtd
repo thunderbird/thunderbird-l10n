@@ -3,4 +3,4 @@
    - file, You can obtain one at http://mozilla.org/MPL/2.0/. -->
 
 <!-- LOCALIZATION NOTE msgViewPickerOverlay.dtd UI for showing various views on a folder -->
-<!ENTITY mailViewListTitle.label "Хаттар көрінісін баптау">
+<!ENTITY mailViewListTitle.label "Хабарламалар көріністерін баптау">

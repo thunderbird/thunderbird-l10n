@@ -3,7 +3,7 @@
    - file, You can obtain one at http://mozilla.org/MPL/2.0/. -->
 <!ENTITY joinChatWindow.title "Чатқа кіру">
 <!ENTITY name.label "Бөлме">
-<!ENTITY optional.label "(мiндеттi емес)">
+<!ENTITY optional.label "(міндетті емес)">
 <!ENTITY account.label "Тіркелгі">
-<!ENTITY autojoin.label "Бұл чат бөлмесіне автокіру">
+<!ENTITY autojoin.label "Осы чат бөлмесіне автоматты түрде қосылу">
 <!ENTITY autojoin.accesskey "а">

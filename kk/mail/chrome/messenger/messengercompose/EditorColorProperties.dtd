@@ -5,24 +5,24 @@
 <!-- Window title -->
 <!ENTITY windowTitle.label "Бет түстері және фоны">
 <!ENTITY pageColors.label "Бет түстері">
-<!ENTITY defaultColorsRadio.label "Пайдаланушының бастапқы түстері (Парақта түстерді орнатпау)">
+<!ENTITY defaultColorsRadio.label "Оқырманның әдепкі түстері (бетте түс орнатылмайды)">
 <!ENTITY defaultColorsRadio.accessKey "п">
-<!ENTITY defaultColorsRadio.tooltip "Пайдаланушы браузерінде көрсетілген бастапқы түстерді қолдану">
+<!ENTITY defaultColorsRadio.tooltip "Оқырман браузеріндегі түс баптауларын ғана қолдану">
 <!ENTITY customColorsRadio.label "Таңдауыңызша түстерді қолдану:">
 <!ENTITY customColorsRadio.accessKey "Т">
-<!ENTITY customColorsRadio.tooltip "Бұл түс баптаулары пайдаланушы браузері баптауларын алмастырады">
+<!ENTITY customColorsRadio.tooltip "Бұл түс баптаулары оқырман браузеріндегі баптаулардың орнына қолданылады">
 <!ENTITY normalText.label "Кәдімгі мәтін">
 <!ENTITY normalText.accessKey "К">
 <!ENTITY linkText.label "Сілтеме мәтіні">
 <!ENTITY linkText.accessKey "С">
 <!ENTITY activeLinkText.label "Белсенді сілтеме мәтіні">
 <!ENTITY activeLinkText.accessKey "Б">
-<!ENTITY visitedLinkText.label "Қаралған сілтеме мәтіні">
-<!ENTITY visitedLinkText.accessKey "а">
+<!ENTITY visitedLinkText.label "Өтілген сілтеме мәтіні">
+<!ENTITY visitedLinkText.accessKey "м">
 <!ENTITY background.label "Фон:">
 <!ENTITY background.accessKey "Ф">
 <!ENTITY colon.character ":">
 <!ENTITY backgroundImage.label "Фон суреті:">
 <!ENTITY backgroundImage.accessKey "у">
-<!ENTITY backgroundImage.tooltip "Парағыңыздың фоны ретінде суретті орнату">
-<!ENTITY backgroundImage.shortenedDataURI "Деректердің қысқартылған URI-і (көшіру толық URI-ді алмасу буферіне орналастырады)">
+<!ENTITY backgroundImage.tooltip "Сурет файлын беттің фоны ретінде қолдану">
+<!ENTITY backgroundImage.shortenedDataURI "Қысқартылған деректер URI-і (көшіргенде толық URI алмасу буферіне түседі)">

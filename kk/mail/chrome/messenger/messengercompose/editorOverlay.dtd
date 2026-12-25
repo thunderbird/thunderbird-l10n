@@ -9,31 +9,31 @@
 <!ENTITY pasteAsQuotationCmd.label "Дәйексөз ретінде кірістіру">
 <!ENTITY pasteAsQuotationCmd.accesskey "Д">
 <!-- Insert menu items -->
-<!ENTITY insertMenu.label "Енгізу">
-<!ENTITY insertMenu.accesskey "Е">
+<!ENTITY insertMenu.label "Кірістіру">
+<!ENTITY insertMenu.accesskey "к">
 <!ENTITY insertLinkCmd2.label "Сілтеме…">
 <!ENTITY insertLinkCmd2.accesskey "л">
 <!ENTITY insertLinkCmd2.key "л">
-<!ENTITY insertAnchorCmd.label "Атауы бар байланыс…">
+<!ENTITY insertAnchorCmd.label "Атаулы зәкір…">
 <!ENTITY insertAnchorCmd.accesskey "а">
 <!ENTITY insertImageCmd.label "Сурет…">
 <!ENTITY insertImageCmd.accesskey "С">
-<!ENTITY insertHLineCmd.label "Горизонталды сызық">
-<!ENTITY insertHLineCmd.accesskey "о">
+<!ENTITY insertHLineCmd.label "Көлденең сызық">
+<!ENTITY insertHLineCmd.accesskey "л">
 <!ENTITY insertTableCmd.label "Кесте…">
 <!ENTITY insertTableCmd.accesskey "К">
 <!ENTITY insertHTMLCmd.label "HTML…">
 <!ENTITY insertHTMLCmd.accesskey "H">
-<!ENTITY insertMathCmd.label "Математика…">
+<!ENTITY insertMathCmd.label "Математикалық өрнек…">
 <!ENTITY insertMathCmd.accesskey "М">
 <!ENTITY insertCharsCmd.label "Таңбалар…">
 <!ENTITY insertCharsCmd.accesskey "Т">
-<!ENTITY insertBreakAllCmd.label "Суреттер астында ажырауды кірістіру">
+<!ENTITY insertBreakAllCmd.label "Суреттердің астына жол үзілімін кірістіру">
 <!ENTITY insertBreakAllCmd.accesskey "р">
 <!-- Used just in context popup. -->
-<!ENTITY createLinkCmd.label "Сілтемені жасау…">
+<!ENTITY createLinkCmd.label "Сілтеме жасау…">
 <!ENTITY createLinkCmd.accesskey "С">
-<!ENTITY editLinkCmd.label "Сілтемені жаңа құрастырушыда түзету">
+<!ENTITY editLinkCmd.label "Сілтемені жаңа құрастыру терезесінде түзету">
 <!ENTITY editLinkCmd.accesskey "е">
 <!-- Font Face SubMenu -->
 <!ENTITY FontFaceSelect.tooltip "Қаріпті таңдау">
@@ -41,8 +41,8 @@
 <!ENTITY fontfaceMenu.accesskey "а">
 <!ENTITY fontVarWidth.label "Ені өзгермелі">
 <!ENTITY fontVarWidth.accesskey "г">
-<!ENTITY fontFixedWidth.label "Ені біркелкі">
-<!ENTITY fontFixedWidth.accesskey "к">
+<!ENTITY fontFixedWidth.label "Ені тұрақты">
+<!ENTITY fontFixedWidth.accesskey "т">
 <!ENTITY fontFixedWidth.key "к">
 <!ENTITY fontHelvetica.label "Helvetica, Arial">
 <!ENTITY fontHelvetica.accesskey "l">
@@ -80,8 +80,8 @@
 <!-- Font Style SubMenu -->
 <!ENTITY fontStyleMenu.label "Мәтін стилі">
 <!ENTITY fontStyleMenu.accesskey "с">
-<!ENTITY styleBoldCmd.label "Жуан">
-<!ENTITY styleBoldCmd.accesskey "Ж">
+<!ENTITY styleBoldCmd.label "Қалың">
+<!ENTITY styleBoldCmd.accesskey "л">
 <!ENTITY styleBoldCmd.key "ж">
 <!ENTITY styleItalicCmd.label "Курсив">
 <!ENTITY styleItalicCmd.accesskey "К">
@@ -95,22 +95,22 @@
 <!ENTITY styleSuperscriptCmd.accesskey "р">
 <!ENTITY styleSubscriptCmd.label "Төменгі индекс">
 <!ENTITY styleSubscriptCmd.accesskey "Т">
-<!ENTITY styleNonbreakingCmd.label "Ажырамаусыз">
-<!ENTITY styleNonbreakingCmd.accesskey "ы">
+<!ENTITY styleNonbreakingCmd.label "Бөлінбейтін">
+<!ENTITY styleNonbreakingCmd.accesskey "б">
 <!ENTITY styleEm.label "Ерекшелеу">
 <!ENTITY styleEm.accesskey "Е">
-<!ENTITY styleStrong.label "Қатаң ерекшелеу">
+<!ENTITY styleStrong.label "Күшті ерекшелеу">
 <!ENTITY styleStrong.accesskey "т">
 <!ENTITY styleCite.label "Дәйексөз">
 <!ENTITY styleCite.accesskey "с">
-<!ENTITY styleAbbr.label "Аббревиатура">
-<!ENTITY styleAbbr.accesskey "А">
+<!ENTITY styleAbbr.label "Қысқартылған сөз">
+<!ENTITY styleAbbr.accesskey "с">
 <!ENTITY styleAcronym.label "Акроним">
 <!ENTITY styleAcronym.accesskey "р">
 <!ENTITY styleCode.label "Код">
 <!ENTITY styleCode.accesskey "о">
-<!ENTITY styleSamp.label "Шығыс мысалы">
-<!ENTITY styleSamp.accesskey "м">
+<!ENTITY styleSamp.label "Шығыс үлгісі">
+<!ENTITY styleSamp.accesskey "л">
 <!ENTITY styleVar.label "Айнымалы">
 <!ENTITY styleVar.accesskey "А">
 <!ENTITY formatFontColor.label "Мәтін түсі…">
@@ -119,33 +119,33 @@
 <!ENTITY tableOrCellColor.accesskey "ф">
 <!ENTITY formatRemoveStyles.key "Y">
 <!ENTITY formatRemoveLinks.key "K">
-<!ENTITY formatRemoveNamedAnchors.label "Атаулы байланыстарды өшіру">
+<!ENTITY formatRemoveNamedAnchors.label "Атаулы зәкірлерді өшіру">
 <!ENTITY formatRemoveNamedAnchors.accesskey "р">
 <!ENTITY formatRemoveNamedAnchors2.key "R">
 <!ENTITY paragraphMenu.label "Абзац">
 <!ENTITY paragraphMenu.accesskey "А">
 <!ENTITY paragraphParagraphCmd.label "Абзац">
 <!ENTITY paragraphParagraphCmd.accesskey "А">
-<!ENTITY heading1Cmd.label "Тақырыптама 1">
+<!ENTITY heading1Cmd.label "1-деңгей тақырыбы">
 <!ENTITY heading1Cmd.accesskey "1">
-<!ENTITY heading2Cmd.label "Тақырыптама 2">
+<!ENTITY heading2Cmd.label "2-деңгей тақырыбы">
 <!ENTITY heading2Cmd.accesskey "2">
-<!ENTITY heading3Cmd.label "Тақырыптама 3">
+<!ENTITY heading3Cmd.label "3-деңгей тақырыбы">
 <!ENTITY heading3Cmd.accesskey "3">
-<!ENTITY heading4Cmd.label "Тақырыптама 4">
+<!ENTITY heading4Cmd.label "4-деңгей тақырыбы">
 <!ENTITY heading4Cmd.accesskey "4">
-<!ENTITY heading5Cmd.label "Тақырыптама 5">
+<!ENTITY heading5Cmd.label "5-деңгей тақырыбы">
 <!ENTITY heading5Cmd.accesskey "5">
-<!ENTITY heading6Cmd.label "Тақырыптама 6">
+<!ENTITY heading6Cmd.label "6-деңгей тақырыбы">
 <!ENTITY heading6Cmd.accesskey "6">
-<!ENTITY paragraphAddressCmd.label "Адресі">
+<!ENTITY paragraphAddressCmd.label "Адрес">
 <!ENTITY paragraphAddressCmd.accesskey "А">
-<!ENTITY paragraphPreformatCmd.label "Берілген пішім">
-<!ENTITY paragraphPreformatCmd.accesskey "Б">
+<!ENTITY paragraphPreformatCmd.label "Алдын ала пішімделген">
+<!ENTITY paragraphPreformatCmd.accesskey "п">
 <!-- List menu items -->
 <!ENTITY formatlistMenu.label "Тізім">
 <!ENTITY formatlistMenu.accesskey "Т">
-<!ENTITY noneCmd.label "Ешнәрсе">
+<!ENTITY noneCmd.label "Ештеңе">
 <!ENTITY noneCmd.accesskey "Е">
 <!ENTITY listBulletCmd.label "Маркерленген">
 <!ENTITY listBulletCmd.accesskey "к">
@@ -159,7 +159,7 @@
 <!ENTITY listPropsCmd.accesskey "Т">
 <!ENTITY ParagraphSelect.tooltip "Абзац пішімін таңдау">
 <!-- Shared in Paragraph, and Toolbar menulist -->
-<!ENTITY bodyTextCmd.label "Дене мәтіні">
+<!ENTITY bodyTextCmd.label "Негізгі мәтін">
 <!ENTITY bodyTextCmd.accesskey "т">
 <!-- Align menu items -->
 <!ENTITY alignMenu.label "Туралау">
@@ -173,16 +173,16 @@
 <!ENTITY alignRight.label "Оңға">
 <!ENTITY alignRight.accesskey "О">
 <!ENTITY alignRight.tooltip "Оңға туралау">
-<!ENTITY alignJustify.label "Енi бойынша">
+<!ENTITY alignJustify.label "Ені бойынша">
 <!ENTITY alignJustify.accesskey "н">
-<!ENTITY alignJustify.tooltip "Енімен туралау">
-<!ENTITY increaseIndent.label "Шегінуді үлкейту">
+<!ENTITY alignJustify.tooltip "Ені бойынша туралау">
+<!ENTITY increaseIndent.label "Шегіністі үлкейту">
 <!ENTITY increaseIndent.accesskey "л">
 <!ENTITY increaseIndent.key "]">
-<!ENTITY decreaseIndent.label "Шегiнiстi азайту">
+<!ENTITY decreaseIndent.label "Шегіністі азайту">
 <!ENTITY decreaseIndent.accesskey "з">
 <!ENTITY decreaseIndent.key "[">
-<!ENTITY colorsAndBackground.label "Бет түсі және фон…">
+<!ENTITY colorsAndBackground.label "Бет түстері мен фоны…">
 <!ENTITY colorsAndBackground.accesskey "ф">
 <!-- Table Menu -->
 <!ENTITY tableMenu.label "Кесте">
@@ -197,34 +197,34 @@
 <!ENTITY tableDeleteMenu2.label "Кестені өшіру">
 <!ENTITY tableDeleteMenu2.accesskey "ш">
 <!-- Insert SubMenu -->
-<!ENTITY tableInsertMenu.label "Енгізу">
-<!ENTITY tableInsertMenu.accesskey "Е">
+<!ENTITY tableInsertMenu.label "Кірістіру">
+<!ENTITY tableInsertMenu.accesskey "к">
 <!ENTITY tableTable.label "Кесте">
 <!ENTITY tableTable.accesskey "К">
 <!ENTITY tableRow.label "Жол">
-<!ENTITY tableRows.label "Жол(дар)">
+<!ENTITY tableRows.label "Жолдар">
 <!ENTITY tableRow.accesskey "Ж">
-<!ENTITY tableRowAbove.label "Үстінен жолды">
+<!ENTITY tableRowAbove.label "Үстіне жол кірістіру">
 <!ENTITY tableRowAbove.accesskey "ж">
-<!ENTITY tableRowBelow.label "Астынан жолды">
+<!ENTITY tableRowBelow.label "Астына жол кірістіру">
 <!ENTITY tableRowBelow.accesskey "ы">
 <!ENTITY tableColumn.label "Баған">
-<!ENTITY tableColumns.label "Баған(дар)">
+<!ENTITY tableColumns.label "Бағандар">
 <!ENTITY tableColumn.accesskey "Б">
-<!ENTITY tableColumnBefore.label "Бағанды алдынан">
+<!ENTITY tableColumnBefore.label "Алдына баған кірістіру">
 <!ENTITY tableColumnBefore.accesskey "Б">
-<!ENTITY tableColumnAfter.label "Бағанды артынан">
+<!ENTITY tableColumnAfter.label "Артына баған кірістіру">
 <!ENTITY tableColumnAfter.accesskey "а">
 <!ENTITY tableCell.label "Ұяшық">
-<!ENTITY tableCells.label "Ұяшық(тар)">
+<!ENTITY tableCells.label "Ұяшықтар">
 <!ENTITY tableCell.accesskey "я">
-<!ENTITY tableCellContents.label "Ұяшықтың құрамасы">
+<!ENTITY tableCellContents.label "Ұяшық мазмұны">
 <!ENTITY tableCellContents.accesskey "м">
 <!ENTITY tableAllCells.label "Барлық ұяшықтар">
 <!ENTITY tableAllCells.accesskey "а">
-<!ENTITY tableCellBefore.label "Ұяшықты алдынан">
+<!ENTITY tableCellBefore.label "Алдына ұяшық кірістіру">
 <!ENTITY tableCellBefore.accesskey "я">
-<!ENTITY tableCellAfter.label "Ұяшықты артынан">
+<!ENTITY tableCellAfter.label "Артына ұяшық кірістіру">
 <!ENTITY tableCellAfter.accesskey "а">
 <!-- Delete SubMenu -->
 <!ENTITY tableDeleteMenu.label "Өшіру">
@@ -233,44 +233,44 @@
      ("JoinSelectedCells" and "JoinCellToRight")
      the access key must exist in both of those strings
      But value must be set here for accesskey to draw properly -->
-<!ENTITY tableJoinCells.label "j">
-<!ENTITY tableJoinCells.accesskey "j">
-<!ENTITY tableSplitCell.label "Ұяшықты бөліп жіберу">
+<!ENTITY tableJoinCells.label "р">
+<!ENTITY tableJoinCells.accesskey "р">
+<!ENTITY tableSplitCell.label "Ұяшықты бөлу">
 <!ENTITY tableSplitCell.accesskey "я">
-<!ENTITY convertToTable.label "Таңдаудан кестені жасау">
+<!ENTITY convertToTable.label "Таңдалған мәтіннен кесте жасау">
 <!ENTITY convertToTable.accesskey "ж">
 <!ENTITY tableProperties.label "Кесте қасиеттері…">
 <!ENTITY tableProperties.accesskey "и">
 <!-- Toolbar-only items -->
 <!ENTITY imageToolbarCmd.label "Сурет">
-<!ENTITY imageToolbarCmd.tooltip "Жаңа суретті енгізу немесе таңдалған суреттің қасиеттерін түзету">
-<!ENTITY hruleToolbarCmd.label "Гориз. сызық">
-<!ENTITY hruleToolbarCmd.tooltip "Горизонталды сызықты енгізу немесе таңдалған сызықтың қасиеттерін түзету">
+<!ENTITY imageToolbarCmd.tooltip "Жаңа сурет кірістіру немесе таңдалған суреттің қасиеттерін түзету">
+<!ENTITY hruleToolbarCmd.label "Көлд. сызық">
+<!ENTITY hruleToolbarCmd.tooltip "Көлденең сызық кірістіру немесе таңдалған сызықтың қасиеттерін түзету">
 <!ENTITY tableToolbarCmd.label "Кесте">
-<!ENTITY tableToolbarCmd.tooltip "Жаңа кестені енгізу немесе таңдалған кестенің қасиеттерін түзету">
+<!ENTITY tableToolbarCmd.tooltip "Жаңа кесте кірістіру немесе таңдалған кестенің қасиеттерін түзету">
 <!ENTITY linkToolbarCmd.label "Сілтеме">
-<!ENTITY linkToolbarCmd.tooltip "Жаңа сілтемені енгізу немесе таңдалған сілтеменің қасиеттерін түзету">
-<!ENTITY anchorToolbarCmd.label "Байланыс">
-<!ENTITY anchorToolbarCmd.tooltip "Жаңа атаулы байланысты енгізу немесе таңдалған байланыстың қасиеттерін түзету">
-<!ENTITY TextColorButton.tooltip "Мәтін үшін түсті таңдау">
-<!ENTITY BackgroundColorButton.tooltip "Фон үшін түсті таңдау">
+<!ENTITY linkToolbarCmd.tooltip "Жаңа сілтеме кірістіру немесе таңдалған сілтеменің қасиеттерін түзету">
+<!ENTITY anchorToolbarCmd.label "Зәкір">
+<!ENTITY anchorToolbarCmd.tooltip "Жаңа атаулы зәкір кірістіру немесе таңдалған зәкірдің қасиеттерін түзету">
+<!ENTITY TextColorButton.tooltip "Мәтін түсін таңдау">
+<!ENTITY BackgroundColorButton.tooltip "Фон түсін таңдау">
 <!-- Editor toolbar -->
 <!ENTITY absoluteFontSizeToolbarCmd.tooltip "Қаріп өлшемін орнату">
 <!ENTITY decreaseFontSizeToolbarCmd.tooltip "Кішірек қаріп">
 <!ENTITY increaseFontSizeToolbarCmd.tooltip "Үлкенірек қаріп">
-<!ENTITY boldToolbarCmd.tooltip "Жуан">
+<!ENTITY boldToolbarCmd.tooltip "Қалың">
 <!ENTITY italicToolbarCmd.tooltip "Курсив">
 <!ENTITY underlineToolbarCmd.tooltip "Асты сызылған">
-<!ENTITY bulletListToolbarCmd.tooltip "Маркерленген тізімді іске қосу/өшіру">
-<!ENTITY numberListToolbarCmd.tooltip "Нөмірленген тізімді іске қосу/өшіру">
-<!ENTITY outdentToolbarCmd.tooltip "Мәтін шегінісін кішірейту">
-<!ENTITY indentToolbarCmd.tooltip "Мәтін шегінісін үлкейту">
+<!ENTITY bulletListToolbarCmd.tooltip "Маркерленген тізімге айналдыру немесе тізім пішімін өшіру">
+<!ENTITY numberListToolbarCmd.tooltip "Нөмірленген тізімге айналдыру немесе тізім пішімін өшіру">
+<!ENTITY outdentToolbarCmd.tooltip "Мәтін шегінісін азайту (солға жылжыту)">
+<!ENTITY indentToolbarCmd.tooltip "Мәтін шегінісін үлкейту (оңға жылжыту)">
 <!ENTITY AlignPopupButton.tooltip "Мәтін туралануын таңдау">
-<!ENTITY InsertPopupButton.tooltip "Сілтеме, байланыс, сурет, горизонталды сызық немесе кестені енгізу">
-<!ENTITY alignLeftButton.tooltip "Мәтінді сол жақ өріспен туралау">
-<!ENTITY alignCenterButton.tooltip "Мәтінді ортасымен туралау">
-<!ENTITY alignRightButton.tooltip "Мәтінді оң жақ өріспен туралау">
-<!ENTITY alignJustifyButton.tooltip "Мәтінді сол және оң жақ өрістерімен туралау">
+<!ENTITY InsertPopupButton.tooltip "Сілтеме, зәкір, сурет, көлденең сызық немесе кесте кірістіру">
+<!ENTITY alignLeftButton.tooltip "Мәтінді сол жақ жиек бойынша туралау">
+<!ENTITY alignCenterButton.tooltip "Мәтінді ортаға туралау">
+<!ENTITY alignRightButton.tooltip "Мәтінді оң жақ жиек бойынша туралау">
+<!ENTITY alignJustifyButton.tooltip "Мәтінді сол және оң жақ жиек бойынша туралау">
 <!-- TOC manipulation -->
 <!ENTITY insertTOC.label "Кірістіру">
 <!ENTITY insertTOC.accesskey "р">
@@ -278,5 +278,5 @@
 <!ENTITY updateTOC.accesskey "Ж">
 <!ENTITY removeTOC.label "Өшіру">
 <!ENTITY removeTOC.accesskey "ш">
-<!ENTITY tocMenu.label "Мазмұнының кестесі…">
-<!ENTITY tocMenu.accesskey "с">
+<!ENTITY tocMenu.label "Мазмұны…">
+<!ENTITY tocMenu.accesskey "м">

@@ -5,5 +5,5 @@
 <!ENTITY newMessageCmd.key "M">
 <!ENTITY newMessageCmd.label "Хабарлама">
 <!ENTITY newMessageCmd.accesskey "Х">
-<!ENTITY newContactCmd.label "Адрестік кітапша контакты…">
+<!ENTITY newContactCmd.label "Адрестік кітапшадағы контакт…">
 <!ENTITY newContactCmd.accesskey "к">

@@ -6,13 +6,13 @@
 <!ENTITY windowTitle.label "Тізім қасиеттері">
 <!ENTITY ListType.label "Тізім түрі">
 <!ENTITY bulletStyle.label "Маркер стилі:">
-<!ENTITY startingNumber.label "Неден бастау:">
+<!ENTITY startingNumber.label "Бастапқы нөмір:">
 <!ENTITY startingNumber.accessKey "с">
-<!ENTITY none.value "Ешнәрсе">
+<!ENTITY none.value "Ештеңе">
 <!ENTITY bulletList.value "Маркерленген (нөмірленбеген) тізім">
 <!ENTITY numberList.value "Нөмірленген тізім">
 <!ENTITY definitionList.value "Анықтама тізімі">
-<!ENTITY changeEntireListRadio.label "Толық тізімді өзгерту">
+<!ENTITY changeEntireListRadio.label "Бүкіл тізімді өзгерту">
 <!ENTITY changeEntireListRadio.accessKey "з">
-<!ENTITY changeSelectedRadio.label "Тек таңдалған нәрселерді өзгерту">
-<!ENTITY changeSelectedRadio.accessKey "н">
+<!ENTITY changeSelectedRadio.label "Тек таңдалған элементтерді өзгерту">
+<!ENTITY changeSelectedRadio.accessKey "т">

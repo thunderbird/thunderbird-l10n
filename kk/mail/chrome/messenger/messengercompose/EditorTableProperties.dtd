@@ -2,9 +2,9 @@
    - License, v. 2.0. If a copy of the MPL was not distributed with this
    - file, You can obtain one at http://mozilla.org/MPL/2.0/. -->
 
-<!ENTITY tableWindow.title "Кестенiң қасиетi">
-<!ENTITY applyButton.label "Іске асыру">
-<!ENTITY applyButton.accesskey "к">
+<!ENTITY tableWindow.title "Кесте қасиеттері">
+<!ENTITY applyButton.label "Қолдану">
+<!ENTITY applyButton.accesskey "д">
 <!ENTITY closeButton.label "Жабу">
 <!ENTITY tableTab.label "Кесте">
 <!ENTITY cellTab.label "Ұяшықтар">
@@ -16,53 +16,53 @@
 <!ENTITY tableHeight.accessKey "и">
 <!ENTITY tableWidth.label "Ені:">
 <!ENTITY tableWidth.accessKey "Е">
-<!ENTITY tableBorderSpacing.label "Шектер және аралықтар">
-<!ENTITY tableBorderWidth.label "Шегі:">
-<!ENTITY tableBorderWidth.accessKey "Ш">
+<!ENTITY tableBorderSpacing.label "Жиектер мен аралықтар">
+<!ENTITY tableBorderWidth.label "Жиегі:">
+<!ENTITY tableBorderWidth.accessKey "ж">
 <!ENTITY tableSpacing.label "Аралығы:">
 <!ENTITY tableSpacing.accessKey "А">
-<!ENTITY tablePadding.label "Өрістер:">
+<!ENTITY tablePadding.label "Ішкі аралық:">
 <!ENTITY tablePadding.accessKey "р">
-<!ENTITY tablePxBetwCells.label "пиксель, ұяшықтар арасында">
-<!ENTITY tablePxBetwBrdrCellContent.label "пиксель, ұяшық шекарасы және құрамасы арасында">
-<!ENTITY tableAlignment.label "Кесте туралауы:">
+<!ENTITY tablePxBetwCells.label "пиксель, ұяшықтардың арасында">
+<!ENTITY tablePxBetwBrdrCellContent.label "пиксель, ұяшық жиегі мен мазмұнының арасында">
+<!ENTITY tableAlignment.label "Кестені туралау:">
 <!ENTITY tableAlignment.accessKey "т">
-<!ENTITY tableCaption.label "Тақырыптамасы">
+<!ENTITY tableCaption.label "Тақырыбы:">
 <!ENTITY tableCaption.accessKey "ы">
 <!ENTITY tableCaptionAbove.label "Кестенің үстінде">
 <!ENTITY tableCaptionBelow.label "Кестенің астында">
-<!ENTITY tableCaptionLeft.label "Кестенің сол жағынан">
-<!ENTITY tableCaptionRight.label "Кестенің оң жағынан">
-<!ENTITY tableCaptionNone.label "Ешнәрсе">
-<!ENTITY tableInheritColor.label "(Парақ фоны көрсетіледі)">
+<!ENTITY tableCaptionLeft.label "Кестенің сол жағында">
+<!ENTITY tableCaptionRight.label "Кестенің оң жағында">
+<!ENTITY tableCaptionNone.label "Ештеңе">
+<!ENTITY tableInheritColor.label "(Бет түсі көрінеді)">
 <!ENTITY cellSelection.label "Таңдау">
 <!ENTITY cellSelectCell.label "Ұяшық">
 <!ENTITY cellSelectRow.label "Жол">
 <!ENTITY cellSelectColumn.label "Баған">
 <!ENTITY cellSelectNext.label "Келесі">
 <!ENTITY cellSelectNext.accessKey "К">
-<!ENTITY cellSelectPrevious.label "Алдыңғысы">
+<!ENTITY cellSelectPrevious.label "Алдыңғы">
 <!ENTITY cellSelectPrevious.accessKey "А">
-<!ENTITY applyBeforeChange.label "Ағымдағы өзгерістер таңдауды өзгерту алдында іске асырылатын болады.">
-<!ENTITY cellContentAlignment.label "Құраманың туралануы">
-<!ENTITY cellHorizontal.label "Горизонталды:">
-<!ENTITY cellHorizontal.accessKey "з">
-<!ENTITY cellVertical.label "Вертикалды:">
-<!ENTITY cellVertical.accessKey "В">
-<!ENTITY cellStyle.label "Ұяшықтың стилi:">
+<!ENTITY applyBeforeChange.label "Таңдауды өзгертпес бұрын ағымдағы өзгерістер қолданылады.">
+<!ENTITY cellContentAlignment.label "Мазмұнды туралау">
+<!ENTITY cellHorizontal.label "Көлденең:">
+<!ENTITY cellHorizontal.accessKey "д">
+<!ENTITY cellVertical.label "Тігінен:">
+<!ENTITY cellVertical.accessKey "т">
+<!ENTITY cellStyle.label "Ұяшық стилі:">
 <!ENTITY cellStyle.accessKey "я">
 <!ENTITY cellNormal.label "Қалыпты">
-<!ENTITY cellHeader.label "Жоғарғы колонтитул">
+<!ENTITY cellHeader.label "Тақырып ұяшығы">
 <!ENTITY cellTextWrap.label "Мәтінді тасымалдау:">
 <!ENTITY cellTextWrap.accessKey "т">
 <!ENTITY cellWrap.label "Тасымалдау">
 <!ENTITY cellNoWrap.label "Тасымалдамау">
 <!ENTITY cellAlignTop.label "Жоғары">
-<!ENTITY cellAlignMiddle.label "Ортаңғы">
+<!ENTITY cellAlignMiddle.label "Ортада">
 <!ENTITY cellAlignBottom.label "Төмен">
-<!ENTITY cellAlignJustify.label "Енi бойынша">
-<!ENTITY cellInheritColor.label "(Кесте фоны көрсетіледі)">
-<!ENTITY cellUseCheckboxHelp.label "Барлық таңдалған ұяшықтарға іске асатын қасиеттерді анықтау үшін, белгішелерді қолданыңыз">
+<!ENTITY cellAlignJustify.label "Ені бойынша">
+<!ENTITY cellInheritColor.label "(Кесте түсі көрінеді)">
+<!ENTITY cellUseCheckboxHelp.label "Барлық таңдалған ұяшыққа қолданылатын қасиеттерді жалаушалар арқылы белгілеңіз">
 <!-- Used in both Table and Cell panels -->
 <!ENTITY size.label "Өлшемі">
 <!ENTITY pixels.label "пиксель">

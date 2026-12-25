@@ -1,35 +1,35 @@
 <!-- This Source Code Form is subject to the terms of the Mozilla Public
    - License, v. 2.0. If a copy of the MPL was not distributed with this
    - file, You can obtain one at http://mozilla.org/MPL/2.0/. -->
-<!ENTITY onlineContactsHeader.label "Желідегі контакттар">
-<!ENTITY offlineContactsHeader.label "Желіде емес контакттар">
+<!ENTITY onlineContactsHeader.label "Онлайн контактілер">
+<!ENTITY offlineContactsHeader.label "Офлайн контактілер">
 <!ENTITY conversationsHeader.label "Сөйлесулер">
 <!ENTITY searchResultConversation.label "Іздеу нәтижесі">
-<!ENTITY chat.noConv.title "Сөйлесулер осында көрсетілетін болады.">
-<!ENTITY chat.noConv.description "Сөйлесуді бастау үшін, сол жақ панельдегі контакттар тізімін қолданыңыз.">
-<!ENTITY chat.noPreviousConv.description "&brandShortName; ішінде бұл контакт үшін сақталған алдындағы сөйлесулер жоқ.">
-<!ENTITY chat.noAccount.title "Сіз чат тіркелгісін әлі баптаған жоқсыз.">
-<!ENTITY chat.noAccount.description "&brandShortName; үшін сізге чат тіркелгісін баптауға көмектесуге рұқсат ету.">
+<!ENTITY chat.noConv.title "Сөйлесулер осы жерде көрсетіледі.">
+<!ENTITY chat.noConv.description "Сөйлесуді бастау үшін сол жақ панельдегі контактілер тізімін қолданыңыз.">
+<!ENTITY chat.noPreviousConv.description "&brandShortName; қолданбасында осы контактімен бұрынғы сөйлесулер сақталмаған.">
+<!ENTITY chat.noAccount.title "Чат тіркелгісін әлі баптамағансыз.">
+<!ENTITY chat.noAccount.description "&brandShortName; чат тіркелгісін баптауға көмектеседі.">
 <!ENTITY chat.accountWizard.button "Бастау">
-<!ENTITY chat.noConnectedAccount.title "Сіздің чат тіркелгілеріңіз байланыспаған.">
-<!ENTITY chat.noConnectedAccount.description "Оларды &quot;Чат қалып-күйі&quot; сұхбатынан байланыстыра аласыз:">
-<!ENTITY chat.showAccountManager.button "Чат қалып-күйін көрсету">
+<!ENTITY chat.noConnectedAccount.title "Чат тіркелгілеріңіз қосылмаған.">
+<!ENTITY chat.noConnectedAccount.description "Оларды &quot;Чат тіркелгілерінің қалып-күйі&quot; терезесінен қоса аласыз:">
+<!ENTITY chat.showAccountManager.button "Чат тіркелгілерінің қалып-күйін көрсету">
 <!ENTITY chat.participants "Қатысушылар:">
-<!ENTITY chat.previousConversations "Алдыңғы сөйлесулер:">
-<!ENTITY chat.ongoingConversation "Жүріп жатқан сөйлесулер">
+<!ENTITY chat.previousConversations "Бұрынғы сөйлесулер:">
+<!ENTITY chat.ongoingConversation "Ағымдағы сөйлесу">
 <!ENTITY openConversationCmd.label "Сөйлесуді бастау">
 <!ENTITY openConversationCmd.accesskey "т">
 <!ENTITY closeConversationCmd.label "Сөйлесуді жабу">
 <!ENTITY closeConversationCmd.accesskey "ж">
-<!ENTITY aliasCmd.label "Атын ауыстыру">
+<!ENTITY aliasCmd.label "Атауын өзгерту">
 <!ENTITY aliasCmd.accesskey "А">
 <!ENTITY openConversationButton.tooltip "Сөйлесуді бастау">
 <!ENTITY closeConversationButton.tooltip "Сөйлесуді жабу">
-<!ENTITY addBuddyButton.label "Контактты қосу">
+<!ENTITY addBuddyButton.label "Контактіні қосу">
 <!ENTITY joinChatButton.label "Чатқа кіру">
 <!ENTITY chatAccountsButton.label "Тіркелгілерді көрсету">
 <!ENTITY status.available "Қолжетімді">
 <!ENTITY status.unavailable "Қолжетімсіз">
-<!ENTITY status.offline "Желіде емес">
+<!ENTITY status.offline "Офлайн">
 <!ENTITY openLinkCmd.label "Сілтемені ашу…">
 <!ENTITY openLinkCmd.accesskey "а">

@@ -3,7 +3,7 @@
    - file, You can obtain one at http://mozilla.org/MPL/2.0/. -->
 
 <!ENTITY closeTab.label "Бетті жабу">
-<!ENTITY listAllTabs.label "Барлық беттерді тізіп шығу">
+<!ENTITY listAllTabs.label "Барлық бетті тізімдеу">
 <!-- LOCALIZATION NOTE(defaultTabTitle.label): This is the default tab
      title to show when the tab has no title. -->
-<!ENTITY defaultTabTitle.label "Үй беті">
+<!ENTITY defaultTabTitle.label "Басты бет">

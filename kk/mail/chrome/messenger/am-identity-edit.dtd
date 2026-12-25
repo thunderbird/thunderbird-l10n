@@ -4,7 +4,7 @@
 <!ENTITY settingsTab.label "Баптаулар">
 <!ENTITY copiesFoldersTab.label "Көшірмелер және бумалар">
 <!ENTITY addressingTab.label "Құрастыру және адрестеу">
-<!ENTITY publicData.label "Публикалық деректер">
+<!ENTITY publicData.label "Жалпыға ортақ деректер">
 <!ENTITY privateData.label "Жеке деректер">
-<!ENTITY identityAlias.label "Жеке мәліметтерінің белгісі:">
+<!ENTITY identityAlias.label "Жеке мәліметтер белгісі:">
 <!ENTITY identityAlias.accesskey "л">

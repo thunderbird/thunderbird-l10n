@@ -1,13 +1,13 @@
 <!-- This Source Code Form is subject to the terms of the Mozilla Public
    - License, v. 2.0. If a copy of the MPL was not distributed with this
    - file, You can obtain one at http://mozilla.org/MPL/2.0/. -->
-<!ENTITY identitiesListManageDesc.label "Бұл тіркелгі үшін жеке мәліметтерді басқару. Бірінші жеке мәліметтері үнсіз келісім бойынша қолданылатын болады.">
+<!ENTITY identitiesListManageDesc.label "Осы тіркелгіге тиесілі жеке мәліметтерді басқару. Тізімдегі алғашқысы әдепкіде қолданылады.">
 <!ENTITY identitiesListAdd.label "Қосу…">
 <!ENTITY identitiesListAdd.accesskey "о">
-<!ENTITY identitiesListEdit.label "Өзгерту…">
-<!ENTITY identitiesListEdit.accesskey "з">
-<!ENTITY identitiesListDefault.label "Негізгі ету">
-<!ENTITY identitiesListDefault.accesskey "г">
+<!ENTITY identitiesListEdit.label "Түзету…">
+<!ENTITY identitiesListEdit.accesskey "т">
+<!ENTITY identitiesListDefault.label "Әдепкі ету">
+<!ENTITY identitiesListDefault.accesskey "д">
 <!ENTITY identitiesListDelete.label "Өшіру">
 <!ENTITY identitiesListDelete.accesskey "ш">
 <!ENTITY identitiesListClose.label "Жабу">

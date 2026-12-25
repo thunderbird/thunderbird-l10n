@@ -12,5 +12,5 @@
 <!ENTITY server.label "Тіркелгі:">
 <!ENTITY server.accesskey "Т">
 <!ENTITY subscribedHeader.label "Жазылу">
-<!ENTITY namefield.label "Құрамында келесі бар нәрселерді көрсету:">
+<!ENTITY namefield.label "Құрамында мына мәтін бар элементтерді көрсету:">
 <!ENTITY namefield.accesskey "с">

@@ -3,6 +3,6 @@
    - file, You can obtain one at http://mozilla.org/MPL/2.0/. -->
 
 <!-- LOCALIZATION NOTE sendProgress.dtd Main UI for Send Message Progress Dialog -->
-<!ENTITY sendDialog.title "Хабарламаны өңдеу">
+<!ENTITY sendDialog.title "Хабарлама өңделуде">
 <!ENTITY status.label "Қалып-күйі:">
 <!ENTITY progress.label "Барысы:">

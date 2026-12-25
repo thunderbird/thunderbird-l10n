@@ -2,40 +2,40 @@
    - License, v. 2.0. If a copy of the MPL was not distributed with this
    - file, You can obtain one at http://mozilla.org/MPL/2.0/. -->
 
-<!ENTITY doNotDownloadPop3Movemail.label "Диск орнын үнемдеу үшін, келесіні жүктемеу:">
-<!ENTITY doNotDownloadNntp.label "Диск орнын үнемдеу үшін, желіден тыс режимі үшін келесіні жүктемеу:">
-<!ENTITY doNotDownloadImap.label "Диск орнын үнемдеу мақсатында, серверден хабарламаларды жүктеп алу және желіден тыс режимі үшін жергілікті көшірмелерді ұстау мерзімі немесе өлшемі бойынша шектеуге болады.">
-<!ENTITY allFoldersOffline2.label "Бұл компьютерде бұл тіркелгі үшін барлық бумаларда хабарламаларды сақтау">
+<!ENTITY doNotDownloadPop3Movemail.label "Дискідегі орынды үнемдеу үшін мыналарды жүктеп алмау:">
+<!ENTITY doNotDownloadNntp.label "Дискідегі орынды үнемдеу үшін офлайн қолдануға мыналарды жүктеп алмау:">
+<!ENTITY doNotDownloadImap.label "Дискідегі орынды үнемдеу үшін серверден жүктелетін және офлайн қолдануға жергілікті сақталатын хабарламаларды мерзімі не көлемі бойынша шектеуге болады.">
+<!ENTITY allFoldersOffline2.label "Осы тіркелгінің барлық бумасындағы хабарламаларды осы компьютерде сақтау">
 <!ENTITY allFoldersOffline2.accesskey "с">
-<!ENTITY allFoldersOfflineNote.label "Ескерту: Бұны өзгерту бұл тіркелдегі барлық бумаларға әсер етеді. Жеке-жеке бумаларды баптау үшін, Кеңейтілген… батырмасын басыңыз.">
-<!ENTITY offlineNotDownload.label "Келесіден үлкенірек хабарламалар">
+<!ENTITY allFoldersOfflineNote.label "Өзгеріс осы тіркелгінің барлық бумасына қолданылады. Бумаларды жеке баптау үшін «Кеңейтілген…» батырмасын басыңыз.">
+<!ENTITY offlineNotDownload.label "Көлемі мынадан үлкен хабарламалар">
 <!ENTITY offlineNotDownload.accesskey "м">
-<!ENTITY autosyncNotDownload.label "Келесіден үлкен хабарламаларды жүктемеу">
+<!ENTITY autosyncNotDownload.label "Көлемі мынадан үлкен хабарламаларды жүктеп алмау">
 <!ENTITY autosyncNotDownload.accesskey "м">
 <!ENTITY kb.label "КБ">
-<!ENTITY daysOld.label "күннен ескі">
+<!ENTITY daysOld.label "күннен бұрынғы">
 <!ENTITY nntpNotDownloadRead.label "Оқылған хабарламалар">
 <!ENTITY nntpNotDownloadRead.accesskey "ы">
-<!ENTITY nntpDownloadMsg.label "Хабарламалар келесіден үлкенірек">
+<!ENTITY nntpDownloadMsg.label "Мына мерзімнен бұрынғы хабарламалар">
 <!ENTITY nntpDownloadMsg.accesskey "а">
-<!ENTITY offlineSelectNntp.label "Желіден тыс қолдану үшін жаңалықтар топтарын таңдау…">
+<!ENTITY offlineSelectNntp.label "Офлайн қолданылатын жаңалықтар топтарын таңдау…">
 <!ENTITY offlineSelectNntp.accesskey "т">
-<!ENTITY offlineImapAdvancedOffline.label "Қосымша…">
-<!ENTITY offlineImapAdvancedOffline.accesskey "о">
-<!ENTITY syncGroupTitle.label "Хабарламаны синхрондау">
+<!ENTITY offlineImapAdvancedOffline.label "Кеңейтілген…">
+<!ENTITY offlineImapAdvancedOffline.accesskey "к">
+<!ENTITY syncGroupTitle.label "Хабарламаларды синхрондау">
 <!ENTITY diskspaceGroupTitle.label "Дискідегі орын">
 <!-- LOCALIZATION NOTE: (ageAutosyncBefore.label, ageAutosyncMiddle.label, ageAutosyncAfter.label):
   The entities ageAutosyncBefore.label, ageAutosyncMiddle.label, and ageAutosyncAfter.label appear
   on a single line within the scope of useAutosync.ByAge as follows:
 
   &ageAutosyncBefore.label [textbox for autosync value] &ageAutosyncMiddle.label; [dropdown for autosync interval] &ageAutosyncAfter.label; -->
-<!ENTITY allAutosync.label "Жасына қарамай, барлық хабарламаларды жергілікті қоймаға синхрондау">
+<!ENTITY allAutosync.label "Күніне қарамастан, барлық хабарламаны жергілікті синхрондау">
 <!ENTITY allAutosync.accesskey "х">
-<!ENTITY ageAutosyncBefore.label "Тек соңғыларын синхрондау">
-<!ENTITY ageAutosync.accesskey "я">
+<!ENTITY ageAutosyncBefore.label "Соңғы">
+<!ENTITY ageAutosync.accesskey "с">
 <!ENTITY ageAutosyncMiddle.label "">
-<!ENTITY dayAgeInterval.label "Күн">
-<!ENTITY weekAgeInterval.label "Апта">
-<!ENTITY monthAgeInterval.label "Айлар">
-<!ENTITY yearAgeInterval.label "Жылдар">
-<!ENTITY ageAutosyncAfter.label "">
+<!ENTITY dayAgeInterval.label "күн">
+<!ENTITY weekAgeInterval.label "апта">
+<!ENTITY monthAgeInterval.label "ай">
+<!ENTITY yearAgeInterval.label "жыл">
+<!ENTITY ageAutosyncAfter.label "ішіндегі хабарламаларды синхрондау">

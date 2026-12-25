@@ -2,11 +2,11 @@
    - License, v. 2.0. If a copy of the MPL was not distributed with this
    - file, You can obtain one at http://mozilla.org/MPL/2.0/. -->
 
-<!ENTITY windowTitle.label "Тіркелгілер шебері">
+<!ENTITY windowTitle.label "Тіркелгіні баптау шебері">
 <!ENTITY identityTitle.label "Жеке мәліметтер">
-<!ENTITY identityDesc.label "Әр тіркелгінің жеке мәліметтері бар, ол арқылы басқа адамдар сіздің хабарламаларыңызда алған кезде сізді таниды.">
+<!ENTITY identityDesc.label "Әр тіркелгінің жеке мәліметтері бар. Хабарламаларыңызды алған адамдар сізді сол мәліметтер арқылы таниды.">
 <!-- LOCALIZATION NOTE (fullnameDesc.label) : do not translate two of "&quot;" in below line -->
-<!ENTITY fullnameDesc.label "Шығыс хабарламарыңыздың &quot;Кімнен&quot; өрісінде көрсеткіңіз келетін атыңызды енгізіңіз">
+<!ENTITY fullnameDesc.label "Жіберілетін хабарламалардың &quot;Кімнен&quot; өрісінде көрсетілетін атыңызды енгізіңіз">
 <!-- LOCALIZATION NOTE (fullnameExample.label) : use following directions for below line
   1, do not translate two of "&quot;"
   2, Use localized full name instead of "John Smith" -->
@@ -15,11 +15,11 @@
 <!ENTITY fullnameLabel.accesskey "ы">
 <!ENTITY emailLabel.label "Эл. пошта адресі:">
 <!ENTITY emailLabel.accesskey "Э">
-<!ENTITY incomingTitle.label "Кіріс сервер ақпараты">
+<!ENTITY incomingTitle.label "Кіріс пошта сервері туралы ақпарат">
 <!ENTITY incomingUsername.label "Пайдаланушы аты:">
 <!-- LOCALIZATION NOTE (newsServerNameDesc.label) : Do not translate "NNTP" or the "&quot;" entities in below line -->
-<!ENTITY newsServerNameDesc.label "Жаңалық топтар сервері (NNTP) атын көрсетіңіз (мысалы, &quot;news.example.net&quot;).">
-<!ENTITY newsServerLabel.label "Жаңалық топтар сервері:">
+<!ENTITY newsServerNameDesc.label "Жаңалықтар серверінің (NNTP) атауын енгізіңіз (мысалы, &quot;news.example.net&quot;).">
+<!ENTITY newsServerLabel.label "Жаңалықтар тобының сервері:">
 <!ENTITY newsServerLabel.accesskey "с">
 <!ENTITY accnameTitle.label "Тіркелгі атауы">
 <!-- LOCALIZATION NOTE (accnameDesc.label) : do not translate any "&quot;" in below line -->
@@ -29,6 +29,6 @@
 <!-- Entities for Done (Congratulations) page -->
 <!ENTITY completionTitle.label "Құттықтаймыз!">
 <!ENTITY completionText.label "Төмендегі ақпараттың дұрыстығын растаңыз.">
-<!ENTITY newsServerNamePrefix.label "Жаңалықтар серверінің аты (NNTP):">
-<!ENTITY clickFinish.label "Бұл баптауларды сақтап, тіркелгілер шеберін жабу үшін, Аяқтау батырмасын басыңыз.">
-<!ENTITY clickFinish.labelMac "Бұл баптауларды сақтап, тіркелгілер шеберін жабу үшін, Дайын батырмасын басыңыз.">
+<!ENTITY newsServerNamePrefix.label "Жаңалықтар серверінің атауы (NNTP):">
+<!ENTITY clickFinish.label "Баптауларды сақтап, тіркелгіні баптау шеберін жабу үшін «Аяқтау» батырмасын басыңыз.">
+<!ENTITY clickFinish.labelMac "Баптауларды сақтап, тіркелгіні баптау шеберін жабу үшін «Дайын» батырмасын басыңыз.">

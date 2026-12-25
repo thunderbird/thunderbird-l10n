@@ -4,14 +4,14 @@
 
 <!-- LOCALIZATION NOTE msgCompSecurityInfo.dtd UI for viewing security status when composing a message -->
 <!ENTITY title.label "Хабарлама қауіпсіздігі">
-<!ENTITY subject.plaintextWarning "Есіңізде болсын: Эл. пошта хатының тақырып өрісі ешқашан шифрленбейді.">
-<!ENTITY status.heading "Хабарламаңыздың құрамасы келесідей жіберіледі:">
+<!ENTITY subject.plaintextWarning "Эл. пошта хабарламаларының тақырыптары шифрленбейтінін ескеріңіз.">
+<!ENTITY status.heading "Хабарлама мазмұны мына түрде жіберіледі:">
 <!ENTITY status.signed "Цифрлық қолтаңба қойылған:">
 <!ENTITY status.encrypted "Шифрленген:">
 <!ENTITY status.certificates "Сертификаттар:">
 <!ENTITY view.label "Қарау">
 <!ENTITY view.accesskey "а">
 <!ENTITY tree.recipient "Алушы">
-<!ENTITY tree.status "Күйі">
+<!ENTITY tree.status "Қалып-күйі">
 <!ENTITY tree.issuedDate "Шығарылған">
 <!ENTITY tree.expiresDate "Мерзімі аяқталады">

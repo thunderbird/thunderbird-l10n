@@ -1,7 +1,7 @@
 <!-- This Source Code Form is subject to the terms of the Mozilla Public
    - License, v. 2.0. If a copy of the MPL was not distributed with this
    - file, You can obtain one at http://mozilla.org/MPL/2.0/. -->
-<!ENTITY options.title "Әзірлеуші құралдары баптаулары">
-<!ENTITY options.status.label "Күйі:">
+<!ENTITY options.title "Әзірлеуші құралдарының баптаулары">
+<!ENTITY options.status.label "Қалып-күйі:">
 <!ENTITY options.port.label "Порт:">
-<!ENTITY options.forcelocal.label "Басқа компьютерлерден қосылуды рұқсат ету">
+<!ENTITY options.forcelocal.label "Басқа компьютерлерден қосылуға рұқсат беру">

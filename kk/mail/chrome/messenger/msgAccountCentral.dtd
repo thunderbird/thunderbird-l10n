@@ -5,15 +5,15 @@
 <!ENTITY readMsgsLink.label "Хабарламаларды оқу">
 <!ENTITY composeMsgLink.label "Жаңа хабарламаны жазу">
 <!ENTITY newsSectionHdr.label "Жаңалықтар топтары">
-<!ENTITY subscribeNewsLink.label "Жаңалықтар топтарына жазылуларды басқару">
+<!ENTITY subscribeNewsLink.label "Жаңалықтар топтарының жазылымдарын басқару">
 <!ENTITY feedsSectionHdr.label "Жаңалықтар таспалары">
-<!ENTITY subscribeFeeds.label "Жазылуларды басқару">
+<!ENTITY subscribeFeeds.label "Жазылымдарды басқару">
 <!ENTITY chat.label "Чат">
 <!ENTITY accountsSectionHdr.label "Тіркелгілер">
-<!ENTITY subscribeImapFolders.label "Бумаларға жазылуларды басқару">
-<!ENTITY settingsLink.label "Бұл тіркелгі үшін баптауларды қарау">
+<!ENTITY subscribeImapFolders.label "Бума жазылымдарын басқару">
+<!ENTITY settingsLink.label "Бұл тіркелгінің баптауларын қарау">
 <!ENTITY setupNewAcct.label "Тіркелгіні баптау:">
-<!ENTITY advFeaturesSectionHdr.label "Кеңейтілген мүмкіндіктері">
+<!ENTITY advFeaturesSectionHdr.label "Кеңейтілген мүмкіндіктер">
 <!ENTITY searchMsgsLink.label "Хабарламаларды іздеу">
 <!ENTITY filtersLink.label "Хабарламалар сүзгілерін басқару">
-<!ENTITY offlineLink.label "Желіден тыс режимінің баптаулары">
+<!ENTITY offlineLink.label "Желіден тыс режим баптаулары">

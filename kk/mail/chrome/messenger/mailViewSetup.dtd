@@ -6,4 +6,4 @@
 <!ENTITY mailViewSetupTitle.label "Хабарламалар көрінісін баптау">
 <!ENTITY mailViewHeading.label "Хабарламалар көрінісінің атауы:">
 <!ENTITY mailViewHeading.accesskey "а">
-<!ENTITY searchTermCaption.label "Бұл көрініс таңдалған кезде, тек келесі хабарламаларды көрсету:">
+<!ENTITY searchTermCaption.label "Бұл көрініс таңдалғанда, мына шарттарға сәйкес келетін хабарламаларды ғана көрсету:">

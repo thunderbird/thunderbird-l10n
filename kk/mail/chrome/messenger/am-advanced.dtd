@@ -5,16 +5,16 @@
 <!-- extracted from am-advanced.xhtml -->
 <!ENTITY smtpListAdd.label "Қосу…">
 <!ENTITY smtpListAdd.accesskey "о">
-<!ENTITY smtpListEdit.label "Өзгерту…">
-<!ENTITY smtpListEdit.accesskey "Ө">
+<!ENTITY smtpListEdit.label "Түзету…">
+<!ENTITY smtpListEdit.accesskey "т">
 <!ENTITY smtpListDelete.label "Өшіру">
 <!ENTITY smtpListDelete.accesskey "ш">
-<!ENTITY smtpListSetDefault.label "Негізгі қылу">
-<!ENTITY smtpListSetDefault.accesskey "Н">
+<!ENTITY smtpListSetDefault.label "Әдепкі ету">
+<!ENTITY smtpListSetDefault.accesskey "д">
 <!ENTITY serverDetails.label "Таңдалған сервердің ақпараты:">
-<!ENTITY serverDescription.label "Анықтамасы: ">
+<!ENTITY serverDescription.label "Сипаттамасы:">
 <!ENTITY serverName.label "Сервердің атауы: ">
 <!ENTITY serverPort.label "Порт: ">
 <!ENTITY userName.label "Пайдаланушы аты: ">
-<!ENTITY connectionSecurity.label "Байланыс қауіпсіздігі: ">
+<!ENTITY connectionSecurity.label "Қосылым қауіпсіздігі:">
 <!ENTITY authMethod.label "Аутентификация тәсілі: ">

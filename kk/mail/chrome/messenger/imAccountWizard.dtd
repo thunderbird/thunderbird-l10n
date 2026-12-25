@@ -1,26 +1,26 @@
 <!-- This Source Code Form is subject to the terms of the Mozilla Public
    - License, v. 2.0. If a copy of the MPL was not distributed with this
    - file, You can obtain one at http://mozilla.org/MPL/2.0/. -->
-<!ENTITY windowTitle.label "Чат тіркелгілер шебері">
+<!ENTITY windowTitle.label "Чат тіркелгісін баптау шебері">
 <!ENTITY accountProtocolTitle.label "Чат желісі">
 <!ENTITY accountProtocolInfo.label "Чат тіркелгіңіздің желісін таңдаңыз.">
 <!ENTITY accountProtocolField.label "Желі:">
-<!ENTITY accountProtocolGetMore.label "Көбірек алу…">
+<!ENTITY accountProtocolGetMore.label "Тағы желілерді алу…">
 <!ENTITY accountUsernameTitle.label "Пайдаланушы аты">
-<!ENTITY accountUsernameDuplicate.label "Бұл тіркелгі бапталған болып тұр!">
+<!ENTITY accountUsernameDuplicate.label "Бұл тіркелгі бұрыннан бапталған!">
 <!ENTITY accountPasswordTitle.label "Пароль">
 <!ENTITY accountPasswordInfo.label "Төменде пароліңізді енгізіңіз.">
 <!ENTITY accountPasswordField.label "Пароль:">
-<!ENTITY accountPasswordManager.label "Осында енгізілген пароль парольдер басқарушысында сақталатын болады. Бұл тіркелгі әр рет байланысқан кезде парольді сұрау сұхбатын көргіңіз келсе, бұл өрісті бол қалдырыңыз.">
-<!ENTITY accountAdvancedTitle.label "Қосымша баптаулары">
+<!ENTITY accountPasswordManager.label "Мұнда енгізілген пароль парольдер басқарушысында сақталады. Тіркелгі әр қосылған сайын пароль сұралсын десеңіз, өрісті бос қалдырыңыз.">
+<!ENTITY accountAdvancedTitle.label "Кеңейтілген баптаулар">
 <!ENTITY accountAdvancedInfo.label "Қаласаңыз, бұл қадамды аттап кете аласыз.">
 <!ENTITY accountAdvanced.newMailNotification.label "Жаңа хат туралы хабарлау">
 <!ENTITY accountAliasGroupbox.caption "Жергілікті бүркеншік ат">
-<!ENTITY accountAliasField.label "Бүркеншік:">
-<!ENTITY accountAliasInfo.label "Бұл тек сіздің сөйлесулерде көрінеді, қашықтағы контакттар оны көрмейді.">
+<!ENTITY accountAliasField.label "Бүркеншік ат:">
+<!ENTITY accountAliasInfo.label "Бұл атты сөйлесулерде өзіңіз ғана көресіз. Ол басқа контактілерге көрсетілмейді.">
 <!ENTITY accountProxySettings.caption "Прокси баптаулары">
 <!ENTITY accountProxySettings.change.label "Өзгерту…">
 <!ENTITY accountProxySettings.change.accessKey "з">
 <!ENTITY accountSummaryTitle.label "Қорытынды">
-<!ENTITY accountSummaryInfo.label "Сіз енгізген жинақы ақпарат төменде көрсетілген. Тіркелгіні жасау алдында оны тексеріңіз.">
-<!ENTITY accountSummary.connectNow.label "Бұл тіркелгіні қазір байланыстыру.">
+<!ENTITY accountSummaryInfo.label "Енгізген мәліметтеріңіздің қорытындысы төменде көрсетілген. Тіркелгіні жасамас бұрын оны тексеріңіз.">
+<!ENTITY accountSummary.connectNow.label "Бұл тіркелгіні қазір қосу.">

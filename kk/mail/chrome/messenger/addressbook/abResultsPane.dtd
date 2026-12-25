@@ -7,18 +7,18 @@
 <!ENTITY GeneratedName.accesskey "а">
 <!ENTITY PrimaryEmail.label "Эл. пошта">
 <!ENTITY PrimaryEmail.accesskey "э">
-<!ENTITY Company.label "Мекеме">
-<!ENTITY Company.accesskey "е">
-<!ENTITY NickName.label "Ник аты">
-<!ENTITY NickName.accesskey "и">
+<!ENTITY Company.label "Ұйым">
+<!ENTITY Company.accesskey "й">
+<!ENTITY NickName.label "Бүркеншік аты">
+<!ENTITY NickName.accesskey "б">
 <!ENTITY SecondEmail.label "Қосымша эл. пошта">
 <!ENTITY SecondEmail.accesskey "л">
 <!ENTITY Department.label "Бөлім">
 <!ENTITY Department.accesskey "м">
 <!ENTITY JobTitle.label "Лауазымы">
 <!ENTITY JobTitle.accesskey "а">
-<!ENTITY CellularNumber.label "Мобильді">
-<!ENTITY CellularNumber.accesskey "М">
+<!ENTITY CellularNumber.label "Ұялы телефон">
+<!ENTITY CellularNumber.accesskey "т">
 <!ENTITY PagerNumber.label "Пейджер">
 <!ENTITY PagerNumber.accesskey "П">
 <!ENTITY FaxNumber.label "Факс">

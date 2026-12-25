@@ -7,9 +7,9 @@
      cmd.showMac.accesskey):
      The show and showMac commands are never shown together, thus they can share
      the same access key (though the two access keys can also be different). -->
-<!ENTITY cmd.show.label "Орналасқан бумасын ашу">
+<!ENTITY cmd.show.label "Файл орналасқан буманы ашу">
 <!ENTITY cmd.show.accesskey "б">
-<!ENTITY cmd.showMac.label "Finder ішінен көрсету">
+<!ENTITY cmd.showMac.label "Finder ішінде көрсету">
 <!ENTITY cmd.showMac.accesskey "ш">
 <!ENTITY cmd.open.label "Ашу">
 <!ENTITY cmd.open.accesskey "А">
@@ -17,6 +17,6 @@
 <!ENTITY cmd.removeFromHistory.accesskey "ш">
 <!ENTITY cmd.clearList.label "Тізімді тазарту">
 <!ENTITY cmd.clearList.accesskey "м">
-<!ENTITY cmd.clearList.tooltip "Жүріп жатқан жүктемелерден басқа сақталған файлдар тізімінен барлығын тазарту.">
+<!ENTITY cmd.clearList.tooltip "Жүктеліп жатқан файлдардан басқа барлық элементті сақталған файлдар тізімінен өшіру.">
 <!ENTITY cmd.searchDownloads.label "Іздеу…">
 <!ENTITY cmd.searchDownloads.key "з">

@@ -6,9 +6,9 @@
 <!ENTITY status.label "Хабарлама қауіпсіздігі">
 <!ENTITY signatureCert.label "Қолтаңба сертификатын қарау">
 <!ENTITY encryptionCert.label "Шифрлеу сертификатын қарау">
-<!ENTITY signer.name "Қолтаңбаны қойған:">
-<!ENTITY recipient.name "Кім үшін шифрленген:">
+<!ENTITY signer.name "Қол қойған:">
+<!ENTITY recipient.name "Шифрленген хабарламаның алушысы:">
 <!ENTITY email.address "Эл. пошта адресі:">
-<!ENTITY issuer.name "Сертификатты шығарған:">
+<!ENTITY issuer.name "Сертификатты шығарған ұйым:">
 <!-- LOCALIZATION NOTE(SMIME.label): This a name for a technical standard. You should not translate it, but if applicable, you may write it using localized characters. -->
 <!ENTITY SMIME.label "S/MIME">

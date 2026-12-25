@@ -5,7 +5,7 @@
 <!-- Window title -->
 <!ENTITY windowTitle.label "Емлені тексеру">
 <!ENTITY misspelledWord.label "Қате жазылған сөз:">
-<!ENTITY wordEditField.label "Немен алмастыру:">
+<!ENTITY wordEditField.label "Немен ауыстыру:">
 <!ENTITY wordEditField.accessKey "е">
 <!ENTITY checkwordButton.label "Сөзді тексеру">
 <!ENTITY checkwordButton.accessKey "к">
@@ -15,14 +15,14 @@
 <!ENTITY ignoreButton.accessKey "Е">
 <!ENTITY ignoreAllButton.label "Барлығын елемеу">
 <!ENTITY ignoreAllButton.accessKey "м">
-<!ENTITY replaceButton.label "Алмастыру">
+<!ENTITY replaceButton.label "Ауыстыру">
 <!ENTITY replaceButton.accessKey "А">
-<!ENTITY replaceAllButton.label "Барлығын алмастыру">
+<!ENTITY replaceAllButton.label "Барлығын ауыстыру">
 <!ENTITY replaceAllButton.accessKey "а">
 <!ENTITY stopButton.label "Тоқтату">
 <!ENTITY stopButton.accessKey "о">
 <!ENTITY userDictionary.label "Жеке сөздік:">
-<!ENTITY moreDictionaries.label "Көбірек сөздіктерді жүктеп алу…">
+<!ENTITY moreDictionaries.label "Қосымша сөздіктерді жүктеп алу…">
 <!ENTITY addToUserDictionaryButton.label "Сөзді қосу">
 <!ENTITY addToUserDictionaryButton.accessKey "о">
 <!ENTITY editUserDictionaryButton.label "Түзету…">
@@ -33,5 +33,5 @@
 <!ENTITY closeButton.accessKey "Ж">
 <!ENTITY sendButton.label "Жіберу">
 <!ENTITY sendButton.accessKey "Ж">
-<!ENTITY languagePopup.label "Тілі:">
+<!ENTITY languagePopup.label "Тіл:">
 <!ENTITY languagePopup.accessKey "Т">

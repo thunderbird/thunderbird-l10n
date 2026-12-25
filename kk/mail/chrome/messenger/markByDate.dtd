@@ -1,8 +1,8 @@
 <!-- This Source Code Form is subject to the terms of the Mozilla Public
    - License, v. 2.0. If a copy of the MPL was not distributed with this
    - file, You can obtain one at http://mozilla.org/MPL/2.0/. -->
-<!ENTITY messageMarkByDate.label "Күні бойынша хабарламаларды оқылған етіп белгілеу">
-<!ENTITY markByDateLower.label "Оқылған ретінде келесі күннен бастап хабарламаларды белгілеу:">
+<!ENTITY messageMarkByDate.label "Хабарламаларды күні бойынша оқылды деп белгілеу">
+<!ENTITY markByDateLower.label "Мына күннен бастап хабарламаларды оқылды деп белгілеу:">
 <!ENTITY markByDateLower.accesskey "с">
 <!ENTITY markByDateUpper.label "Дейін:">
 <!ENTITY markByDateUpper.accesskey "Д">

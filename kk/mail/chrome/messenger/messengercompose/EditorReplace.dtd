@@ -3,24 +3,24 @@
    - file, You can obtain one at http://mozilla.org/MPL/2.0/. -->
 
 <!-- extracted from EdReplace.xhtml -->
-<!ENTITY replaceDialog.title "Табу және алмастыру">
-<!ENTITY findField.label "Мәтінді табу:">
+<!ENTITY replaceDialog.title "Іздеу және ауыстыру">
+<!ENTITY findField.label "Ізделетін мәтін:">
 <!ENTITY findField.accesskey "т">
-<!ENTITY replaceField.label "Немен алмастыру:">
+<!ENTITY replaceField.label "Немен ауыстыру:">
 <!ENTITY replaceField.accesskey "е">
-<!ENTITY caseSensitiveCheckbox.label "Регистрді сәйкестеу">
+<!ENTITY caseSensitiveCheckbox.label "Бас және кіші әріптерді ескеру">
 <!ENTITY caseSensitiveCheckbox.accesskey "к">
-<!ENTITY wrapCheckbox.label "Парақтың басынан">
-<!ENTITY wrapCheckbox.accesskey "П">
+<!ENTITY wrapCheckbox.label "Соңына жеткенде басынан жалғастыру">
+<!ENTITY wrapCheckbox.accesskey "с">
 <!ENTITY backwardsCheckbox.label "Кері бағытта іздеу">
 <!ENTITY backwardsCheckbox.accesskey "б">
-<!ENTITY findNextButton.label "Келесіні табу">
+<!ENTITY findNextButton.label "Келесіні іздеу">
 <!ENTITY findNextButton.accesskey "К">
-<!ENTITY replaceButton.label "Алмастыру">
+<!ENTITY replaceButton.label "Ауыстыру">
 <!ENTITY replaceButton.accesskey "А">
-<!ENTITY replaceAndFindButton.label "Алмастыру және табу">
+<!ENTITY replaceAndFindButton.label "Ауыстыру және іздеу">
 <!ENTITY replaceAndFindButton.accesskey "н">
-<!ENTITY replaceAllButton.label "Барлығын алмастыру">
+<!ENTITY replaceAllButton.label "Барлығын ауыстыру">
 <!ENTITY replaceAllButton.accesskey "а">
 <!ENTITY closeButton.label "Жабу">
 <!ENTITY closeButton.accesskey "Ж">
