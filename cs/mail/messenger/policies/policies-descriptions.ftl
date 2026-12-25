@@ -27,6 +27,7 @@ policy-BlockAboutProfiles = Zablokování přístupu do správce profilů (about
 policy-BlockAboutSupport = Zablokování přístupu na stránku s technickými informacemi (about:support).
 policy-CaptivePortal = Povolení nebo zakázání podpory captive portálů.
 policy-CertificatesDescription = Přidat certifikáty nebo použít vestavěné certifikáty.
+policy-CompressionDictionaryTransportEnabled = Povolí nebo zakáže kompresní slovníky protokolu HTTP.
 policy-Cookies = Pravidla pro ukládání nebo blokování cookies.
 policy-DisableBuiltinPDFViewer =
     { -brand-short-name.gender ->
@@ -76,6 +77,9 @@ policy-DownloadDirectory = Nastavení a uzamčení nastavení adresáře pro sta
 policy-EnableTrackingProtection = Zapnutí nebo vypnutí blokování obsahu a případně jeho uzamčení.
 # “lock” means that the user won’t be able to change this setting
 policy-EncryptedMediaExtensions = Zapnutí nebo vypnutí Encrypted Media Extensions a případně uzamčení tohoto nastavení.
+policy-ExtensionInstallAllowlist = ID rozšíření, na která se nevztahuje blokování všech instalací pomocí „*“ v seznamu blokovaných rozšíření.
+policy-ExtensionInstallBlocklist = ID rozšíření, jejichž instalace není povolena. Pomocí „*“ zablokujete všechna rozšíření.
+policy-ExtensionInstallForcelist = ID rozšíření, které se instalují automaticky a nelze je zakázat ani odebrat.
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.
