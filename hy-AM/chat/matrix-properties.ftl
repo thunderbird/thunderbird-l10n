@@ -124,12 +124,15 @@ message-accepted-invite = { $user }-ն ընդունել է հրավերը:
 message-invited = { $user }-ը հրավիրել է { $userWhoGotInvited }-ին:
 #    $user is the name of the user who has joined the room.
 message-joined = { $user } օգտատերը միացել է սենյակին։
+#    $user is the name of the user who has rejected the invitation.
+message-rejected-invite = { $user } օգտատերը մերժել է հրավերը։
 #    $user is the name of the user who has left the room.
 message-left = { $user }-ը լքել է սենյակը։
 #    $user is the name of the user who has removed the room name.
 message-room-name-remove = { $user }-ը հեռացրեց սենյակի անունը:
 #    $user is the name of the user who has made future room history visible to anyone.
 message-history-anyone = { $user }-ը ապագա սենյակի պատմությունը տեսանելի դարձրեց բոլորի համար։
+message-space-not-supported = Այս սենյակը տարածք է, որը չի աջակցվում։
 message-verification-done = Նույնականացումը ավարտվեց:
 message-decrypting = Վերծանում…
 message-redacted = Հաղորդագրությունը խմբագրվել է։

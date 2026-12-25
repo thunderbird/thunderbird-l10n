@@ -514,6 +514,11 @@ folder-pane-context-mark-folder-read =
            *[other] Նշել թղթապանակները որպես կարդացված
         }
     .accesskey = Ն
+# Note: We also use the R accesskey for the Rename label but both can't be
+# visible at the same time, so it's safe.
+folder-pane-context-reset-sort =
+    .label = Վերականգնել թղթապանակների կարգը
+    .accesskey = Վ
 # Variables:
 # $count (Number) - One or more than one folder selected for compacting
 folder-pane-context-compact =
