@@ -5,28 +5,28 @@
 
 ## Strings used by attachment actions: saving, opening, detaching and deleting.
 
-attachment-save-dialog-title = Салынымды сақтау
-attachment-save-all-dialog-title = Барлық салынымдарды сақтау
-attachment-detach-dialog-title = Салынымды бөліп жіберу
-attachment-detach-all-dialog-title = Барлық салынымдарды бөліп жіберу
-attachment-save-failed = Салынымды сақтау мүмкін емес. Файл атын тексеріп, кейінірек қайталап көріңіз.
+attachment-save-dialog-title = Тіркемені сақтау
+attachment-save-all-dialog-title = Барлық тіркемелерді сақтау
+attachment-detach-dialog-title = Тіркемені ажырату
+attachment-detach-all-dialog-title = Барлық тіркемені ажырату
+attachment-save-failed = Тіркемені сақтау мүмкін емес. Файл атын тексеріп, кейінірек қайталап көріңіз.
 # Variables:
 #   $filename (String) - Name of the file that already exists.
-attachment-file-exists = { $filename } бар болып тұр. Оны алмастыру керек пе?
+attachment-file-exists = «{ $filename }» файлы бұрыннан бар. Оны алмастыру керек пе?
 # Variables:
 #   $attachments (String) - Newline separated list of attachment names.
 attachment-delete-confirm =
-    Келесі салынымдар бұл хабарламадан толығымен өшірілетін болады:
+    Мына тіркемелер хабарламадан біржола өшіріледі:
     { $attachments }
-    Бұл әрекетті болдырмау мүмкін емес болады. Жалғастыру керек пе?
+    Бұл әрекетті болдырмау мүмкін емес. Жалғастыру керек пе?
 # Variables:
 #   $attachments (String) - Newline separated list of attachment names.
 attachment-detach-confirm =
-    Келесі салынымдар сақталды, және бұл хабарламадан толығымен өшірілетін болады:
+    Мына тіркемелер сақталды және енді хабарламадан біржола өшіріледі:
     { $attachments }
-    Бұл әрекетті болдырмау мүмкін емес болады. Жалғастыру керек пе?
+    Бұл әрекетті болдырмау мүмкін емес. Жалғастыру керек пе?
 attachment-empty =
-    Бұл салыным бос сияқты.
-    Оны жіберген адаммен бірге тексеріңіз.
-    Компания файрволдары немесе антивирустары салынымдарды жиі жояды.
-attachment-external-not-found = Бұл бөлінген файл немесе салынған сілтеме табылмады немесе бұл жерде енді қолжетімсіз.
+    Бұл тіркеме бос сияқты.
+    Оны жіберген адамнан сұраңыз.
+    Компанияның желілік экрандары мен антивирустары тіркемелерді жиі өшіріп тастайды.
+attachment-external-not-found = Ажыратылған файл немесе тіркелген сілтеме бұл жерде табылмады не енді қолжетімсіз.

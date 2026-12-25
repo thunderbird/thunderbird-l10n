@@ -6,7 +6,7 @@ smime-test-cert-button =
     .label = Тексеру
 configured-cert-not-found = Сертификатты табу мүмкін болмады.
 configured-cert-ok-enc = Сертификат сынақтан өтті және оны электрондық поштаны шифрлеу үшін пайдалануға болады.
-configured-cert-ok-sig = Сертификат сынақтан өтті және оны электрондық поштаға қол қою үшін пайдалануға болады.
+configured-cert-ok-sig = Сертификат сынақтан өтті және оны эл. хаттарға қолтаңба қою үшін пайдалануға болады.
 # $errorMsg A sentence that explains the error.
 # $errorCodeStr A human readable error code, e.g. SEC_ERROR_UNKNOWN_ISSUER
 configured-cert-failure-detail = Сертификатты тексеру келесі қатемен сәтсіз аяқталды: { $errorMsg } (Қате коды: { $errorCodeStr })
@@ -14,12 +14,12 @@ configured-cert-failure-detail = Сертификатты тексеру кел�
 configured-cert-failure = Сертификатты тексеру { $errorCode } қате кодымен сәтсіз аяқталды
 # Cryptographic details displayed in the message security popup
 smime-crypto-signature-algorithm = Қолтаңба алгоритмі:
-smime-crypto-digest-algorithm = Қолтаңба дайджест алгоритмі:
+smime-crypto-digest-algorithm = Қолтаңба хэшінің алгоритмі:
 smime-crypto-cipher = Шифрлеу алгоритмі:
 smime-crypto-key-encryption = Кілтті шифрлеу алгоритмі:
 # $algorithm - The encryption algorithm name (e.g. "AES-GCM")
 # $keySize - The key size in bits (e.g. "256")
-smime-crypto-cipher-with-key-size = { $algorithm } ({ $keySize }-бит)
+smime-crypto-cipher-with-key-size = { $algorithm } ({ $keySize } бит)
 smime-crypto-details-summary = Алгоритмдер
 # $errorMsg A sentence that explains the error.
 # $errorCodeStr A human readable error code, e.g. SEC_ERROR_UNKNOWN_ISSUER

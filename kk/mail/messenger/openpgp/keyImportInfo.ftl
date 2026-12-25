@@ -7,6 +7,6 @@ key-import-info-close =
     .accesskey = Ж
 import-info-dialog-title = Кілттер сәтті импортталды
 import-info-created = Жасалған
-import-info-fpr = Баспасы
+import-info-fpr = Кілт ізі
 import-info-details = Мәліметтерді қарау және кілтті қабылдауды басқару
 import-info-no-keys = Ешбір кілт импортталмаған.

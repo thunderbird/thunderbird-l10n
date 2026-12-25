@@ -5,7 +5,7 @@
 add-on-options-button =
     .title = Қосымшаның баптаулары
 add-on-search-alternative-button-label = Балама қосымшаны табу
-add-on-learn-more-and-search-alternative-button-label = Көбірек біліп, балама қосымшаны табыңыз
+add-on-learn-more-and-search-alternative-button-label = Көбірек білу және балама қосымша іздеу
 atn-addons-heading-search-input =
     .placeholder = addons.thunderbird.net сайтынан іздеу
 atn-addons-heading-search-button =

@@ -14,7 +14,7 @@ oauth-result-footer-text = Көмек керек пе? Қолдау қызмет
 ## Successful authentication
 
 oauth-success-title = Барлығы дайын
-oauth-success-subtitle = Сіздің тіркелгіңіз { -brand-short-name } ішіне қауіпсіз түрде қосылды.
+oauth-success-subtitle = Тіркелгіңіз { -brand-short-name } қолданбасына қауіпсіз қосылды.
 oauth-success-body = Бұл терезені жаба аласыз.
 
 ## Authentication error
@@ -25,6 +25,6 @@ oauth-error-subtitle = { -brand-short-name } осы баптаулармен к�
 # $linkStart (String) - Link prefix. Has to always be before $linkEnd. Has no visible content.
 # $linkEnd (String) - Link suffix. Has to always be after $linkStart. Has no visible content.
 oauth-error-body =
-    { -brand-short-name } ішіне оралып, тіркелгіңіздің конфигурация параметрлерін қарап шығыңыз және қайталап көріңіз.
+    { -brand-short-name } қолданбасына оралып, тіркелгіңіздің баптауларын тексеріңіз де, қайталап көріңіз.
     
-    Егер мәселе шешілмесе, көмек алу үшін { $linkStart }Тіркелгіге кіру мәселелерін шешу{ $linkEnd } бөлімін қараңыз.
+    Мәселе қайталанса, { $linkStart }Тіркелгіге кіру мәселелерін шешу{ $linkEnd } бөлімін қараңыз.

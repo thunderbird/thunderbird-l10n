@@ -3,9 +3,9 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 notifications-dialog-title = Жаңа пошта туралы хабарлауды баптау
-customize-alert-description = Ескерту хабарламасында қандай өрістерді қолдануды таңдау:
+customize-alert-description = Хабарландыруда көрсетілетін өрістерді таңдаңыз:
 preview-text-checkbox =
-    .label = Хабарламаның алдын-ала қарау мәтіні
+    .label = Хабарлама мәтінінің үзіндісі
     .accesskey = Х
 subject-checkbox =
     .label = Тақырыбы
@@ -22,7 +22,7 @@ enabled-actions-description = Хабарлама әрекеттері:
 ## to translate the whole sentence.
 
 open-time-label-before =
-    .value = Келесі үшін жаңа пошта ескертуін көрсету
+    .value = Жаңа пошта хабарландыруын көрсету ұзақтығы:
     .accesskey = ж
 open-time-label-after =
     .value = секунд

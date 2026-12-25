@@ -3,19 +3,19 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 archive-options-title = Архивтеу баптаулары
-archive-granularity-prefix-label = Хабарламаларды архивтеу кезінде, оларды қайда орналастыру:
+archive-granularity-prefix-label = Архивтелетін хабарламаларды мына жерге орналастыру:
 archive-flat =
     .label = Бір бума
     .accesskey = Б
 archive-yearly =
-    .label = Жыл сайынғы архивтеу бумалары
+    .label = Жылдар бойынша бөлінген архив бумалары
     .accesskey = Ж
 archive-monthly =
-    .label = Ай сайынғы архивтеу бумалары
+    .label = Айлар бойынша бөлінген архив бумалары
     .accesskey = А
 keep-folder-structure =
-    .label = Архивтелген хабарламалардың бар болып тұрған бумалар құрылысын сақтау
-    .accesskey = т
+    .label = Архивтелетін хабарламалардың бұрынғы бума құрылымын сақтау
+    .accesskey = қ
 recreate-inbox =
     .label = Кіріс бумасын қайта жасау
     .accesskey = й
@@ -25,4 +25,4 @@ archive-folder-name-label = Архивтер
 # This should match the default name for the "Inbox" folder.
 inbox-folder-name-label = Кіріс
 child-folder-name-label = Кіріс бумасының ішкі бумасы
-sibling-folder-name-label = Кіріс бумасының бауыры
+sibling-folder-name-label = «Кіріс» бумасымен бір деңгейдегі бума

@@ -66,15 +66,15 @@ gloda-indexed-folder =
 #   $count - number of seconds
 gloda-indexed-folder-status =
     { $count ->
-        [one] { $count } секунд қалды
-       *[other] { $count } секунд қалды
+        [one] { $count } секунд өтті
+       *[other] { $count } секунд өтті
     }
 # Display line of the live Activity Manager process shown while a WebExtension
 # is actively sending messages via messages.sendMessage(). The running count is
 # shown in the status line below.
 # Variables:
 #   $extensionName (String) - the extension's name
-extension-send-activity-live = «{ $extensionName }» кеңейтуі бақылаусыз хабарламаларды жіберіп жатыр.
+extension-send-activity-live = «{ $extensionName }» кеңейтуі хабарламаларды пайдаланушының қатысуынсыз жіберіп жатыр.
 # Status line shown under extension-send-activity-live, updated after every send.
 # Variables:
 #   $count (Number) - number of messages sent so far in this batch
@@ -91,8 +91,8 @@ extension-send-activity-progress =
 #   $count (Number) - number of messages sent in this batch
 extension-send-activity-event =
     { $count ->
-        [one] «{ $extensionName }» кеңейтуі бақылаусыз хабарлама жіберді
-       *[other] «{ $extensionName }» кеңейтуі бірнеше бақылаусыз хабарлама жіберді
+        [one] «{ $extensionName }» кеңейтуі пайдаланушының қатысуынсыз бір хабарлама жіберді
+       *[other] «{ $extensionName }» кеңейтуі пайдаланушының қатысуынсыз бірнеше хабарлама жіберді
     }
 # Status line shown under extension-send-activity-event.
 # Reports how many messages were sent by the extension and how long the

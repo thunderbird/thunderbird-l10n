@@ -8,13 +8,13 @@ export-page-title = Экспорттау
 ## Header
 
 import-start = Импорттау құралы
-import-start-title = Баптаулар немесе деректерді қолданбадан немесе файлдан импорттау.
-import-start-description = Импорттағыңыз келетін қайнар көзді таңдаңыз. Кейінірек сізден қандай деректерді импорттау керектігі сұралады.
+import-start-title = Баптауларды немесе деректерді қолданбадан не файлдан импорттау.
+import-start-description = Деректерді қайдан импорттайтыныңызды таңдаңыз. Одан кейін қандай деректерді импорттау керегін таңдайсыз.
 import-from-app = Қолданбадан импорттау
 import-file = Файлдан импорттау
 import-file-title = Мазмұнын импорттау үшін файлды таңдаңыз.
-import-file-description = Қор көшірмесі бұрын жасалған профильді, адрестік кітапша немесе күнтізбелерді импорттау үшін таңдаңыз.
-import-address-book-title = Адрес кітапша файлын импорттау
+import-file-description = Бұрын сақтық көшірмесі жасалған профильді, адрестік кітапшаларды немесе күнтізбелерді импорттау үшін осы нұсқаны таңдаңыз.
+import-address-book-title = Адрестік кітапша файлын импорттау
 import-calendar-title = Күнтізбе файлын импорттау
 export-profile = Экспорттау
 
@@ -32,42 +32,43 @@ app-name-thunderbird = Thunderbird
 app-name-seamonkey = SeaMonkey
 app-name-outlook = Outlook
 app-name-apple-mail = Apple Mail
-source-thunderbird = Басқа { app-name-thunderbird } орнатуынан импорттау
+source-thunderbird = Басқа орнатылған { app-name-thunderbird } қолданбасынан импорттау
 source-thunderbird-description = { app-name-thunderbird } профилінен баптаулар, сүзгілер, хабарламалар және басқа деректерді импорттау.
-source-seamonkey = { app-name-seamonkey } орнатуынан импорттау
+source-seamonkey = Орнатылған { app-name-seamonkey } қолданбасынан импорттау
 source-seamonkey-description = { app-name-seamonkey } профилінен баптаулар, сүзгілер, хабарламалар және басқа деректерді импорттау.
-source-outlook = { app-name-outlook } ішінен импорттау
-source-outlook-description = { app-name-outlook } ішінен тіркелгілер, адрестік кітапшалар және хабарламаларды импорттау.
-source-apple-mail = { app-name-apple-mail } ішінен импорттау
-source-apple-mail-description = { app-name-apple-mail } ішінен хабарламаларды импорттау.
+source-outlook = { app-name-outlook } қолданбасынан импорттау
+source-outlook-description = { app-name-outlook } қолданбасынан тіркелгілерді, адрестік кітапшаларды және хабарламаларды импорттау.
+source-apple-mail = { app-name-apple-mail } қолданбасынан импорттау
+source-apple-mail-description = { app-name-apple-mail } қолданбасынан хабарламаларды импорттау.
 source-file2 = Файлдан импорттау
-source-file-description = Адрестік кітапшалар, күнтізбелер немесе профильдің қор көшірмесін (ZIP файлын) импорттау үшін файлды таңдау.
+source-file-description = Адрестік кітапшаларды, күнтізбелерді немесе профильдің сақтық көшірмесін (ZIP файлын) импорттау үшін файл таңдаңыз.
 
 ## Import from file selections
 
-file-profile2 = Қор көшірмесінен профильді импорттау
-file-profile-description = Алдында қор көшірмесі жасалған Thunderbird профилін (.zip) таңдау
+file-profile2 = Сақтық көшірмеден профильді импорттау
+file-profile-description = Thunderbird профилінің бұрын жасалған сақтық көшірмесін (.zip) таңдаңыз
 file-calendar = Күнтізбелерді импорттау
-file-calendar-description = Экспортталған күнтізбелер немесе оқиғалары (.ics) бар файлды таңдаңыз.
-file-addressbook = Адрестік кітапшаларын импорттау
-file-addressbook-description = Экспортталған адрестік кітапшалары мен контактілері бар файлды таңдаңыз
+file-calendar-description = Экспортталған күнтізбелер не оқиғалар бар файлды (.ics) таңдаңыз
+file-addressbook = Адрестік кітапшаларды импорттау
+file-addressbook-description = Экспортталған адрестік кітапшалар мен контактілер бар файлды таңдаңыз
 
 ## Import from app profile steps
 
 from-app-thunderbird = { app-name-thunderbird } профилінен импорттау
 from-app-seamonkey = { app-name-seamonkey } профилінен импорттау
-from-app-outlook = { app-name-outlook } ішінен импорттау
-from-app-apple-mail = { app-name-apple-mail } ішінен импорттау
+from-app-outlook = { app-name-outlook } қолданбасынан импорттау
+from-app-apple-mail = { app-name-apple-mail } қолданбасынан импорттау
 profiles-pane-title-thunderbird = { app-name-thunderbird } профилінен баптаулар мен деректерді импорттау.
 profiles-pane-title-seamonkey = { app-name-seamonkey } профилінен баптаулар мен деректерді импорттау.
-profiles-pane-title-outlook = { app-name-outlook } ішінен деректерді импорттау.
-profiles-pane-title-apple-mail = { app-name-apple-mail } ішінен хабарламаларды импорттау.
+profiles-pane-title-outlook = { app-name-outlook } қолданбасынан деректерді импорттау.
+profiles-pane-title-apple-mail = { app-name-apple-mail } қолданбасынан хабарламаларды импорттау.
 profile-source = Профильден импорттау
 # $profileName (string) - name of the profile
-profile-source-named = <strong>"{ $profileName }"</strong> профилінен импорттау
+profile-source-named = <strong>«{ $profileName }»</strong> профилінен импорттау
 profile-file-picker-directory = Профиль бумасын таңдау
 profile-file-picker-archive = <strong>ZIP</strong> файлын таңдау
-profile-file-picker-archive-description = ZIP файлы 2 ГБ-тан аз болуы керек.
+profile-file-picker-archive-dialog-title = ZIP файлын таңдау
+profile-file-picker-archive-description = ZIP файлының көлемі 2 ГБ-тан кіші болуы керек.
 profile-file-picker-archive-title = ZIP файлын таңдаңыз (2 ГБ-тан кіші)
 items-pane-title2 = Нені импорттау керектігін таңдаңыз:
 items-pane-directory = Бума:
@@ -76,34 +77,34 @@ items-pane-checkbox-accounts = Тіркелгілер мен параметрл�
 items-pane-checkbox-address-books = Адрестік кітапшалар
 items-pane-checkbox-calendars = Күнтізбелер
 items-pane-checkbox-mail-messages = Пошта хабарламалары
-items-pane-override = Бар болып тұрған немесе бірдей деректер үстінен жазылмайды.
+items-pane-override = Бұрыннан бар немесе бірдей деректердің үстінен жазылмайды.
 items-pane-nothing-to-import = Таңдалған көзден ештеңе импорттау мүмкін емес.
 
 ## Import from address book file steps
 
 import-from-addr-book-file-description = Адрестік кітапшаңыздың деректері бар файл пішімін таңдаңыз.
-addr-book-csv-file = Үтір немесе табуляциямен бөлінген файл (.csv, .tsv)
+addr-book-csv-file = Үтірмен немесе табуляция таңбасымен бөлінген файл (.csv, .tsv)
 addr-book-ldif-file = LDIF файлы (.ldif)
 addr-book-vcard-file = vCard файлы (.vcf, .vcard)
 addr-book-sqlite-file = SQLite дерекқор файлы (.sqlite)
 addr-book-mab-file = Mork дерекқор файлы (.mab)
 addr-book-file-picker = Адрестік кітапша файлын таңдаңыз
 addr-book-csv-field-map-title = Өріс атауларын сәйкестендіру
-addr-book-csv-field-map-desc = Бастапқы өрістерге сәйкес адрестік кітапша өрістерін таңдаңыз. Импорттағыңыз келмейтін өрістерден белгішені алып тастаңыз.
+addr-book-csv-field-map-desc = Бастапқы өрістерге сәйкес адрестік кітапша өрістерін таңдаңыз. Импорттағыңыз келмейтін өрістердің белгісін алып тастаңыз.
 addr-book-directories-title = Таңдалған деректерді импорттау орнын таңдаңыз
 addr-book-directories-pane-source = Бастапқы файл:
 # $addressBookName (string) - name of the new address book that would be created.
-addr-book-import-into-new-directory2 = <strong>"{ $addressBookName }"</strong> деп аталатын жаңа буманы жасау
+addr-book-import-into-new-directory2 = <strong>«{ $addressBookName }»</strong> атты жаңа адрестік кітапша жасау
 # $addressBookName (string) - name of the address book to import into
-addr-book-summary-title = Таңдалған деректерді "{ $addressBookName }" бумасына импорттау
+addr-book-summary-title = Таңдалған деректерді «{ $addressBookName }» адрестік кітапшасына импорттау
 # $addressBookName (string) - name of the address book that will be created.
-addr-book-summary-description = "{ $addressBookName }" деп аталатын жаңа адрестік кітапша жасалатын болады.
+addr-book-summary-description = «{ $addressBookName }» атты жаңа адрестік кітапша жасалады.
 
 ## Import from calendar file steps
 
-import-from-calendar-file-desc = Импорттағыңыз келетін iCalendar(.ics) файлын таңдаңыз.
-calendar-items-title = Импортталатын объектілерді таңдаңыз.
-calendar-items-loading = Нәрселерді жүктеу…
+import-from-calendar-file-desc = Импорттағыңыз келетін iCalendar (.ics) файлын таңдаңыз.
+calendar-items-title = Импортталатын элементтерді таңдаңыз.
+calendar-items-loading = Элементтер жүктелуде…
 # $count (Number) - The number of items in the calendar file.
 calendar-items-count =
     { $count ->
@@ -117,53 +118,63 @@ calendar-items-column-title = Атауы
     .title = Атауы бойынша сұрыптау
 # The start date and time of each item.
 calendar-items-column-start-a11y =
-    .aria-label = Бастау
-calendar-items-column-start = Бастау
+    .aria-label = Басталуы
+calendar-items-column-start = Басталуы
     .title = Басталуы бойынша сұрыптау
 # The end date and time of each item.
 calendar-items-column-end-a11y =
-    .aria-label = Аяқтау
-calendar-items-column-end = Аяқтау
+    .aria-label = Аяқталуы
+calendar-items-column-end = Аяқталуы
     .title = Аяқталуы бойынша сұрыптау
 # The column of checkboxes, to choose which items to import.
 calendar-items-column-import-a11y =
     .aria-label = Импорттау
 calendar-items-column-import = Импорттау
 calendar-items-filter-input2 =
-    .label = Нәрселерді сүзгілеу
-    .placeholder = Нәрселерді сүзгілеу…
+    .label = Элементтерді сүзгілеу
+    .placeholder = Элементтерді сүзгілеу…
 calendar-select-all-items = Барлығын таңдау
-calendar-deselect-all-items = Барлығынан таңдауды алып тастау
-calendar-target-title = Таңдалған нәрселерді импорттау орнын таңдаңыз
+calendar-deselect-all-items = Барлығының таңдауын алып тастау
+calendar-target-title = Таңдалған элементтерді импорттау орнын таңдаңыз.
 # $targetCalendar (string) - name of the new calendar that would be created
-calendar-import-into-new-calendar2 = <strong>"{ $targetCalendar }"</strong> деп аталатын жаңа күнтізбені жасау
+calendar-import-into-new-calendar2 = <strong>«{ $targetCalendar }»</strong> атты жаңа күнтізбе жасау
 # $itemCount (number) - count of selected items (tasks, events) that will be imported
 # $targetCalendar (string) - name of the calendar the items will be imported into
 calendar-summary-title =
     { $itemCount ->
-       *[other] { $itemCount } нәрсені "{ $targetCalendar }" күнтізбесі ішіне импорттау
+        [one] «{ $targetCalendar }» күнтізбесіне бір элемент импорттау
+       *[other] «{ $targetCalendar }» күнтізбесіне { $itemCount } элемент импорттау
     }
 # $targetCalendar (string) - name of the calendar that will be created
-calendar-summary-description = "{ $targetCalendar }" деп аталатын жаңа күнтізбе жасалатын болады.
+calendar-summary-description = «{ $targetCalendar }» атты жаңа күнтізбе жасалады.
 
 ## Import dialog
 
 # $progressPercent (string) - percent formatted progress (for example "10%")
-progress-pane-importing2 = Импорттау… { $progressPercent }
+progress-pane-importing2 = Импортталуда… { $progressPercent }
 # $progressPercent (string) - percent formatted progress (for example "10%")
-progress-pane-exporting2 = Экспорттау… { $progressPercent }
+progress-pane-exporting2 = Экспортталуда… { $progressPercent }
+# $progressPercent (string) - percent formatted progress (for example "10%")
+# $minutesLeft (number) - estimated minutes left, 0 when less than a minute is left
+# $timeLeft (string) - estimated time left, formatted as a duration (for example "5 minutes" or "1 hour, 20 minutes")
+progress-pane-exporting-time-left =
+    { $minutesLeft ->
+        [0] Экспортталуда… { $progressPercent }, бір минуттан аз уақыт қалды
+       *[other] Экспортталуда… { $progressPercent }, шамамен { $timeLeft } қалды
+    }
 progress-pane-finished-desc2 = Дайын.
 error-pane-title = Қате
-error-message-zip-file-too-big2 = Таңдалған ZIP файлы 2 ГБ-тан үлкен. Алдымен оны тарқатып, содан кейін тарқатылған бумадан импорттаңыз.
-error-message-extract-zip-file-failed2 = ZIP файлын тарқату мүмкін болмады. Оны қолмен тарқатып, орнына тарқатылған бумадан импорттаңыз.
-error-message-failed = Импорттау күтпеген жерден құлады, қосымша ақпарат Қателер консолінде қолжетімді болуы мүмкін.
+error-message-zip-file-too-big2 = Таңдалған ZIP файлы 2 ГБ-тан үлкен. Алдымен оны сығымнан шығарып, деректерді шыққан бумадан импорттаңыз.
+error-message-extract-zip-file-failed2 = ZIP файлын сығымнан шығару мүмкін болмады. Оны қолмен сығымнан шығарып, деректерді шыққан бумадан импорттаңыз.
+error-message-zip-file-truncated = Бұл ZIP файлы зақымдалған. Көлемі 4 ГБ-тан асады, бірақ ескі { -brand-product-name } нұсқаларында осындай файлдарға қажет кеңейтімдер қолданылмағандықтан, файл сол кеңейтімдерсіз сақталған. Деректерді профильдің бастапқы бумасынан импорттаңыз.
+error-message-failed = Импорттау күтпеген жерден сәтсіз аяқталды. Қосымша ақпарат Қателер консолінде болуы мүмкін.
 error-failed-to-parse-ics-file = Файлда импортталатын элементтер табылмады.
-error-export-failed = Экспорттау күтпеген жерден құлады, қосымша ақпарат Қателер консолінде қолжетімді болуы мүмкін.
+error-export-failed = Экспорттау күтпеген жерден сәтсіз аяқталды. Қосымша ақпарат Қателер консолінде болуы мүмкін.
 error-message-no-profile = Профиль табылмады.
 
 ## <csv-field-map> element
 
-csv-first-row-contains-headers = Бірінші жолда - өріс атаулары
+csv-first-row-contains-headers = Бірінші жолда өріс атаулары бар
 csv-source-field = Бастапқы өріс
 csv-source-first-record = Бірінші жазба
 csv-source-second-record = Екінші жазба
@@ -172,7 +183,8 @@ csv-target-field = Адрестік кітапша өрісі
 ## Export tab
 
 export-profile-title = Пошта тіркелгілері, пошта хабарламалары, адрестік кітапшалар және баптауларды ZIP файлына экспорттау.
-export-profile-description = Ағымдағы профиліңіз 2 ГБ-тан үлкен болса, оның қор көшірмесін өз қолыңызбен жасауды ұсынамыз.
+export-profile-folder-backup-description = Сақтық көшірмені профиль бумасын көшіру арқылы да жасауға болады.
+export-profile-description = Ағымдағы профиліңіз 2 ГБ-тан үлкен болса, сақтық көшірмесін қолмен жасауды ұсынамыз.
 export-open-profile-folder = Профиль бумасын ашу
 export-file-picker2 = ZIP файлына экспорттау
 export-brand-name = { -brand-product-name }

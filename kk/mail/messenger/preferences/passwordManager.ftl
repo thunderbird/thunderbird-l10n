@@ -2,29 +2,29 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-saved-logins-title = Сақталған логиндер
+saved-logins-title = Сақталған кіру деректері
 focus-search-primary-shortcut =
     .key = f
 focus-search-alt-shortcut =
     .key = k
 copy-provider-url-cmd =
-    .label = URL көшіріп алу
+    .label = URL адресін көшіру
     .accesskey = у
 copy-username-cmd =
-    .label = Пайдаланушы атын көшіріп алу
+    .label = Пайдаланушы атын көшіру
     .accesskey = й
 edit-username-cmd =
     .label = Пайдаланушы атын түзету
     .accesskey = з
 copy-password-cmd =
-    .label = Парольді көшіріп алу
+    .label = Парольді көшіру
     .accesskey = к
 edit-password-cmd =
     .label = Парольді түзету
     .accesskey = т
 search-filter =
     .placeholder = Іздеу
-    .accesskey = е
+    .accesskey = з
 column-heading-provider =
     .label = Провайдер
 column-heading-username =
@@ -32,9 +32,9 @@ column-heading-username =
 column-heading-password =
     .label = Пароль
 column-heading-time-created =
-    .label = Бірінші қолданылған
+    .label = Алғаш қолданылған
 column-heading-time-last-used =
-    .label = Соңғы қолданылған
+    .label = Соңғы рет қолданылған
 column-heading-time-password-changed =
     .label = Соңғы өзгертілген
 column-heading-times-used =
@@ -54,22 +54,22 @@ show-passwords =
 hide-passwords =
     .label = Парольдерді жасыру
     .accesskey = ы
-logins-description-all = Компьютеріңізде келесі провайдерлер үшін логиндер сақталып тұр
-logins-description-filtered = Іздеуіңізге келесі логиндер сәйкес:
+logins-description-all = Бұл компьютерде мына провайдерлердің кіру деректері сақталған
+logins-description-filtered = Іздеуіңізге мына кіру деректері сәйкес келеді:
 remove-all =
     .label = Барлығын өшіру
     .accesskey = а
 remove-all-shown =
     .label = Көрсетілгеннің барлығын өшіру
     .accesskey = с
-remove-all-passwords-prompt = Барлық парольдерді өшіруді қалайсыз ба?
+remove-all-passwords-prompt = Барлық парольді өшіру керек пе?
 remove-all-passwords-title = Барлық парольдерді өшіру
-no-master-password-prompt = Барлық парольдеріңізді көрсетуді қалайсыз ба?
+no-master-password-prompt = Парольдеріңізді көрсету керек пе?
 
 ## OS Authentication dialog
 
 # This message can be seen by trying to show or copy the passwords.
-password-os-auth-dialog-message = Сақталған парольдерді қарау үшін өзіңізді растаңыз.
+password-os-auth-dialog-message = Сақталған парольдерді көрсету үшін жеке басыңызды растаңыз.
 # This message can be seen by trying to show or copy the passwords.
 # The macOS strings are preceded by the operating system with "Thunderbird is trying to "
 # and includes subtitle of "Enter password for the user "xxx" to allow this." These

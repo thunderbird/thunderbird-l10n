@@ -8,9 +8,9 @@
  For this feature, "installation" is used to mean "this discrete download of
  Thunderbird" and "version" is used to mean "the specific revision number of a
  given Thunderbird channel". These terms are not synonymous. -->
-<!ENTITY window.title "Сіз ескірген &brandProductName; нұсқасын жөнелттіңіз">
-<!ENTITY window.nosync2 "&brandProductName; жаңалау нұсқасы сіздің профиліңізге ескілеу нұсқасымен үйлесімсіз өзгерістерді енгізген сияқты. Бұл профильді тек жаңалау нұсқасымен қолданыңыз, немесе бұл &brandShortName; орнатуы үшін жаңа профильді жасаңыз. Жаңа профильді жасау тіркелгілер, күнтізбелер және қосымшаларды қайтадан баптауды талап етеді.">
+<!ENTITY window.title "Сіз &brandProductName; бағдарламасының ескі нұсқасын іске қостыңыз">
+<!ENTITY window.nosync2 "&brandProductName; бағдарламасының жаңарақ нұсқасы профиліңізге осы ескі нұсқамен үйлеспейтін өзгерістер енгізген болуы мүмкін. Бұл профильді тек сол жаңарақ нұсқамен пайдаланыңыз немесе осы орнатылған &brandShortName; үшін жаңа профиль жасаңыз. Жаңа профиль жасасаңыз, тіркелгілерді, күнтізбелерді және қосымшаларды қайта баптау керек болады.">
 <!ENTITY window.moreinfo "Көбірек білу…">
-<!ENTITY window.create "Жаңа профильді жасау">
+<!ENTITY window.create "Жаңа профиль жасау">
 <!ENTITY window.quit-win "Шығу">
 <!ENTITY window.quit-nonwin "Шығу">

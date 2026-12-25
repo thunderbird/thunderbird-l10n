@@ -17,21 +17,21 @@ run-periodically =
             [one] Мерзімді, әр минут сайын
            *[other] Мерзімді, әр { $minutes } минут сайын
         }
-    .accesskey = e
+    .accesskey = м
 # Variables:
 # $author (String) - The author of the message.
 # $subject (String) - The subject of the message.
 # $date (String) - The date of the message.
-spam-message-detection-log = { $author } - { $subject } адресінен { $date } уақытында спам анықталды
+spam-message-detection-log = { $date } уақытында { $author } жіберген «{ $subject }» хабарламасы спам ретінде анықталды
 # Variables:
 # $errorMsg (String) - The error message about the action that failed.
 # $errorCode (String) - The hexadecimal error code.
-filter-failure-warning-prefix = Сүзгі әрекеті сәтсіз: "{ $errorMsg }" қате коды={ $errorCode }, орындалу кезінде:
+filter-failure-warning-prefix = Сүзгі әрекеті сәтсіз аяқталды: «{ $errorMsg }» (қате коды={ $errorCode }). Орындалмақ болған әрекет:
 filter-failure-sending-reply-error = Жауапты жіберу қатесі
 filter-failure-sending-reply-aborted = Жауапты жіберу үзілді
 filter-failure-move-failed = Жылжыту сәтсіз аяқталды
-filter-failure-copy-failed = Көшіріп алу сәтсіз аяқталды
-filter-failure-action = Сүзгі әрекетін іске асыру сәтсіз аяқталды
+filter-failure-copy-failed = Көшіру сәтсіз аяқталды
+filter-failure-action = Сүзгі әрекетін қолдану сәтсіз аяқталды
 # Variables:
 # $folder (String) - The URI of the destination folder.
 # $errorCode (String) - The hexadecimal error code for the batch.
@@ -39,7 +39,7 @@ filter-copy-batch-failed = Хабарламаларды { $folder } бумасы
 # Variables:
 # $folder (String) - The URI of the destination folder.
 # $errorCode (String) - The hexadecimal error code for the batch.
-filter-move-batch-failed = Хабарламаларды { $folder } бумасына жылжыту аяқталмады. Кейбір хабарламалар бастапқы бумадан өшірілмей, жылжытылған болуы мүмкін. Қате: { $errorCode }. Сұралған хабарлама идентификаторлары: { filter-batch-message-ids }
+filter-move-batch-failed = Хабарламаларды { $folder } бумасына жылжыру аяқталмады. Кейбір хабарламалар бастапқы бумадан өшірілмей, көшірілген болуы мүмкін. Қате: { $errorCode }. Сұралған хабарлама идентификаторлары: { filter-batch-message-ids }
 # Referenced by filter-copy-batch-failed and filter-move-batch-failed.
 # Variables:
 # $messageIds (String) - Up to 20 requested message IDs, separated by commas.
@@ -55,32 +55,32 @@ filter-batch-message-ids =
 # $author (String) - The sender of the message.
 # $subject (String) - The subject line of the message.
 # $date (String) - The date/time the filter was applied.
-filter-log-match-summary = "{ $filterName }" сүзгісі іске асырылды, хабарлама жіберуші { $author } - { $subject }, уақыты { $date }
+filter-log-match-summary = { $date } уақытында { $author } жіберген «{ $subject }» хабарламасына «{ $filterName }» сүзгісі қолданылды
 # Variables:
 # $id (String) - The author of the moved message.
 # $folder (String) - The destination folder of the moved message.
-moved-message-log = жылжытылды хабарлама id = { $id }, { $folder } ішіне
+moved-message-log = Идентификаторы { $id } хабарлама «{ $folder }» бумасына жылжытылды
 # Variables:
 # $id (String) - The author of the copied message.
 # $folder (String) - The destination folder of the copied message.
-copied-message-log = көшірілді хабарлама id = { $id }, { $folder } ішіне
+copied-message-log = Идентификаторы { $id } хабарлама «{ $folder }» бумасына көшірілді
 filter-missing-custom-action = Таңдауыңызша әрекет жоқ
-filter-action-log-priority = приоритеті өзгертілді
-filter-action-log-deleted = өшірілген
-filter-action-log-read = оқылған ретінде белгіленді
-filter-action-log-kill = ағын өлтірілді
-filter-action-log-watch = ағын бақыланды
+filter-action-log-priority = басымдығы өзгертілді
+filter-action-log-deleted = өшірілді
+filter-action-log-read = оқылды деп белгіленді
+filter-action-log-kill = тізбек еленбеді
+filter-action-log-watch = тізбек бақылауға алынды
 filter-action-log-starred = жұлдызша қойылды
 filter-action-log-replied = жауап берілді
 filter-action-log-forwarded = әрі қарай жіберілді
-filter-action-log-stop = орындалу аяқталды
-filter-action-log-pop3-delete = POP серверінен өшірілді
-filter-action-log-pop3-leave = POP серверінде қалдырылды
+filter-action-log-stop = орындалу тоқтатылды
+filter-action-log-pop3-delete = POP3 серверінен өшірілді
+filter-action-log-pop3-leave = POP3 серверінде қалдырылды
 filter-action-log-spam = спам деңгейі
-filter-action-log-pop3-fetch = POP серверінен денесі алынды
+filter-action-log-pop3-fetch = хабарлама мәтіні POP3 серверінен алынды
 filter-action-log-tagged = тег қойылды
-filter-action-log-ignore-subthread = ішкі ағынды елемеу
-filter-action-log-unread = оқылмаған ретінде белгіленді
+filter-action-log-ignore-subthread = ішкі тізбек еленбеді
+filter-action-log-unread = оқылмады деп белгіленді
 # Variables:
 # $timestamp (String) - The timestamp of the log entry.
 # $message (String) - The actual log message.
@@ -88,15 +88,24 @@ filter-log-line = [{ $timestamp }] { $message }
 # Variables:
 # $filterName (String) - The name of the filter.
 # $message (String) - The log message from the filter.
-filter-log-message = "{ $filterName }" сүзгісінен хабарлама: { $message }
-filter-editor-must-select-target-folder = Мақсат буманы таңдауыңыз керек.
+filter-log-message = «{ $filterName }» сүзгісінің хабарламасы: { $message }
+filter-editor-must-select-target-folder = Мақсатты буманы таңдаңыз.
 filter-editor-enter-valid-email-forward = Әрі қарай жіберу үшін жарамды эл. пошта адресін енгізіңіз.
 filter-editor-pick-template-reply = Жауап берілгенде қолданылатын үлгіні таңдаңыз.
 # Variables:
 # $filterName (String) - The name of the filter that was applied.
-filter-continue-execution = { $filterName } сүзгісін іске асыру сәтсіз аяқталды. Сүзгілерді іске асыруды жалғастыруды қалайсыз ба?
-filter-list-backup-message = Сіздің сүзгілеріңіз жасамайды, өйткені сіздің барлық сүзгілеріңіз орналасқан msgFilterRules.dat файлын оқу мүмкін емес. Жаңа msgFilterRules.dat файлы жасалады, және ескі файлдың қор көшірмесі rulesbackup.dat деп аталып, сол бумада жасалатын болады.
-filter-invalid-custom-header = Сіздің сүзгілеріңіздің біреуі таңдауыңызша тақырыптаманы қолданады, ал оның ішінде жарамсыз таңба бар, ол ‘:’, баспаға шығарылмайтын, ascii-емес, немесе 8-биттік ascii таңбасы сияқты. Сіздің сүзгілеріңіз орналасқан msgFilterRules.dat файлын таңдауыңызша тақырыптамалардан жарамсыз таңбаларды өшіру мақсатында түзетіңіз.
+filter-continue-execution = «{ $filterName }» сүзгісін қолдану сәтсіз аяқталды. Сүзгілерді қолдануды жалғастыру керек пе?
+filter-list-backup-message = Сүзгілер сақталған msgFilterRules.dat файлын оқу мүмкін болмағандықтан, сүзгілер жұмыс істемейді. Жаңа msgFilterRules.dat файлы жасалады. Ескі файлдың сақтық көшірмесі сол бумаға rulesbackup.dat атауымен сақталады.
+filter-invalid-custom-header = Сүзгілердің бірі арнайы тақырып өрісін қолданады. Онда «:» сияқты жарамсыз таңба, басылмайтын таңба, ASCII жиынына кірмейтін таңба немесе сегіз биттік ASCII таңбасы бар. Арнайы тақырып өрістерінен жарамсыз таңбаларды өшіру үшін сүзгілер сақталған msgFilterRules.dat файлын түзетіңіз.
+# Variables:
+# $folder (String) - The path of the moved folder within its account.
+# $server (String) - The name of the account containing the moved folder.
+# $errorName (String) - The name of the error, such as NS_ERROR_FILE_ACCESS_DENIED.
+filter-folder-update-failed = { $server } тіркелгісіндегі «{ $folder }» бумасымен байланыстырылған кейбір сүзгілерді жаңарту немесе сақтау мүмкін болмады ({ $errorName }). Хабарлама сүзгілерін тексеріңіз.
+# Variables:
+# $folder (String) - The path of the folder within its account, before it was moved to the trash.
+# $server (String) - The name of the account containing the folder.
+filter-folder-moved-to-trash = { $server } тіркелгісіндегі «{ $folder }» бумасымен байланыстырылған сүзгілер сөндірілді, себебі бума қоқыс шелегіне жылжытылды.
 # Variables:
 #   $count - the number items
 filter-count-items =
@@ -117,7 +126,7 @@ filter-new-button =
     .label = Жаңа…
     .accesskey = Ж
 filter-new-copy-button =
-    .label = Көшіріп алу…
+    .label = Көшіру…
     .accesskey = К
 filter-edit-button =
     .label = Өзгерту…
@@ -126,44 +135,44 @@ filter-delete-button =
     .label = Өшіру
     .accesskey = р
 filter-reorder-top-button =
-    .label = Жоғарыға жылжыту
+    .label = Ең жоғарыға жылжыту
     .tooltiptext = Сүзгіні басқалардан бұрын орындалатындай етіп орналастыру
     .accesskey = о
 filter-reorder-up-button =
-    .label = Жоғарыға
+    .label = Жоғары жылжыту
     .accesskey = а
 filter-reorder-down-button =
-    .label = Төменге
+    .label = Төмен жылжыту
     .accesskey = е
 filter-reorder-bottom-button =
-    .label = Астына жылжыту
+    .label = Ең төменге жылжыту
     .tooltiptext = Сүзгіні басқалардан кейін орындалатындай етіп орналастыру
-    .accesskey = м
+    .accesskey = т
 filter-header-label =
-    .value = Іске қосылған сүзгілер төмендегідей ретпен автожөнелтіледі.
+    .value = Іске қосылған сүзгілер төмендегі ретпен автоматты түрде қолданылады.
 filter-filters-for-prefix =
-    .value = Келесі үшін сүзгілер:
+    .value = Мына тіркелгінің сүзгілері:
     .accesskey = з
 filter-view-log-button =
-    .label = Журналды сүзгілеу
+    .label = Сүзгі журналы
     .accesskey = л
 filter-run-filters-button =
-    .label = Қазір жөнелту
-    .accesskey = ж
+    .label = Қазір қолдану
+    .accesskey = Қ
 filter-folder-picker-prefix =
-    .value = Таңдалған сүзгі(лер)ді қайда қолдану:
+    .value = Таңдалған сүзгілер қолданылатын бума:
     .accesskey = д
 filter-search-box =
     .placeholder = Сүзгілерді аты бойынша іздеу…
 filter-close-key =
     .key = ж
-filter-delete-confirmation = Таңдалған сүзгі(лер) өшіруді шынымен қалайсыз ба?
-filter-dont-warn-delete-checkbox = Мені қайта сұрамау
-filter-cannot-enable-incompatible = Бұл сүзгі { -brand-product-name } болашақ нұсқасымен жасалған сияқты. Бұл сүзгіні іске қоса алмайсыз, өйткені біз оны қалай іске асыру керектігін білмейміз.
-filter-running-title = Сүзгілерді орындау
+filter-delete-confirmation = Таңдалған сүзгілерді өшіру керек пе?
+filter-dont-warn-delete-checkbox = Менен қайта сұрамау
+filter-cannot-enable-incompatible = Бұл сүзгі { -brand-product-name } қолданбасының жаңарақ немесе үйлесімсіз нұсқасында жасалған болуы мүмкін. Оны қалай қолдану керегі белгісіз, сондықтан оны іске қосу мүмкін емес.
+filter-running-title = Сүзгілерді қолдану
 filter-running-message =
-    Сіз ағымдағы уақытта хабарламаларды сүзгілеудесіз.
-    Сүзгілерді іске асыруды жалғастыруды қалайсыз ба?
+    Хабарламалар сүзгіленуде.
+    Сүзгілерді қолдануды жалғастыру керек пе?
 filter-stop-button = Тоқтату
 filter-continue-button = Жалғастыру
 # Shown once at the end of a filter run the user started, when at least one
@@ -182,8 +191,8 @@ filter-editor-context-incoming =
     .label = Жаңа поштаны алу:
     .accesskey = л
 filter-editor-context-manual =
-    .label = Қолмен орындау
-    .accesskey = р
+    .label = Қолмен қолдану
+    .accesskey = Қ
 filter-editor-context-outgoing =
     .label = Жібергеннен кейін
     .accesskey = б
@@ -194,29 +203,29 @@ filter-editor-action-desc =
     .value = Келесі әрекеттерді орындау:
     .accesskey = н
 filter-editor-action-order-warning =
-    .value = Ескерту: Сүзгі әрекеттері басқа ретпен орындалатын болады.
+    .value = Ескерту: сүзгі әрекеттері басқа ретпен орындалады.
 filter-editor-action-order-link =
     .value = Орындалу ретін қарау
-filter-editor-duplicate-title = Қайталанатын сүзгі атауы
-filter-editor-duplicate-msg = Сіз енгізген сүзгі атауы бар болып тұр. Басқа сүзгі атауын енгізіңіз.
-filter-editor-no-event-title = Сүзгі оқиғасы таңдалмады
-filter-editor-no-event-msg = Сізге бұл сүзгі іске қосылатын кем дегенде бір оқиғаны таңдау керек. Егер сіз уақытша бұл сүзгінің ешбір оқиғаға жөнелтілмейтінін қаласаңыз, оны іске қосылған қалып-күйін Хабарламалар сүзгілері сұхбатынан сөндіріңіз.
-filter-editor-match-all-name = Барлық хабарламаларды сәйкестеу
+filter-editor-duplicate-title = Сүзгі атауы бұрыннан бар
+filter-editor-duplicate-msg = Енгізген сүзгі атауы бұрыннан бар. Басқа атау енгізіңіз.
+filter-editor-no-event-title = Қолдану шарты таңдалмады
+filter-editor-no-event-msg = Сүзгі қолданылатын кемінде бір оқиғаны таңдаңыз. Сүзгіні уақытша қолданбау үшін «Хабарламалар сүзгілері» терезесінде оның іске қосылғанын көрсететін белгіні алып тастаңыз.
+filter-editor-match-all-name = Барлық хабарламаларға қолдану
 # Variables:
 #   $name (String) - The name of the filter that is being copied.
 filter-editor-copy-name = { $name } көшірмесі
-filter-editor-invalid-search-title = Іздеу ұғымдары жарамсыз
+filter-editor-invalid-search-title = Іздеу шарттары жарамсыз
 # Variables:
 #   $attribute (String) - The search attribute name from the invalid rule.
 #   $operator (String) - The search operator from the bad rule.
-filter-editor-invalid-search-rule = Сүзгіні сақтау мүмкін емес, өйткені "{ $attribute } { $operator }" іздеу ұғымдары ағымдағы контекстте жарамсыз.
+filter-editor-invalid-search-rule = «{ $attribute } { $operator }» іздеу шарты бұл жағдайда жарамсыз, сондықтан сүзгіні сақтау мүмкін емес.
 filter-editor-missing-value-title = Іздеу мәні жоқ
 # Variables:
 #   $attribute (String) - The search attribute name from the incomplete rule.
 #   $operator (String) - The search operator from the incomplete rule.
-filter-editor-missing-value-rule = Бұл сүзгіні сақтау мүмкін емес, себебі { $attribute } { $operator }" іздеу термині үшін ешқандай мән енгізілмеген.
+filter-editor-missing-value-rule = «{ $attribute } { $operator }» іздеу шартының мәні енгізілмеген, сондықтан сүзгіні сақтау мүмкін емес.
 filter-editor-action-order-explanation = Хабарлама бұл сүзгіге сәйкес келсе, әрекеттер келесі ретпен орындалады:
-filter-editor-action-order-title = Шын әрекеттер реті
+filter-editor-action-order-title = Әрекеттердің орындалу реті
 # Variables:
 #   $number (Number) - The sequence number of the action
 #   $action (String) - The action label

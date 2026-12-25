@@ -31,11 +31,11 @@ calendar-dialog-date-row-icon =
 calendar-dialog-date-row-recurring-icon =
     .alt = Қайталанатын
 calendar-dialog-location-row-icon =
-    .alt = Орналасу
+    .alt = Орналасуы
 calendar-dialog-description-row-icon =
     .alt = Сипаттамасы
 calendar-dialog-reminders-row-icon =
-    .alt = Еске салулар
+    .alt = Еске салғыштар
 calendar-dialog-attendees-row-icon =
     .alt = Қонақтар
 # Variables:
@@ -48,11 +48,17 @@ calendar-dialog-attendee-count =
 calendar-dialog-attendee-organizer = Ұйымдастырушы
 calendar-dialog-attendee-optional = Міндетті емес
 calendar-dialog-icon-attending =
-    .alt = Қатысушы
+    .alt = Қатысады
 calendar-dialog-icon-declined =
-    .alt = Қабылданбады
+    .alt = Қатыспайды
 calendar-dialog-icon-maybe =
-    .alt = Мүмкін
+    .alt = Қатысуы мүмкін
+calendar-attendee-row-menu =
+    .aria-label = Қонақ баптаулары
+    .title = Қонақ баптаулары
+calendar-attendee-row-remove =
+    .aria-label = Қонақты өшіру
+    .title = Қонақты өшіру
 calendar-dialog-attendees-expand-icon =
     .alt = Барлық қонақтарды көрсету
 calendar-dialog-attendees-too-many-guests = Қонақтар тізімін көрсету мүмкін емес, себебі онда 50-ден астам қонақ бар.
@@ -60,27 +66,27 @@ calendar-dialog-description-label = Сипаттамасы
 calendar-dialog-description-expand-icon =
     .alt = Толық сипаттаманы көрсету
 calendar-dialog-menu-duplicate =
-    .label = Қайталанатын оқиға
+    .label = Оқиғаның көшірмесін жасау
 calendar-dialog-menu-delete =
     .label = Оқиғаны өшіру
 calendar-dialog-menu-print =
     .label = Баспаға шығару
 calendar-dialog-menu =
-    .aria-label = Көбірек әрекеттер мәзірі
-    .title = Көбірек әрекеттер мәзірі
+    .aria-label = Қосымша әрекеттер мәзірі
+    .title = Қосымша әрекеттер мәзірі
 # Variables:
 #   $additionalCategories (Number): Number of categoires not shown.
 #   $categories (String): List of all categories.
 calendar-dialog-more-categories =
     { $additionalCategories ->
-       *[other] +{ $additionalCategories } more
+       *[other] Тағы +{ $additionalCategories }
     }
-    .title = тағы +{ $additionalCategories }
+    .title = { $categories }
 calendar-dialog-delete-reminder-button =
-    .alt = Еске салуды өшіру
-calendar-dialog-add-reminder-button = Еске салуды қосу
+    .alt = Еске салғышты өшіру
+calendar-dialog-add-reminder-button = Еске салғыш қосу
 calendar-dialog-reminder-select =
-    .aria-label = Жаңа еске салудың ұзақтығын таңдаңыз
+    .aria-label = Жаңа еске салғыш оқиғадан қанша уақыт бұрын іске қосылатынын таңдаңыз
 calendar-dialog-save-reminder-button = Сақтау
 calendar-dialog-reminder-event-start = 0 минут бұрын
 # Variables:
@@ -109,8 +115,8 @@ calendar-dialog-reminder-week-before = 1 апта бұрын
 #   $count (Number): Number of reminders.
 calendar-dialog-reminder-count =
     { $count ->
-        [one] { $count } еске салу
-       *[other] { $count } еске салу
+        [one] { $count } еске салғыш
+       *[other] { $count } еске салғыш
     }
 calendar-dialog-accept = Барамын
     .title = Барамын
@@ -122,22 +128,23 @@ calendar-dialog-join-meeting-button = Кездесуге қосылу
 calendar-dialog-join-meeting-row-icon =
     .alt = Кездесуге қосылу
 calendar-dialog-attachments-row-icon =
-    .alt = Салынымдар
-calendar-dialog-attachments-label = Салынымдар
+    .alt = Тіркемелер
+calendar-dialog-attachments-label = Тіркемелер
+calendar-event-add-attachment = Тіркемелерді қосу
 calendar-dialog-attachment-link-icon =
-    .alt = Байланыстырылған салыным
+    .alt = Байланыстырылған тіркеме
 calendar-dialog-attachments-expand-icon =
-    .alt = Барлық салынымдарды көрсету
+    .alt = Барлық тіркемелерді көрсету
 # Variables:
 #   $count (Number): Number of attachments.
 calendar-dialog-attachments-summary-label =
     { $count ->
-        [one] { $count } салыным
-       *[other] { $count } салыным
+        [one] { $count } тіркеме
+       *[other] { $count } тіркеме
     }
 calendar-event-prompt-delete-title = Оқиғаны өшіру
-calendar-event-prompt-delete-header = Келесі оқиға(лар)ды толығымен өшіру керек пе?
-calendar-single-event-prompt-delete-header = Бұл оқиғаны толығымен өшіру керек пе?
+calendar-event-prompt-delete-header = Мына оқиғаларды біржола өшіру керек пе?
+calendar-single-event-prompt-delete-header = Бұл оқиғаны біржола өшіру керек пе?
 calendar-prompt-this-event =
     .label = Бұл оқиға
 calendar-prompt-all-events =
@@ -156,10 +163,15 @@ calendar-event-calendar-unavailable = Бұл күнтізбе жаңа оқиғ�
 calendar-event-save-idle = { "" }
 calendar-event-availability-selector =
     .aria-label = Қолжетімділік
-calendar-event-availability-default = Бастапқы
+calendar-event-availability-default = Әдепкі
 calendar-event-availability-busy = Бос емес
 calendar-event-availability-free = Бос
-calendar-event-prompt-edit-header = Осы оқиғаны немесе осы оқиғаның барлық қайталануларын өңдеу керек пе?
+calendar-event-privacy-selector =
+    .aria-label = Жекелік
+calendar-event-privacy-public = Жалпыға қолжетімді
+calendar-event-privacy-datetime = Күн мен уақытты көрсету
+calendar-event-privacy-private = Жеке
+calendar-event-prompt-edit-header = Тек осы оқиғаны түзетесіз бе, әлде оның барлық қайталануын ба?
 calendar-prompt-edit-confirm-button = Растау
 calendar-event-prompt-edit-title = Оқиғаны түзету
 
@@ -194,11 +206,11 @@ calendar-event-more-categories = +тағы { $count }
 
 calendar-event-video-label = Видео
 calendar-event-video-url =
-    .aria-label = Видео URL-і
-    .placeholder = Видео үшін URL енгізіңіз
+    .aria-label = Видеоның URL адресі
+    .placeholder = Видеоның URL адресін енгізіңіз
 calendar-event-video-url-clear =
-    .aria-label = Видео URL-ін тазарту
-    .title = Видео URL-ін тазарту
+    .aria-label = Видеоның URL адресін тазарту
+    .title = Видеоның URL адресін тазарту
 
 ## Description controls in the event create/edit dialog.
 
@@ -218,8 +230,8 @@ calendar-description-numbered-list =
     .aria-label = Нөмірленген тізім
     .title = Нөмірленген тізім
 calendar-description-indent =
-    .aria-label = Шегініс
-    .title = Шегініс
+    .aria-label = Шегіністі арттыру
+    .title = Шегіністі арттыру
 calendar-description-outdent =
     .aria-label = Шегіністі азайту
     .title = Шегіністі азайту
@@ -256,7 +268,7 @@ calendar-event-guests-invited =
         [one] { $count } қонақ шақырылды
        *[other] { $count } қонақ шақырылды
     }
-calendar-event-create-edit-location-label = Орналасу
+calendar-event-create-edit-location-label = Орналасуы
 
 ## These strings are formatted as a list using Intl.Listformat,
 ## resulting for example in "1 attending, 2 maybe, etc.".

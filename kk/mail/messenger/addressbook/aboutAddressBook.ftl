@@ -13,7 +13,7 @@ about-addressbook-toolbar-add-carddav-address-book =
 about-addressbook-toolbar-add-ldap-address-book =
     .label = LDAP адрестік кітапшасын қосу
 books-pane-create-contact-button = Жаңа контакт
-    .title = Жаңа контактты жасау
+    .title = Жаңа контакт жасау
 books-pane-add-book-button =
     .title = Адрестік кітапшаны қосу
 books-pane-create-list-button =
@@ -29,10 +29,10 @@ all-address-books = Барлық адрестік кітапшалар
 # Variables:
 # $name (String) - The name of the selected book/list.
 # $count (Number) - The number of contacts in the selected book/list.
-about-addressbook-card-count = { $name } ішіндегі жалпы контакт саны: { $count }
+about-addressbook-card-count = «{ $name }» ішіндегі контактілердің жалпы саны: { $count }
 # Variables:
 # $count (Number) - The number of contacts in all address books.
-about-addressbook-card-count-all = Барлық адрестік кітапшалардағы барлық контакттар саны: { $count }
+about-addressbook-card-count-all = Барлық адрестік кітапшадағы контактілердің жалпы саны: { $count }
 about-addressbook-books-context-new-contact =
     .label = Жаңа контакт
 about-addressbook-books-context-new-list =
@@ -54,15 +54,15 @@ about-addressbook-books-context-delete =
 about-addressbook-books-context-remove =
     .label = Өшіру
 about-addressbook-books-context-startup-default =
-    .label = Ашу кезінде негізгі бума
+    .label = Іске қосылғанда ашылатын әдепкі адрестік кітапша
 about-addressbook-confirm-delete-book-title = Адрестік кітапшаны өшіру
 # Variables:
 # $name (String) - Name of the address book to be deleted.
-about-addressbook-confirm-delete-book = { $name } және оның барлық контакттарын өшіруді шынымен қалайсыз ба?
+about-addressbook-confirm-delete-book = «{ $name }» адрестік кітапшасы мен ондағы барлық контактіні өшіру керек пе?
 about-addressbook-confirm-remove-remote-book-title = Адрестік кітапшаны өшіру
 # Variables:
 # $name (String) - Name of the remote address book to be removed.
-about-addressbook-confirm-remove-remote-book = { $name } өшіруді шынымен қалайсыз ба?
+about-addressbook-confirm-remove-remote-book = «{ $name }» адрестік кітапшасын өшіру керек пе?
 address-book-list =
     .aria-label = Адрестік кітапшалар тізімі
 
@@ -71,11 +71,11 @@ address-book-list =
 # Variables:
 # $name (String) - Name of the address book that will be searched.
 about-addressbook-search2 =
-    .label = { $name } іздеу
-    .placeholder = { $name } іздеу…
+    .label = «{ $name }» ішінен іздеу
+    .placeholder = «{ $name }» ішінен іздеу…
 about-addressbook-search-all2 =
-    .label = Барлық адрестік кітапшаларынан іздеу
-    .placeholder = Барлық адрестік кітапшаларынан іздеу…
+    .label = Барлық адрестік кітапшадан іздеу
+    .placeholder = Барлық адрестік кітапшадан іздеу…
 about-addressbook-sort-button2 =
     .title = Тізімді көрсету баптаулары
 about-addressbook-name-format-display =
@@ -83,17 +83,17 @@ about-addressbook-name-format-display =
 about-addressbook-name-format-firstlast =
     .label = Аты Жөні
 about-addressbook-name-format-lastfirst =
-    .label = Жөні, Аты
+    .label = Жөні, аты
 about-addressbook-sort-name-ascending =
     .label = Аты бойынша сұрыптау (А > Я)
 about-addressbook-sort-name-descending =
     .label = Аты бойынша сұрыптау (Я > А)
 about-addressbook-sort-email-ascending =
-    .label = Эл. поштасы бойынша сұрыптау (А > Я)
+    .label = Эл. пошта адресі бойынша сұрыптау (А > Я)
 about-addressbook-sort-email-descending =
-    .label = Эл. поштасы бойынша сұрыптау (Я > А)
+    .label = Эл. пошта адресі бойынша сұрыптау (Я > А)
 about-addressbook-table-layout =
-    .label = Кестелік жаймасы
+    .label = Кесте түрінде
 
 ## Card column headers
 ## Each string is listed here twice, and the values should match.
@@ -198,59 +198,59 @@ about-addressbook-cell-addrbook2 =
 about-addressbook-cards-context-write =
     .label = Жазу
 # A suggested file name (without extension) for when the user exports multiple contacts.
-about-addressbook-export-selected-filename = Контакттар
-about-addressbook-confirm-delete-mixed-title = Контакттар және тізімдерді өшіру
+about-addressbook-export-selected-filename = Контактілер
+about-addressbook-confirm-delete-mixed-title = Контактілерді және тізімдерді өшіру
 # Variables:
 # $count (Number) - The number of contacts and lists to be deleted. Always greater than 1.
-about-addressbook-confirm-delete-mixed = { $count } контакттар және тізімді өшіруді шынымен қалайсыз ба?
+about-addressbook-confirm-delete-mixed = Таңдалған { $count } контакт пен тізімді өшіру керек пе?
 # Variables:
 # $count (Number) - The number of lists to be deleted.
 about-addressbook-confirm-delete-lists-title =
     { $count ->
-       *[other] Тізім(дер)ді өшіру
+        [one] Тізімді өшіру
+       *[other] Тізімдерді өшіру
     }
 # Variables:
 # $count (Number) - The number of lists to be deleted.
 # $name (String) - The name of the list to be deleted, if $count is 1.
 about-addressbook-confirm-delete-lists =
     { $count ->
-        [one] { $name } тізімін өшіруді шынымен қалайсыз ба?
-       *[other] Осы { $count } тізімді өшіруді шынымен қалайсыз ба?
+        [one] «{ $name }» тізімін өшіру керек пе?
+       *[other] Осы { $count } тізімді өшіру керек пе?
     }
 # Variables:
 # $count (Number) - The number of contacts to be removed.
 about-addressbook-confirm-remove-contacts-title =
     { $count ->
-        [one] Контактты өшіру
-       *[other] Контакттарды өшіру
+        [one] Контактіні өшіру
+       *[other] Контактілерді өшіру
     }
 # Variables:
 # $name (String) - The name of the contact to be removed.
 # $list (String) - The name of the list that contacts will be removed from.
-about-addressbook-confirm-remove-contacts-single = { $list } ішінен { $name } өшіруді шынымен қалайсыз ба?
+about-addressbook-confirm-remove-contacts-single = «{ $name }» контактісін «{ $list }» тізімінен өшіру керек пе?
 # Variables:
 # $count (Number) - The number of contacts to be removed.
 # $list (String) - The name of the list that contacts will be removed from.
 about-addressbook-confirm-remove-contacts-multi =
     { $count ->
-        [one] { $list } ішінен бұл { $count } контактты өшіруді шынымен қалайсыз ба?
-       *[other] { $list } ішінен бұл { $count } контактты өшіруді шынымен қалайсыз ба?
+       *[other] «{ $list }» тізімінен осы { $count } контактіні өшіру керек пе?
     }
 # Variables:
 # $count (Number) - The number of contacts to be deleted.
 about-addressbook-confirm-delete-contacts-title =
     { $count ->
-       *[other] Контакттарды өшіру
+        [one] Контактіні өшіру
+       *[other] Контактілерді өшіру
     }
 # Variables:
 # $name (String) - The name of the contact to be deleted.
-about-addressbook-confirm-delete-contacts-single = { $name } контактын өшіруді шынымен қалайсыз ба?
+about-addressbook-confirm-delete-contacts-single = «{ $name }» контактісін өшіру керек пе?
 # Variables:
 # $count (Number) - The number of contacts to be deleted.
 about-addressbook-confirm-delete-contacts-multi =
     { $count ->
-        [one] Бұл { $count } контактты өшіруді шынымен қалайсыз ба?
-       *[other] Бұл { $count } контактты өшіруді шынымен қалайсыз ба?
+       *[other] Осы { $count } контактіні өшіру керек пе?
     }
 about-addressbook-column-header-a11y-generatedname2 =
     .aria-label = Аты
@@ -260,8 +260,8 @@ about-addressbook-column-header-a11y-generatedname2 =
 
 about-addressbook-placeholder-empty-book = Контактілер жоқ
 about-addressbook-placeholder-new-contact = Жаңа контакт
-about-addressbook-placeholder-search-only = Бұл адрестік кітапша контакттарды тек іздеуден кейін көрсетеді
-about-addressbook-placeholder-searching = Іздеу…
+about-addressbook-placeholder-search-only = Бұл адрестік кітапша контактілерді тек іздеуден кейін көрсетеді
+about-addressbook-placeholder-searching = Ізделуде…
 about-addressbook-placeholder-no-search-results = Ешбір контакт табылмады
 
 ## Details
@@ -297,13 +297,13 @@ about-addressbook-begin-edit-contact-button = Түзету
 about-addressbook-delete-edit-contact-button = Өшіру
 about-addressbook-cancel-edit-contact-button = Бас тарту
 about-addressbook-save-edit-contact-button = Сақтау
-about-addressbook-add-contact-to = Қайда қосу:
+about-addressbook-add-contact-to = Қосу орны:
 about-addressbook-details-email-addresses-header = Эл. пошта адрестері
 about-addressbook-details-phone-numbers-header = Телефон нөмірлері
 about-addressbook-details-addresses-header = Адрестер
 about-addressbook-details-notes-header = Жазбалар
-about-addressbook-details-impp-header = Лезде хабарлама
-about-addressbook-details-websites-header = Вебсайттар
+about-addressbook-details-impp-header = Лездік хабар алмасу
+about-addressbook-details-websites-header = Веб-сайттар
 about-addressbook-details-other-info-header = Басқа ақпарат
 about-addressbook-entry-type-work = Жұмыс
 about-addressbook-entry-type-home = Үй
@@ -316,7 +316,7 @@ about-addressbook-entry-name-anniversary = Мерейтой
 about-addressbook-entry-name-title = Лауазымы
 about-addressbook-entry-name-role = Рөлі
 about-addressbook-entry-name-organization = Ұйым
-about-addressbook-entry-name-website = Вебсайт
+about-addressbook-entry-name-website = Веб-сайт
 about-addressbook-entry-name-time-zone = Уақыт белдеуі
 about-addressbook-entry-name-custom1 = Таңдауыңызша 1
 about-addressbook-entry-name-custom2 = Таңдауыңызша 2
@@ -326,11 +326,11 @@ about-addressbook-unsaved-changes-prompt-title = Сақталмаған өзге
 about-addressbook-unsaved-changes-prompt = Түзету көрінісінен шықпас бұрын өзгертулерді сақтау керек пе?
 about-addressbook-photo-dialog-title =
     .aria-label = Контакт фотосуретін басқару.
-about-addressbook-photo-drop-target = Фотосуретті осы жерге ұстап апарыңыз немесе кірістіріңіз, немесе файлды таңдау үшін басыңыз.
-about-addressbook-photo-drop-loading = Фото жүктеу…
-about-addressbook-photo-drop-error = Фото жүктеу сәтсіз аяқталды.
+about-addressbook-photo-drop-target = Фотосуретті осы жерге сүйреп әкеліңіз, кірістіріңіз немесе файл таңдау үшін осы жерді басыңыз.
+about-addressbook-photo-drop-loading = Фотосурет жүктелуде…
+about-addressbook-photo-drop-error = Фотосуретті жүктеу мүмкін болмады.
 about-addressbook-photo-filepicker-title = Сурет файлын таңдау
-about-addressbook-photo-discard = Бар болып тұрған фотоны өшіру
+about-addressbook-photo-discard = Қазіргі фотосуретті өшіру
 about-addressbook-photo-cancel = Бас тарту
 about-addressbook-photo-save = Сақтау
 about-addressbook-new-contact-key = N
@@ -365,6 +365,6 @@ ab-search-dialog-compose-button =
 ab-search-dialog-delete-button =
     .label = Өшіру
     .accesskey = ш
-ab-search-dialog-title = Кеңейтілген адрестік кітапшадан іздеу
+ab-search-dialog-title = Адрестік кітапшадан кеңейтілген іздеу
 ab-search-dialog-close-cmd =
     .key = W

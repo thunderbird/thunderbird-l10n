@@ -23,7 +23,7 @@ menu-addons-and-themes =
     .label = Қосымшалар және темалар
     .accesskey = е
 menu-export-for-mobile =
-    .label = Мобильді үшін экспорттау…
+    .label = Мобильді құрылғы үшін экспорттау…
     .accesskey = п
 
 ## Help Menu
@@ -42,12 +42,12 @@ menu-help-shortcuts =
     .accesskey = П
 menu-help-get-involved =
     .label = Үлес қосу
-    .accesskey = л
+    .accesskey = ү
 menu-help-donation =
     .label = Демеушілік ету
     .accesskey = Д
 menu-help-share-feedback =
-    .label = Идеялар мен кері байланыспен бөлісу
+    .label = Ұсыныстар мен пікірлерді бөлісу
     .accesskey = с
 menu-help-enter-troubleshoot-mode =
     .label = Мәселелерді шешу режимі…
@@ -100,7 +100,7 @@ toolbar-delete-button =
     .tooltiptext = Таңдалған хабарламаларды немесе буманы өшіру
 toolbar-undelete-button =
     .label = Қалпына келтіру
-    .tooltiptext = Өшірілгенді қалпына келтіру
+    .tooltiptext = Таңдалған хабарламаларды қалпына келтіру
 toolbar-spam-button =
     .label = Спам
     .tooltiptext = Таңдалған хабарламаларды спам етіп белгілеу
@@ -111,7 +111,7 @@ toolbar-not-spam-button =
 ## View
 
 menu-view-repair-text-encoding =
-    .label = Мәтін кодтауын жөндеу
+    .label = Мәтіннің кодталуын түзету
     .accesskey = д
 
 ## View / Folders
@@ -123,7 +123,7 @@ menu-view-folders-toggle-header =
 ## View / Layout
 
 menu-view-toggle-thread-pane-header =
-    .label = Хабарламалар тізімінің тақырыптамасын
+    .label = Хабарламалар тізімінің тақырыптамасы
     .accesskey = Х
 menu-font-size-label =
     .label = Қаріп өлшемі
@@ -144,13 +144,13 @@ mail-uidensity-compact =
     .label = Ықшам
     .accesskey = ш
 mail-uidensity-default =
-    .label = Бастапқы
-    .accesskey = Б
+    .label = Әдепкі
+    .accesskey = Ә
 mail-uidensity-relaxed =
     .label = Кең
     .accesskey = К
 menu-spaces-toolbar-button =
-    .label = Орындар құралдар панелі
+    .label = Орындар саймандар панелі
     .accesskey = р
 
 ## File
@@ -171,7 +171,7 @@ file-new-local-addressbook =
     .label = Жергілікті адрестік кітапша
     .accesskey = а
 file-new-carddav-addressbook =
-    .label = CardDav адрестік кітапшасы
+    .label = CardDAV адрестік кітапшасы
     .accesskey = к
 file-new-ldap-addressbook =
     .label = LDAP адрестік кітапшасы

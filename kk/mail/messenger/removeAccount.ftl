@@ -2,17 +2,17 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at https://mozilla.org/MPL/2.0/.
 
-remove-account-dialog-title = Тіркелгі және деректерді өшіру
+remove-account-dialog-title = Тіркелгіні және деректерді өшіру
 remove-account-dialog-accept =
     .label = Өшіру
     .accesskey = ш
 # Variables:
 # $accountName (String) - The name of the account to be removed.
-remove-account-question = "{ $accountName }" тіркелгісін өшіруді шынымен қалайсыз ба?
+remove-account-question = «{ $accountName }» тіркелгісін өшіру керек пе?
 remove-account-checkbox =
     .label = Тіркелгі ақпаратын өшіру
     .accesskey = Т
-remove-account-description = Бұл тіркелгіні тек { -brand-short-name } ішінде өшіреді. Сервердегі тіркелгіге әсері жоқ.
+remove-account-description = Бұл тіркелгі тек { -brand-short-name } қолданбасынан өшіріледі. Сервердегі тіркелгіге әсер етпейді.
 remove-data-checkbox =
     .label = Хабарламалар деректерін өшіру
     .accesskey = д
@@ -20,10 +20,10 @@ remove-chat-data-checkbox =
     .label = Сөйлесу деректерін өшіру
     .accesskey = д
 remove-data-local-account-description = Бұл тіркелгімен байланысқан барлық хабарламалар, бумалар және сүзгілерді жергілікті дискіден өшіреді. Бұл әрекет серверде сақталып тұрған хабарламаларға тиіспейді. Егер сіз жергілікті деректерді архивтеуді немесе оларды { -brand-short-name } ішінде кейінірек қолдануды қаласыңыз, бұл әрекетті таңдамаңыз.
-remove-data-server-account-description = Бұл тіркелгімен байланысқан барлық хабарламалар, бумалар және сүзгілерді жергілікті дискіден өшіреді. Серверде сақталып тұрған хабарламалар және бумаларға әсері жоқ.
-remove-data-chat-account-description = Бұл тіркелгі үшін дискіңізде сақталған барлық сөйлесулер журналдарын өшіреді.
+remove-data-server-account-description = Бұл тіркелгіге қатысты барлық хабарламаны, буманы және сүзгіні жергілікті дискіден өшіреді. Сервердегі хабарламалар мен бумалар сақталады.
+remove-data-chat-account-description = Осы тіркелгінің жергілікті дискіде сақталған барлық сөйлесу журналын өшіреді.
 show-data-button =
-    .label = Деректер орналасуын көрсету
+    .label = Деректердің орналасқан жерін көрсету
     .accesskey = с
 # Variables:
 # $count (Number) - The number of outgoing servers to be removed.
@@ -66,4 +66,4 @@ remove-oauth-tokens-checkbox =
            *[other] { $count } OAuth токенін өшіру
         }
 remove-account-progress-success = Тіркелгі сәтті өшірілді.
-remove-account-progress-failure = Бірнәрсе дұрыс болмады! Тіркелгіні өшіруді аяқтау мүмкін емес.
+remove-account-progress-failure = Қате орын алды. Тіркелгіні өшіруді аяқтау мүмкін болмады.

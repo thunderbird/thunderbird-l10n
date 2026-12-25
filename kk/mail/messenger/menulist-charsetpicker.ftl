@@ -3,12 +3,12 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 charset-utf-8 = Юникод (UTF-8)
-charset-big5 = Қытай әдеттегі (Big5)
+charset-big5 = Дәстүрлі қытайша (Big5)
 charset-euc-kr = Корей (EUC-KR)
-charset-gbk = Қытай оңайлатылған (GBK)
+charset-gbk = Жеңілдетілген қытайша (GBK)
 charset-koi8-r = Кириллица (KOI8-R)
 charset-iso-2022-jp = Жапон (ISO-2022-JP)
-charset-iso-8859-1 = Батыс Еуропалық (ISO-8859-1)
+charset-iso-8859-1 = Батыс Еуропа (ISO-8859-1)
 charset-iso-8859-2 = Орталық Еуропа (ISO-8859-2)
 charset-iso-8859-7 = Грек (ISO-8859-7)
 charset-windows-874 = Тай (Windows-874)

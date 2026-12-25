@@ -6,6 +6,7 @@
 # $count (Number) - Number of alias keys for a recipient.
 openpgp-compose-alias-status-direct =
     { $count ->
-       *[other] { $count } бүркеншік аты кілттерімен сәйкестелген
+        [one] бір бүркеншік ат кілтіне сәйкестендірілген
+       *[other] { $count } бүркеншік ат кілтіне сәйкестендірілген
     }
 openpgp-compose-alias-status-error = жарамсыз/қолжетімсіз бүркеншік ат кілті

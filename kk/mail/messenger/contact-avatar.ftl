@@ -5,5 +5,5 @@
 # Variables:
 # $address (String) - The email address of the recipient this picture belongs to.
 avatar-picture-alt-text =
-    .alt = { $address } профиль суреті
-    .title = { $address } профиль суреті
+    .alt = { $address } адресінің профиль суреті
+    .title = { $address } адресінің профиль суреті

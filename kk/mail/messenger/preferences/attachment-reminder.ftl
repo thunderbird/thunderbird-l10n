@@ -2,9 +2,9 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-attachment-reminder-dialog-title = Салынымдар туралы еске салудың кілт сөздері
-attachment-reminder-description = Егер эл. пошта хатында сәйкес кілтсөздер болса, жоқ салынымдар туралы еске салғышты көрсету.
-attachment-reminder-label = { -brand-short-name } жоқ салынымдар туралы сізге еске салады, егер сіз жіберем деген хатта келесі кілт сөздердің біреуі болса.
+attachment-reminder-dialog-title = Тіркеме туралы еске салуға арналған кілт сөздер
+attachment-reminder-description = Хатта сәйкес кілт сөздер болса, тіркеме қосылмағанын еске салу.
+attachment-reminder-label = Жібергелі жатқан хатыңызда осы кілт сөздердің бірі кездессе, { -brand-short-name } тіркеме қосылмағанын ескертеді.
 keyword-new-button =
     .label = Жаңа…
     .accesskey = Ж
@@ -14,7 +14,7 @@ keyword-edit-button =
 keyword-remove-button =
     .label = Өшіру
     .accesskey = ш
-new-keyword-title = Жаңа кілтсөз
-new-keyword-label = Кілтсөз:
-edit-keyword-title = Қысқаша атауын түзету
-edit-keyword-label = Кілтсөз:
+new-keyword-title = Жаңа кілт сөз
+new-keyword-label = Кілт сөз:
+edit-keyword-title = Кілт сөзді түзету
+edit-keyword-label = Кілт сөз:

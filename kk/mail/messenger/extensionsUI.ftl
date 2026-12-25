@@ -2,7 +2,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-webext-experiment-warning = Зиянкес қосымшалар сіздің жеке деректеріңізді ұрлай алады. Бұл қосымшаны тек шыққан көзіне сенсеңіз, орнатуға болады.
+webext-experiment-warning = Зиянды қосымшалар жеке ақпаратыңызды ұрлауы немесе компьютеріңіздің қауіпсіздігіне нұқсан келтіруі мүмкін. Қосымшаның көзіне сенсеңіз ғана оны орнатыңыз.
 webext-perms-learn-more = Көбірек білу
 # The "<>" is a placeholder for the add-on name, used by toolkit code which has
 # not yet been updated to use fluent placeholders.

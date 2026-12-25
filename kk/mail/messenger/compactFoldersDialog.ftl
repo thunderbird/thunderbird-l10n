@@ -12,7 +12,7 @@ compact-dialog =
     .buttonaccesskeyextra1 = л
 # Variables:
 #  $data (String): The amount of space to be freed, formatted byte, MB, GB, etc., based on the size.
-compact-dialog-message = { -brand-short-name } пошта бумаларының жұмысын жақсарту үшін жүйелі түрде файлдарға техникалық қызмет көрсетуді қажет етеді. Бұл хабарламаларыңызды өзгертпестен { $data } дискілік орынды қалпына келтіреді. { -brand-short-name } қолданбасына мұны болашақта сұраусыз автоматты түрде жасауға рұқсат беру үшін ‘{ compact-dialog.buttonlabelaccept }’ таңдау алдында төмендегі белгішені белгілеңіз.
+compact-dialog-message = { -brand-short-name } пошта бумаларының жұмысын жақсарту үшін файлдарға жүйелі түрде техникалық қызмет көрсетуі керек. Бұл хабарламаларыңызды өзгертпей, дискіде { $data } орын босатады. { -brand-short-name } мұны кейін сұрамай, автоматты түрде жасауы үшін «{ compact-dialog.buttonlabelaccept }» батырмасын баспас бұрын төмендегі ұяшықты белгілеңіз.
 compact-dialog-never-ask-checkbox =
-    .label = Бумаларды болашақта әрқашан ықшамдау
+    .label = Бумаларды бұдан былай автоматты түрде ықшамдау
     .accesskey = а

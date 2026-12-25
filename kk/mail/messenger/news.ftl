@@ -10,8 +10,8 @@
 # $newsgroup (String) - The name of the newsgroup.
 new-newsgroup-headers =
     { $count ->
-        [one] { $newsgroup } үшін { $count } тақырыптаманы жүктеп алу…
-       *[other] { $newsgroup } үшін { $count } тақырыптаманы жүктеп алу…
+        [one] «{ $newsgroup }» тобының { $count } тақырып өрісі жүктелуде…
+       *[other] «{ $newsgroup }» тобының { $count } тақырып өрісі жүктелуде…
     }
 # Variables:
 # $newsgroup (String) - The name of the newsgroup.
@@ -33,12 +33,12 @@ no-such-newsgroup = { $newsgroup } жаңалықтар тобы серверд�
 
 ## Download Headers Dialog
 
-download-headers-dialog-title = Тақырыптамаларды жүктеп алу
+download-headers-dialog-title = Тақырып өрістерін жүктеп алу
 # Variables:
 # $count (Number) - The number of new message headers.
-download-headers-info-text = Бұл жаңалықтар тобы үшін жүктеп алуға { $count } жаңа хабарлама тақырыптамасы бар.
+download-headers-info-text = Бұл жаңалықтар тобында тақырып өрістері жүктелетін { $count } жаңа хабарлама бар.
 download-all-headers =
-    .label = Барлық тақырыптамаларды жүктеп алу
+    .label = Барлық тақырып өрістерін жүктеп алу
     .accesskey = Б
 download-headers-ok-button =
     .label = Жүктеп алу
@@ -47,41 +47,41 @@ download-headers-ok-button =
 # EXAMPLE: "Download" <some number> "headers"
 # Either label could be set to null ("") if required grammatically.
 download-n =
-    .label = Жүктеп алу
+    .label = Жүктеп алынатын тақырып өрістерінің саны:
     .accesskey = Ж
 n-headers =
-    .value = тақырыптамалар
-    .accesskey = т
+    .value = { "" }
+    .accesskey = { "" }
 mark-headers-read =
-    .label = Қалған хаттамаларды оқылған етіп белгілеу
+    .label = Қалған тақырып өрістерін оқылды деп белгілеу
     .accesskey = о
 
 ## Cancel Message Dialog
 
-cancel-confirm = Бұл хабарламадан бас тартуды қалайсыз ба?
+cancel-confirm = Бұл хабарламаның жариялануын болдырмау керек пе?
 
 ## Auto-Subscribe Dialog
 
 # Variables:
 # $newsgroup (String) - The name of the newsgroup.
-auto-subscribe-text = { $newsgroup } тобына жазылуды қалайсыз ба?
+auto-subscribe-text = «{ $newsgroup }» тобына жазылғыңыз келе ме?
 
 ## Unknown News Server Dialog
 
 # Variables:
 # $server (String) - The hostname:port of the news server, e.g. news.example.com:119.
-unknown-news-server-text = Бұл сілтеме { $server } серверіне нұсқайды, бірақ сол жаңалықтар сервері үшін ешқандай тіркелгі орнатылмаған. Қалай болғанда да қосыласыз ба?
+unknown-news-server-text = Бұл сілтеме { $server } серверіне апарады, бірақ бұл жаңалықтар серверіне тіркелгі бапталмаған. Сонда да қосыласыз ба?
 
 ## News Server Credentials
 
-enter-news-credentials-title = Жаңалықтар серверінің пайдаланушы аты және паролі керек
+enter-news-credentials-title = Жаңалықтар серверінің пайдаланушы аты мен паролі қажет
 # Variables:
 # $server (String) - The server being accessed.
 enter-news-server-credentials = { $server } үшін пайдаланушы атын және парольді енгізіңіз:
 # Variables:
 # $newsgroup (String) - A specific newsgroup to set the password for.
 # $server (String) - The server from which the newsgroup is accessed.
-enter-news-group-credentials = { $newsgroup } үшін { $server } жеріндегі пайдаланушы атын және парольді енгізіңіз:
+enter-news-group-credentials = { $server } серверіндегі «{ $newsgroup }» тобының пайдаланушы аты мен паролін енгізіңіз:
 
 ## News Error Page Messages
 
@@ -94,8 +94,8 @@ article-not-found-desc = Жаңалықтар топтарының сервер�
 # A string preceding the text response from the newsgroup server describing the error.
 news-server-responded-prefix = Жаңалықтар топтарының сервері жауап берді:
 # A string explaining that the article may have expired.
-article-may-have-expired = Бұл мақала ескірген мүмкін?
+article-may-have-expired = Мақаланың жарамдылық мерзімі өтіп кеткен болуы мүмкін бе?
 # A string preceding the message's ID.
 try-searching-prefix = Мақаланы іздеп көріңіз:
 # The label for the button to remove all expired articles from the newsgroup.
-remove-expired-articles-label = Барлық ескірген мақалаларды өшіру
+remove-expired-articles-label = Мерзімі өткен барлық мақаланы өшіру

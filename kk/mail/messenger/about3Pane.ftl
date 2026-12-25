@@ -9,7 +9,7 @@ quick-filter-button =
     .title = Жедел сүзгі панелін көрсету/жасыру
 quick-filter-button-label = Жедел сүзгі
 thread-pane-header-display-button =
-    .title = Хабарламалар тізімін көрсету опциялары
+    .title = Хабарламалар тізімінің көрініс баптаулары
 # Variables:
 # $count (Number) - The number of messages in this folder.
 thread-pane-folder-message-count =
@@ -38,7 +38,7 @@ thread-pane-header-context-hide =
 # folders or opens new tabs. (When inactive, only the state of the text
 # filters are propagated between folder changes and when opening new tabs.)
 quick-filter-bar-sticky =
-    .title = Бумаларды ауыстыру кезінде сүзгілерді іске асырылған күйінде ұстау
+    .title = Бума ауыстырғанда сүзгілерді қолдануды жалғастыру
 # The tooltip for the filter button that replaces the quick filter buttons with
 # a dropdown menu.
 quick-filter-bar-dropdown =
@@ -52,7 +52,7 @@ quick-filter-bar-dropdown-inaddrbook =
 quick-filter-bar-dropdown-tags =
     .label = Тегтер
 quick-filter-bar-dropdown-attachment =
-    .label = Салыным
+    .label = Тіркеме
 # The tooltip for the filter button that causes us to filter results to only
 # include unread messages.
 quick-filter-bar-unread =
@@ -71,7 +71,7 @@ quick-filter-bar-starred-label = Жұлдызы бар
 # include messages from contacts in one of the user's non-remote address
 # books.
 quick-filter-bar-inaddrbook =
-    .title = Тек адрестік кітапшаңызда бар адамдардан хабарламаларды көрсету
+    .title = Тек адрестік кітапшаңыздағы адамдардан келген хабарламаларды көрсету
 # The label for the filter button that causes us to filter results to only
 # include messages from contacts in one of the user's non-remote address
 # books.
@@ -86,10 +86,10 @@ quick-filter-bar-tags-label = Тегтер
 # The tooltip for the filter button that causes us to filter results to only
 # include messages with attachments.
 quick-filter-bar-attachment =
-    .title = Тек салынымдары бар хабарламаларды көрсету
+    .title = Тек тіркемелері бар хабарламаларды көрсету
 # The label for the filter button that causes us to filter results to only
 # include messages with attachments.
-quick-filter-bar-attachment-label = Салыным
+quick-filter-bar-attachment-label = Тіркеме
 # The contents of the results box when there is a filter active but there
 # are no messages matching the filter.
 quick-filter-bar-no-results = Нәтижелер жоқ
@@ -127,12 +127,12 @@ quick-filter-bar-boolean-mode =
     .title = Тегтерді сүзгілеу режимі
 # The Any-of tagging mode.
 quick-filter-bar-boolean-mode-any =
-    .label = Келесінің кез келгені
-    .title = Таңдалған тег шарттарының кем дегенде біреуі сәйкес болуы тиіс
+    .label = Кемінде біреуі
+    .title = Таңдалған тег шарттарының кемінде біреуі сәйкес келуі керек
 # The All-of tagging mode.
 quick-filter-bar-boolean-mode-all =
-    .label = Келесінің барлығы
-    .title = Таңдалған тег шарттарының барлығы сәйкес болуы тиіс
+    .label = Барлығы
+    .title = Таңдалған тег шарттарының барлығы сәйкес келуі керек
 # The None tagging mode.
 quick-filter-bar-tag-mode-none =
     .label = Тек тегтелмеген
@@ -143,10 +143,10 @@ quick-filter-bar-tag-mode-none =
 # filter box) with the list of tags when the tag filter is active, and the
 # tag sub-bar wants as much space as possible. (Overflow is handled by an
 # arrow scroll box.)
-quick-filter-bar-text-filter-explanation = Хабарламаларды сүзгілеу, бойынша:
+quick-filter-bar-text-filter-explanation = Сүзгілеу өрістері:
 # The button label that toggles whether the text filter searches the message
 # sender for the string.
-quick-filter-bar-text-filter-sender = Жiберушi
+quick-filter-bar-text-filter-sender = Жіберуші
 # The button label that toggles whether the text filter searches the message
 # recipients (to, cc) for the string.
 quick-filter-bar-text-filter-recipients = Алушылар
@@ -155,14 +155,14 @@ quick-filter-bar-text-filter-recipients = Алушылар
 quick-filter-bar-text-filter-subject = Тақырыбы
 # The button label that toggles whether the text filter searches the message
 # body for the string.
-quick-filter-bar-text-filter-body = Денесі
+quick-filter-bar-text-filter-body = Мәтіні
 # The first line of the panel popup that tells the user we found no matches
 # but we can convert to a global search for them.
 quick-filter-bar-gloda-upsell-line1 = Бұл іздеуді барлық бумалардан жалғастыру
 # The second line of the panel popup that tells the user we found no matches.
 # Variables:
 # $text (String) - What the user has typed so far.
-quick-filter-bar-gloda-upsell-line2 = Келесіден іздеуді жалғастыру үшін қайта ‘Enter’ басыңыз: { $text }
+quick-filter-bar-gloda-upsell-line2 = Мына мәтінді іздеуді жалғастыру үшін Enter пернесін қайта басыңыз: { $text }
 
 ## Folder pane
 
@@ -177,17 +177,17 @@ folder-pane-more-menu-button =
     .title = Бума панелінің баптаулары
 # Context menu item to show/hide different folder types in the folder pane
 folder-pane-header-folder-modes =
-    .label = Бумалар режимдері
+    .label = Бумалардың көрініс режимдері
 # Context menu item to toggle display of "Get messages" button in folder pane header
 folder-pane-header-context-toggle-get-messages =
-    .label = "Хабарламаларды алу" көрсету
+    .label = «Хабарламаларды алу» батырмасын көрсету
 # Context menu item to toggle display of "New Message" button in folder pane header
 folder-pane-header-context-toggle-new-message =
-    .label = "Жаңа хабарлама" көрсету
+    .label = «Жаңа хабарлама» батырмасын көрсету
 folder-pane-header-context-hide =
     .label = Бума панелінің тақырыптамасын жасыру
 folder-pane-show-total-toggle =
-    .label = Жалпы хабарламалар тізімін көрсету
+    .label = Хабарламалардың жалпы санын көрсету
 # Context menu item to show or hide folder sizes
 folder-pane-header-toggle-folder-size =
     .label = Бума өлшемін көрсету
@@ -197,7 +197,7 @@ folder-pane-header-toggle-full-path =
 folder-pane-header-hide-local-folders =
     .label = Жергілікті бумаларды жасыру
 folder-pane-mode-header-all = Барлық бумалар
-folder-pane-mode-header-unread = Оқылмаған бумалар
+folder-pane-mode-header-unread = Оқылмаған хабарламалары бар бумалар
 folder-pane-mode-header-favorite = Таңдамалы бумалар
 folder-pane-mode-header-recent = Жуырдағы бумалар
 folder-pane-mode-header-smart = Біріктірілген бумалар
@@ -233,19 +233,19 @@ threadpane-column-header-select =
 threadpane-column-header-select-all =
     .title = Барлық хабарламаларды таңдау
 threadpane-column-header-deselect-all =
-    .title = Барлық хабарламалардан таңдауды алып тастау
+    .title = Барлық хабарламаның таңдауын алып тастау
 threadpane-column-label-select =
     .label = Хабарламаларды таңдау
 threadpane-cell-select =
     .aria-label = Хабарламаны таңдау
 threadpane-column-header-a11y-thread =
-    .aria-label = Ағын қалып-күйі
+    .aria-label = Тізбектің күйі
 threadpane-column-header-thread =
-    .title = Хабарлама ағындарын көрсету/жасыру
+    .title = Хабарламалар тізбегін жаю немесе жинау
 threadpane-column-label-thread =
-    .label = Ағын
+    .label = Тізбек
 threadpane-cell-thread =
-    .aria-label = Ағын қалып-күйі
+    .aria-label = Тізбектің күйі
 threadpane-column-header-a11y-flagged =
     .aria-label = Жұлдызы бар
 threadpane-column-header-flagged =
@@ -256,31 +256,31 @@ threadpane-cell-flagged =
     .aria-label = Жұлдызы бар
 threadpane-flagged-cell-label = Жұлдызы бар
 threadpane-column-header-a11y-attachments =
-    .aria-label = Салынымдар
+    .aria-label = Тіркемелер
 threadpane-column-header-attachments =
-    .title = Салынымдары бойынша сұрыптау
+    .title = Тіркемелері бойынша сұрыптау
 threadpane-column-label-attachments =
-    .label = Салынымдар
+    .label = Тіркемелер
 threadpane-cell-attachments =
-    .aria-label = Салынымдар
-threadpane-attachments-cell-label = Салынымдар
+    .aria-label = Тіркемелер
+threadpane-attachments-cell-label = Тіркемелер
 threadpane-column-header-a11y-spam =
     .aria-label = Спам
 threadpane-column-header-spam =
-    .title = Спам қалып-күйі бойынша сұрыптау
+    .title = Спам күйі бойынша сұрыптау
 threadpane-column-label-spam =
     .label = Спам
 threadpane-cell-spam =
-    .aria-label = Спам қалып-күйі
+    .aria-label = Спам күйі
 threadpane-spam-cell-label = Спам
 threadpane-column-header-a11y-unread-button =
-    .aria-label = Оқылған қалып-күйі
+    .aria-label = Оқылу күйі
 threadpane-column-header-unread-button =
-    .title = Оқылған қалып-күйі бойынша сұрыптау
+    .title = Оқылу күйі бойынша сұрыптау
 threadpane-column-label-unread-button =
-    .label = Оқылған қалып-күйі
+    .label = Оқылу күйі
 threadpane-cell-read-status =
-    .aria-label = Оқылған қалып-күйі
+    .aria-label = Оқылу күйі
 threadpane-new-cell-label = Жаңа
 threadpane-read-cell-label = Оқылған
 threadpane-unread-cell-label = Оқылмаған
@@ -296,26 +296,26 @@ threadpane-cell-sender-title =
     .aria-label = Кімнен
     .title = { $title }
 threadpane-column-header-a11y-recipient =
-    .aria-label = Қабылдаушысы
-threadpane-column-header-recipient = Қабылдаушысы
+    .aria-label = Алушы
+threadpane-column-header-recipient = Алушы
     .title = Алушы бойынша сұрыптау
 threadpane-column-label-recipient =
-    .label = Қабылдаушысы
+    .label = Алушы
 # Variables:
 # $title (String) - Message recipient for tooltip.
 threadpane-cell-recipient-title =
     .aria-label = Алушы
     .title = { $title }
 threadpane-column-header-a11y-correspondents =
-    .aria-label = Алушылар
-threadpane-column-header-correspondents = Алушылар
-    .title = Алушылар бойынша сұрыптау
+    .aria-label = Хат алмасқандар
+threadpane-column-header-correspondents = Хат алмасқандар
+    .title = Хат алмасқандар бойынша сұрыптау
 threadpane-column-label-correspondents =
-    .label = Алушылар
+    .label = Хат алмасқандар
 # Variables:
 # $title (String) - Message correspondents for tooltip.
 threadpane-cell-correspondents-title =
-    .aria-label = Алушылар
+    .aria-label = Хат алмасқандар
     .title = { $title }
 threadpane-column-header-a11y-subject =
     .aria-label = Тақырыбы
@@ -353,13 +353,13 @@ threadpane-cell-received-title =
 threadpane-column-header-a11y-status =
     .aria-label = Күйі
 threadpane-column-header-status = Күйі
-    .title = Қалып-күйі бойынша сұрыптау
+    .title = Күйі бойынша сұрыптау
 threadpane-column-label-status =
     .label = Күйі
 # Variables:
 # $title (String) - Message status for tooltip.
 threadpane-cell-status-title =
-    .aria-label = Қалып-күйі
+    .aria-label = Күйі
     .title = { $title }
 threadpane-column-header-a11y-size =
     .aria-label = Өлшемі
@@ -373,11 +373,11 @@ threadpane-cell-size-title =
     .aria-label = Өлшемі
     .title = { $title }
 threadpane-column-header-a11y-tags =
-    .aria-label = Белгі
-threadpane-column-header-tags = Белгі
+    .aria-label = Тегтер
+threadpane-column-header-tags = Тегтер
     .title = Тегтер бойынша сұрыптау
 threadpane-column-label-tags =
-    .label = Белгі
+    .label = Тегтер
 # Variables:
 # $title (String) - Tags for tooltip.
 threadpane-cell-tags-title =
@@ -395,20 +395,20 @@ threadpane-cell-account-title =
     .aria-label = Тіркелгі
     .title = { $title }
 threadpane-column-header-a11y-priority =
-    .aria-label = Приоритеті
-threadpane-column-header-priority = Приоритеті
-    .title = Приоритеті бойынша сұрыптау
+    .aria-label = Басымдығы
+threadpane-column-header-priority = Басымдығы
+    .title = Басымдығы бойынша сұрыптау
 threadpane-column-label-priority =
-    .label = Приоритеті
+    .label = Басымдығы
 # Variables:
 # $title (String) - Priority for tooltip.
 threadpane-cell-priority-title =
-    .aria-label = Приоритет
+    .aria-label = Басымдығы
     .title = { $title }
 threadpane-column-header-a11y-unread =
     .aria-label = Оқылмаған
 threadpane-column-header-unread = Оқылмаған
-    .title = Ағындағы оқылмаған хабарламалар саны
+    .title = Тізбектегі оқылмаған хабарламалар саны
 threadpane-column-label-unread =
     .label = Оқылмаған
 # Variables:
@@ -419,13 +419,13 @@ threadpane-cell-unread-title =
 threadpane-column-header-a11y-total =
     .aria-label = Жалпы
 threadpane-column-header-total = Жалпы
-    .title = Ағындағы барлық хабарламалар саны
+    .title = Тізбектегі хабарламалардың жалпы саны
 threadpane-column-label-total =
     .label = Жалпы
 # Variables:
 # $title (String) - Total messages for tooltip.
 threadpane-cell-total-title =
-    .aria-label = Хабарламаларды жалпы саны
+    .aria-label = Хабарламалардың жалпы саны
     .title = { $title }
 threadpane-column-header-a11y-location =
     .aria-label = Орналасуы
@@ -436,7 +436,7 @@ threadpane-column-label-location =
 # Variables:
 # $title (String) - Message location for tooltip.
 threadpane-cell-location-title =
-    .aria-label = Орналасу
+    .aria-label = Орналасуы
     .title = { $title }
 threadpane-column-header-a11y-id =
     .aria-label = Алынған реті
@@ -470,33 +470,33 @@ threadpane-column-header-a11y-select =
 ## Message state variations
 
 threadpane-message-new =
-    .alt = Жаңа хабарлама индикаторы
+    .alt = Жаңа хабарлама белгісі
     .title = Жаңа хабарлама
 threadpane-message-replied =
-    .alt = Жауап берілген индикаторы
-    .title = Жауап берілген
+    .alt = Жауап берілген хабарламаның белгісі
+    .title = Хабарламаға жауап берілді
 threadpane-message-redirected =
-    .alt = Қайта бағдарланған индикаторы
-    .title = Хабарлама қайта бағдарланған
+    .alt = Қайта бағытталған хабарламаның белгісі
+    .title = Хабарлама қайта бағытталды
 threadpane-message-forwarded =
-    .alt = Әрі қарай жіберілген көрсеткіші
+    .alt = Әрі қарай жіберілген хабарламаның белгісі
     .title = Хабарлама әрі қарай жіберілді
 threadpane-message-replied-forwarded =
-    .alt = Жауап берілген және әрі қарай жіберілген көрсеткіші
+    .alt = Жауап берілген және әрі қарай жіберілген хабарламаның белгісі
     .title = Хабарламаға жауап берілді және әрі қарай жіберілді
 threadpane-message-replied-redirected =
-    .alt = Жауап берілген және қайта бағытталған көрсеткіші
+    .alt = Жауап берілген және қайта бағытталған хабарламаның белгісі
     .title = Хабарламаға жауап берілді және қайта бағытталды
 threadpane-message-forwarded-redirected =
-    .alt = Әрі қарай жіберілген және қайта бағытталған көрсеткіші
+    .alt = Әрі қарай жіберілген және қайта бағытталған хабарламаның белгісі
     .title = Хабарлама әрі қарай жіберілді және қайта бағытталды
 threadpane-message-replied-forwarded-redirected =
-    .alt = Жауап берілген, әрі қарай жіберілген және қайта бағытталған көрсеткіші
+    .alt = Жауап берілген, әрі қарай жіберілген және қайта бағытталған хабарламаның белгісі
     .title = Хабарламаға жауап берілді, әрі қарай жіберілді және қайта бағытталды
 apply-columns-to-menu =
-    .label = Бағандарды іске асыру…
+    .label = Бағандарды басқа бумаға қолдану…
 apply-current-view-to-menu =
-    .label = Ағымдағы көріністі келесіге іске асыру…
+    .label = Ағымдағы көріністі басқа бумаға қолдану…
 apply-current-view-to-folder =
     .label = Бума…
 apply-current-view-to-folder-children =
@@ -504,19 +504,19 @@ apply-current-view-to-folder-children =
 
 ## Apply columns confirmation dialog
 
-apply-changes-to-folder-title = Өзгерістерді іске асыру керек пе?
+apply-changes-to-folder-title = Өзгерістерді қолдану керек пе?
 # Variables:
 #  $name (String): The name of the folder to apply to.
-apply-current-columns-to-folder-message = Ағымдағы бума бағандарын { $name } үшін іске асыру керек пе?
+apply-current-columns-to-folder-message = Ағымдағы буманың бағандарын «{ $name }» бумасына қолдану керек пе?
 # Variables:
 #  $name (String): The name of the folder to apply to.
-apply-current-columns-to-folder-with-children-message = Ағымдағы бума бағандарын { $name } және оның ішкі бумалары үшін іске асыру керек пе?
+apply-current-columns-to-folder-with-children-message = Ағымдағы буманың бағандарын «{ $name }» бумасына және оның ішкі бумаларына қолдану керек пе?
 # Variables:
 #  $name (String): The name of the folder to apply to.
-apply-current-view-to-folder-message = Ағымдағы бума түрін { $name } үшін іске асыру керек пе?
+apply-current-view-to-folder-message = Ағымдағы буманың көрінісін «{ $name }» бумасына қолдану керек пе?
 # Variables:
 #  $name (String): The name of the folder to apply to.
-apply-current-view-to-folder-with-children-message = Ағымдағы бума түрін { $name } және оның ішкі бумалары үшін іске асыру керек пе?
+apply-current-view-to-folder-with-children-message = Ағымдағы буманың көрінісін «{ $name }» бумасына және оның ішкі бумаларына қолдану керек пе?
 # Variables:
 # $unread (Number) - Number of unread messages in thread.
 # $total (Number) - Number of messages in thread.
@@ -567,10 +567,9 @@ folder-pane-context-compact =
     .label =
         { $count ->
             [1] Буманы ықшамдау
-            [one] Бумаларды ықшамдау
-           *[other] Буманы ықшамдау
+           *[other] Бумаларды ықшамдау
         }
-    .accesskey = Б
+    .accesskey = ы
 # One or more servers selected for compacting ALL their folders. Only this or
 # folder-pane-context-compact string will appear at a time, not both.
 folder-pane-context-compact-all =
@@ -585,12 +584,12 @@ folder-delete-title = Буманы өшіру
 folder-delete-button = Буманы ө&шіру
 # Variables:
 #   $name (String) - Name of the folder being deleted.
-folder-delete-confirm = "{ $name }" бумасын өшіруді шынымен қалайсыз ба?
+folder-delete-confirm = «{ $name }» бумасын өшіру керек пе?
 # Shown instead of folder-delete-confirm when the folder cannot be moved to a
 # trash folder, and so will be destroyed straight away.
 # Variables:
 #   $name (String) - Name of the folder being deleted.
-folder-delete-no-trash-confirm = Бұл буманы өшіруді болдырмауға болмайды және оның нәтижесінде барлық хабарламалары және бар болса, ішкі бумалары да өшіріледі. "{ $name }" бумасын өшіруді сонда да қалайсыз ба?
+folder-delete-no-trash-confirm = Бұл буманы өшірсеңіз, оның ішіндегі барлық хабарлама мен ішкі бума да өшіріледі. Бұл әрекетті болдырмау мүмкін емес. «{ $name }» бумасын өшіру керек пе?
 # Variables:
 #   $name (String) - Name of the folder being deleted.
-folder-delete-filter-confirm = '{ $name }' бумасын өшіру нәтижесінде оның сәйкестелген сүзгі(лер) сөндіріледі. Буманы өшіруді шынымен қалайсыз ба?
+folder-delete-filter-confirm = «{ $name }» бумасын өшірсеңіз, онымен байланыстырылған сүзгілер сөндіріледі. Буманы өшіру керек пе?

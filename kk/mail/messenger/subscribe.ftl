@@ -5,7 +5,7 @@
 subscribe-window-title = Жазылу
 subscribe-server = Тіркелгі:
     .accesskey = Т
-subscribe-namefield = Құрамында келесі бар нәрселерді көрсету:
+subscribe-namefield = Мына мәтіні бар элементтерді көрсету:
     .accesskey = с
 subscribe-new-groups-tab =
     .label = Жаңа топтар
@@ -25,5 +25,5 @@ subscribe-current-list-tab-imap =
     .label = Бумалар тізімі
     .accesskey = т
 subscribe-please-wait = Күте тұрыңыз…
-subscribe-offline = Сіз желіде емессіз. Нәрселерді серверден алу мүмкін емес.
-subscribe-error-populating = Нәрселерді серверден алу қатесі.
+subscribe-offline = Сіз офлайн режимдесіз. Серверден элементтерді алу мүмкін болмады.
+subscribe-error-populating = Серверден элементтерді алу кезінде қате орын алды.

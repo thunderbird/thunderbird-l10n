@@ -7,7 +7,7 @@
 
 message-header-to-list-name = Кімге
 message-header-from-list-name = Кімнен
-message-header-sender-list-name = Жiберушi
+message-header-sender-list-name = Жіберуші
 message-header-reply-to-list-name = Кімге жауап беру
 message-header-cc-list-name = Көшірме
 message-header-bcc-list-name = Жасырын көшірме
@@ -15,21 +15,21 @@ message-header-newsgroups-list-name = Жаңалықтар топтары
 message-header-followup-to-list-name = Жаңалықтар тобына жауап жазу
 message-header-tags-list-name = Тегтер
 # List management header - RFC 2369.
-message-header-list-id = { "" }
+message-header-list-id = Тарату тізімінің идентификаторы
 # List management header - RFC 2369.
-message-header-list-help = Хаттарды тарату тізімі-Көмек
+message-header-list-help = Тарату тізімі туралы анықтама
 # List management header - RFC 2369.
-message-header-list-unsubscribe = Хаттарды тарату тізімі-Жазылудан бас тарту
+message-header-list-unsubscribe = Тарату тізіміне жазылудан бас тарту
 # List management header - RFC 2369.
-message-header-list-subscribe = Хаттарды тарату тізімі-Жазылу
+message-header-list-subscribe = Тарату тізіміне жазылу
 # List management header - RFC 2369.
-message-header-list-post = Хаттарды тарату тізімі-Хабарлама
+message-header-list-post = Тарату тізіміне хат жазу
 # List management header - RFC 2369.
-message-header-list-owner = Хаттарды тарату тізімі-Иесі
+message-header-list-owner = Тарату тізімінің иесі
 # List management header - RFC 2369.
-message-header-list-archive = Хаттарды тарату тізімі-Архив
+message-header-list-archive = Тарату тізімінің архиві
 # Direct link to the archived form of an individual email message - RFC 5064.
-message-header-archived-at = Архивтелген
+message-header-archived-at = Архивтегі сілтеме
 
 ## Other message headers.
 ## The field-separator is for screen readers to separate the field name from the field value.
@@ -40,17 +40,17 @@ message-header-subject-field = Тақырыбы<span data-l10n-name="field-separ
 message-header-date-field = Күні<span data-l10n-name="field-separator">:</span>
 message-header-user-agent-field = Пайдаланушы агенті<span data-l10n-name="field-separator">:</span>
 message-header-references-field = Сілтемелер<span data-l10n-name="field-separator">:</span>
-message-header-message-id-field = Хабарлама анықтағышы<span data-l10n-name="field-separator">:</span>
+message-header-message-id-field = Хабарлама идентификаторы<span data-l10n-name="field-separator">:</span>
 message-header-in-reply-to-field = Келесіге жауап<span data-l10n-name="field-separator">:</span>
 message-header-website-field = Веб-сайт<span data-l10n-name="field-separator">:</span>
-message-header-list-id-field = Хаттарды тарату тізімі-Идентификатор<span data-l10n-name="field-separator">:</span>
-message-header-list-help-field = Хаттарды тарату тізімі-Көмек<span data-l10n-name="field-separator">:</span>
-message-header-list-unsubscribe-field = Хаттарды тарату тізімі-Жазылудан бас тарту<span data-l10n-name="field-separator">:</span>
-message-header-list-subscribe-field = Хаттарды тарату тізімі-Жазылу<span data-l10n-name="field-separator">:</span>
-message-header-list-post-field = Хаттарды тарату тізімі-Хабарлама<span data-l10n-name="field-separator">:</span>
-message-header-list-owner-field = Хаттарды тарату тізімі-Иесі<span data-l10n-name="field-separator">:</span>
-message-header-list-archive-field = Хаттарды тарату тізімі-Иесі<span data-l10n-name="field-separator">:</span>
-message-header-archived-at-field = Архивтелген<span data-l10n-name="field-separator">:</span>
+message-header-list-id-field = Тарату тізімінің идентификаторы<span data-l10n-name="field-separator">:</span>
+message-header-list-help-field = Тарату тізімі туралы анықтама<span data-l10n-name="field-separator">:</span>
+message-header-list-unsubscribe-field = Тарату тізіміне жазылудан бас тарту<span data-l10n-name="field-separator">:</span>
+message-header-list-subscribe-field = Тарату тізіміне жазылу<span data-l10n-name="field-separator">:</span>
+message-header-list-post-field = Тарату тізіміне хат жазу<span data-l10n-name="field-separator">:</span>
+message-header-list-owner-field = Тарату тізімінің иесі<span data-l10n-name="field-separator">:</span>
+message-header-list-archive-field = Тарату тізімінің архиві<span data-l10n-name="field-separator">:</span>
+message-header-archived-at-field = Архивтегі сілтеме<span data-l10n-name="field-separator">:</span>
 # Describes (i.e. http or mailto URL) how to access help for the mailing list.
 list-id-context-list-help =
     .label = Көмек алу
@@ -62,7 +62,7 @@ list-id-list-unsubscribe =
 # Describes (i.e. http or mailto URL) how to (re)subscribe to the mailing list.
 list-id-list-subscribe =
     .label = Жазылу…
-    .accesskey = Ж
+    .accesskey = з
 # Describes (i.e. http or mailto URL) how to post to the mailing list.
 list-id-list-post =
     .label = Жазу
@@ -73,7 +73,7 @@ list-id-list-owner =
     .accesskey = с
 # Describes (i.e. http or mailto URL) how to access archives for the mailing list.
 list-id-list-archive =
-    .label = Хаттарды тарату тізімінің архивтері
+    .label = Тарату тізімінің архивтері
     .accesskey = а
 # Direct link to the archived form of an individual email message. RFC 5064.
 list-id-archived-at =
@@ -94,7 +94,7 @@ message-header-address-not-in-address-book-icon2 =
 message-header-address-not-in-address-book-button =
     .title = Бұл адресті адрестік кітапшада сақтау
 message-header-address-in-address-book-button =
-    .title = Контактты түзету
+    .title = Контактіні түзету
 message-header-field-show-more = Көбірек
     .title = Барлық алушыларды көрсету
 message-ids-field-show-more = Көбірек көрсету

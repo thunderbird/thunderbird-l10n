@@ -12,16 +12,16 @@ openpgp-key-assistant-recipients-issue-header = Шифрлеу мүмкін ем
 # $count (Number) - The number of recipients that need attention.
 openpgp-key-assistant-recipients-issue-description =
     { $count ->
-        [one] Шифрлеу үшін { $count } алушы үшін пайдалануға болатын кілттерді алу және қабылдау қажет. <a data-l10n-name="openpgp-link">Көбірек білу…</a>
-       *[other] Шифрлеу үшін { $count } алушы үшін пайдалануға болатын кілттерді алу және қабылдау қажет. <a data-l10n-name="openpgp-link">Көбірек білу…</a>
+        [one] Шифрлеу үшін бір алушының жарамды кілтін алып, қабылдау керек. <a data-l10n-name="openpgp-link">Көбірек білу…</a>
+       *[other] Шифрлеу үшін { $count } алушының жарамды кілттерін алып, қабылдау керек. <a data-l10n-name="openpgp-link">Көбірек білу…</a>
     }
-openpgp-key-assistant-info-alias = { -brand-short-name } әдетте алушының ашық кілтінде сәйкес эл. пошта адресі бар пайдаланушы идентификаторы болуын талап етеді. Бұны OpenPGP алушының бүркеншік атын ережелерін пайдалану арқылы өзгертуге болады. <a data-l10n-name="openpgp-link">Көбірек білу…</a>
+openpgp-key-assistant-info-alias = { -brand-short-name } әдетте алушының ашық кілтіндегі пайдаланушы идентификаторында сәйкес эл. пошта адресі болуын талап етеді. Бұл талапты OpenPGP алушыларының бүркеншік ат ережелері арқылы өзгертуге болады. <a data-l10n-name="openpgp-link">Көбірек білу…</a>
 # Variables:
 # $count (Number) - The number of recipients that need attention.
 openpgp-key-assistant-recipients-description =
     { $count ->
-        [one] Сізде { $count } алушы үшін пайдалануға болатын және қабылданған кілтттер бар болып тұр.
-       *[other] Сізде { $count } алушы үшін пайдалануға болатын және қабылданған кілтттер бар болып тұр.
+        [one] Бір алушының жарамды әрі қабылданған кілті бұрыннан бар.
+       *[other] { $count } алушының жарамды әрі қабылданған кілттері бұрыннан бар.
     }
 openpgp-key-assistant-recipients-description-no-issues = Бұл хабарламаны шифрлеуге болады. Сізде барлық алушылар үшін пайдалануға болатын және қабылданған кілттер бар.
 
@@ -32,14 +32,16 @@ openpgp-key-assistant-recipients-description-no-issues = Бұл хабарлам
 # $numKeys (Number) - The number of keys.
 openpgp-key-assistant-resolve-title =
     { $numKeys ->
-       *[other] { -brand-short-name } өнімі { $recipient } үшін келесі кілт(тер) тапты.
+        [one] { -brand-short-name } қолданбасы { $recipient } адресі үшін мына кілтті тапты.
+       *[other] { -brand-short-name } қолданбасы { $recipient } адресі үшін мына кілттерді тапты.
     }
 openpgp-key-assistant-valid-description = Қабылдағыңыз келетін кілтті таңдаңыз
 # Variables:
 # $numKeys (Number) - The number of available keys.
 openpgp-key-assistant-invalid-title =
     { $numKeys ->
-       *[other] Жаңартуды алмасаңыз, келесі кілт(тер) пайдалану мүмкін емес.
+        [one] Жаңартуын алмайынша, мына кілтті қолдану мүмкін емес.
+       *[other] Жаңартуларын алмайынша, мына кілттерді қолдану мүмкін емес.
     }
 openpgp-key-assistant-no-key-available = Қолжетімді кілттер жоқ.
 openpgp-key-assistant-multiple-keys = Бірнеше кілт қолжетімді.
@@ -53,7 +55,7 @@ openpgp-key-assistant-key-unaccepted =
 # Variables:
 # $date (String) - The expiration date of the key.
 openpgp-key-assistant-key-accepted-expired = Қабылданған кілттің мерзімі { $date } күні аяқталды.
-openpgp-key-assistant-keys-accepted-expired = Бірнеше қабылданған кілттердің мерзімі аяқталды.
+openpgp-key-assistant-keys-accepted-expired = Қабылданған бірнеше кілттің мерзімі аяқталды.
 # Variables:
 # $date (String) - The expiration date of the key.
 openpgp-key-assistant-this-key-accepted-expired = Бұл кілт бұрын қабылданған, бірақ мерзімі { $date } күні аяқталған.
@@ -61,16 +63,17 @@ openpgp-key-assistant-this-key-accepted-expired = Бұл кілт бұрын қ�
 # $date (String) - The expiration date of the key.
 openpgp-key-assistant-key-unaccepted-expired-one = Кілттің мерзімі { $date } күні аяқталған.
 openpgp-key-assistant-key-unaccepted-expired-many = Бірнеше кілттердің мерзімі аяқталды.
-openpgp-key-assistant-key-fingerprint = Баспасы
+openpgp-key-assistant-key-fingerprint = Кілт ізі
 # Variables:
 # $count (Number) - Number of key sources.
 openpgp-key-assistant-key-source =
     { $count ->
-       *[other] Қайнар көз(дер)
+        [one] Дереккөз
+       *[other] Дереккөздер
     }
-openpgp-key-assistant-key-collected-attachment = эл. пошта салынымы
+openpgp-key-assistant-key-collected-attachment = эл. пошта тіркемесі
 # Autocrypt is the name of a standard.
-openpgp-key-assistant-key-collected-autocrypt = Автошифрлеу тақырыптамасы
+openpgp-key-assistant-key-collected-autocrypt = Autocrypt тақырып өрісі
 openpgp-key-assistant-key-collected-keyserver = кілттер сервері
 # Web Key Directory (WKD) is a concept.
 openpgp-key-assistant-key-collected-wkd = Веб-кілттер каталогы
@@ -83,23 +86,21 @@ openpgp-key-assistant-keys-has-collected =
         [one] Кілт табылды, бірақ ол әлі қабылданған жоқ.
        *[other] Бірнеше кілт табылды, бірақ олардың ешқайсысы әлі қабылданған жоқ.
     }
-openpgp-key-assistant-key-rejected = Бұл кілт бұрын тайдырылған.
+openpgp-key-assistant-key-rejected = Бұл кілт бұрын қабылданбаған.
 openpgp-key-assistant-key-accepted-other = Бұл кілт бұрын басқа эл. пошта адресі үшін қабылданған.
 # Variables:
 # $recipient (String) - The email address of the recipient needing resolution.
-openpgp-key-assistant-resolve-discover-info = { $recipient }үшін қосымша немесе жаңартылған кілттерді онлайн табыңыз немесе оларды файлдан импорттаңыз.
+openpgp-key-assistant-resolve-discover-info = «{ $recipient }» адресі үшін қосымша немесе жаңартылған кілттерді Интернеттен іздеңіз немесе оларды файлдан импорттаңыз.
 
 ## Discovery section
 
-openpgp-key-assistant-discover-title = Онлайн табу орындалуда.
+openpgp-key-assistant-discover-title = Интернеттен ізделуде.
 # Variables:
 # $recipient (String) - The email address which we're discovering keys.
-openpgp-key-assistant-discover-keys = { $recipient } үшін кілттер табылуда…
+openpgp-key-assistant-discover-keys = «{ $recipient }» адресінің кілттері ізделуде…
 # Variables:
 # $recipient (String) - The email address which we're discovering keys.
-openpgp-key-assistant-expired-key-update =
-    { $recipient } үшін бұрын қабылданған кілттердің бірі үшін жаңарту табылды.
-    Оның жарамдылық мерзімі енді бітпегендіктен соң оны пайдалануға болады.
+openpgp-key-assistant-expired-key-update = «{ $recipient }» адресі үшін бұрын қабылданған кілттердің бірінің жаңартуы табылды. Жарамдылық мерзімі ұзартылғандықтан, кілтті енді пайдалануға болады.
 
 ## Dialog buttons
 

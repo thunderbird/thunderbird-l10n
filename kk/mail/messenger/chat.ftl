@@ -18,7 +18,7 @@ chat-verify-identity =
     .label = Жеке басын тексеру
     .accesskey = е
 chat-identity-verified =
-    .label = Жеке басы расталған болып тұр
+    .label = Жеке басы бұрыннан расталған
 chat-buddy-identity-status = Шифрлеуге сенімділік
 chat-buddy-identity-status-verified = Расталған
 chat-buddy-identity-status-unverified = Расталмаған
@@ -35,8 +35,8 @@ chat-conv-invite-accept =
     .label = Қабылдау
     .accesskey = а
 chat-conv-invite-deny =
-    .label = Тайдыру
-    .accesskey = р
+    .label = Қабылдамау
+    .accesskey = б
 # Used when multiple incoming messages from the same sender are bundled
 # into a single notification.
 # Variables:

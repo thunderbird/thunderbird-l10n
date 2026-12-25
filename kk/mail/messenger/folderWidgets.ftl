@@ -4,11 +4,11 @@
 
 # Variables:
 # $name (String) - The name of the Local folders account.
-folder-widgets-global-inbox = Глобалды кіріс бумасы ({ $name })
+folder-widgets-global-inbox = Ортақ кіріс бумасы ({ $name })
 # Variables:
 # $folder (String) - The name of the folder being displayed.
 # $server (String) - The name of the server or account the folder belongs to.
-folder-widgets-verbose-folder-format = { $folder }, { $server } жерінде
+folder-widgets-verbose-folder-format = { $server } тіркелгісіндегі «{ $folder }» бумасы
 folder-widgets-choose-folder = Буманы таңдау…
 folder-widgets-choose-account = Тіркелгіні таңдау…
 folder-widgets-no-folders = Қолжетімді бумалар жоқ

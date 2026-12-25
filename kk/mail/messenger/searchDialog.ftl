@@ -9,7 +9,7 @@ stop-button =
     .label = Тоқтату
     .accesskey = у
 searching-message =
-    .value = Іздеу…
+    .value = Ізделуде…
 # Variables:
 # $count (Number) - Number of matches found.
 matches-found =
@@ -38,10 +38,10 @@ open-button =
 delete-button =
     .label = Өшіру
     .accesskey = р
-search-dialog-title = Хабарламалардан іздеу
+search-dialog-title = Хабарламаларды іздеу
 move-button =
-    .label = Қайда жылжыту
-    .accesskey = й
+    .label = Басқа бумаға жылжыту
+    .accesskey = ж
 close-cmd =
     .key = W
 open-in-folder =

@@ -6,13 +6,14 @@ carddav-url-label =
     .value = CardDAV URL адресі:
     .accesskey = V
 carddav-refreshinterval-label =
-    .label = Синхрондау
+    .label = Синхрондау:
     .accesskey = С
 # Variables:
 #   $minutes (integer) - Number of minutes between address book synchronizations
 carddav-refreshinterval-minutes-value =
     .label =
         { $minutes ->
+            [one] әр минут сайын
            *[other] әр { $minutes } минут сайын
         }
 # Variables:
@@ -20,6 +21,7 @@ carddav-refreshinterval-minutes-value =
 carddav-refreshinterval-hours-value =
     .label =
         { $hours ->
+            [one] әр сағат сайын
            *[other] әр { $hours } сағат сайын
         }
 carddav-readonly-label =

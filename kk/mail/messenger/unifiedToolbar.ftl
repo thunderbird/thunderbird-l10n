@@ -47,31 +47,31 @@ customize-space-tab-chat = Чат
     .title = Чат
 customize-space-tab-settings = Баптаулар
     .title = Баптаулар
-customize-restore-default = Бастапқы түрін қалпына келтіру
+customize-restore-default = Әдепкі мәндерді қалпына келтіру
 customize-change-appearance = Сыртқы түрін өзгерту…
 customize-button-style-label = Батырмалар стилі:
-customize-button-style-icons-beside-text-option = Таңбашалар мәтіннің қасында
+customize-button-style-icons-beside-text-option = Мәтіннің қасындағы таңбашалар
 customize-button-style-icons-above-text-option = Мәтіннің үстіндегі таңбашалар
 customize-button-style-icons-only-option = Тек таңбашалар
 customize-button-style-text-only-option = Тек мәтін
 customize-cancel = Бас тарту
 customize-save = Сақтау
-customize-unsaved-changes = Басқа кеңістіктердегі сақталмаған өзгерістер
+customize-unsaved-changes = Басқа орындарда сақталмаған өзгерістер бар
 customize-search-bar2 =
-    .label = Іздеу панелінің батырмалары
-    .placeholder = Іздеу панелінің батырмалары…
+    .label = Саймандар панелінің батырмаларын іздеу
+    .placeholder = Саймандар панелінің батырмаларын іздеу…
 customize-spaces-tabs =
-    .aria-label = Кеңістіктер
+    .aria-label = Орындар
 customize-main-toolbar-target =
     .aria-label = Басты саймандар панелі
-customize-palette-generic-title = Барлық кеңістіктер үшін қолжетімді
-customize-palette-mail-specific-title = Тек Пошта кеңістігі үшін қолжетімді
-customize-palette-addressbook-specific-title = Тек Адрестік кітапша кеңістігі үшін қолжетімді
-customize-palette-calendar-specific-title = Тек Күнтізбе кеңістігі үшін қолжетімді
-customize-palette-tasks-specific-title = Тек Тарсырмалар кеңістігі үшін қолжетімді
-customize-palette-chat-specific-title = Тек Чат кеңістігі үшін қолжетімді
-customize-palette-settings-specific-title = Тек Баптаулар кеңістігі үшін қолжетімді
-customize-palette-extension-specific-title = Тек бұл Кеңістік үшін қолжетімді
+customize-palette-generic-title = Барлық орын үшін қолжетімді
+customize-palette-mail-specific-title = Тек «Эл. пошта» орны үшін қолжетімді
+customize-palette-addressbook-specific-title = Тек «Адрестік кітапша» орны үшін қолжетімді
+customize-palette-calendar-specific-title = Тек «Күнтізбе» орны үшін қолжетімді
+customize-palette-tasks-specific-title = Тек «Тапсырмалар» орны үшін қолжетімді
+customize-palette-chat-specific-title = Тек «Чат» орны үшін қолжетімді
+customize-palette-settings-specific-title = Тек «Баптаулар» орны үшін қолжетімді
+customize-palette-extension-specific-title = Тек осы орын үшін қолжетімді
 
 ## Unified toolbar customization palette context menu
 
@@ -80,7 +80,7 @@ customize-palette-extension-specific-title = Тек бұл Кеңістік үш
 customize-palette-add-to =
     .label = { $target } ішіне қосу
 customize-palette-add-everywhere =
-    .label = Барлық құралдар панельдеріне қосу
+    .label = Барлық саймандар панельдеріне қосу
 
 ## Unified toolbar customization target context menu
 
@@ -91,9 +91,9 @@ customize-target-backward =
 customize-target-remove =
     .label = Өшіру
 customize-target-remove-everywhere =
-    .label = Барлық құралдар панельдерінен өшіру
+    .label = Барлық саймандар панельдерінен өшіру
 customize-target-add-everywhere =
-    .label = Барлық панельдерге қосу
+    .label = Барлық саймандар панельдеріне қосу
 customize-target-start =
     .label = Басына жылжыту
 customize-target-end =

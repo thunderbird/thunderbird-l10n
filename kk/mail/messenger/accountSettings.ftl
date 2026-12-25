@@ -7,7 +7,7 @@ account-settings-color-label = Түсі:
 account-settings-reset-color-button =
     .title = Түсті қалпына келтіру
 account-settings-addressing-title =
-    .value = Эл. поштаны жазу
+    .value = Эл. хат жазу
 account-settings-compose-html =
     .label = Хабарламаларды пішімделген мәтін түрінде жазу (HTML)
     .accesskey = з
@@ -15,11 +15,11 @@ account-settings-address-autocomplete = Адресті автотолтыру
 account-settings-lookup-contacts =
     .value = Бұл тіркелгі үшін контактілерді іздеу кезінде:
 account-settings-use-global-directory =
-    .label = Глобалды LDAP бумасы баптауларын қолдану
+    .label = Жалпы LDAP каталогының баптауларын қолдану
     .accesskey = о
 account-settings-use-specific-directory =
-    .label = Арнайы LDAP бума серверін қолдану:
-    .accesskey = й
+    .label = Белгілі бір LDAP каталог серверін қолдану:
+    .accesskey = б
 account-settings-server-title =
     .value = Сервер баптаулары
 account-settings-message-checking = Хабарламаларды тексеру
@@ -31,7 +31,7 @@ account-settings-sign-in-method =
     .value = Кіру әдісі:
     .accesskey = К
 account-settings-clean-up-deleted-inbox =
-    .label = Шыққан кезде «Кіріс» бумасындағы өшірілген хабарламаларды толығымен өшіру
+    .label = Шыққанда «Кіріс» бумасындағы өшірілген хабарламаларды біржола өшіру
     .accesskey = е
 account-settings-instant-server-notifications =
     .label = Жаңа хабарламалар серверге түскенде оларды алу
@@ -48,7 +48,7 @@ account-settings-delete-permanently =
 account-settings-deleting-messages =
     .value = Хабарламаларды өшіру
 account-settings-offline-message-storage-title =
-    .value = Хабарламаларды желіден тыс сақтау қоймасы
+    .value = Хабарламаларды желіден тыс пайдалану үшін сақтау
 account-settings-save-all-messages =
     .label = Желіден тыс пайдалану үшін барлық бумалар мен хабарламалардың көшірмелерін осы компьютерде сақтау
     .accesskey = й
@@ -68,7 +68,7 @@ account-settings-set-deletion-rules =
 delete-account-button =
     .label = Өшіру
 default-account-button =
-    .label = Бастапқы ретінде орнату
+    .label = Әдепкі ретінде орнату
 outgoing-server-name = Шығыс пошта сервері:
     .accesskey = ы
 outgoing-server-edit =
@@ -87,8 +87,8 @@ oauth2-token-endpoint-label =
     .value = Токеннің соңғы нүктесі:
     .accesskey = Т
 oauth2-scopes-label =
-    .value = Көріну аймақтары:
-    .accesskey = К
+    .value = Рұқсат ауқымдары:
+    .accesskey = Р
 oauth2-redirection-endpoint-label =
     .value = Қайта бағыттау URI:
     .accesskey = й
@@ -96,13 +96,13 @@ oauth2-client-secret-label =
     .value = Клиент құпия кілті:
     .accesskey = К
 oauth2-issuer-identifier-label =
-    .value = Шығару орталығының идентификаторы:
+    .value = Шығарушының идентификаторы:
     .accesskey = и
 oauth2-use-pkce =
     .label = PKCE пайдалану
     .accesskey = п
 oauth2-use-system-browser =
-    .label = Жүйелік веб-браузерін пайдалану
+    .label = Жүйелік веб-браузерді пайдалану
     .accesskey = Ж
 ews-url-label =
     .value = Хост URL:
@@ -123,14 +123,14 @@ ews-endpointhost-label =
     .value = Соңғы нүкте хосты:
     .accesskey = х
 ews-oauthscopes-label =
-    .value = OAuth аумақтары:
+    .value = OAuth рұқсат ауқымдары:
     .accesskey = м
 # Variables:
 #   $extensionName (String) - The display name of the extension providing
 #     the OAuth2 settings.
 # Shown in Account Settings below the authentication method when OAuth2
 # settings are provided by an extension.
-oauth-provider-extension-info = OAuth2 параметрлері келесі кеңейтумен қамтамасыз етілген: <a data-l10n-name="extension">{ $extensionName }</a>
+oauth-provider-extension-info = OAuth2 баптауларын мына кеңейту ұсынады: <a data-l10n-name="extension">{ $extensionName }</a>
 
 ## Incoming server settings
 
@@ -147,12 +147,12 @@ account-settings-port =
     .value = Порт:
     .accesskey = П
 account-settings-default-port =
-    .value = Бастапқы:
+    .value = Әдепкі:
 account-settings-connection-security =
     .value = Байланыс қауіпсіздігі:
     .accesskey = с
 account-settings-connection-security-none =
-    .label = Ешнәрсе
+    .label = Жоқ
 account-settings-connection-security-starttls =
     .label = STARTTLS
 account-settings-connection-security-ssl-tls =
@@ -160,15 +160,15 @@ account-settings-connection-security-ssl-tls =
 # The label is followed by a numerical input and the message
 # account-settings-minutes.
 account-settings-check-new-messages-every =
-    .label = Жаңа хабарламаларға тексеру уақыт аралығы
+    .label = Жаңа хабарламаларды тексеру аралығы
     .accesskey = а
 account-settings-minutes =
     .value = минут
 account-settings-automatically-download-new-messages =
-    .label = Жаңа хабарламаларды автожүктеп алу
+    .label = Жаңа хабарламаларды автоматты түрде жүктеп алу
     .accesskey = ж
 account-settings-fetch-headers-only =
-    .label = Тек тақырыптамаларды алу
+    .label = Тек тақырып өрістерін алу
     .accesskey = л
 account-settings-leave-messages-on-server =
     .label = Хабарламаларды серверде қалдыру
@@ -179,7 +179,7 @@ account-settings-leave-messages-for =
 account-settings-days =
     .value = күн
 account-settings-leave-messages-until-deleted =
-    .label = Мен оларды өшіргенше дейін
+    .label = Мен өшіргенге дейін
     .accesskey = ш
 account-settings-move-to-trash =
     .label = Оны бұл бумаға жылжыту:
@@ -187,24 +187,24 @@ account-settings-move-to-trash =
 # The label is followed by a numerical input and the message
 # account-settings-messages.
 account-settings-ask-before-download =
-    .label = Келесіден көп нәрсені жүктеп алу алдында мені сұрау
+    .label = Бұдан көп хабарлама жүктеп аларда менен сұрау
     .accesskey = м
 account-settings-messages =
     .value = хабарлама
 account-settings-always-authenticate =
-    .label = Бұл серверге байланысу кезінде әрқашан да аутентификацияны сұрау
-    .accesskey = ш
+    .label = Бұл серверге қосылған сайын аутентификацияны сұрау
+    .accesskey = қ
 account-settings-message-storage = Хабарламалар қоймасы
 account-settings-empty-trash-on-exit =
-    .label = Шыққанда, "Қоқыс шелегі" бумасын тазарту
-    .accesskey = x
+    .label = Шыққанда «Қоқыс шелегі» бумасын тазарту
+    .accesskey = ш
 account-settings-message-store-type =
     .value = Хабарламаларды сақтау түрі:
     .accesskey = т
 account-settings-message-store-mbox =
-    .label = Бума үшін файл (mbox)
+    .label = Әр бумаға бір файл (mbox)
 account-settings-message-store-maildir =
-    .label = Хабарлама үшін файл (maildir)
+    .label = Әр хабарламаға бір файл (maildir)
 account-settings-newsrc-file =
     .value = News.rc файлы:
 account-settings-browse-newsrc =
@@ -218,7 +218,7 @@ account-settings-browse-local-directory =
     .label = Қарап шығу…
     .accesskey = ш
 account-settings-default-text-encoding =
-    .value = Мәтіннің бастапқы кодталуы:
+    .value = Мәтіннің әдепкі кодталуы:
 
 ## Local Folders and RSS account settings
 
@@ -232,7 +232,7 @@ account-settings-document-title-with-name = { account-settings-document-title } 
 #   $accountName (String) - The name of the account.
 account-settings-title-with-name =
     .value = { account-settings-document-title-with-name }
-account-settings-special-account-description = Келесі арнайы тіркелгі болып табылады.  Онымен байланысқан жеке мәліметтер жоқ.
+account-settings-special-account-description = Бұл — арнайы тіркелгі. Онымен байланыстырылған жеке мәліметтер жоқ.
 account-settings-account-name =
     .value = Тіркелгі атауы:
     .accesskey = а
@@ -240,14 +240,14 @@ account-settings-rss-server-settings = Сервер баптаулары
 account-settings-rss-enable-updates =
     .label = Барлық таспалар үшін жаңартуларды іске қосу
     .accesskey = е
-account-settings-rss-new-feed-defaults = Жаңа таспалар үшін бастапқы баптаулары
+account-settings-rss-new-feed-defaults = Жаңа жаңалықтар таспаларының әдепкі баптаулары
 account-settings-rss-manage-subscriptions =
     .label = Жазылуларды басқару…
     .accesskey = б
 
 ## Feed account wizard
 
-account-settings-rss-wizard-title = Жаңалықтар таспа тіркелгілері шебері
+account-settings-rss-wizard-title = Жаңалықтар таспасының тіркелгісін баптау шебері
 account-settings-rss-default-account-name = Блогтар және жаңалықтар таспалары
 
 ## Advanced server settings
@@ -261,31 +261,31 @@ account-settings-imap-show-subscribed-folders =
     .label = Тек жазылған бумаларды көрсету
     .accesskey = р
 account-settings-imap-dual-use-folders =
-    .label = Сервер ішкі бумалары және хабарламалары бар бумаларды қолдайды
+    .label = Сервер ішкі бумалар мен хабарламалар қатар сақталатын бумаларды қолдайды
     .accesskey = б
 account-settings-imap-maximum-connections =
-    .value = Кэштеу үшін максималды сервер байланыстарының саны
-    .accesskey = м
+    .value = Кэште сақталатын сервер қосылымдарының ең көп саны
+    .accesskey = к
 # Do not translate "IMAP".
 account-settings-imap-namespace-description = Бұл баптаулар IMAP серверіңіздегі атаулар кеңістіктерін сипаттайды
 account-settings-imap-personal-namespace =
     .value = Жеке атаулар кеңістігі:
     .accesskey = Ж
 account-settings-imap-public-namespace =
-    .value = Публикалық (ортақ):
-    .accesskey = у
+    .value = Жалпыға ортақ:
+    .accesskey = о
 account-settings-imap-other-users-namespace =
     .value = Басқа пайдаланушылар:
     .accesskey = Б
 account-settings-imap-override-namespaces =
-    .label = Серверге бұл атаулар кеңістіктерін үстінен жазуды рұқсат ету
+    .label = Серверге осы атаулар кеңістіктерін қайта анықтауға рұқсат ету
     .accesskey = а
-account-settings-pop-inbox-description = Бұл тіркелгінің серверінен поштаны жүктеп алу кезінде, жаңа хабарламаларды келесі бумаға сақтау:
+account-settings-pop-inbox-description = Осы тіркелгінің серверінен пошта жүктелгенде, жаңа хабарламалар мына бумаға сақталсын:
 account-settings-pop-inbox-current-account =
-    .label = Бұл тіркелгінің Кіріс бумасы
+    .label = Осы тіркелгінің «Кіріс» бумасы
     .accesskey = л
 account-settings-pop-inbox-other-account =
-    .label = Басқа тіркелгінің Кіріс бумасы
+    .label = Басқа тіркелгінің «Кіріс» бумасы
     .accesskey = с
 account-settings-pop-include-server =
     .label = Жаңа поштаны алу кезінде бұл серверді де есепке алу

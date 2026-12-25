@@ -13,16 +13,16 @@ virtual-folder-sources-chosen =
         [one] { $count } бума таңдалды
        *[other] { $count } бума таңдалды
     }
-virtual-folder-no-search-folders-selected = Сақталған іздеу бумасы үшін кем дегенде бір буманы таңдау керек.
+virtual-folder-no-search-folders-selected = Сақталған іздеу үшін кемінде бір іздеу бумасын таңдаңыз.
 virtual-folder-missing-value-title = Іздеу мәні жоқ
 # Variables:
 #   $attribute (String) - The search attribute name from the incomplete rule.
 #   $operator (String) - The search operator from the incomplete rule.
-virtual-folder-missing-value-rule = Бұл іздеуді сақтау алдында «{ $attribute } { $operator }» іздеу термині үшін мәнді енгізіңіз.
+virtual-folder-missing-value-rule = Іздеуді сақтамас бұрын «{ $attribute } { $operator }» іздеу шартына мән енгізіңіз.
 virtual-folder-properties-title = Жаңа сақталған іздеу бумасы
 # Variables:
 #   $folderName (String): The name of the saved search folder.
-virtual-folder-properties-edit-title = { $folderName } үшін сақталған іздеу қасиеттерін түзету
+virtual-folder-properties-edit-title = «{ $folderName }» бумасының сақталған іздеу қасиеттерін түзету
 virtual-folder-name = Аты:
     .accesskey = А
 virtual-folder-description = Келесінің ішкі бумасы ретінде жасау:
@@ -32,9 +32,9 @@ virtual-folder-choose-folders-button =
     .label = Таңдау…
     .accesskey = Т
 virtual-folder-search-online =
-    .label = Желіде іздеу (IMAP және Жаңалықтар бумалары үшін нақты жауаптарды береді, бірақ, буманы ашу уақытын ұзартады)
+    .label = Желіде іздеу (IMAP және жаңалықтар бумалары бойынша ең соңғы нәтижелерді береді, бірақ буманы ашуға көбірек уақыт кетеді)
     .accesskey = л
-virtual-folder-search-term-caption = Бұл сақталған іздеу бумасы үшін іздеу шартын баптау:
+virtual-folder-search-term-caption = Бұл сақталған іздеу бумасының іздеу шарттарын баптаңыз:
 virtual-folder-accept-button-create =
     .label = Жасау
     .accesskey = с
@@ -45,5 +45,5 @@ virtual-folder-accept-button-update =
 ## The following are for the virtual folder list dialog, which is opened when
 ## the user clicks the "Choose..." button to select folders.
 
-virtual-folder-list-title = Бума(лар) таңдау
+virtual-folder-list-title = Бумаларды таңдау
 virtual-folder-list-desc = Іздеу үшін бумаларды таңдаңыз:

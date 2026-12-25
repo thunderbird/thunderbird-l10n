@@ -4,20 +4,20 @@
 
 # Variables:
 #   $name (String) - the screen name of a chat contact person
-msgevent-encryption-required-part1 = Шифрленген хабарламаны { $name } үшін жіберуді талабын жасадыңыз. Саясат бойынша, шифрленбеген хабарламалар рұқсат етілмейді.
-msgevent-encryption-required-part2 = Жеке сөйлесуді бастау талабы жасалуда. Жеке сөйлесу басталған кезде, сіздің хабарламаңыз қайта жіберілетін болады.
+msgevent-encryption-required-part1 = Сіз «{ $name }» контактісіне шифрленбеген хабарлама жіберуге тырыстыңыз. Саясат бойынша шифрленбеген хабарламаларға рұқсат жоқ.
+msgevent-encryption-required-part2 = Жеке сөйлесу басталуда. Жеке сөйлесу басталғанда хабарламаңыз қайта жіберіледі.
 msgevent-encryption-error = Хабарламаңызды шифрлеу кезінде қате орын алды. Хабарлама жіберілмеді.
 # Variables:
 #   $name (String) - the screen name of a chat contact person
-msgevent-connection-ended = { $name } контакті сізбен ашылған шифрленген байланысты жапқан, Сіздің байқаусыздан шифрленбеген хабарламаны жіберуге жол бермеу үшін, хабарлама жіберілмеді. Шифрленген сөйлесуді аяқтаңыз, немесе оны қайта бастаңыз.
+msgevent-connection-ended = «{ $name }» контактісі сізбен шифрленген қосылымды жапты. Хабарламаңыз байқаусызда шифрленбеген күйде кетпеуі үшін жіберілмеді. Шифрленген сөйлесуді аяқтаңыз немесе қайта бастаңыз.
 # Variables:
 #   $name (String) - the screen name of a chat contact person
 msgevent-setup-error = { $name } контактімен жеке сөйлесуді баптау кезінде қате орын алды.
 # Do not translate 'OTR' (name of an encryption protocol)
-msgevent-msg-reflected = Сіз өзіңіздің OTR хабарлармаларыңызды алып отырсыз. Сіз өз-өзіңізбен сөйлесуге тырысып жатырсыз немесе біреу сіздің хабарламаларыңызды сізге қайтарып жатыр.
+msgevent-msg-reflected = Өз OTR хабарламаларыңызды алып отырсыз. Өзіңізбен сөйлесуге тырысып жатырсыз немесе біреу хабарламаларыңызды өзіңізге қайтарып жатыр.
 # Variables:
 #   $name (String) - the screen name of a chat contact person
-msgevent-msg-resent = { $name } үшін соңғы хабарлама қайта жіберілді.
+msgevent-msg-resent = «{ $name }» контактісіне соңғы хабарлама қайта жіберілді.
 # Variables:
 #   $name (String) - the screen name of a chat contact person
 msgevent-rcvdmsg-not-private = { $name } контактінен алынған шифрленген хабарламаны оқу мүмкін емес, өйткені сіз қазір қауіпсіз түрде байланысқан жоқсыз.
@@ -30,13 +30,13 @@ msgevent-rcvdmsg-malformed = Сіз { $name } контактінен дерек�
 # A Heartbeat is a technical message used to keep a connection alive.
 # Variables:
 #   $name (String) - the screen name of a chat contact person
-msgevent-log-heartbeat-rcvd = { $name } контактінен синхрондау (Heartbeat) хабарламасы алынды.
+msgevent-log-heartbeat-rcvd = «{ $name }» контактісінен қосылымды сақтайтын Heartbeat хабарламасы алынды.
 # A Heartbeat is a technical message used to keep a connection alive.
 # Variables:
 #   $name (String) - the screen name of a chat contact person
-msgevent-log-heartbeat-sent = { $name } контактіне синхрондау (Heartbeat) хабарламасы жіберілді.
+msgevent-log-heartbeat-sent = «{ $name }» контактісіне қосылымды сақтайтын Heartbeat хабарламасы жіберілді.
 # Do not translate 'OTR' (name of an encryption protocol)
-msgevent-rcvdmsg-general-err = Сөйлесуіңізді OTR көмегімен қорғау талабын жасау кезінде күтпеген қате орын алды.
+msgevent-rcvdmsg-general-err = Сөйлесуіңізді OTR арқылы қорғау кезінде күтпеген қате орын алды.
 # Variables:
 #   $name (String) - the screen name of a chat contact person
 #   $msg (string) - the message that was received.
@@ -47,7 +47,7 @@ msgevent-rcvdmsg-unencrypted = { $name } контактінен алынған �
 msgevent-rcvdmsg-unrecognized = Сіз { $name } контактінен танылмайтын OTR хабарламасын алдыңыз.
 # Variables:
 #   $name (String) - the screen name of a chat contact person
-msgevent-rcvdmsg-for-other-instance = { $name } контакті басқа сессияға арналған хабарламаны жіберген. Сіз бірнеше жерден кірсеңіз, хабарламаны басқа сессия алғаны мүмкін.
+msgevent-rcvdmsg-for-other-instance = «{ $name }» басқа сеансқа арналған хабарлама жіберді. Бірнеше жерден кірген болсаңыз, хабарлама басқа сеансқа жеткен болуы мүмкін.
 # Variables:
 #   $name (String) - the screen name of a chat contact person
 context-gone-secure-private = { $name } контактімен жеке сөйлесу басталды.
@@ -57,18 +57,18 @@ context-gone-secure-unverified = { $name } контактімен шифрлен
 # Variables:
 #   $name (String) - the screen name of a chat contact person
 context-still-secure = { $name } контактімен шифрленген сөйлесу сәтті жаңартылды.
-error-enc = Хабарламаны шифрлеу кезінде қате кетті.
+error-enc = Хабарламаны шифрлеу кезінде қате орын алды.
 # Variables:
 #   $name (String) - the screen name of a chat contact person
-error-not-priv = Сіз { $name } контактіне шифрленген деректерді жібердіңіз, бірақ, ол оны күтпеген.
+error-not-priv = «{ $name }» контактісіне ол күтпеген шифрленген деректерді жібердіңіз.
 error-unreadable = Сіз оқылмайтын шифрленген хабарламаны жібердіңіз.
 error-malformed = Сіз пішімі жарамсыз хабарламаны жібердіңіз.
 resent = [қайта жіберілген]
 # Variables:
 #   $name (String) - the screen name of a chat contact person
-tlv-disconnected = { $name } сізбен шифрленген сөйлесуді аяқтады; сіз де солай істеуіңіз керек.
+tlv-disconnected = «{ $name }» сізбен шифрленген сөйлесуді аяқтады. Сіз де сөйлесуді аяқтаңыз.
 # Do not translate "Off-the-Record" and "OTR" which is the name of an encryption protocol
 # Make sure that this string does NOT contain any numbers, e.g. like "3".
 # Variables:
 #   $name (String) - the screen name of a chat contact person
-query-msg = { $name } контакті Жазбадан тыс (OTR) шифрленген сөйлесуін сұрады. Алайда, сізде оны қолдайтын плагин жоқ. Көбірек білу үшін, https://en.wikipedia.org/wiki/Off-the-Record_Messaging қараңыз.
+query-msg = «{ $name }» контактісі Off-the-Record (OTR) арқылы шифрленген сөйлесуді сұрады. Сізде оны қолдайтын плагин жоқ. Толығырақ https://en.wikipedia.org/wiki/Off-the-Record_Messaging парағынан қараңыз.

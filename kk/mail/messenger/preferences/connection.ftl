@@ -9,9 +9,9 @@ disable-extension-button = Кеңейтуді сөндіру
 #
 # The extension-icon is the extension's icon, or a fallback image. It should be
 # purely decoration for the actual extension name, with alt="".
-proxy-settings-controlled-by-extension = <img data-l10n-name="extension-icon" alt="" /> { $name } кеңейтуі { -brand-short-name } интернетке байланысу тәсілін басқарып тұр.
+proxy-settings-controlled-by-extension = <img data-l10n-name="extension-icon" alt="" /> { $name } кеңейтуі { -brand-short-name } қолданбасының Интернетке қалай қосылатынын басқарады.
 connection-internet-proxy-legend = Интернет қосылымы және прокси
-connection-proxy-legend = Интернетпен байланысу үшін прокси-серверді баптау
+connection-proxy-legend = Интернетке қол жеткізу үшін проксиді баптау
 proxy-type-no =
     .label = Прокси сервері жоқ
     .accesskey = ж
@@ -43,8 +43,8 @@ proxy-http-sharing =
     .label = HTTPS үшін де бұл проксиді қолдану
     .accesskey = к
 proxy-https-label =
-    .value = HTTP прокси:
-    .accesskey = с
+    .value = HTTPS прокси:
+    .accesskey = S
 ssl-port-label =
     .value = Порт:
     .accesskey = о
@@ -67,7 +67,7 @@ proxy-type-auto =
     .label = Прокси серверді автоматты түрде баптайтын URL:
     .accesskey = а
 proxy-reload-label =
-    .label = Қайтау жүктеу
+    .label = Қайта жүктеу
     .accesskey = й
 no-proxy-addresses-label =
     .value = Бұл адрестер үшін проксиді қолданбау:
@@ -80,16 +80,16 @@ no-proxy-example = Мысалы: .mozilla.org, .net.nz, 192.168.1.0/24
 connection-proxy-local-network-desc = Жергілікті желі қосылымдары (localhost сияқты) проксиді ешқашан пайдаланбайды.
 proxy-auto-login-saved-password =
     .label = Пароль сақталған болса, автоматты түрде кіру
-    .tooltiptext = Бұл баптау тіркелгі ақпараты сақталған прокси серверлерде тыныш аутентификацияны жасайды. Аутентификация сәтсіз болса, тіркелгі ақпараты сізден сұралады.
+    .tooltiptext = Прокси-сервердің кіру деректері сақталған болса, аутентификация автоматты түрде орындалады. Сәтсіз аяқталса, кіру деректері сұралады.
     .accesskey = П
 proxy-socks-remote-dns =
     .label = Домендік сұрауларды (DNS) SOCKS v5 проксиі арқылы бағыттау
     .accesskey = Д
 # Do not translate "localhost", "127.0.0.1/8" and "::1". (You can translate "and".)
-connection-proxy-noproxy-localhost-desc-2 = localhost, 127.0.0.1/8,, және ::1 адрестеріне байланыстар проксиді қолданбайды.
+connection-proxy-noproxy-localhost-desc-2 = localhost, 127.0.0.1/8 және ::1 адрестеріне қосылғанда прокси ешқашан қолданылмайды.
 proxy-password-prompt =
     .label = Пароль сақталып тұрса, аутентификацияны сұрамау
-    .tooltiptext = Бұл баптау тіркелгі ақпараты сақталған прокси серверлерде тыныш аутентификацияны жасайды. Аутентификация сәтсіз болса, тіркелгі ақпараты сізден сұралады.
+    .tooltiptext = Прокси-сервердің кіру деректері сақталған болса, аутентификация автоматты түрде орындалады. Сәтсіз аяқталса, кіру деректері сұралады.
     .accesskey = и
 proxy-remote-dns =
     .label = SOCKS v5 қолдану кезінде DNS сұранымдарын прокси арқылы жіберу

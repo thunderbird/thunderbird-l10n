@@ -5,9 +5,9 @@
 tag-dialog-title = Жаңа тег
 tag-edit-dialog-title = Тегті түзету
 tag-name-label =
-    .value = Тег аты:
+    .value = Тег атауы:
     .accesskey = Т
 tag-color-label =
     .value = Түсі:
     .accesskey = с
-tag-already-exists = Осылай аталатын тег бар болып тұр.
+tag-already-exists = Бұл атаумен тег бұрыннан бар.

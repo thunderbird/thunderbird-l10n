@@ -10,12 +10,12 @@
 ## InputSanitizer.sys.mjs
 
 hostname-syntax-error = Хост аты бос немесе оның құрамында рұқсат етілмеген таңбалар бар. Тек әріптер, сандар, - және . таңбаларын қолдануға болады.
-alphanumdash-error = Жол құрамында рұқсат етілмеген таңбалар бар. Тек әріптер, сандар, - және . таңбаларын қолдануға болады.
+alphanumdash-error = Жолда қолдау көрсетілмейтін таңбалар бар. Тек әріптерді, сандарды, дефис пен астын сызу таңбасын қолдануға болады.
 allowed-value-error = Көрсетілген мән рұқсат етілген тізімде емес
 url-scheme-error = URL схемасына рұқсат етілмеген
 url-parsing-error = URL танылмады
 string-empty-error = Бұл жол үшін мәнді көрсетуіңіз керек
-boolean-error = Логикалық емес
+boolean-error = Логикалық мән емес
 no-number-error = Сан емес
 number-too-large-error = Сан тым үлкен
 number-too-small-error = Сан тым кіші
@@ -24,11 +24,11 @@ emailaddress-syntax-error = Жарамды эл. пошта адресі еме�
 ## FetchHTTP.sys.mjs
 
 cannot-contact-server-error = Сервермен байланысу мүмкін емес
-bad-response-content-error = Жауап құрамасы жарамсыз
+bad-response-content-error = Жауаптың мазмұны жарамсыз
 
 ## readFromXML.sys.mjs
 
-no-email-provider-error = XML баптаулар файлында эл. пошта тіркелгісі баптауларының ақпараты жоқ.
+no-email-provider-error = XML баптау файлында эл. пошта тіркелгісінің баптаулары жоқ.
 outgoing-not-smtp-error = Шығыс сервері SMTP түрінде болуы тиіс
 
 ## ConfigVerifier.sys.mjs

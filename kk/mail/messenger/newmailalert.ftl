@@ -7,6 +7,6 @@
 #   $account - name of the account
 new-mail-alert-message =
     { $count ->
-        [one] { $account } жаңа { $count } хабарламаны алды
-       *[other] { $account } жаңа { $count } хабарламаны алды
+        [one] «{ $account }» тіркелгісіне { $count } жаңа хабарлама келді
+       *[other] «{ $account }» тіркелгісіне { $count } жаңа хабарлама келді
     }

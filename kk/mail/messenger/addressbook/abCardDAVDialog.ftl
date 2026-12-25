@@ -13,12 +13,12 @@ carddav-location-label =
     .value = Орналасуы:
     .accesskey = л
 carddav-location =
-    .default-placeholder = Адрестік кітапша серверінің URL немесе хост аты
+    .default-placeholder = Адрестік кітапша серверінің URL адресі немесе хост атауы
 carddav-loading = Баптауларды іздеу…
 # Variables:
 # $url (String) - CardDAV endpoint hostname. For example "example.com".
 carddav-known-incompatible = { $url } қызметі { -brand-short-name } өнімімен үйлесімсіз екені белгілі.
 carddav-connection-error = Байланысты орнату сәтсіз аяқталды.
 carddav-none-found = Көрсетілген тіркелгіге қосатын адрестік кітапшалар табылмады.
-carddav-already-added = Көрсетілген тіркелгі үшін барлық адрестік кітапшалар бұрыннан қосылды.
-carddav-available-books = Қолжетімді адрестік кітапшалар
+carddav-already-added = Көрсетілген тіркелгінің барлық адрестік кітапшасы бұрыннан қосылған.
+carddav-available-books = Қолжетімді адрестік кітапшалар:

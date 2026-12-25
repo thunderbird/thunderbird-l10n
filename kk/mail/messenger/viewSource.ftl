@@ -3,14 +3,14 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 context-text-action-find =
-    .label = Табу
-    .accesskey = Т
+    .label = Іздеу
+    .accesskey = І
 context-text-action-find-again =
     .label = Іздеуді қайталау
     .accesskey = й
 text-action-find =
-    .label = Табу
-    .accesskey = Т
+    .label = Іздеу
+    .accesskey = І
 text-action-find-again =
     .label = Іздеуді қайталау
     .accesskey = й

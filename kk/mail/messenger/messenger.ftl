@@ -5,47 +5,48 @@
 
 ## Message files
 
-messenger-eml-files-filter = Файлдарды поштамен жіберу
+messenger-eml-files-filter = Пошта файлдары
 messenger-open-eml-file-title = Хатты ашу
 # Keep the .eml extension and use an 8.3 file name.
-messenger-default-save-message-file-name = хабарлама.eml
-messenger-save-message-as = Хабарламаны қалайша сақтау
+messenger-default-save-message-file-name = хат.eml
+messenger-save-message-as = Хабарламаны басқаша сақтау
 messenger-choose-folder = Буманы таңдау
 messenger-save-message-failed = Хабарламаны сақтау мүмкін емес. Файл атын тексеріп, кейінірек қайталап көріңіз.
 # Variables:
 # $filename (String) - Full path of the file that already exists.
-messenger-file-exists = { $filename } бар болып тұр. Оны алмастыру керек пе?
+messenger-file-exists = «{ $filename }» файлы бұрыннан бар. Оны алмастыру керек пе?
 # Variables:
 # $folder (String) - The path of the destination folder within its account.
 # $server (String) - The name of the account containing the folder.
-folder-file-not-found = { $server } серверіндегі “{ $folder }” үшін файл табылмады. Файлды қалпына келтіріңіз немесе басқа мақсатты буманы таңдап, қайталап көріңіз.
+folder-file-not-found = { $server } тіркелгісіндегі «{ $folder }» бумасының файлы табылмады. Файлды қалпына келтіріңіз немесе басқа мақсатты буманы таңдап, қайталап көріңіз.
 # Variables:
 # $folder (String) - The path of the destination folder within its account.
 # $server (String) - The name of the account containing the folder.
-folder-file-access-denied = { $server } серверіндегі “{ $folder }” бумасына қол жеткізу мүмкін емес. Буманың файл рұқсаттарын тексеріп, қайталап көріңіз.
+folder-file-access-denied = { $server } тіркелгісіндегі «{ $folder }» бумасына қол жеткізу мүмкін емес. Бума файлдарының рұқсаттарын тексеріп, қайталап көріңіз.
 # Variables:
 # $folder (String) - The path of the destination folder within its account.
 # $server (String) - The name of the account containing the folder.
 # $errorCode (String) - The hexadecimal filesystem error code.
-folder-file-error = { $server } серверіндегі “{ $folder }” бумасына қол жеткізу мүмкін емес. Бума файлдарының қолжетімді және жазылатынын тексеріп, қайталап көріңіз. Қате: { $errorCode }
+folder-file-error = { $server } тіркелгісіндегі «{ $folder }» бумасына қол жеткізу мүмкін емес. Бума файлдарының қолжетімді екенін және оларға жазуға болатынын тексеріп, қайталап көріңіз. Қате: { $errorCode }
 
 ## Window controls
 
 messenger-window-minimize-button =
-    .tooltiptext = Қайыру
+    .tooltiptext = Кішірейту
 messenger-window-maximize-button =
-    .tooltiptext = Максималды қылу
+    .tooltiptext = Үлкейту
 messenger-window-restore-down-button =
-    .tooltiptext = Терезеге қайыру
+    .tooltiptext = Терезе өлшемін қалпына келтіру
 messenger-window-close-button =
     .tooltiptext = Жабу
 # Variables:
 # $count (Number) - Number of unread messages.
 unread-messages-os-tooltip =
     { $count ->
+        [one] 1 оқылмаған хабарлама
        *[other] { $count } оқылмаған хабарлама
     }
-about-rights-notification-text = { -brand-short-name } - бұл еркін және бастапқы кодтары ашық бағдарламалық қамтама, ол дүниежүзінің әр жерінен мындаған адамы бар қоғамдастықпен жасалған.
+about-rights-notification-text = { -brand-short-name } — әлемнің түкпір-түкпірінен мыңдаған адам қатысатын қауымдастық әзірлеген, бастапқы коды ашық, еркін бағдарламалық қамтама.
 
 ## Content tabs
 
@@ -130,8 +131,8 @@ quick-filter-toolbarbutton =
     .label = Жедел сүзгі
     .tooltiptext = Хабарламаларды сүзгілеу
 redirect-msg-button =
-    .label = Қайта бағдарлау
-    .tooltiptext = Таңдалған хабарламаны қайта бағдарлау
+    .label = Қайта бағыттау
+    .tooltiptext = Таңдалған хабарламаны қайта бағыттау
 
 ## Folder Pane
 
@@ -145,13 +146,13 @@ folder-pane-header-label = Бумалар
 ## Folder Toolbar Header Popup
 
 folder-toolbar-hide-toolbar-toolbarbutton =
-    .label = Құралдар панелін жасыру
+    .label = Саймандар панелін жасыру
     .accesskey = ы
 show-all-folders-label =
     .label = Барлық бумалар
     .accesskey = а
 show-unread-folders-label =
-    .label = Оқылмаған бумалар
+    .label = Оқылмаған хабарламалары бар бумалар
     .accesskey = н
 show-favorite-folders-label =
     .label = Таңдамалы бумалар
@@ -164,7 +165,7 @@ show-recent-folders-label =
     .accesskey = у
 show-tags-folders-label =
     .label = Тегтер
-    .accesskey = Т
+    .accesskey = г
 folder-toolbar-toggle-folder-compact-view =
     .label = Ықшам көрініс
     .accesskey = Ы
@@ -193,10 +194,9 @@ menu-file-compact =
     .label =
         { $count ->
             [1] Буманы ықшамдау
-            [one] Бумаларды ықшамдау
-           *[other] Буманы ықшамдау
+           *[other] Бумаларды ықшамдау
         }
-    .accesskey = Б
+    .accesskey = ы
 # One or more servers selected for compacting all their folders. Only this or
 # menu-file-compact string will appear at a time, not both.
 menu-file-compact-all =
@@ -225,25 +225,25 @@ menu-edit-delete-messages =
 menu-edit-undelete-messages =
     .label =
         { $count ->
-            [one] Хабарламаны өшіруді болдырмау
-           *[other] Таңдалған хабарламалар өшіруін болдырмау
+            [one] Хабарламаны қалпына келтіру
+           *[other] Таңдалған хабарламаларды қалпына келтіру
         }
-    .accesskey = б
+    .accesskey = қ
 menu-edit-properties =
     .label = Қасиеттері
-    .accesskey = м
+    .accesskey = с
 menu-edit-folder-properties =
     .label = Бума қасиеттері
     .accesskey = м
 menu-edit-newsgroup-properties =
     .label = Жаңалықтар тобының қасиеттері
-    .accesskey = м
+    .accesskey = с
 
 ## Message Menu
 
 redirect-msg-menuitem =
-    .label = Қайта бағдарлау
-    .accesskey = д
+    .label = Қайта бағыттау
+    .accesskey = й
 
 ## Shared Menu Items
 
@@ -255,32 +255,32 @@ move-to-folder-again-key =
 # $folderName (String) - The name of the folder to which the message(s) will be moved.
 # Note: The access key should be a letter that occurs before $folderName in the translated string.
 menu-move-to-folder-again =
-    .label = "{ $folderName }" ішіне қайта жылжыту
+    .label = Қайта жылжыту: «{ $folderName }»
     .accesskey = т
 # Variables:
 # $folderName (String) - The name of the folder to which the message(s) will be copied.
 # Note: The access key should be a letter that occurs before $folderName in the translated string.
 menu-copy-to-folder-again =
-    .label = "{ $folderName }" ішіне қайта көшіріп алу
+    .label = Қайта көшіру: «{ $folderName }»
     .accesskey = т
 menu-move-to =
-    .label = Қайда жылжыту
-    .accesskey = й
+    .label = Басқа бумаға жылжыту
+    .accesskey = ж
 menu-copy-to =
-    .label = Қайда көшіріп алу
+    .label = Басқа бумаға көшіру
     .accesskey = к
 menu-move-copy-recent-destinations-no-accesskey =
-    .label = Жуырдағы мақсаттар
+    .label = Жуырдағы бумалар
 menu-move-copy-favorites-no-accesskey =
     .label = Таңдамалы
 menu-move-copy-recent-destinations =
-    .label = Жуырдағы мақсаттар
-    .accesskey = R
+    .label = Жуырдағы бумалар
+    .accesskey = у
 menu-move-copy-favorites =
     .label = Таңдамалы
     .accesskey = Т
 menu-move-copy-no-recent =
-    .label = (Жуырдағы мақсаттар жоқ)
+    .label = (Жуырдағы бумалар жоқ)
 menu-move-copy-no-favorites =
     .label = (Таңдамалылар жоқ)
 
@@ -298,11 +298,11 @@ appmenu-addons-and-themes =
 ## Context menu
 
 context-menu-mark-read =
-    .aria-label = Оқылған ретінде белгілеу
-    .tooltiptext = Оқылған ретінде белгілеу
+    .aria-label = Оқылды деп белгілеу
+    .tooltiptext = Оқылды деп белгілеу
 context-menu-mark-unread =
-    .aria-label = Оқылмаған ретінде белгілеу
-    .tooltiptext = Оқылмаған ретінде белгілеу
+    .aria-label = Оқылмады деп белгілеу
+    .tooltiptext = Оқылмады деп белгілеу
 context-menu-mark-reply =
     .aria-label = Жауап беру
     .tooltiptext = Жауап беру
@@ -322,31 +322,31 @@ mail-context-menu-reply =
     .label = Жауап беру
     .accesskey = п
 mail-context-menu-forward-redirect =
-    .label = Әрі қарай жіберу және қайта бағдарлау
+    .label = Әрі қарай жіберу және қайта бағыттау
     .accesskey = р
 mail-context-menu-forward-forward =
     .label = Әрі қарай жіберу
     .accesskey = й
 mail-context-menu-forward-inline =
-    .label = Хат бетінде
+    .label = Хабарлама мәтінінің ішінде
     .accesskey = т
 # Variables:
 # $count (Number) - Number of selected messages.
 mail-context-menu-forward-as-attachment =
     .label =
         { $count ->
-            [one] Салыным ретінде
-           *[other] Салынымдар ретінде
+            [one] Тіркеме ретінде
+           *[other] Тіркемелер ретінде
         }
-    .accesskey = а
+    .accesskey = т
 mail-context-menu-organize =
     .label = Басқару
     .accesskey = р
 mail-context-menu-threads =
-    .label = Ағындар
-    .accesskey = ы
+    .label = Тізбектер
+    .accesskey = Т
 context-menu-redirect-msg =
-    .label = Қайта бағдарлау
+    .label = Қайта бағыттау
 # This menu item is for canceling an NNTP message
 context-menu-cancel-msg =
     .label = Хабарламаны болдырмау
@@ -364,20 +364,20 @@ mail-context-messages-delete =
 mail-context-messages-undelete =
     .label =
         { $count ->
-            [one] Хабарламаны өшіруді болдырмау
-           *[other] Таңдалған хабарламалар өшіруін болдырмау
+            [one] Хабарламаны қалпына келтіру
+           *[other] Таңдалған хабарламаларды қалпына келтіру
         }
     .tooltiptext = { mail-context-messages-undelete.label }
 context-menu-decrypt-to-folder2 =
-    .label = Шифрлеуі ашылған көшірмесін келесі жерде жасау
+    .label = Шифрі ашылған көшірмені мына бумада жасау
     .accesskey = у
 
 ## Message header pane
 
 other-action-redirect-msg =
-    .label = Қайта бағдарлау
+    .label = Қайта бағыттау
 other-action-copy-message-link =
-    .label = Хабарлама сілтемесін көшіріп алу
+    .label = Хабарлама сілтемесін көшіру
 other-action-copy-news-link =
     .label = Жаңалықтар сілтемесін көшіру
 message-header-msg-flagged =
@@ -388,15 +388,15 @@ message-header-delete =
     .tooltiptext = Бұл хабарламаны өшіру
 message-header-undelete =
     .label = Қалпына келтіру
-    .tooltiptext = Өшірілгенді қалпына келтіру
+    .tooltiptext = Бұл хабарламаны қалпына келтіру
 # Variables:
 # $address (String) - The email address of the recipient this picture belongs to.
 message-header-recipient-avatar =
-    .alt = { $address }профиль суреті.
+    .alt = { $address } адресінің профиль суреті.
 
 ## Message header customize panel
 
-message-header-customize-panel-title = Хабарлама тақырыптаманың баптаулары
+message-header-customize-panel-title = Хабарлама тақырыптамасының баптаулары
 message-header-customize-button-style =
     .value = Батырма стилі
     .accesskey = Б
@@ -414,16 +414,16 @@ message-header-show-recipient-avatar =
     .label = Жіберушінің профиль суретін көрсету
     .accesskey = у
 message-header-show-big-avatar =
-    .label = Профильдің үлкенірек сүреті
+    .label = Үлкенірек профиль суреті
     .accesskey = к
 message-header-hide-label-column =
     .label = Белгілер бағанын жасыру
     .accesskey = л
 message-header-large-subject =
-    .label = Үлкен тақырып
+    .label = Тақырыпты үлкен қаріппен көрсету
     .accesskey = т
 message-header-all-headers =
-    .label = Барлық тақырыптамаларды көрсету
+    .label = Барлық тақырып өрістерін көрсету
     .accesskey = а
 message-header-dark-message-toggle =
     .label = Хабарламалардың күңгірт режимінің ауыстырғышын көрсету
@@ -446,20 +446,20 @@ addon-removal-title = { $name } өшіру керек пе?
 addon-removal-confirmation-button = Өшіру
 # Variables:
 #  $name (String): The name of the add-on that will be removed.
-addon-removal-confirmation-message = { $name } және оның баптаулары мен деректерін { -brand-short-name } ішінен өшіру керек пе?
+addon-removal-confirmation-message = { $name } қосымшасын, оның баптаулары мен деректерін { -brand-short-name } қолданбасынан өшіру керек пе?
 caret-browsing-prompt-title = Белсенді курсор
-caret-browsing-prompt-text = F7 батырмасы белсенді курсор режимін іске қосады немесе өшіреді. Осы режимде, курсорды қандай да бір құрамаға орналастырып, мәтінді пернетақтамен ерекшелей аласыз. Осы режимді іске қосу керек пе?
+caret-browsing-prompt-text = F7 пернесі белсенді курсор режимін іске қосады немесе сөндіреді. Бұл режим мазмұнның кейбір түрінде жылжымалы курсорды көрсетіп, мәтінді пернетақтамен таңдауға мүмкіндік береді. Белсенді курсор режимін іске қосу керек пе?
 caret-browsing-prompt-check-text = Келесі рет сұрамау.
 repair-text-encoding-button =
-    .label = Мәтін кодтауын жөндеу
-    .tooltiptext = Мәтіннің дұрыс кодталуын хабарлама құрамасынан болжау
+    .label = Мәтіннің кодталуын түзету
+    .tooltiptext = Хабарламаның мазмұнына қарап, мәтіннің дұрыс кодталуын болжау
 
 ## no-reply handling
 
-no-reply-title = Жауапқа қолдау жоқ
+no-reply-title = Жауап беру мүмкіндігі қарастырылмаған
 # Variables:
 # $email (String) - Email address the reply will be sent to. Example: "noreply@example.com"
-no-reply-message = Жауап беру ({ $email }) адресі бақыланатын адреске ұқсамайды. Бұл адреске жіберілген хабарламалар ешкім оқымайтын сияқты.
+no-reply-message = Жауап жіберілетін { $email } адресін ешкім тексермейтін сияқты. Бұл адреске жіберілген хабарламаларды ешкім оқымауы мүмкін.
 no-reply-reply-anyway-button = Сонда да жауап беру
 
 ## error messages
@@ -474,11 +474,11 @@ decrypt-and-copy-failures-multiple =
     }
 # Shown once at the end of a filter run the user started from the message
 # list, when at least one filter or action failed.
-apply-filters-failed = Сүзгіні орындау сәтті аяқталмады. Толық ақпарат алу үшін сүзгі журналын тексеріңіз.
+apply-filters-failed = Сүзгілерді қолдану сәтсіз аяқталды. Толығырақ сүзгі журналын қараңыз.
 apply-filters-failed-open-log-button = Сүзгі журналын ашу
 archive-message-error-title = Хабарламаны архивтеу қатесі
 archive-message-error = Таңдалған хабарламаларды архивтеу мүмкін болмады.
-archive-folder-missing = Бұл сәйкестік үшін архивтер бумасы табылмады. Басқа буманы таңдап, қайта көріңіз.
+archive-folder-missing = Осы жеке мәліметтерге арналған архивтер бумасы табылмады. Басқа буманы таңдап, қайталап көріңіз.
 save-template-error-title = Үлгіні сақтау қатесі
 save-template-error = Хабарламаны үлгі ретінде сақтау мүмкін болмады.
 template-folder-missing = Таңдалған үлгілер бумасы табылмады. Басқа буманы таңдап, қайта көріңіз.
@@ -486,9 +486,9 @@ template-folder-missing = Таңдалған үлгілер бумасы таб�
 ## Spaces toolbar
 
 spaces-toolbar-element =
-    .aria-description = Әр түрлі орындар арасында ауысу үшін арналған вертикалды құралдар панелі. Қолжетімді батырмалар арасында ауысу үшін бағдарша пернелерін қолданыңыз.
-    .aria-label = Орындар панелі
-    .toolbarname = Орындар панелі
+    .aria-description = Әртүрлі орынға ауысуға арналған тік саймандар панелі. Батырмалар арасында ауысу үшін бағдарша пернелерін қолданыңыз.
+    .aria-label = Орындар саймандар панелі
+    .toolbarname = Орындар саймандар панелі
 spaces-toolbar-button-mail2 =
     .title = Эл. пошта
 spaces-toolbar-button-address-book2 =
@@ -500,13 +500,13 @@ spaces-toolbar-button-tasks2 =
 spaces-toolbar-button-chat2 =
     .title = Чат
 spaces-toolbar-button-overflow =
-    .title = Көбірек орындар…
+    .title = Басқа орындар…
 spaces-toolbar-button-settings2 =
     .title = Баптаулар
 spaces-toolbar-button-hide =
-    .title = Орындар құралдар панелін жасыру
+    .title = Орындар саймандар панелін жасыру
 spaces-toolbar-button-show =
-    .title = Орындар құралдар панелін көрсету
+    .title = Орындар саймандар панелін көрсету
 spaces-context-new-tab-item =
     .label = Жаңа бетте ашу
 spaces-context-new-window-item =
@@ -555,7 +555,7 @@ chat-button-unread-messages = { $count }
 
 menuitem-customize-label =
     .label = Баптау…
-spaces-customize-panel-title = Орындар құралдар панелінің баптаулары
+spaces-customize-panel-title = Орындар саймандар панелінің баптаулары
 spaces-customize-background-color = Фон түсі
 spaces-customize-icon-color = Батырмалар түсі
 # The background color used on the buttons of the spaces toolbar when they are
@@ -564,7 +564,7 @@ spaces-customize-accent-background-color = Таңдалған батырма ф�
 # The icon color used on the buttons of the spaces toolbar when they are
 # `current`, meaning the related space/tab is active and visible.
 spaces-customize-accent-text-color = Таңдалған батырма түсі
-spaces-customize-button-restore = Бастапқы мәндерін қайтару
+spaces-customize-button-restore = Әдепкі мәндерді қалпына келтіру
     .accesskey = р
 customize-panel-button-save = Дайын
     .accesskey = Д
@@ -579,7 +579,7 @@ quick-filter-bar-toggle =
 # This is the key used to show the quick filter bar.
 # This should match quick-filter-bar-search-shortcut in about3Pane.ftl.
 quick-filter-bar-show =
-    .key = д
+    .key = k
 
 ## OpenPGP
 
@@ -591,13 +591,13 @@ openpgp-forget = OpenPGP кілттік фразаларын ұмыту
 #   $percent (Number) - Usage percentage of the assigned IMAP quota.
 #   $usage (String) - Current quota usage (may include unit)
 #   $limit (String) - Current quota limit (may include unit)
-quota-panel-percent-used = { $percent }% толық
+quota-panel-percent-used = { $percent }% толған
     .title = IMAP квотасы: { $limit } ішінен { $usage } қолданылуда
 
 ## Sort menu.
 
 sort-by-spam-status =
-    .label = Спам қалып-күйі
+    .label = Спам күйі
     .accesskey = С
 
 ## Message menu.
@@ -613,13 +613,13 @@ menu-mark-not-spam =
 mark-not-junk-key =
     .key = j
 menu-recalculate-spam-score =
-    .label = Антиспам сүзгілерін орындау
+    .label = Спам сүзгілерін қолдану
     .accesskey = С
 menu-run-spam-on-folder =
-    .label = Бумаға антиспам сүзгілерін орындау
+    .label = Бумаға спам сүзгілерін қолдану
     .accesskey = с
 menu-delete-spam =
-    .label = Бумадан спам ретінде белгіленгендерді өшіру
+    .label = Бумадағы спам деп белгіленген хабарламаларды өшіру
     .accesskey = ш
 
 ## Folder pane context.
@@ -631,8 +631,8 @@ folder-context-empty-spam =
 ## Thread pane.
 
 column-status-spam =
-    .label = Спам қалып-күйі
-    .tooltiptext = Спам қалып-күйі бойынша сұрыптау
+    .label = Спам күйі
+    .tooltiptext = Спам күйі бойынша сұрыптау
 
 ## Message header.
 
@@ -642,7 +642,7 @@ header-spam-button =
 
 ## Actions for the New Mail Notification
 
-mark-as-read-action = Оқылған ретінде белгілеу
+mark-as-read-action = Оқылды деп белгілеу
 delete-action = Өшіру
 mark-as-starred-action = Жұлдызша қою
 mark-as-spam-action = Спам деп белгілеу
@@ -651,11 +651,11 @@ archive-action = Архивтеу
 ## Message list.
 
 menuitem-label-spam-score-origin =
-    .label = Спам деңгейінің қайнар көзі
+    .label = Спам бағасының көзі
 menuitem-label-spam-percentage =
     .label = Спам пайызы
 menuitem-label-spam-status =
-    .label = Спам қалып-күйі
+    .label = Спам күйі
 message-priority-lowest = Ең төмен
 message-priority-low = Төмен
 # Normal priority is often blank, depending on the consumers of these strings.
@@ -664,9 +664,9 @@ message-priority-high = Жоғары
 message-priority-highest = Ең жоғары
 message-flag-replied = Жауап берілген
 message-flag-forwarded = Әрі қарай жіберілген
-message-flag-redirected = Қайта бағдарланған
+message-flag-redirected = Қайта бағытталған
 message-flag-new = Жаңа
-message-flag-read = Оқу
+message-flag-read = Оқылған
 message-flag-starred = Жұлдызы бар
 # Grouped By Date thread pane titles
 message-group-today = Бүгін
@@ -677,10 +677,10 @@ message-group-older = Ескілеу
 message-group-future-date = Болашақ
 # Different Grouped By Sort thread pane titles
 message-group-untagged = Тегтері жоқ хабарламалар
-message-group-no-status = Қалып-күйі жоқ
-message-group-no-priority = Приоритеті жоқ
-message-group-no-attachments = Салынымдар жоқ
-message-group-attachments = Салынымдар
+message-group-no-status = Күйі көрсетілмеген
+message-group-no-priority = Басымдығы жоқ
+message-group-no-attachments = Тіркемелер жоқ
+message-group-attachments = Тіркемелер
 message-group-not-starred = Жұлдызшасы жоқ
 message-group-starred = Жұлдызы бар
 # For multiple authors, add this abbreviation to the first author to indicate
@@ -691,10 +691,10 @@ and-others = және басқалар
 
 # Variables:
 # $folder (String) - The name of the selected folder.
-prompt-empty-folder-title = { $folder } босату керек пе?
+prompt-empty-folder-title = «{ $folder }» бумасын тазарту керек пе?
 # Variables:
 # $folder (String) - The name of the selected folder.
-prompt-empty-folder-message = { $folder } бумасынан барлық хабарламалар және ішкі бумаларды өшіру керек пе?
+prompt-empty-folder-message = «{ $folder }» бумасындағы барлық хабарлама мен ішкі буманы өшіру керек пе?
 prompt-dont-ask-again = Келесі рет сұрамау.
 
 ## Spam commands
@@ -711,16 +711,16 @@ spam-processing-message = Спам хабарламаларын өңдеу
 #    $subject - the message thread title (subject)
 ignored-theads-feedback =
     { $count ->
-        [one] "{ $subject }" ағынына жауаптар көрсетілмейтін болады.
-       *[other] Таңдалған { $count } ағынына жауаптар көрсетілмейтін болады.
+        [one] «{ $subject }» тізбегіне берілген жауаптар көрсетілмейді.
+       *[other] Таңдалған { $count } тізбекке берілген жауаптар көрсетілмейді.
     }
 # Variables:
 #    $count - the number of threads that were selected
 #    $subject - the message thread title (subject)
 ignored-subtheads-feedback =
     { $count ->
-        [one] "{ $subject }" ішкі ағынына жауаптар көрсетілмейтін болады.
-       *[other] Таңдалған "{ $subject }" ішкі ағынына жауаптар көрсетілмейтін болады.
+        [one] «{ $subject }» ішкі тізбегіне берілген жауаптар көрсетілмейді.
+       *[other] Таңдалған { $count } ішкі тізбекке берілген жауаптар көрсетілмейді.
     }
 
 ## Attachments
@@ -729,8 +729,15 @@ ignored-subtheads-feedback =
 #    $count - the number of attachments
 attachment-view-attachment-count =
     { $count ->
-        [one] { $count } салыным
-       *[other] { $count } салыным
+        [one] { $count } тіркеме
+       *[other] { $count } тіркеме
+    }
+# Variables:
+# $count (Number) - Number of additional attachments that will be shown.
+attachment-view-show-more =
+    { $count ->
+        [one] Тағы { $count } тіркемені көрсету
+       *[other] Тағы { $count } тіркемені көрсету
     }
 
 ## Remote content blocking
@@ -738,7 +745,7 @@ attachment-view-attachment-count =
 # Variables:
 #    $origin - an IP address or other origin without subdomain inheritance
 allow-remote-content-resource =
-    .label = { $origin } адресінен қашықтағы құраманы рұқсат ету
+    .label = { $origin } адресінен қашықтағы мазмұнға рұқсат беру
 # Variables:
 #    $origin - website origin, including scheme and port
 allow-remote-content-website =
@@ -756,8 +763,8 @@ allow-remote-content-sender-domain =
 remote-content-option-allow-all =
     .label =
         { $count ->
-            [one] Жоғарыда тізілген { $count } көзден қашықтағы құраманы рұқсат ету
-           *[other] Жоғарыда тізілген барлық { $count } көзден қашықтағы құраманы рұқсат ету
+            [one] Жоғарыда көрсетілген { $count } көзден қашықтағы мазмұнға рұқсат беру
+           *[other] Жоғарыда көрсетілген барлық { $count } көзден қашықтағы мазмұнға рұқсат беру
         }
 
 ## Tags
@@ -765,7 +772,7 @@ remote-content-option-allow-all =
 tags-label-1 = Маңызды
 tags-label-2 = Жұмыс
 tags-label-3 = Жеке
-tags-label-4 = Жасау үшін
+tags-label-4 = Орындау керек
 tags-label-5 = Кейінірек
 tags-add-new =
     .label = Жаңа тег…

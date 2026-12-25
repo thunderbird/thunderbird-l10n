@@ -6,18 +6,18 @@
 #   $count - the number items
 facets-mode-to-list-all-label =
     { $count ->
-        [one] Барлық { $count } тізіп шығару
-       *[other] Барлық { $count } тізіп шығару
+        [one] { $count } нәтижені көрсету
+       *[other] Барлық { $count } нәтижені көрсету
     }
 # Last item in a a list like A, B, C and "3 others".
 # Variables:
 #   $count - the number items
 facet-view-and-others =
     { $count ->
-        [one] { $count } басқа
-       *[other] { $count } басқа
+        [one] тағы { $count } элемент
+       *[other] тағы { $count } элемент
     }
 # Variables:
 #   $m - the number M in "M of N" items
 #   $n - the number N in "M of N" items
-item-count-m-of-n = { $n }/{ $m }
+item-count-m-of-n = { $n } ішінен { $m }

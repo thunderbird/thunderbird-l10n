@@ -10,96 +10,100 @@
 ## These are short descriptions for individual policies, to be displayed
 ## in the documentation section in about:policies.
 
-policy-3rdparty = WebExtensions chrome.storage.managed арқылы қатынай алатын саясаттарды орнатыңыз.
-policy-AppAutoUpdate = Қолданбаны автожаңартуды іске қосу немесе сөндіру.
-policy-AppUpdatePin = { -brand-short-name } көрсетілген нұсқадан әрі қарай жаңартылуға тыйым салу.
-policy-AppUpdateURL = Қолданбаны жаңартудың таңдауыңызша URL-ын орнату.
-policy-Authentication2 = Оны қолдайтын веб-сайттар үшін кірістірілген аутентификацияны және қандай HTTP аутентификация сұлбалары сөндірілгенін баптау.
-policy-Authentication = Құрамдас аутентификациясын қолдайтын веб-сайттары үшін оны баптау.
+policy-3rdparty = WebExtensions кеңейтулері chrome.storage.managed арқылы қол жеткізе алатын саясаттарды орнату.
+policy-AppAutoUpdate = Қолданбаны автоматты жаңартуды қосу немесе сөндіру.
+policy-AppUpdatePin = { -brand-short-name } қолданбасын көрсетілген нұсқадан кейінгі нұсқаларға жаңартуға тыйым салу.
+policy-AppUpdateURL = Қолданбаны жаңартуға арналған URL адресін өзіңіз белгілеу.
+policy-Authentication2 = Қолдау көрсететін веб-сайттар үшін біріктірілген аутентификацияны баптау және сөндірілетін HTTP аутентификация схемаларын белгілеу.
+policy-Authentication = Қолдау көрсететін веб-сайттар үшін біріктірілген аутентификацияны баптау.
 policy-BackgroundAppUpdate2 = Фондық жаңартқышты іске қосу немесе сөндіру.
-policy-BlockAboutAddons = Қосымшалар басқарушысына (about:addons) қатынауды бұғаттау.
-policy-BlockAboutConfig = about:config парағына қатынауды бұғаттау.
-policy-BlockAboutProfiles = about:profiles парағына қатынауды бұғаттау.
-policy-BlockAboutSupport = about:support парағына қатынауды бұғаттау.
-policy-CaptivePortal = Ұстайтын портаға қолдауды іске қосу немесе сөндіру.
-policy-CertificatesDescription = Сертификаттарды қосу немесе құрамындағы сертификаттарды пайдалану.
-policy-Cookies = Веб-сайттарға cookies файлдарын орнатуды рұқсат ету немесе тыйым салу.
-policy-DisableBuiltinPDFViewer = PDF.js, { -brand-short-name } құрамындағы PDF шолушысын сөндіру.
+policy-BlockAboutAddons = Қосымшаларды басқару бетіне (about:addons) қол жеткізуді бұғаттау.
+policy-BlockAboutConfig = about:config бетіне қол жеткізуді бұғаттау.
+policy-BlockAboutProfiles = about:profiles бетіне қол жеткізуді бұғаттау.
+policy-BlockAboutSupport = about:support бетіне қол жеткізуді бұғаттау.
+policy-CaptivePortal = Желіге кіру порталдарын қолдауды қосу немесе сөндіру.
+policy-CertificatesDescription = Сертификаттарды қосу немесе кіріктірілген сертификаттарды пайдалану.
+policy-CompressionDictionaryTransportEnabled = HTTP сығу сөздіктерін іске қосу немесе сөндіру.
+policy-Cookies = Веб-сайттарға cookie файлдарын орнатуға рұқсат беру немесе тыйым салу.
+policy-DisableBuiltinPDFViewer = { -brand-short-name } қолданбасына кіріктірілген PDF қарау құралын (PDF.js) сөндіру.
 policy-DisabledCiphers = Шифрлерді сөндіру.
-policy-DefaultDownloadDirectory = Негізгі жүктеп алулар бумасын орнату.
-policy-DisableAppUpdate = { -brand-short-name } үшін жаңартылуға тыйым салу.
+policy-DefaultDownloadDirectory = Жүктеп алынған файлдар сақталатын әдепкі буманы белгілеу.
+policy-DisableAppUpdate = { -brand-short-name } қолданбасының жаңартылуына жол бермеу.
 policy-DisableChat = Чат функциясын сөндіру.
-policy-DisableCommunity = Пайдаланушы интерфейсінде қауымдастық мүмкіндіктерін көрсетпеу (мысалы, "Демеушілік ету", "Үлес қосу", "Идеялармен бөлісу" және т.б.)
+policy-DisableCommunity = Пайдаланушы интерфейсінде қауымдастық мүмкіндіктерін көрсетпеу (мысалы, «Демеушілік ету», «Үлес қосу», «Идеялармен бөлісу» және т.б.)
 policy-DisableDataCollectionSettings = Пайдаланушының деректер жинау параметрлерін өзгертуіне жол бермеу.
-policy-DisableDefaultClientAgent = Үнсіз келісім бойынша клиент агентіне ешбір әрекетті таңдауға жол бермейді. Тек Windows үшін қолданылады; басқа платформаларда агент жоқ.
-policy-DisableDeveloperTools = Әзірлеуші құралдарына қатынауды бұғаттау.
-policy-DisableFeedbackCommands = Көмек мәзірінен кері байланысты жіберу командаларын сөндіру (Кері байланыс хабарламасын жіберу және Фишингті сайт туралы хабарлау).
+policy-DisableDefaultClientAgent = Әдепкі клиент агентінің әрекет жасауына жол бермеу. Бұл саясат Windows жүйесіне қолданылады, өйткені агент сол жүйеде ғана бар.
+policy-DisableDeveloperTools = Әзірлеуші құралдарына қол жеткізуді бұғаттау.
+policy-DisableFeedbackCommands = «Көмек» мәзіріндегі пікір жіберу және фишинг сайты туралы хабарлау командаларын сөндіру.
 policy-DisableFileLink = Filelink мүмкіндігін сөндіру.
-policy-DisableForgetButton = Ұмыту батырмасына қатынауды бұғаттау.
-policy-DisableFormHistory = Іздеу және формалар тарихын сақтамау.
-policy-DisableMacOSUserPolicies = macOS жүйесінде пайдаланушы баптаулары мен пайдаланушы көріну аймағындағы конфигурация профильдерінің саясаттарын елемеу.
-policy-DisableMasterPasswordCreation = Мәні true болса, мастер-парольді орнату мүмкін болмайды.
-policy-DisableMessageForwardingFilters = Хабарлама сүзгілеріне хабарламаларды автоматты түрде қайта бағдарлауға жол бермеу.
-policy-DisablePasswordReveal2 = Сақталған логиндерде немесе парольдер өрістерінде парольдерді көрсетуге жол бермеу.
-policy-DisablePasswordReveal = Сақталған логиндерде парольдердің ашылуына жол бермеу.
+policy-DisableForgetButton = «Ұмыту» батырмасына қол жеткізуді бұғаттау.
+policy-DisableFormHistory = Іздеу мен форма толтыру тарихын сақтамау.
+policy-DisableMacOSUserPolicies = macOS жүйесінде пайдаланушы баптауларында және жеке пайдаланушыға қолданылатын конфигурация профильдерінде көрсетілген саясаттарды елемеу.
+policy-DisableMasterPasswordCreation = Мәні true болса, басты пароль жасау мүмкін болмайды.
+policy-DisableMessageForwardingFilters = Хабарлама сүзгілерінің хабарламаларды автоматты түрде әрі қарай жіберуіне жол бермеу.
+policy-DisablePasswordReveal2 = Сақталған кіру деректерінде немесе пароль өрістерінде парольді көрсетуге жол бермеу.
+policy-DisablePasswordReveal = Сақталған кіру деректеріндегі парольдерді көрсетуге жол бермеу.
 policy-DisableProfileImport = Басқа қолданбадан деректерді импорттау мәзір командасын сөндіру.
 policy-DisableExperimentalFeatures = Thunderbird ішіндегі эксперименттік мүмкіндіктерді сөндіру.
-policy-DisableQRExport = Тіркелгі параметрлері мен тіркелгі деректерін экспорттау үшін QR кодын жасауды сөндіріңіз.
-policy-DisableSafeMode = Қауіпсіз режимде қайта іске қосылу мүмкіндігін сөндіру. Ескерту: Қауіпсіз режиміне өту үшін Shift пернесін Windows-та тек Топтық Саясат көмегімен сөндіруге болады.
-policy-DisableSecurityBypass = Пайдаланушыға кейбір қауіпсіздік ескертулерді аттап кетуге рұқсат етпеу.
-policy-DisableSystemAddonUpdate = { -brand-short-name } үшін жүйелік қосымшаларды орнатуға және жаңартуға тыйым салу.
+policy-DisableQRExport = Тіркелгі баптаулары мен кіру деректерін экспорттайтын QR кодын жасау мүмкіндігін сөндіру.
+policy-DisableSafeMode = Қауіпсіз режимде қайта іске қосу мүмкіндігін сөндіру. Windows жүйесінде қауіпсіз режимге Shift пернесімен өтуді тек топтық саясат арқылы сөндіруге болады.
+policy-DisableSecurityBypass = Пайдаланушының кейбір қауіпсіздік ескертулерін айналып өтуіне жол бермеу.
+policy-DisableSystemAddonUpdate = { -brand-short-name } қолданбасының жүйелік қосымшаларды орнатуына және жаңартуына жол бермеу.
 policy-DisableTelemetry = Телеметрияны сөндіру.
 policy-DisableUpdateSettings = Пайдаланушының қолданбаны жаңарту параметрлерін өзгертуіне жол бермеу.
-policy-DisplayMenuBar = Мәзір жолағын үнсіз келісім бойынша көрсету.
-policy-DNSOverHTTPS = HTTPS арқылы DNS баптау.
-policy-DontCheckDefaultClient = Іске қосылғанда негізгі клиент екеніне тексеруді сөндіру.
-policy-DownloadDirectory = Жүктеп алулар бумасын орнату және бұғаттау.
+policy-DisplayMenuBar = Мәзір жолағын әдепкіде көрсету.
+policy-DNSOverHTTPS = HTTPS арқылы DNS қызметін баптау.
+policy-DontCheckDefaultClient = Іске қосылғанда қолданбаның әдепкі клиент екенін тексеруді сөндіру.
+policy-DownloadDirectory = Жүктемелер бумасын белгілеу және оны өзгертуге жол бермеу.
 # “lock” means that the user won’t be able to change this setting
-policy-EnableTrackingProtection = Құраманы бұғаттауды іске қосу немесе сөндіру, және қосымша түрде оны бекіту.
+policy-EnableTrackingProtection = Мазмұнды бұғаттауды қосу немесе сөндіру. Қажет болса, бұл баптауды өзгертуге тыйым салу.
 # “lock” means that the user won’t be able to change this setting
-policy-EncryptedMediaExtensions = Шифрленген медиа кеңейтулерін іске қосу немесе сөндіру, және қосымша түрде оны бекіту.
+policy-EncryptedMediaExtensions = Шифрленген мультимедиа кеңейтулерін қосу немесе сөндіру. Қажет болса, бұл баптауды өзгертуге тыйым салу.
+policy-ExtensionInstallAllowlist = Орнатуға тыйым салынған кеңейтулер тізіміндегі «*» таңбасымен қойылған жаппай тыйым қолданылмайтын кеңейтулердің ID-лері.
+policy-ExtensionInstallBlocklist = Орнатуға тыйым салынған кеңейтулердің ID-лері. Барлық кеңейтулерді бұғаттау үшін «*» таңбасын қолданыңыз.
+policy-ExtensionInstallForcelist = Автоматты түрде орнатылатын және сөндіруге не өшіруге болмайтын кеңейтулердің ID-лері.
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.
-policy-Extensions = Кеңейтулерді орнату, өшіру немесе бекіту. Орнату опциясы параметрлер ретінде URL-дер немесе орналасуларды қабылдайды. Өшіру және Бекіту опциялары кеңейтулер ID-ін қабылдайды.
-policy-ExtensionSettings = Кеңейту орнатылуының барлық жақтарын басқару.
-policy-ExtensionUpdate = Кеңейтулерді автожаңартуды іске қосу немесе сөндіру.
-policy-Handlers = Үнсіз келісім бойынша қолданба өңдеушілерін баптау.
+policy-Extensions = Кеңейтулерді орнату, өшіру немесе өзгертуге тыйым салу. Install опциясы URL адрестерін немесе файл жолдарын қабылдайды. Uninstall және Locked опциялары кеңейтулердің идентификаторларын қабылдайды.
+policy-ExtensionSettings = Кеңейтулерді орнатудың барлық баптауларын басқару.
+policy-ExtensionUpdate = Кеңейтулерді автоматты түрде жаңартуды қосу немесе сөндіру.
+policy-Handlers = Әдепкі қолданба өңдеушілерін баптау.
 policy-HardwareAcceleration = Мәні false болса, құрылғылық үдетуді сөндіру.
 policy-InAppNotification = Хабарландыру түрлерін іске қосу немесе сөндіру.
-policy-InstallAddonsPermission = Кейбір веб-сайттарға қосымшаларды орнатуды рұқсат ету.
+policy-InstallAddonsPermission = Кейбір веб-сайттарға қосымшаларды орнатуға рұқсат беру.
 policy-LegacyProfiles = Әр орнату үшін бөлек профильді талап ететін мүмкіндікті сөндіру.
 
 ## Do not translate "SameSite", it's the name of a cookie attribute.
 
-policy-LegacySameSiteCookieBehaviorEnabled = SameSite cookie үшін ескі әрекет баптауын іске қосу.
-policy-LegacySameSiteCookieBehaviorEnabledForDomainList = Көрсетілген сайттарда SameSite cookie үшін ескі әрекет баптауына ауысу.
+policy-LegacySameSiteCookieBehaviorEnabled = Cookie файлдары үшін бұрынғы SameSite ережелерін әдепкіде қолдану.
+policy-LegacySameSiteCookieBehaviorEnabledForDomainList = Көрсетілген сайттардағы cookie файлдары үшін бұрынғы SameSite ережелеріне оралу.
 
 ##
 
-policy-LocalFileLinks = Арнайы веб-сайттарға жергілікті файлдарға сілтеуді рұқсат ету.
-policy-ManualAppUpdateOnly = Тек қолмен жаңартуды рұқсат ету және пайдаланушыға жаңартулар туралы хабарламау.
-policy-NetworkPrediction = Желі болжамын іске қосу немесе сөндіру (DNS алдын-ала таңдау).
-policy-OfferToSaveLogins = { -brand-short-name } үшін сақталған логиндер мен парольдерді ұсынуға рұқсат ету опциясын мәжбүрлету. Екі мәні де, true мен false, қабылданады.
-policy-OfferToSaveLoginsDefault = { -brand-short-name } үшін сақталған логиндер және парольдерді есте сақтауды ұсынуды рұқсат етудің үнсіз келісім мәнін көрсетіңіз. Екі мән, true және false, қабылданады.
-policy-OverrideFirstRunPage = Бірінші жөнелту парағын алмастыру. Бірінші жөнелту парағын сөндіру үшін, бұл саясатты бос қалдырыңыз.
-policy-OverridePostUpdatePage = Жаңартылғаннан кейін "Не жаңалық" парағын алмастыру. Жаңартылғаннан кейінгі парақты сөндіру үшін, бұл саясатты бос қалдырыңыз.
-policy-PasswordManagerEnabled = Парольдерді парольдер басқарушысында сақтауды іске қосу.
+policy-LocalFileLinks = Көрсетілген веб-сайттарға жергілікті файлдарға сілтеме жасауға рұқсат беру.
+policy-ManualAppUpdateOnly = Тек қолмен жаңартуға рұқсат беру және пайдаланушыға жаңартулар туралы хабарландыру жібермеу.
+policy-NetworkPrediction = Желі сұрауларын болжауды (DNS сұрауларын алдын ала орындауды) қосу немесе сөндіру.
+policy-OfferToSaveLogins = { -brand-short-name } қолданбасының кіру деректері мен парольдерді есте сақтауды ұсынуына рұқсат беретін баптауды міндеттеу. true және false мәндері қабылданады.
+policy-OfferToSaveLoginsDefault = { -brand-short-name } қолданбасы пайдаланушы аттары мен парольдерді есте сақтауды әдепкіде ұсына ала ма, соны орнату. true және false мәндері қабылданады.
+policy-OverrideFirstRunPage = Алғаш іске қосылғанда көрсетілетін бетті ауыстыру. Бұл бетті көрсетпеу үшін саясат мәнін бос қалдырыңыз.
+policy-OverridePostUpdatePage = Жаңартудан кейін көрсетілетін «Қандай жаңалықтар бар» бетін ауыстыру. Бұл бетті көрсетпеу үшін саясат мәнін бос қалдырыңыз.
+policy-PasswordManagerEnabled = Парольдер менеджерінде парольдерді сақтауды іске қосу.
 # PDF.js and PDF should not be translated
-policy-PDFjs = PDF.js, { -brand-short-name } құрамындағы PDF шолушысын сөндіру немесе баптау.
-policy-Permissions2 = Камера, микрофон, орналасулар, хабарламалар және автоойнату рұқсаттарын баптау.
-policy-Preferences = Баптаулардың бір жиыны үшін мәндерін орнату және бұғаттау.
-policy-PrimaryPassword = Басты парольді орнатуды талап ету немесе оған тыйым салу.
-policy-PromptForDownloadLocation = Жүктеп алу кезінде файлдарды сақтау орны туралы сұрау.
+policy-PDFjs = { -brand-short-name } қолданбасына кіріктірілген PDF қарау құралын (PDF.js) сөндіру немесе баптау.
+policy-Permissions2 = Камераны, микрофонды, орналасқан жерді анықтауды, хабарландыруларды және автоойнатуды қолдану рұқсаттарын баптау.
+policy-Preferences = Кейбір баптаулардың мәндерін белгілеу және оларды өзгертуге тыйым салу.
+policy-PrimaryPassword = Басты парольді қолдануды талап ету немесе оған тыйым салу.
+policy-PromptForDownloadLocation = Жүктеп алу кезінде файлдарды қайда сақтау керегін сұрау.
 policy-Proxy = Прокси баптауларын орнату.
-policy-RequestedLocales = Таңдау ретімен қолданба үшін сұралатын локальдер тізімін орнату.
-policy-SanitizeOnShutdown2 = Сөндірілген кезде навигация деректерін тазарту.
-policy-SearchEngines = Іздеу жүйесі параметрлерін баптау. Бұл саясат тек ұзақ мерзімді қолдауы бар (ESR) нұсқасында қолжетімді.
+policy-RequestedLocales = Қолданба пайдаланатын локальдер тізімін басымдық ретімен белгілеу.
+policy-SanitizeOnShutdown2 = Қолданба жабылғанда навигация деректерін тазарту.
+policy-SearchEngines = Іздеу жүйесін баптау. Бұл саясат тек ұзақ мерзімді қолдау көрсетілетін нұсқада (ESR) қолжетімді.
 policy-SearchSuggestEnabled = Іздеу ұсыныстарын іске қосу немесе сөндіру.
 policy-SecurityDevices2 = PKCS #11 модульдерін қосу немесе өшіру.
-policy-SSLVersionMax = Максималды SSL нұсқасын орнату.
-policy-SSLVersionMin = Минималды SSL нұсқасын орнату.
-policy-SupportMenu = Көмек мәзіріне таңдауыңызша қолдау көрсету мәзір элементін қосу.
+policy-SSLVersionMax = Рұқсат етілген ең жоғары SSL нұсқасын белгілеу.
+policy-SSLVersionMin = Рұқсат етілген ең төмен SSL нұсқасын белгілеу.
+policy-SupportMenu = «Көмек» мәзіріне арнайы қолдау тармағын қосу.
 policy-UserMessaging = Пайдаланушыға кейбір хабарламаларды көрсетпеу.
 # “format” refers to the format used for the value of this policy.
-policy-WebsiteFilter = Веб-сайттарды шолуға тыйым салу. Пішімі туралы көбірек білу үшін, құжаттаманы қараңыз.
+policy-WebsiteFilter = Көрсетілген веб-сайттарға кіруді бұғаттау. Саясат мәнінің пішімі туралы толығырақ құжаттамадан қараңыз.

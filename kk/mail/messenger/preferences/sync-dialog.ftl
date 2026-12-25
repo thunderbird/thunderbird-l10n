@@ -3,7 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 config-sync-dailog-title =
-    .title = Нені синхрондауды таңдаңыз
+    .title = Синхрондалатын деректерді таңдаңыз
 sync-dialog =
     .buttonlabelaccept = Өзгерістерді сақтау
     .buttonlabelextra2 = Ажырату…

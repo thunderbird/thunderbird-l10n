@@ -4,12 +4,12 @@
 
 system-integration-dialog-title = Жүйелік интеграция
 system-integration-dialog =
-    .buttonlabelaccept = Бастапқы ретінде орнату
-    .buttonlabelcancel = Интеграцияны аттап кету
+    .buttonlabelaccept = Әдепкі ретінде орнату
+    .buttonlabelcancel = Интеграцияны өткізіп жіберу
     .buttonlabelcancel2 = Бас тарту
-default-app-intro = { -brand-short-name } мыналар үшін үнсіз келісім бойынша қолданба ретінде қолдану:
-default-client-intro = { -brand-short-name } келесі үшін негізгі клиент ретінде қолдану:
-unset-default-tooltip = { -brand-short-name } қолданбасын негізгі клиент емес етіп { -brand-short-name } ішінен орнату мүмкін емес. Басқа қолданбаны үнсіз келісім қолданбасы ретінде орнату үшін "Үнсіз келісім қолданбасы ретінде орнату" сұхбатын қолданыңыз.
+default-app-intro = { -brand-short-name } қолданбасын мыналар үшін әдепкі қолданба ету:
+default-client-intro = { -brand-short-name } қолданбасын мыналар үшін әдепкі клиент ретінде қолдану:
+unset-default-tooltip = { -brand-short-name } қолданбасының әдепкі клиент мәртебесін { -brand-short-name } ішінен алып тастау мүмкін емес. Басқа қолданбаны әдепкі ету үшін сол қолданбадағы «Әдепкі ретінде орнату» сұхбат терезесін қолданыңыз.
 checkbox-email-label =
     .label = Эл. пошта
     .tooltiptext = { unset-default-tooltip }
@@ -24,21 +24,21 @@ checkbox-calendar-label =
     .tooltiptext = { unset-default-tooltip }
 # Note: "net.thunderbird://" must not be translated.
 checkbox-net-thunderbird-url-label =
-    .label = Пайдаланушылық Thunderbird сілтемелері (net.thunderbird://)
+    .label = Арнайы Thunderbird сілтемелері (net.thunderbird://)
     .tooltiptext = { unset-default-tooltip }
 # Note: This is the search engine name for all the different platforms.
 # Platforms that don't support it should be left blank.
 system-search-engine-name =
     { PLATFORM() ->
         [macos] Spotlight
-        [windows] Windows іздеуі
+        [windows] Windows Search
        *[other] { "" }
     }
 system-search-integration-label =
-    .label = { system-search-engine-name } үшін хабарламалардан іздеуді рұқсат ету
+    .label = { system-search-engine-name } жүйесіне хабарламаларды іздеуге рұқсат беру
     .accesskey = з
 check-default-email-app-label =
-    .label = Ашылған кезде { -brand-short-name } үнсіз келісім бойынша эл. пошта қолданбасы екенін әрқашан тексеру
+    .label = { -brand-short-name } іске қосылған сайын оның әдепкі эл. пошта қолданбасы екенін тексеру
     .accesskey = А
 check-on-startup-label =
     .label = { -brand-short-name } іске қосылған кезде әрқашан да осыны тексеру

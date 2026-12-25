@@ -2,10 +2,10 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-set-password-window-title = OpenPGP кілтіңіздің қор көшірмесін жасау үшін парольді таңдаңыз
+set-password-window-title = OpenPGP кілтінің сақтық көшірмесіне пароль таңдау
 set-password-legend = Парольді таңдау
-set-password-message = OpenPGP жеке кілтінің көшірме жасау паролі осы көшірмені қорғау үшін арналған. Жалғастырар алдында осы парольді орнатуыңыз керек.
-set-password-backup-pw-label = Құпия кілттің қор көшірмесін жасау паролі:
-set-password-backup-pw2-label = Құпия кілттің қор көшірмесін жасау паролі (қайтадан):
-set-password-reminder = <b>Маңызды</b>: Егер құпия кілтін қалпына келтіру паролін жоғалтсаңыз, кейін оны қалпына келтіре алмайсыз.  Парольді қауіпсіз жерге жазыңыз.
-password-quality-meter = Пароль сапасы
+set-password-message = Мұнда орнатылған пароль жасалатын OpenPGP құпия кілтінің сақтық көшірмесін қорғайды. Сақтық көшірме жасауды жалғастыру үшін пароль орнатыңыз.
+set-password-backup-pw-label = Құпия кілттің сақтық көшірмесінің паролі:
+set-password-backup-pw2-label = Құпия кілттің сақтық көшірмесінің паролін қайталаңыз:
+set-password-reminder = <b>Маңызды!</b> Құпия кілттің сақтық көшірмесінің паролін ұмытсаңыз, бұл көшірмені кейін қалпына келтіре алмайсыз. Парольді қауіпсіз жерге жазып қойыңыз.
+password-quality-meter = Пароль сапасының көрсеткіші

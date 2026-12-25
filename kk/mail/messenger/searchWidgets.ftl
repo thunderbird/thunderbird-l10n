@@ -7,22 +7,22 @@
 
 search-attrib-subject = Тақырыбы
 search-attrib-from = Кімнен
-search-attrib-body = Денесі
+search-attrib-body = Мәтіні
 search-attrib-date = Күн
-search-attrib-priority = Приоритет
-search-attrib-status = Қалып-күйі
+search-attrib-priority = Басымдық
+search-attrib-status = Күйі
 search-attrib-to = Кімге
 search-attrib-cc = Көшірме
 search-attrib-to-or-cc = Кімге немесе Көшірме
-search-attrib-age-in-days = Жасы, күнмен
+search-attrib-age-in-days = Хабарламаның жасы (күн)
 search-attrib-size-kb = Өлшемі (КБ)
 search-attrib-tags = Тегтер
 search-attrib-any-name = Кез келген аты
 search-attrib-display-name = Көрсетілетін аты
 search-attrib-nickname = Ник аты
-search-attrib-screen-name = Экрандағы атауы
+search-attrib-screen-name = Экрандағы аты
 search-attrib-email = Эл. пошта
-search-attrib-additional-email = Қосымша эл.пошта
+search-attrib-additional-email = Қосымша эл. пошта
 search-attrib-any-number = Кез келген нөмір
 search-attrib-work-phone = Жұмыс телефоны
 search-attrib-home-phone = Үй телефоны
@@ -33,30 +33,30 @@ search-attrib-city = Қала
 search-attrib-street = Көше
 search-attrib-title = Лауазымы
 search-attrib-organization = Ұйым
-search-attrib-department = Бөлiм
-search-attrib-from-to-cc-or-bcc = Кімнен, кімге, көшірме немесе жасырын көшірме
-search-attrib-spam-score-origin = Спам деңгейінің қайнар көзі
+search-attrib-department = Бөлім
+search-attrib-from-to-cc-or-bcc = Кімнен, Кімге, Көшірме немесе Жасырын көшірме
+search-attrib-spam-score-origin = Спам бағасының көзі
 search-attrib-spam-percent = Спам пайызы
-search-attrib-attachment-status = Салынымның қалып-күйі
-search-attrib-spam-status = Спам қалып-күйі
+search-attrib-attachment-status = Тіркеме күйі
+search-attrib-spam-status = Спам күйі
 search-attrib-label = Белгі
 search-attrib-customize = Баптау…
-search-attrib-missing-custom-term = Таңдауыңызша ұғым жоқ
+search-attrib-missing-custom-term = Арнайы іздеу шарты жоқ
 
 ## Search Operators
 
 search-op-contains = құрамында бар
 search-op-doesnt-contain = құрамында жоқ
-search-op-is = болып тұрған
-search-op-isnt = емес
+search-op-is = тең
+search-op-isnt = тең емес
 search-op-is-empty = бос
 search-op-is-before = келесіге дейін
 search-op-is-after = келесіден кейін
 search-op-is-higher-than = келесіден үлкенірек
 search-op-is-lower-than = келесіден кішірек
 search-op-begins-with = келесімен басталады
-search-op-ends-with = келесімен аяқталады
-search-op-sounds-like = келесідей естіледі
+search-op-ends-with = мынамен аяқталады
+search-op-sounds-like = айтылуы ұқсас
 search-op-ldap-dwim = LdapDwim
 search-op-is-greater-than = келесіден артық
 search-op-is-less-than = келесіден кем
@@ -82,7 +82,7 @@ search-val-priority-highest =
 search-val-flag-replied =
     .label = Жауап берілген
 search-val-flag-read =
-    .label = Оқу
+    .label = Оқылған
 search-val-flag-new =
     .label = Жаңа
 search-val-flag-forwarded =
@@ -102,7 +102,7 @@ search-val-spam-score-origin-user =
 search-val-spam-score-origin-imap-flag =
     .label = IMAP жалаушасы
 search-val-has-attachments =
-    .label = Салынымдары бар
+    .label = Тіркемелері бар
 
 ## Buttons
 
@@ -126,37 +126,37 @@ rule-remove-action-button =
 ## Search Term List
 
 search-match-all =
-    .label = Келесі шарттарға сай барлығын сәйкестеу
+    .label = Мына шарттардың барлығына сәйкес келу
     .accesskey = с
 search-match-any =
-    .label = Келесі шарттардың кез келгеніне сай сәйкестеу
+    .label = Мына шарттардың кемінде біреуіне сәйкес келу
     .accesskey = е
 search-match-all-msgs =
-    .label = Барлық хабарламаларды сәйкестеу
+    .label = Барлық хабарламаларға қолдану
     .accesskey = м
 
 ## Rule Action Types
 
 rule-action-move =
-    .label = Хабарламаны қайда жылжыту
+    .label = Хабарламаны басқа бумаға жылжыту
 rule-action-copy =
-    .label = Хабарлама көшірмесін қайда жасау
+    .label = Хабарламаны басқа бумаға көшіру
 rule-action-forward =
-    .label = Хабарламаны қайда әрі қарай жіберу
+    .label = Хабарламаны әрі қарай жіберу
 rule-action-reply =
     .label = Үлгімен жауап беру
 rule-action-read =
-    .label = Оқылған ретінде белгілеу
+    .label = Оқылды деп белгілеу
 rule-action-unread =
-    .label = Оқылмаған ретінде белгілеу
+    .label = Оқылмады деп белгілеу
 rule-action-star =
     .label = Жұлдызшаны қосу
 rule-action-priority =
-    .label = Приоритетті келесідей орнату
+    .label = Басымдықты орнату
 rule-action-tag =
     .label = Хабарламаға тег қою
 rule-action-set-spam-status =
-    .label = Спам күйін келесіге орнату
+    .label = Спам күйін орнату
 rule-action-delete =
     .label = Хабарламаны өшіру
 rule-action-delete-pop =
@@ -164,13 +164,13 @@ rule-action-delete-pop =
 rule-action-fetch-pop =
     .label = POP серверінен алу
 rule-action-ignore-thread =
-    .label = Ағындарды елемеу
+    .label = Тізбекті елемеу
 rule-action-ignore-subthread =
-    .label = Ағындарды елемеу
+    .label = Ішкі тізбекті елемеу
 rule-action-watch-thread =
-    .label = Ағынды бақылау
+    .label = Тізбекті бақылау
 rule-action-stop =
-    .label = Сүзгі орындалуын тоқтату
+    .label = Сүзгіні қолдануды тоқтату
 
 ## Rule Action Targets
 

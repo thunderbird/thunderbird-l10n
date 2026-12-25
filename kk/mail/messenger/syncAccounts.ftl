@@ -5,12 +5,12 @@
 
 ## These strings are shown in a desktop notification after the user requests we resend a verification email.
 
-sync-verification-sent-title = Растау жіберілді
+sync-verification-sent-title = Растау хаты жіберілді
 # Variables:
 # $userEmail (String) - Email address of the account used for sync.
-sync-verification-sent-body = Растау сілтемесі { $userEmail } адресіне жіберілді
-sync-verification-not-sent-title = Растауды жіберу мүмкін емес
-sync-verification-not-sent-body = Ағымдағы уақытта растау хатын жіберу сәтсіз аяқталды. Кейінірек қайталап көріңіз.
+sync-verification-sent-body = Растау сілтемесі { $userEmail } адресіне жіберілді.
+sync-verification-not-sent-title = Растау хатын жіберу мүмкін болмады
+sync-verification-not-sent-body = Қазір растау хатын жіберу мүмкін болмады. Кейінірек қайталап көріңіз.
 
 ## These strings are shown in a confirmation dialog when the user chooses to sign out.
 
@@ -21,5 +21,5 @@ sync-signout-dialog-button = Шығу
 ## These strings are shown in a confirmation dialog when the user chooses to stop syncing.
 
 sync-disconnect-dialog-title = Байланысты үзу керек пе?
-sync-disconnect-dialog-body = { -brand-product-name } синхрондауды тоқтатады, бірақ, бұл құрылғыда тарихыңызды өшірмейді.
+sync-disconnect-dialog-body = { -brand-product-name } синхрондауды тоқтатады. Осы құрылғыдағы деректеріңіз сақталады.
 sync-disconnect-dialog-button = Байланысты үзу

@@ -3,24 +3,26 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 openpgp-key-unverified = Қабылданған (тексерілмеген)
-openpgp-key-undecided = Қабылданбаған (шешімсіз)
+openpgp-key-undecided = Қабылданбаған (шешім қабылданбаған)
 # Variables:
 # $kid (String) - Public key id to import.
 openpgp-pubkey-import-id = ID: { $kid }
 # Variables:
 # $fpr (String) - Fingerprint of the public key to import.
-openpgp-pubkey-import-fpr = Баспасы: { $fpr }
+openpgp-pubkey-import-fpr = Кілт ізі: { $fpr }
 # Variables:
 # $num (Number) - Number of public keys contained in the key file.
 openpgp-pubkey-import-intro =
     { $num ->
-       *[other] Файлда төменде көрсетілгендей { $num } ашық кілттер бар:
+        [one] Файлда төменде көрсетілген бір ашық кілт бар:
+       *[other] Файлда төменде көрсетілген { $num } ашық кілт бар:
     }
 # Variables:
 # $num (Number) - Number of keys to accept.
 openpgp-pubkey-import-accept =
     { $num ->
-       *[other] Цифрлық қолтаңбаларды тексеру және хабарламаларды шифрлеу үшін, барлық көрсетілген эл. пошта адрестері үшін барлық кілттерді қабылдау керек пе?
+        [one] Көрсетілген барлық эл. пошта адресі үшін цифрлық қолтаңбаларды тексеруге және хабарламаларды шифрлеуге осы кілтті қабылдау керек пе?
+       *[other] Көрсетілген барлық эл. пошта адресі үшін цифрлық қолтаңбаларды тексеруге және хабарламаларды шифрлеуге осы кілттерді қабылдау керек пе?
     }
 pubkey-import-button =
     .buttonlabelaccept = Импорттау

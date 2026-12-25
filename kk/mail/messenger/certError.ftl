@@ -4,21 +4,21 @@
 
 # Variables:
 #   $hostname (string) - Hostname (and possibly port) of the server with certificate error.
-cert-error-domain-mismatch = { $hostname } үшін шығарылған сертификат бұл сервер үшін жарамсыз. Біреу серверді елестетуге тырысуы мүмкін және сіз жалғастырмауыңыз керек.
+cert-error-domain-mismatch = { $hostname } сертификаты бұл сервер үшін жарамсыз. Біреу өзін осы сервер ретінде көрсетіп жатқан болуы мүмкін. Жалғастырмаңыз.
 # Variables:
 #   $hostname (string) - Hostname (and possibly port) of the server with certificate error.
 #   $not-after (string) - Certificate is not valid after this time.
-cert-error-expired = { $hostname } үшін шығарылған сертификат мерзімі { $not-after } аяқталған.
+cert-error-expired = { $hostname } сертификатының мерзімі { $not-after } күні аяқталды.
 # Variables:
 #   $hostname (string) - Hostname (and possibly port) of the server with certificate error.
 #   $not-before (string) - Certificate is not valid before this time.
-cert-error-not-yet-valid = { $hostname } үшін шығарылған сертификат мерзімі { $not-before } аяқталған.
+cert-error-not-yet-valid = { $hostname } сертификаты { $not-before } күніне дейін жарамсыз.
 # Variables:
 #   $hostname (string) - Hostname (and possibly port) of the server with certificate error.
 cert-error-untrusted-default = { $hostname } үшін шығарылған сертификат сенімді емес көзден шыққан.
 # Variables:
 #   $hostname (string) - Hostname (and possibly port) of the server.
-cert-error-ssl-connection-error = { $hostname } серверіне қосылу кезінде қате орын алған.
+cert-error-ssl-connection-error = { $hostname } серверіне қосылу кезінде қате орын алды.
 # Variables:
 #   $hostname (string) - Hostname (and possibly port) of the server with certificate error.
 cert-error-inline-domain-mismatch =
@@ -40,7 +40,7 @@ cert-error-inline-untrusted-default =
 # Variables:
 #   $hostname (string) - Hostname (and possibly port) of the server.
 cert-error-inline-ssl-connection-error =
-    .title = { $hostname } серверіне қосылу кезінде қате орын алған.
+    .title = { $hostname } серверіне қосылу кезінде қате орын алды.
 certificate-check-test-button = Сервермен байланысты тексеру
 certificate-check-view-button = Сертификатты қарау
 certificate-check-add-exception-button = Ережеден тыс жағдайды қосу
@@ -55,4 +55,4 @@ certificate-check-exception-added = Сертификаттың ережеден 
 certificate-check-exception-removed = Сертификаттың ережеден тыс жағдайы өшірілді.
 # Variables:
 #   $hostname (string) - Hostname (and possibly port) of a server.
-certificate-check-exception-exists = { $hostname } үшін сертификаттың ережеден тыс жағдайы бар болып тұр.
+certificate-check-exception-exists = { $hostname } үшін сертификаттың ережеден тыс жағдайы бұрыннан бар.

@@ -2,32 +2,32 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-e2e-intro-description = Шифрленген немесе цифрлық қолтаңбасы бар хабарламаларды жіберу үшінғ сізге OpenPGP немесе S/MIME сияқты шифрлеу технологиясын баптау керек.
+e2e-intro-description = Шифрленген немесе цифрлық қолтаңба қойылған хабарламаларды жіберу үшін OpenPGP немесе S/MIME шифрлеу технологиясын баптаңыз.
 e2e-intro-description-more = OpenPGP пайдалануды іске қосу үшін жеке кілтті немесе S/MIME пайдалануды іске қосу үшін жеке сертификатты таңдаңыз. Жеке кілт немесе сертификат үшін сізде сәйкес құпия кілт бар.
 # Do not translate: S/MIME, CSR, CA
 e2e-csr-intro = Жаңа жеке S/MIME сертификатын алу үшін Сертификатқа қол қою сұрауын (CSR) жасап, оны сертификаттау орталығына (CA) жіберіңіз.
 # Do not translate: S/MIME, CSR
-e2e-csr-intro-info = CSR файлыңыз үшін жергілікті бума пен файл атауын таңдаңыз және алгоритм мен күшті орнату үшін келесі сұрақтарға жауап беріңіз.
+e2e-csr-intro-info = CSR файлын сақтайтын жергілікті буманы және файл атауын таңдаңыз. Алгоритм мен криптографиялық беріктікті белгілеу үшін келесі сұрақтарға жауап беріңіз.
 # A title for a dialog. Do not translate "CSR".
-e2e-csr-title = CSR генерациялау
+e2e-csr-title = CSR жасау
 # A label for a button that proceeds to the next step
 e2e-csr-continue = Жалғастыру
 # A label for a button that goes back one step
 e2e-csr-back = Артқа
 # Do not translate: CSR
 e2e-csr-button =
-    .label = CSR файлын генерациялау және қалайша сақтау…
+    .label = CSR файлын жасау және басқаша сақтау…
 # Do not translate: CSR
 e2e-csr-select-title = CSR алгоритмі
 # Do not translate: RSA, ECC, S/MIME
-e2e-csr-select-alg = ﻿﻿Жаңа S/MIME сертификаты үшін криптографиялық алгоритм ретінде RSA (ұсынылады) немесе ECC арасында таңдаңыз.
+e2e-csr-select-alg = Жаңа S/MIME сертификатының криптографиялық алгоритмі ретінде RSA (ұсынылады) немесе ECC таңдаңыз.
 # Do not translate: S/MIME
-e2e-csr-select-strength = Жаңа S/MIME сертификаты үшін қажетті криптографиялық күшті таңдаңыз (төмен сандармен жылдамырақ немесе жоғарырақ сандармен жақсырақ қауіпсіздік) немесе бастапқы параметрлерді қалдырыңыз.
+e2e-csr-select-strength = Жаңа S/MIME сертификатының криптографиялық беріктігін таңдаңыз (төмен мәндер жылдамырақ, жоғары мәндер қауіпсіздеу) немесе әдепкі баптауды қалдырыңыз.
 # $type is a cryptographic algorithm like RSA or ECC
 # $strength is a text that describes an additional property of the cryptographic parameter, such as a number for RSA, or the name of a cryptographic curve for ECC.
 # $file A filename
 # Do not translate: CSR
-e2e-csr-summary = Жаңа { $type }{ $strength } құпия кілті { -brand-short-name } параметрлерінде генерацияланады. Бұл әрекет біраз уақыт алуы және уақытша жауап бермеуді тудыруы мүмкін; осы қадамда сабырлы болыңыз. { $file } ретінде сақталған сертификатқа қол қоюға сұрау (CSR) файлы осы арада жасалады.
+e2e-csr-summary = { -brand-short-name } баптауларында жаңа { $type } { $strength } құпия кілті жасалады. Бұл біраз уақыт алуы мүмкін және қолданба уақытша жауап бермей қалуы ықтимал. Осы кезде сертификатқа қол қою сұрауы (CSR) жасалып, «{ $file }» файлына сақталады.
 # $email An email address
 # Do not translate: CSR
 e2e-csr-include-email = CSR ішіне электрондық пошта адресін ({ $email }) қосу (ұсынылады)
@@ -35,23 +35,23 @@ e2e-csr-include-email = CSR ішіне электрондық пошта адр�
 e2e-csr-success = CSR { $file } файлына сәтті сақталды.
 # $file A filename
 e2e-csr-failure = CSR { $file } файлына сақтау мүмкін емес
-e2e-default-message-encryption = Хабарламалардың үнсіз келісім бойынша шифрлеуі
+e2e-default-message-encryption = Хабарламаларды шифрлеудің әдепкі баптауы
 account-settings-encryption-default-off =
-    .label = Үнсіз келісім бойынша жаңа хабарламаларды шифрлемеу
+    .label = Жаңа хабарламаларды әдепкіде шифрлемеу
     .accesskey = м
 account-settings-encryption-default-on =
-    .label = Үнсіз келісім бойынша жаңа хабарламаларды шифрлеу
+    .label = Жаңа хабарламаларды әдепкіде шифрлеу
     .accesskey = ф
 account-settings-encryption-default-description = Эл. хаттарды жазу кезінде жекелеген хабарламалар үшін шифрлеуді сөндіруге болады.
-account-settings-encryption-auto-controlled = Шифрлеуді автоматты түрде пайдалану қазіргі уақытта <a data-l10n-name="e2e-settings-link">Электрондық поштаның толық шифрлеу параметрлерінде</a> басқарылады.
+account-settings-encryption-auto-controlled = Шифрлеуді автоматты түрде қолдану <a data-l10n-name="e2e-settings-link">эл. поштаны өтпелі шифрлеу баптауларында</a> басқарылады.
 account-settings-sign-unencrypted-heading = Шифрленбеген хабарламаларға цифрлық қол қою
 account-settings-sign-unencrypted =
     .label = Шифрленбеген хабарламаларға цифрлық қол қою
     .accesskey = и
-account-settings-sign-unencrypted-description = Алушыларға хабарламаның сізден келгенін және тасымалдау кезінде өзгертілмегенін дәлелдейді. Шифрленген хабарламаларға үнсіз келісім бойынша қол қойылады.
+account-settings-sign-unencrypted-description = Алушыларға хабарламаны сіз жібергеніңізді және оның мазмұны жолда өзгермегенін растайды. Шифрленген хабарламаларға әдепкіде қол қойылады.
 account-settings-advanced-encryption = Шифрлеудің кеңейтілген баптаулары
 account-settings-attach-public-key-when-signing =
-    .label = Хабарламаларға цифрлық қол қойғанда осы сәйкестіктің ашық кілтін тіркеу
+    .label = Хабарламаларға цифрлық қолтаңба қойғанда, осы жеке мәліметтердің ашық кілтін тіркеу
     .accesskey = Х
 account-settings-encrypt-message-subject =
     .label = Хабарлама тақырыбын шифрлеу
@@ -61,10 +61,10 @@ account-settings-encrypt-draft-messages =
     .accesskey = р
 # Do not translate "Autocrypt", it's the name of a standard.
 account-settings-include-public-key-autocrypt =
-    .label = Осы тіркелгінің ашық кілтін хабарлама тақырыптамаларына қосу (Autocrypt үйлесімділігі үшін)
-    .accesskey = o
+    .label = Осы тіркелгінің ашық кілтін хабарламаның тақырып өрістеріне қосу (Autocrypt үйлесімділігі үшін)
+    .accesskey = О
 account-settings-preferred-encryption-type = Таңдаулы шифрлеу технологиясы
-e2e-signing-description = Цифрлық қолтаңба алушыларға хабарламаны сіз жібергеніңізді және оның мазмұны өзгермегенін тексеруге мүмкіндік береді. Шифрленген хабарламаларға әрқашан үнсіз келісім бойынша қолтаңба қойылады.
+e2e-signing-description = Цифрлық қолтаңба алушыларға хабарламаны сіз жібергеніңізді және оның мазмұны өзгермегенін тексеруге мүмкіндік береді. Әдепкіде барлық шифрленген хабарламаға қол қойылады.
 e2e-sign-message =
     .label = Шифрленбеген хабарламаларға қолтаңба қою
     .accesskey = и
@@ -74,20 +74,20 @@ e2e-disable-enc =
 e2e-enable-enc =
     .label = Жаңа хабарламалар үшін шифрлеуді іске қосу
     .accesskey = н
-e2e-enable-description = Жеке хабарламалар үшін шифрлеуді өшіре алатын боласыз.
+e2e-enable-description = Жекелеген хабарламалар үшін шифрлеуді сөндіре аласыз.
 e2e-advanced-section = Кеңейтілген баптаулар
 e2e-attach-key =
-    .label = OpenPGP цифрық қолтаңбасын қосқанда менің ашық кілтімді тіркеу
-    .accesskey = n
+    .label = OpenPGP цифрлық қолтаңбасын қойғанда, ашық кілтімді тіркеу
+    .accesskey = т
 e2e-encrypt-subject =
     .label = OpenPGP хабарламаларының тақырыбын шифрлеу
     .accesskey = б
 e2e-encrypt-drafts =
-    .label = Шимай қағаз хабарламаларын шифрленген түрде сақтау
+    .label = Нобай хабарламаларын шифрленген түрде сақтау
     .accesskey = р
 # Do not translate "Autocrypt", it's the name of a standard.
 e2e-autocrypt-headers =
-    .label = Autocrypt үйлесімділігі үшін эл. пошта тақырыптамаларында OpenPGP ашық кілт(тер)ін жіберу
+    .label = Autocrypt үйлесімділігі үшін OpenPGP ашық кілттерін хаттың тақырып өрістерінде жіберу
     .accesskey = т
 openpgp-key-created-label =
     .label = Жасалған
@@ -95,15 +95,15 @@ openpgp-key-expiry-label =
     .label = Жарамдылық мерзімі
 openpgp-key-id-label =
     .label = Кілт идентификаторы
-openpgp-key-man-dialog-title = OpenPGP кілттер басқарушысы
+openpgp-key-man-dialog-title = OpenPGP кілттерін басқару
 openpgp-key-man-generate =
     .label = Жаңа кілттер жұбы
     .accesskey = к
 openpgp-key-man-gen-revoke =
-    .label = Қайта шақыру сертификаты
+    .label = Кері қайтарып алу сертификаты
     .accesskey = р
 openpgp-key-man-gen-revocation =
-    .label = Қайта шақыру сертификатын файлға сақтау
+    .label = Кері қайтарып алу сертификатын файлға сақтау
     .accesskey = с
 openpgp-key-man-file-menu =
     .label = Файл
@@ -112,36 +112,36 @@ openpgp-key-man-edit-menu =
     .label = Түзету
     .accesskey = е
 openpgp-key-man-view-menu =
-    .label = Түрі
-    .accesskey = Т
+    .label = Көрініс
+    .accesskey = К
 openpgp-key-man-generate-menu =
-    .label = Генерациялау
-    .accesskey = Г
+    .label = Жасау
+    .accesskey = Ж
 openpgp-key-man-keyserver-menu =
     .label = Кілттер сервері
     .accesskey = К
 openpgp-key-man-import-public-from-file =
-    .label = Файлдан ашық кілт(тер) импорттау
+    .label = Ашық кілттерді файлдан импорттау
     .accesskey = и
 openpgp-key-man-import-secret-from-file =
-    .label = Файлдан құпия кілт(тер) импорттау
+    .label = Құпия кілттерді файлдан импорттау
 openpgp-key-man-import-sig-from-file =
-    .label = Қайта шақыру(лар)ды файлдан импорттау
+    .label = Кері қайтарып алу сертификаттарын файлдан импорттау
 openpgp-key-man-import-from-clipbrd =
-    .label = Кілтт(ерд)і алмасу буферінен импорттау
+    .label = Кілттерді алмасу буферінен импорттау
     .accesskey = и
 openpgp-key-man-import-from-url =
-    .label = Кілтт(ерд)і URL-адресінен импорттау
+    .label = Кілттерді URL адресінен импорттау
     .accesskey = д
 openpgp-key-man-export-to-file =
-    .label = Ашық кілтт(ерд)і файлға экспорттау
+    .label = Ашық кілттерді файлға экспорттау
     .accesskey = э
 openpgp-key-man-send-keys =
     .label = Ашық кілттерді эл. пошта арқылы жіберу
     .accesskey = ж
 openpgp-key-man-backup-secret-keys =
-    .label = Жеке кілттерді файлға қор көшірмесі ретінде сақтау
-    .accesskey = Ж
+    .label = Құпия кілттердің сақтық көшірмесін файлға сақтау
+    .accesskey = с
 openpgp-key-man-discover-cmd =
     .label = Кілттерді Интернеттен іздеу
     .accesskey = д
@@ -149,14 +149,14 @@ openpgp-key-man-publish-cmd =
     .label = Жариялау
     .accesskey = и
 openpgp-key-publish = Жариялау
-openpgp-key-man-discover-prompt = OpenPGP кілттерін Интернетте, кілттер серверлерінде немесе WKD хаттамасы пайдалану арқылы табу үшін эл. пошта адресін немесе кілт идентификаторын енгізіңіз.
-openpgp-key-man-discover-progress = Іздеу…
+openpgp-key-man-discover-prompt = OpenPGP кілттерін Интернеттен кілт серверлері немесе WKD хаттамасы арқылы іздеу үшін эл. пошта адресін не кілт идентификаторын енгізіңіз.
+openpgp-key-man-discover-progress = Ізделуде…
 # Variables:
 # $keyserver (String) - The address of a server that contains a directory of OpenPGP public keys
-openpgp-key-publish-ok = Ашық кілт "{ $keyserver }" серверіне жіберілді.
+openpgp-key-publish-ok = Ашық кілт «{ $keyserver }» серверіне жіберілді.
 # Variables:
 # $keyserver (String) - The address of a server that contains a directory of OpenPGP public keys
-openpgp-key-publish-fail = Ашық кілтті "{ $keyserver }" серверіне жіберу сәтсіз аяқталды.
+openpgp-key-publish-fail = Ашық кілтіңізді «{ $keyserver }» серверіне жіберу сәтсіз аяқталды.
 openpgp-key-copy-key =
     .label = Ашық кілтті көшіру
     .accesskey = к
@@ -164,8 +164,8 @@ openpgp-key-export-key =
     .label = Ашық кілтті файлға экспорттау
     .accesskey = э
 openpgp-key-backup-key =
-    .label = Жеке кілтті файлға қор көшірмесі ретінде сақтау
-    .accesskey = ш
+    .label = Құпия кілттің сақтық көшірмесін файлға сақтау
+    .accesskey = с
 openpgp-key-send-key =
     .label = Ашық кілтті эл. пошта арқылы жіберу
     .accesskey = ж
@@ -183,36 +183,38 @@ openpgp-key-man-copy-key-ids =
 openpgp-key-man-copy-fprs =
     .label =
         { $count ->
-            [one] Баспаланы алмасу буферіне көшіріп алу
-           *[other] Баспаларды алмасу буферіне көшіріп алу
+            [one] Кілт ізін алмасу буферіне көшіру
+           *[other] Кілт іздерін алмасу буферіне көшіру
         }
-    .accesskey = п
+    .accesskey = з
 # Variables:
 # $count (Number) - Number of public keys to copy.
 openpgp-key-man-copy-to-clipboard =
     .label =
         { $count ->
-            [one] Ашық кілтті алмасу буферіне көшіріп алу
-           *[other] Ашық кілтті алмасу буферіне көшіріп алу
+            [one] Ашық кілтті алмасу буферіне көшіру
+           *[other] Ашық кілттерді алмасу буферіне көшіру
         }
     .accesskey = ш
 openpgp-key-man-ctx-copy =
-    .label = Көшіріп алу
+    .label = Көшіру
     .accesskey = К
 # Variables:
 # $count (Number) - Number of fingerprints.
 openpgp-key-man-ctx-copy-fprs =
     .label =
         { $count ->
-           *[other] Баспалар
+            [one] Кілт ізі
+           *[other] Кілт іздері
         }
-    .accesskey = Б
+    .accesskey = з
 # Variables:
 # $count (Number) - Number of key ids.
 openpgp-key-man-ctx-copy-key-ids =
     .label =
         { $count ->
-           *[other] Кілт идентификаторы
+            [one] Кілт идентификаторы
+           *[other] Кілт идентификаторлары
         }
     .accesskey = К
 # Variables:
@@ -220,6 +222,7 @@ openpgp-key-man-ctx-copy-key-ids =
 openpgp-key-man-ctx-copy-public-keys =
     .label =
         { $count ->
+            [one] Ашық кілт
            *[other] Ашық кілттер
         }
     .accesskey = А
@@ -232,25 +235,25 @@ openpgp-key-man-change-expiry =
     .label = Жарамдылық мерзімін өзгерту
     .accesskey = е
 openpgp-key-man-refresh-online =
-    .label = Онлайн жаңарту
+    .label = Интернет арқылы жаңарту
     .accesskey = р
 # Do not translate: PQC
 openpgp-key-man-add-pqc =
-    .label = PQC шифрлеу ішкі кілтін генерациялау
-    .accesskey = г
+    .label = PQC шифрлеуіне арналған ішкі кілт жасау
+    .accesskey = ж
 # Do not translate: PQC
-openpgp-pqc-confirm-generate = Пост-кванттық криптографияны (PQC) пайдаланып, шифрлеу ішкі кілтін генерациялау керек пе? Генерациялау бірнеше минут алуы мүмкін.
-openpgp-pqc-generate-failed = PQC шифрлеу ішкі кілтін генерациялау мүмкін болмады.
+openpgp-pqc-confirm-generate = Посткванттық криптография (PQC) арқылы шифрлеуге арналған ішкі кілт жасау керек пе? Бұл бірнеше минут алуы мүмкін.
+openpgp-pqc-generate-failed = PQC шифрлеуіне арналған ішкі кілтті жасау мүмкін болмады.
 openpgp-key-man-ignored-ids =
     .label = Эл. пошта адрестері
 openpgp-key-man-del-key =
-    .label = Кілт(тер) өшіру
+    .label = Кілттерді өшіру
     .accesskey = ш
 openpgp-delete-key =
     .label = Кілтті өшіру
     .accesskey = ш
 openpgp-key-man-revoke-key =
-    .label = Кілтті қайта шақыру
+    .label = Кілтті кері қайтарып алу
     .accesskey = р
 openpgp-key-man-key-props =
     .label = Кілт қасиеттері
@@ -268,11 +271,11 @@ openpgp-key-man-show-invalid-keys =
     .accesskey = с
 openpgp-key-man-show-others-keys =
     .label = Басқа адамдардың кілттерін көрсету
-    .accesskey = с
+    .accesskey = б
 openpgp-key-man-user-id-label =
     .label = Аты
 openpgp-key-man-fingerprint-label =
-    .label = Баспасы
+    .label = Кілт ізі
 openpgp-key-man-select-all =
     .label = Барлық кілттерді таңдау
     .accesskey = а
@@ -288,28 +291,28 @@ openpgp-key-man-select-all-key =
     .key = A
 openpgp-key-man-key-details-key =
     .key = I
-openpgp-ign-addr-intro = Сіз келесі таңдалған эл. пошта адрестері үшін осы кілтті пайдалануға қабылдайсыз:
+openpgp-ign-addr-intro = Осы кілтті төменде таңдалған эл. пошта адрестері үшін қолдануға келісесіз:
 openpgp-key-details-doc-title = Кілт қасиеттері
 openpgp-key-details-signatures-tab =
     .label = Сертификаттаулар
 openpgp-key-details-structure-tab =
     .label = Құрылымы
 openpgp-key-details-uid-certified-col =
-    .label = Пайдаланушы идентификаторы / Сертификатталған
+    .label = Пайдаланушы идентификаторы / Сертификаттаған тарап
 openpgp-key-details-key-id-label = Кілт идентификаторы
 openpgp-key-details-user-id3-label = Мәлімделген кілт иесі
 openpgp-key-details-id-label =
     .label = ID
 openpgp-key-details-key-type-label = Түрі
 openpgp-key-details-key-part-label =
-    .label = Кілт бөлімі
+    .label = Кілт бөлігі
 openpgp-key-details-attr-ignored = Ескерту: бұл кілт күткендей жұмыс істемеуі мүмкін, себебі оның кейбір қасиеттері қауіпсіз емес және еленбеуі мүмкін.
 openpgp-key-details-attr-upgrade-sec = Қауіпсіз емес қасиеттерді жаңартуыңыз керек.
 openpgp-key-details-attr-upgrade-pub = Осы кілттің иесінен қауіпсіз емес қасиеттерді жаңартуды сұрауыңыз керек.
 openpgp-key-details-upgrade-unsafe =
     .label = Қауіпсіз емес қасиеттерді жаңарту
     .accesskey = с
-openpgp-key-details-upgrade-ok = Кілт сәтті жаңартылды. Сізге жаңартылған ашық кілтпен корреспонденттеріңізбен бөлісу керек.
+openpgp-key-details-upgrade-ok = Кілт сәтті жаңартылды. Жаңартылған ашық кілтті хат алмасатын адамдарға жіберіңіз.
 openpgp-key-details-algorithm-label =
     .label = Алгоритм
 openpgp-key-details-version-label =
@@ -324,7 +327,7 @@ openpgp-key-details-expiry-label =
 openpgp-key-details-expiry-header = Жарамдылық мерзімі
 openpgp-key-details-usage-label =
     .label = Қолданылуы
-openpgp-key-details-fingerprint-label = Баспасы
+openpgp-key-details-fingerprint-label = Кілт ізі
 openpgp-key-details-legend-secret-missing = (!) белгісімен белгіленген кілттер үшін құпия кілт қолжетімді емес.
 openpgp-key-details-sel-action =
     .label = Әрекетті таңдау…
@@ -332,41 +335,41 @@ openpgp-key-details-sel-action =
 openpgp-card-details-close-window-label =
     .buttonlabelaccept = Жабу
 openpgp-acceptance-label =
-    .label = Сіздің қабылдауыңыз
+    .label = Кілтті қабылдау
 openpgp-acceptance-rejected-label =
-    .label = Жоқ, бұл кілтті тайдыру.
+    .label = Жоқ, бұл кілтті қабылдамау.
 openpgp-acceptance-undecided-label =
-    .label = Қазір емес, мүмкін кейінірек.
+    .label = Әзірге қабылдамаймын, мүмкін кейінірек.
 openpgp-acceptance-unverified-label =
     .label = Иә, бірақ мен оның дұрыс кілт екенін тексерген жоқпын.
 openpgp-acceptance-verified-label =
-    .label = Иә, мен бұл кілтте дұрыс баспасы бар екенін өзім растадым.
+    .label = Иә, кілттің ізін иесімен тікелей тексеріп, дұрыстығын растадым.
 key-accept-personal =
-    Бұл кілт үшін сізде жария және құпия бөліктері бар. Сіз оны жеке кілт ретінде пайдалана аласыз.
-    Бұл кілтті сізге басқа біреу берген болса, оны жеке кілт ретінде пайдаланбаңыз.
+    Бұл кілттің ашық бөлігі де, құпия бөлігі де сізде бар. Оны жеке кілт ретінде пайдалана аласыз.
+    Кілтті басқа біреу берген болса, оны жеке кілт ретінде пайдаланбаңыз.
 openpgp-personal-no-label =
     .label = Жоқ, оны менің жеке кілтім ретінде пайдаланбау.
 openpgp-personal-yes-label =
     .label = Иә, бұл кілтті жеке кілт ретінде қарастыру.
 openpgp-passphrase-protection =
-    .label = Кілттік фраза қорғанысы
+    .label = Кілттік фразамен қорғау
 openpgp-passphrase-status-unprotected = Қорғалмаған
 openpgp-passphrase-status-primary-password = { -brand-short-name } өнімінің басты паролімен қорғалған
 openpgp-passphrase-status-user-passphrase = Кілттік фразамен қорғалған
 openpgp-passphrase-instruction-unprotected = Бұл кілтті қорғау үшін кілттік фразаны орнатыңыз
 openpgp-passphrase-instruction-primary-password = Балама ретінде бұл кілтті бөлек кілттік фразамен қорғаңыз.
-openpgp-passphrase-instruction-user-passphrase = Бұл кілттік қорғанысын өзгерті үшін оны босатыңыз.
-openpgp-passphrase-unlock = Босату
-openpgp-passphrase-unlocked = Кілт блоктауы сәтті ашылды.
+openpgp-passphrase-instruction-user-passphrase = Кілттің қорғанысын өзгерту үшін оның құлпын ашыңыз.
+openpgp-passphrase-unlock = Құлпын ашу
+openpgp-passphrase-unlocked = Кілттің құлпы ашылды.
 openpgp-passphrase-unlock-failed = Кілттің немесе кілттің қосалқы бөліктерінің құлпын ашу мүмкін болмады.
-openpgp-remove-protection = Кілттік фразамен қорғауды алып тастау
+openpgp-remove-protection = Кілттік фразамен қорғауды өшіру
 openpgp-use-primary-password = Кілттік фразаны өшіріп, басты парольмен қорғау
 openpgp-passphrase-new = Жаңа кілттік фраза
 openpgp-passphrase-new-repeat = Жаңа кілттік фразаны растау
 openpgp-passphrase-set = Кілттік фразаны орнату
 openpgp-passphrase-change = Кілттік фразаны өзгерту
 openpgp-copy-cmd-label =
-    .label = Көшіріп алу
+    .label = Көшіру
 
 ## e2e encryption settings
 
@@ -380,12 +383,12 @@ openpgp-description-has-keys =
        *[other] { -brand-short-name } <b>{ $identity }</b> тіркелу мәліметтерімен байланысқан { $count } жеке OpenPGP кілтін тапты
     }
 #   $key (String) - the currently selected OpenPGP key
-openpgp-selection-status-have-key = Сіздің ағымдағы конфигурацияңыз <b>{ $key }</b> кілт идентификаторын пайдаланады
+openpgp-selection-status-have-key = Ағымдағы баптауларда идентификаторы <b>{ $key }</b> кілті қолданылады
 #   $key (String) - the currently selected OpenPGP key
 #   $when (String) - the relative date when the OpenPGP key will expire e.g. "in 20 days"
-openpgp-selection-status-expiring-soon = Сіздің ағымдағы конфигурацияңыз мерзімі { $when } аяқталатын <b>{ $key }</b> кілтін пайдаланады . Кілтті жарамды етіп сақтау үшін кілттің жарамдылық мерзімін қазір ұзарту мүмкіндігін қарастырыңыз.
+openpgp-selection-status-expiring-soon = Ағымдағы баптауларда <b>{ $key }</b> кілті қолданылады. Оның жарамдылық мерзімі { $when } аяқталады. Кілт жарамды болып қалуы үшін мерзімін қазір ұзартуды қарастырыңыз.
 #   $key (String) - the currently selected OpenPGP key
-openpgp-selection-status-error = Сіздің ағымдағы конфигурацияңыз мерзімі өтіп кеткен <b>{ $key }</b> кілтін пайдаланады.
+openpgp-selection-status-error = Ағымдағы баптауларда мерзімі өткен <b>{ $key }</b> кілті қолданылады.
 openpgp-add-key-button =
     .label = Кілтті қосу…
     .accesskey = о
@@ -397,11 +400,11 @@ openpgp-keygen-external-success = Сыртқы GnuPG кілт идентифик
 ## OpenPGP Key selection area
 
 openpgp-radio-none =
-    .label = Ешнәрсе
-openpgp-radio-none-desc = Бұл тіркелу мәліметтері үшін OpenPGP қолданбау.
+    .label = Жоқ
+openpgp-radio-none-desc = Осы жеке мәліметтер үшін OpenPGP қолданбау.
 openpgp-radio-key-not-usable = Бұл кілт жеке кілт ретінде қолданылмайды, себебі құпия кілт жоқ!
 openpgp-radio-key-not-accepted = Бұл кілтті пайдалану үшін оны жеке кілт ретінде растауыңыз керек!
-openpgp-radio-key-not-found = Бұл кілт табылмады! Оны пайдаланғыңыз келсе, оны { -brand-short-name } ішіне импорттауыңыз керек.
+openpgp-radio-key-not-found = Бұл кілт табылмады! Оны қолдану үшін { -brand-short-name } қолданбасына импорттаңыз.
 #   $date (String) - the future expiration date of when the OpenPGP key will expire
 openpgp-radio-key-expires = Мерзімі аяқталады: { $date }
 #   $date (String) - the past expiration date of when the OpenPGP key expired
@@ -413,12 +416,12 @@ openpgp-key-has-expired-icon =
 openpgp-suggest-publishing-key = Ашық кілтті кілтсерверінде жариялау басқаларға оны табуға мүмкіндік береді.
 openpgp-key-expand-section =
     .tooltiptext = Көбірек ақпарат
-openpgp-key-revoke-title = Кілтті қайта шақыру
+openpgp-key-revoke-title = Кілтті кері қайтарып алу
 openpgp-key-edit-title = OpenPGP кілтін өзгерту
 openpgp-key-edit-date-title = Жарамдылық мерзімін ұзарту
-openpgp-manager-description = Корреспонденттердің ашық кілттерін және жоғарыда көрсетілмеген барлық басқа кілттерді қарау және басқару үшін OpenPGP кілттер басқарушысын пайдаланыңыз.
+openpgp-manager-description = Хат алмасатын адамдардың ашық кілттерін және жоғарыда көрсетілмеген басқа кілттерді қарау және басқару үшін OpenPGP кілттерін басқару терезесін ашыңыз.
 openpgp-manager-button =
-    .label = OpenPGP кілттер басқарушысы
+    .label = OpenPGP кілттерін басқару
     .accesskey = к
 openpgp-key-remove-external =
     .label = Сыртқы кілт идентификаторын өшіру
@@ -441,17 +444,17 @@ key-does-not-expire = Кілттің мерзімі бітпейді
 # $keyExpiry (String) - Date the key expired on.
 key-expired-date = Кілттің мерзімі { $keyExpiry } күні аяқталды
 key-expired-simple = Кілттің мерзімі аяқталды
-key-revoked-simple = Кілт қайта шақырылды
-key-revoked-revocation-code-superseded = Кілт кері қайтарылды, себебі ол жаңа нұсқамен алмастырылды.
-key-revoked-revocation-code-compromised = Кілт кері қайтарылды, өйткені оның құпия мазмұны үшінші тұлғаларға белгілі болған.
-key-revoked-revocation-code-retired = Кілт кері қайтарылды, себебі ол қолданыстан шығарылды және бұдан былай пайдаланылмайды.
+key-revoked-simple = Кілт кері қайтарып алынды
+key-revoked-revocation-code-superseded = Кілт басқа кілтпен алмастырылғандықтан, кері қайтарып алынды.
+key-revoked-revocation-code-compromised = Құпия кілт деректері бөгде адамдарға мәлім болғандықтан, кілт кері қайтарып алынды.
+key-revoked-revocation-code-retired = Кілт қолданыстан шығарылып, бұдан былай пайдаланылмайтындықтан, кері қайтарып алынды.
 # Variables:
 # $reason (String) - Key owner entered reason for revocation.
-key-revoked-revocation-reason = Кілт иесі мәлімдеген кері қайтару себебі: { $reason }
+key-revoked-revocation-reason = Кілт иесі көрсеткен кері қайтарып алу себебі: { $reason }
 key-do-you-accept = Бұл кілтті цифрлық қолтаңбаларды тексеру және хабарламаларды шифрлеу үшін қабылдайсыз ба?
 # Variables:
 # $addr (String) - Email address the key claims it belongs to.
-key-verification = Кілт баспасын эл. поштадан басқа қауіпсіз байланыс арнасын пайдаланып, оның шынымен { $addr } кілті екеніне көз жеткізіңіз.
+key-verification = Бұл кілттің { $addr } адресінің иесіне тиесілі екеніне көз жеткізу үшін оның ізін эл. поштадан бөлек қауіпсіз байланыс арнасы арқылы тексеріңіз.
 
 ## Strings enigmailMsgComposeOverlay.js
 
@@ -461,51 +464,46 @@ cannot-use-own-key-because = Хабарламаны жіберу мүмкін е
 
 ## Strings in keyserver.sys.mjs
 
-keyserver-error-aborted = Үзілген
+keyserver-error-aborted = Үзілді
 keyserver-error-unknown = Белгісіз қате орын алды
 keyserver-error-server-error = Кілттер сервері қате туралы хабарлады.
 keyserver-error-import-error = Жүктеп алынған кілтті импорттау сәтсіз аяқталды.
 keyserver-error-unavailable = Кілттер сервері қолжетімді емес.
-keyserver-error-security-error = Кілттер сервері шифрленген қатынауды қолдамайды.
+keyserver-error-security-error = Кілттер сервері шифрленген қосылым арқылы қол жеткізуді қолдамайды.
 keyserver-error-certificate-error = Кілттер серверінің сертификаты жарамсыз.
-keyserver-error-unsupported = Кілnтth серверіне қолдау жоқ.
+keyserver-error-unsupported = Кілттер серверіне қолдау көрсетілмейді.
 
 ## Strings in mimeWkdHandler.sys.mjs
 
 wkd-message-body-req =
-    Эл. пошта провайдері ашық кілтіңізді OpenPGP веб-кілттер каталогына жүктеп салу сұрауыңызды өңдеді.
-    Ашық кілтіңізді жариялауды аяқтау үшін растаңыз.
+    Эл. пошта провайдері ашық кілтіңізді OpenPGP веб-кілттер каталогына жүктеп салу туралы сұрауыңызды өңдеді.
+    Ашық кілтті жариялауды аяқтау үшін сұрауды растаңыз.
 wkd-message-body-process =
-    Бұл OpenPGP веб-кілттер каталогына ашық кілтті жүктеп салу үшін автоматты өңдеуге қатысты эл. пошта.
-    Қазір қолмен ешқандай әрекет жасаудың қажеті жоқ.
+    Бұл — ашық кілтіңізді OpenPGP веб-кілттер каталогына жүктеп салуға қатысты автоматты хабарлама.
+    Қазір ешқандай әрекет қажет емес.
 
 ## Strings in persistentCrypto.sys.mjs
 
 # Variables:
 # $subject (String) - Subject of the message.
-converter-decrypt-body-failed =
-    Тақырыбы келесідей болатын хабарламаны дешифрлеу мүмкін емес:
-    { $subject }.
-    Басқа кілттік фразамен әрекетті қайталау керек пе, немесе хабарламаны өткізіп жіберу керек пе?
+converter-decrypt-body-failed = Тақырыбы «{ $subject }» хабарламаны дешифрлеу мүмкін болмады. Басқа кілттік фразамен қайталап көресіз бе, әлде хабарламаны өткізіп жібересіз бе?
 
 ## Strings filters.sys.mjs
 
-filter-folder-required = Мақсат буманы таңдауыңыз керек.
+filter-folder-required = Мақсатты буманы таңдаңыз.
 filter-term-pgpencrypted-label = OpenPGP көмегімен шифрленген
 filter-key-required = Сіз алушы кілтін таңдауыңыз керек.
 # Variables:
 # $desc (String) - Email address to look for a key of.
-filter-key-not-found = ‘{ $desc }’ үшін шифрлеу кілті табылмады.
+filter-key-not-found = «{ $desc }» үшін шифрлеу кілті табылмады.
 # Variables:
 # $desc (String) - The ID of a secret key that is required to read the email after the user executes the current action.
-filter-warn-key-not-secret =
-    Ескерту - "Кілтпен шифрлеу" сүзгі әрекеті алушыларды ауыстырады.
-    Егер сізде "{ $desc }" үшін құпия кілті болмаса, сіз эл. пошта хабарламаларын оқи алмайтын боласыз.
+filter-warn-key-not-secret = Ескерту: «Кілтпен шифрлеу» сүзгі әрекеті алушыларды ауыстырады. «{ $desc }» үшін құпия кілтіңіз болмаса, хаттарды енді оқи алмайсыз.
 
 ## Strings filtersWrapper.sys.mjs
 
-filter-decrypt-move-label = Тұрақты дешифрлеу (OpenPGP)
-filter-decrypt-copy-label = Дешифрленген көшірмесін жасау (OpenPGP)
+filter-decrypt-move-label = Шифрін біржола ашу (OpenPGP)
+filter-decrypt-copy-label = Шифрі ашылған көшірме жасау (OpenPGP)
 filter-encrypt-label = Кілтпен шифрлеу (OpenPGP)
 
 ## Strings in enigmailKeyImportInfo.js
@@ -513,39 +511,34 @@ filter-encrypt-label = Кілтпен шифрлеу (OpenPGP)
 import-info-dialog-title = Кілттер сәтті импортталды
 import-info-bits = Бит
 import-info-created = Жасалған
-import-info-fpr = Баспасы
+import-info-fpr = Кілт ізі
 import-info-details = Мәліметтерді қарау және кілтті қабылдауды басқару
 import-info-no-keys = Ешбір кілт импортталмаған.
 
 ## Strings in enigmailKeyManager.js
 
-import-from-clip = Алмасу буферінен кейбір кілттерді импорттағыңыз келе ме?
+import-from-clip = Алмасу буферіндегі кілттерді импорттағыңыз келе ме?
 import-from-url = Осы URL адресінен ашық кілтті жүктеп алу:
 copy-to-clipbrd-failed = Таңдалған кілттерді алмасу буферіне көшіру мүмкін болмады.
-copy-to-clipbrd-ok = Кілт(тер) алмасу буферіне көшірілді
+copy-to-clipbrd-ok = Кілттер алмасу буферіне көшірілді
 # Variables:
 # $userId (String) - User id of the key.
 delete-secret-key =
-    ЕСКЕРТУ: Сіз құпия кілтті өшіргелі жатырсыз!
+    ЕСКЕРТУ: құпия кілтті өшіргелі жатырсыз!
     
-    Өзіңіздің құпия кілтіңізді өшірсеңіз, енді сол кілт үшін шифрленген хабарламаларды дешифрлей алмайсыз және оны қайта шақыра алмайсыз.
+    Оны өшірсеңіз, осы кілт үшін шифрленген хабарламалардың шифрін аша алмайсыз және кілтті кері қайтарып ала алмайсыз.
     
-    Сіз шынымен ЕКЕУІН де, құпия кілт пен ашық кілтті өшіргіңіз келе ме?
-    "{ $userId }"?
+    «{ $userId }» кілтінің құпия және ашық бөліктерін де өшіргіңіз келе ме?
 delete-mix =
-    ЕСКЕРТУ: Сіз құпия кілттерді өшіргелі жатырсыз!
-    
-    Өзіңіздің құпия кілтіңізді өшірсеңіз, енді сол кілт үшін шифрленген хабарламаларды дешифрлей алмайсыз және оны қайта шақыра алмайсыз.
-    
-    Сіз шынымен ЕКЕУІН де, таңдалған құпия мен ашық кілттерді өшіргіңіз келе ме?
+    ЕСКЕРТУ: құпия кілттерді өшіргелі жатырсыз!
+    Құпия кілтті өшірсеңіз, сол кілт үшін шифрленген хабарламалардың шифрін аша алмайсыз.
+    Таңдалған құпия кілттерді де, ашық кілттерді де өшіргіңіз келе ме?
 # Variables:
 # $userId (String) - User id of the key.
-delete-pub-key =
-    "{ $userId }"
-    ашық кілтін өшіргіңіз келе ме?
+delete-pub-key = «{ $userId }» ашық кілтін өшіргіңіз келе ме?
 delete-selected-pub-key = Ашық кілттерді өшіргіңіз келе ме?
 refresh-all-question = Сіз бірде-бір кілтті таңдаған жоқсыз. БАРЛЫҚ кілттерді жаңартқыңыз келе ме?
-key-man-button-export-sec-key = Же&ке кілттерді экспорттау
+key-man-button-export-sec-key = &Құпия кілттерді экспорттау
 key-man-button-export-pub-key = Тек а&шық кілттерді экспорттау
 key-man-button-refresh-all = &Барлық кілттерді жаңарту
 key-man-loading-keys = Кілттер жүктелуде, күте тұрыңыз…
@@ -553,12 +546,12 @@ ascii-armor-file = ASCII қорғалған файлдары (*.asc)
 text-file = Мәтіндік файлдар (*.txt)
 no-key-selected = Таңдалған әрекетті орындау үшін кем дегенде бір кілтті таңдау керек
 export-to-file = Ашық кілтті файлға экспорттау
-export-keypair-to-file = Жеке және ашық кілтті файлға экспорттау
-export-secret-key = Жеке кілтті сақталған OpenPGP кілт файлына қосқыңыз келе ме?
+export-keypair-to-file = Құпия және ашық кілтті файлға экспорттау
+export-secret-key = Сақталатын OpenPGP кілт файлына құпия кілтті қосқыңыз келе ме?
 save-keys-ok = Кілттер сәтті сақталды
 save-keys-failed = Кілттерді сақтау сәтсіз аяқталды
 default-pub-key-filename = Экспортталған_ашық_кілттер
-default-pub-sec-key-filename = Құпия_кілттердің_қор_көшірмесі
+default-pub-sec-key-filename = Құпия_кілттердің_сақтық_көшірмесі
 refresh-key-warn = Ескерту: кілттер саны мен байланыс жылдамдығына байланысты барлық кілттерді жаңарту өте ұзақ процесс болуы мүмкін!
 preview-failed = Ашық кілт файлын оқу мүмкін емес.
 # Variables:
@@ -570,23 +563,23 @@ dlg-button-delete = Ө&шіру
 
 openpgp-export-public-success = <b>Ашық кілт сәтті экспортталды!</b>
 openpgp-export-public-fail = <b>Таңдалған ашық кілтті экспорттау мүмкін емес!</b>
-openpgp-export-secret-success = <b>Жеке кілт сәтті экспортталды!</b>
-openpgp-export-secret-fail = <b>Таңдалған жеке кілтті экспорттау мүмкін емес!</b>
+openpgp-export-secret-success = <b>Құпия кілт сәтті экспортталды!</b>
+openpgp-export-secret-fail = <b>Таңдалған құпия кілтті экспорттау мүмкін емес!</b>
 
 ## Strings in keyObj.sys.mjs
 ## Variables:
 ## $userId (String) - The name and/or email address that is mentioned in the key's information.
 ## $keyId (String) - Key id for the key entry.
 
-key-ring-pub-key-revoked = { $userId } кілті (кілт идентификаторы { $keyId }) қайта шақырылған.
+key-ring-pub-key-revoked = { $userId } кілті (кілт идентификаторы { $keyId }) кері қайтарып алынған.
 key-ring-pub-key-expired = { $userId } кілтінің (кілт идентификаторы { $keyId }) мерзімі аяқталған.
-key-ring-no-secret-key = Сіздің кілттер бауыңызда { $userId } (кілт идентификаторы { $keyId }) жеке кілті жоқ сияқты; қолтаңба қою үшін кілтті пайдалана алмайсыз.
+key-ring-no-secret-key = Кілттер бауында { $userId } ашық кілтіне (кілт идентификаторы { $keyId }) сәйкес құпия кілт жоқ сияқты. Бұл кілтпен қолтаңба қоя алмайсыз.
 key-ring-pub-key-not-for-signing = { $userId } кілтін (кілт идентификаторы { $keyId }) қолтаңба қою үшін пайдалану мүмкін емес.
 key-ring-pub-key-not-for-encryption = { $userId } кілтін (кілт идентификаторы { $keyId }) шифрлеу үшін пайдалану мүмкін емес.
-key-ring-sign-sub-keys-revoked = { $userId } кілті (кілт идентификаторы { $keyId }) үшін барлық қолтаңба қоятын ішкі кілттері қайта шақырылған.
-key-ring-sign-sub-keys-expired = { $userId } кілті (кілт идентификаторы { $keyId }) үшін барлық қолтаңба қоятын ішкі кілттерінің мерзімі аяқталған.
-key-ring-enc-sub-keys-revoked = { $userId } кілті (кілт идентификаторы { $keyId }) үшін барлық шифрлейтін ішкі кілттері қайта шақырылған.
-key-ring-enc-sub-keys-expired = { $userId } кілті (кілт идентификаторы { $keyId }) үшін барлық шифрлейтін ішкі кілттерінің мерзімі аяқталған.
+key-ring-sign-sub-keys-revoked = { $userId } кілтінің (кілт идентификаторы { $keyId }) қолтаңба қоюға арналған барлық ішкі кілті кері қайтарып алынған.
+key-ring-sign-sub-keys-expired = { $userId } кілтінің (кілт идентификаторы { $keyId }) қолтаңба қоюға арналған барлық ішкі кілтінің мерзімі аяқталған.
+key-ring-enc-sub-keys-revoked = { $userId } кілтінің (кілт идентификаторы { $keyId }) шифрлеуге арналған барлық ішкі кілті кері қайтарып алынған.
+key-ring-enc-sub-keys-expired = { $userId } кілтінің (кілт идентификаторы { $keyId }) шифрлеуге арналған барлық ішкі кілтінің мерзімі аяқталған.
 
 ## Strings in gnupg-keylist.sys.mjs
 
@@ -595,25 +588,25 @@ user-att-photo = Пайдаланушы атрибуты (JPEG суреті)
 
 ## Strings in key.sys.mjs
 
-already-revoked = Бұл кілт қайта шақырылған.
+already-revoked = Бұл кілт бұрыннан кері қайтарып алынған.
 #   $identity (String) - the id and associated user identity of the key being revoked
 revoke-key-question =
-    Сіз "{ $identity }" кілтін қайта шақырайын деп жатырсыз.
-    Сіз бұдан былай бұл кілтпен қол қоя алмайсыз және таратылғаннан кейін басқалар енді бұл кілтпен шифрлей алмайды. Ескі хабарламаларды дешифрлеу үшін әлі де кілтті пайдалана аласыз.
+    «{ $identity }» кілтін кері қайтарып алғалы жатырсыз.
+    Онымен енді қолтаңба қоя алмайсыз. Кері қайтарып алынғаны туралы ақпарат тараған соң, басқалар бұл кілтпен шифрлей алмайды. Кілтті ескі хабарламалардың шифрін ашу үшін әлі де пайдалана аласыз.
     Жалғастырғыңыз келе ме?
 #   $keyId (String) - the id of the key being revoked
 revoke-key-not-present =
-    Сізде осы қайта шақыру сертификатына сәйкес келетін кілт (0x{ $keyId }) жоқ!
-    Кілтіңізді жоғалтып алсаңыз, қайта шақыру сертификатын импорттамас бұрын ол кілтті импорттауыңыз керек (мысалы, кілт серверінен)!
+    Бұл кері қайтарып алу сертификатына сәйкес келетін кілт (0x{ $keyId }) жоқ!
+    Кілтті жоғалтып алсаңыз, сертификатты импорттамас бұрын кілтті импорттаңыз (мысалы, кілттер серверінен).
 #   $keyId (String) - the id of the key being revoked
-revoke-key-already-revoked = 0x{ $keyId } кілті бұрыннан қайта шақырылған болып тұр.
-key-man-button-revoke-key = Кілтті қайта шақы&ру
-openpgp-key-revoke-success = Кілт сәтті қайта шақырылды.
+revoke-key-already-revoked = 0x{ $keyId } кілті бұрыннан кері қайтарып алынған.
+key-man-button-revoke-key = Кілтті ке&рі қайтарып алу
+openpgp-key-revoke-success = Кілт сәтті кері қайтарып алынды.
 after-revoke-info =
-    Кілт қайта шақырылды.
-    Басқаларға кілтіңізді қайта шақырғаныңызды хабарлау үшін оны эл. пошта арқылы жіберу немесе кілт серверлеріне жүктеп салу арқылы осы жария кілтпен қайта бөлісіңіз.
-    Басқа адамдар пайдаланатын бағдарламалық қамтама қайта шақыру туралы білген кезде ол ескі кілтті пайдалануды тоқтатады.
-    Егер сіз дәл сол эл. пошта адресі үшін жаңа кілтті пайдалансаңыз және сіз жіберген эл. пошталарға жаңа ашық кілтті тіркесеңіз, қайта шақырылған ескі кілт туралы ақпарат автоматты түрде қосылады.
+    Кілт кері қайтарып алынды.
+    Басқаларға хабарлау үшін ашық кілтті эл. пошта арқылы қайта жіберіңіз немесе кілттер серверіне қайта жүктеп салыңыз.
+    Басқа адамдардың бағдарламалары бұл туралы ақпарат алғанда, ескі кілтті пайдалануды тоқтатады.
+    Сол эл. пошта адресі үшін жаңа кілт қолданып, ашық бөлігін жіберілетін хаттарға тіркесеңіз, кері қайтарып алынған ескі кілт туралы ақпарат автоматты түрде қосылады.
 
 ## Strings in keyRing.sys.mjs & decryption.sys.mjs
 
@@ -623,17 +616,17 @@ delete-external-key-title = Сыртқы GnuPG кілтін өшіру
 delete-external-key-description = Осы сыртқы GnuPG кілт идентификаторын өшіргіңіз келе ме?
 key-in-use-title = OpenPGP кілті қазір қолданылуда
 delete-key-in-use-description = Жалғастыру мүмкін емес! Өшіру үшін таңдалған кілт қазір осы тіркелгімен пайдаланылуда. Басқа кілтті таңдаңыз немесе ешқайсысын таңдамай, әрекетті қайталаңыз.
-revoke-key-in-use-description = Жалғастыру мүмкін емес! Қайта шақыру үшін таңдалған кілт қазір осы тіркелгімен пайдаланылуда. Басқа кілтті таңдаңыз немесе ешқайсысын таңдамай, әрекетті қайталаңыз.
+revoke-key-in-use-description = Жалғастыру мүмкін емес! Кері қайтарып алуға таңдалған кілт осы жеке мәліметтер үшін қазір қолданылып тұр. Басқа кілтті таңдаңыз немесе кілт таңдаудан бас тартып, қайталап көріңіз.
 
 ## Strings used in errorHandling.sys.mjs
 
 # Variables:
 # $keySpec (String) - Email address.
-key-error-key-spec-not-found = "{ $keySpec }" эл. пошта адресін кілт бауыңыздағы ешбір кілтпен сәйкестендіру мүмкін емес.
+key-error-key-spec-not-found = «{ $keySpec }» эл. пошта адресін кілт бауыңыздағы ешбір кілтпен сәйкестендіру мүмкін емес.
 # $keySpec (String) - Key id.
-key-error-key-id-not-found = "{ $keySpec }" бапталған кілт идентификаторы кілттер бауыңыздан табылмады.
+key-error-key-id-not-found = «{ $keySpec }» бапталған кілт идентификаторы кілттер бауыңыздан табылмады.
 # $keySpec (String) - Key id.
-key-error-not-accepted-as-personal = Сіз "{ $keySpec }" идентификаторы бар кілт сіздің жеке кілтіңіз екенін растаған жоқсыз.
+key-error-not-accepted-as-personal = Сіз «{ $keySpec }» идентификаторы бар кілт сіздің жеке кілтіңіз екенін растаған жоқсыз.
 
 ## Strings used in enigmailKeyManager.js & windows.sys.mjs
 
@@ -642,7 +635,7 @@ need-online = Сіз таңдаған функция желіден тыс ре�
 ## Strings used in keyRing.sys.mjs & keyLookupHelper.sys.mjs
 
 no-key-found2 = Көрсетілген іздеу шарттарына сәйкес келетін қолдануға болатын ешбір кілт табылмады.
-no-update-found = Онлайн табылған кілттер сізде бар болып тұр.
+no-update-found = Интернеттен табылған кілттер сізде бұрыннан бар.
 
 ## Strings used in keyRing.sys.mjs
 
@@ -657,7 +650,7 @@ file-write-failed = { $output } файлына жазу сәтсіз аяқта�
 no-pgp-block = Қате - жарамды қорғалған OpenPGP деректер блогы табылмады
 # Variables:
 # $fingerprints (String) - A comma-separated list of fingerprints, either one or multiple, for example "ABCDEF7890ABCDEF7890ABCDEF7890ABCDEF7890, 0123456789012345678901234567890123456789"
-imported-secret-with-unsupported-features = Кейбір импортталған құпия кілттер қолдау көрсетілмейтін мүмкіндікті жарнамалайды. Егер сіз осындай кілтті жеке кілт ретінде пайдалансаңыз, корреспонденттер сізге сәйкес келмейтін пішімдегі электрондық хаттарды немесе ашық кілттерді жіберуі мүмкін. Бұл келесі саусақ іздері бар импортталған құпия кілттерге әсер етеді: { $fingerprints }.
+imported-secret-with-unsupported-features = Импортталған кейбір құпия кілттер қолдау көрсетілмейтін мүмкіндікті қолданатынын көрсетеді. Мұндай кілтті жеке кілт ретінде пайдалансаңыз, басқалар сізге үйлесімсіз пішімде хат немесе ашық кілт жіберуі мүмкін. Бұл мына іздері бар импортталған құпия кілттерге қатысты: { $fingerprints }.
 help-button = Көмек
 
 ## Strings used in trust.sys.mjs
@@ -665,19 +658,19 @@ help-button = Көмек
 key-valid-unknown = белгісіз
 key-valid-invalid = жарамсыз
 key-valid-disabled = сөндірілген
-key-valid-revoked = қайта шақырылған
+key-valid-revoked = кері қайтарып алынған
 key-valid-expired = мерзімі аяқталған
 key-trust-untrusted = сенімсіз
-key-trust-marginal = шекаралық
+key-trust-marginal = ішінара сенімді
 key-trust-full = сенімді
-key-trust-ultimate = шексіз
+key-trust-ultimate = толық сенімді
 key-trust-group = (топ)
 
 ## Strings used in commonWorkflows.js
 
 import-key-file = OpenPGP кілт файлын импорттау
-import-rev-file = OpenPGP қайта шақыру файлын импорттау
-gnupg-file = GnuPGфайлдары
+import-rev-file = OpenPGP кілтін кері қайтарып алу файлын импорттау
+gnupg-file = GnuPG файлдары
 import-keys-failed = Кілттерді импорттау сәтсіз аяқталды
 # Variables:
 # $key (String) - Key id to unlock.
@@ -694,20 +687,20 @@ file-to-big-to-import = Бұл файл тым үлкен. Кілттердің 
 
 ## Strings used in enigmailKeygen.js
 
-save-revoke-cert-as = Қайта шақыру сертификатын генерациялау және сақтау
-revoke-cert-ok = Қайта шақыру сертификаты сәтті жасалды. Сіз оны ашық кілтіңізді жарамсыз ету үшін пайдалана аласыз, мысалы, құпия кілтіңізді жоғалтып алған жағдайда.
-revoke-cert-failed = Қайта шақыру сертификатын жасау мүмкін болмады.
-gen-going = Кілт генерациясы жүріп жатыр!
-keygen-missing-user-name = Таңдалған тіркелгі/тіркелу мәліметтері үшін көрсетілген атауы жоқ. Тіркелгі параметрлеріндегі «Сіздің атыңыз» өрісіне мән енгізіңіз.
+save-revoke-cert-as = Кері қайтарып алу сертификатын жасау және сақтау
+revoke-cert-ok = Кері қайтарып алу сертификаты сәтті жасалды. Оны, мысалы, құпия кілтіңізді жоғалтсаңыз, ашық кілтіңізді жарамсыз ету үшін қолдануға болады.
+revoke-cert-failed = Кері қайтарып алу сертификатын жасау мүмкін болмады.
+gen-going = Кілт жасалып жатыр!
+keygen-missing-user-name = Таңдалған тіркелгі немесе жеке мәліметтер үшін атыңыз көрсетілмеген. Тіркелгі баптауларындағы «Сіздің атыңыз» өрісін толтырыңыз.
 expiry-too-short = Сіздің кілтіңіз кем дегенде бір күн жарамды болуы керек.
 expiry-too-long = Мерзімі 100 жылдан асатын кілт жасай алмайсыз.
 # Variables:
 # $id (String) - Name and/or email address to generate keys for.
-key-confirm = ‘{ $id }’ үшін ашық және құпия кілтті жасау керек пе?
-key-man-button-generate-key = Кілтті &генерациялау
-key-abort = Кілт генерациясын тоқтату керек пе?
-key-man-button-generate-key-abort = Кілт генерациясын тоқт&ату
-key-man-button-generate-key-continue = Кілт генерациясын жалға&стыру
+key-confirm = «{ $id }» үшін ашық және құпия кілт жасау керек пе?
+key-man-button-generate-key = Кілт &жасау
+key-abort = Кілт жасауды тоқтату керек пе?
+key-man-button-generate-key-abort = Кілт жасауды тоқт&ату
+key-man-button-generate-key-continue = Кілт жасауды жалға&стыру
 
 ## Strings used in enigmailMessengerOverlay.js
 
@@ -716,24 +709,24 @@ fix-broken-exchange-msg-failed = Бұл хабарламаны жөндеу мү
 # Variables:
 # Variables:
 # $attachment (String) - File name of the attachment.
-attachment-no-match-to-signature = "{ $attachment }" салынымын қолтаңба файлына сәйкестеу мүмкін емес
+attachment-no-match-to-signature = «{ $attachment }» тіркемесіне сәйкес қолтаңба файлы табылмады
 # Variables:
 # $attachment (String) - File name of the attachment
-signature-verified-ok = { $attachment } салынымы үшін қолтаңба сәтті расталды
+signature-verified-ok = { $attachment } тіркемесі үшін қолтаңба сәтті расталды
 # Variables:
 # $attachment (String) - File name of the attachment
-signature-verify-failed = { $attachment } салынымы үшін қолтаңбаны растау мүмкін емес
+signature-verify-failed = { $attachment } тіркемесі үшін қолтаңбаны растау мүмкін емес
 decrypt-ok-no-sig =
     Ескерту
-    Дешифрлеу сәтті болды, бірақ қолтаңбаны дұрыс тексеру мүмкін болмады
+    Дешифрлеу сәтті аяқталды, бірақ қолтаңбаны дұрыс тексеру мүмкін болмады
 msg-ovl-button-cont-anyway = Сонда да жалға&стыру
-enig-content-note = *Бұл хабарлама салынымдарына қолтаңба қойылмаған және шифрленбеген*
+enig-content-note = *Бұл хабарлама тіркемелеріне қолтаңба қойылмаған және шифрленбеген*
 
 ## Strings used in enigmailMsgComposeOverlay.js
 
 msg-compose-button-send = Хабарламаны жі&беру
-msg-compose-details-button-label = Көбірек білу…
-msg-compose-details-button-access-key = D
+msg-compose-details-button-label = Толығырақ…
+msg-compose-details-button-access-key = Т
 send-aborted = Жіберу операциясы үзілді.
 # Variables:
 # $key (String) - Key id.
@@ -743,32 +736,32 @@ key-not-trusted = ‘{ $key }’ кілтіне сенім жеткіліксі�
 key-not-found = ‘{ $key }’ кілті табылмады
 # Variables:
 # $key (String) - Key id.
-key-revoked = ‘{ $key }’ кілті қайта шақырылған
+key-revoked = «{ $key }» кілті кері қайтарып алынған
 # Variables:
 # $key (String) - Key id.
 key-expired = ‘{ $key }’ кілтінің мерзімі аяқталды
 msg-compose-internal-error = Ішкі қате орын алды.
-keys-to-export = Кірістіру үшін OpenPGPкілттерін таңдаңыз
+keys-to-export = Кірістірілетін OpenPGP кілттерін таңдау
 msg-compose-partially-encrypted-inlinePGP =
-    Сіз жауап беріп жатқан хабарламада шифрленбеген және шифрленген бөліктері бар. Жіберуші бастапқыда кейбір хабарлама бөліктерін дешифрлей алмаса, сіз жіберуші бастапқыда дешифрлей алмаған құпия ақпараты таралып кетуі орын алып жатқаны мүмкін.
-    Осы жіберушіге берген жауабыңыздан барлық дәйексөз мәтінін алып тастауды қарастырыңыз.
-msg-compose-cannot-save-draft = Шимай қағаз хабарламасын сақтау қатесі
-msg-compose-partially-encrypted-short = Құпия ақпараттың таралып кетуінен сақ болыңыз - жартылай шифрленген электрондық пошта.
+    Сіз жауап беріп жатқан хабарламада шифрленген де, шифрленбеген де бөліктер бар. Жіберуші кейбір бөліктердің шифрін бастапқыда аша алмаған болса, жауабыңыз арқылы оған бұрын оқи алмаған құпия ақпаратты ашып қоюыңыз мүмкін.
+    Жауабыңыздан барлық дәйексөзді алып тастауды қарастырыңыз.
+msg-compose-cannot-save-draft = Нобай хабарламасын сақтау қатесі
+msg-compose-partially-encrypted-short = Хат ішінара шифрленген. Құпия ақпаратты таратып алмаңыз.
 quoted-printable-warn =
-    Хабарламаларды жіберу үшін "quoted-printable" кодтауын іске қостыңыз. Бұл хабарламаны қате дешифрлеуге және/немесе тексеруге әкеп соғуы мүмкін.
-    "quoted-printable" хабарламаларды жіберуді қазір сөндіргіңіз келе ме?
+    Хабарламаларды жіберу үшін «quoted-printable» кодтауын іске қостыңыз. Бұл хабарламаны қате дешифрлеуге және/немесе тексеруге әкеп соғуы мүмкін.
+    «quoted-printable» хабарламаларды жіберуді қазір сөндіргіңіз келе ме?
 # Variables:
 # $width (Number) - Number of characters per line.
 minimal-line-wrapping =
-    Сіз жолды тасымалдау { $width } таңбаға орнаттыңыз. Дұрыс шифрлеу және/немесе қолтаңба қою үшін бұл мән кемінде 68 болуы керек.
-    Жолды тасымалдау қазір 68 таңбаға өзгерткіңіз келе ме?
-save-attachment-header = Дешифрленген салынымды сақтау
+    Жолды тасымалдау шегі { $width } таңбаға қойылған. Шифрлеу немесе қолтаңба қою дұрыс жұмыс істеуі үшін бұл мән кемінде 68 болуы керек.
+    Шекті қазір 68 таңбаға өзгерту керек пе?
+save-attachment-header = Дешифрленген тіркемені сақтау
 # Variables:
 # $key (String) - Sender email address.
-cannot-send-sig-because-no-own-key = Бұл хабарламаға цифрлық қолтаңба қою мүмкін емес, себебі сіз <{ $key }> кілті үшін өтпелі шифрлеуді әлі баптаған жоқсыз
+cannot-send-sig-because-no-own-key = Бұл хабарламаға цифрлық қолтаңба қою мүмкін емес, себебі <{ $key }> адресі үшін өтпелі шифрлеу әлі бапталмаған
 # Variables:
 # $key (String) - Sender email address.
-cannot-send-enc-because-no-own-key = Бұл хабарламаны шифрленген түрде жіберу мүмкін емес, себебі сіз <{ $key }> кілті үшін өтпелі шифрлеуді әлі баптаған жоқсыз
+cannot-send-enc-because-no-own-key = Хабарламаны шифрленген түрде жіберу мүмкін емес, себебі <{ $key }> адресі үшін өтпелі шифрлеу әлі бапталмаған
 
 ## Strings used in decryption.sys.mjs
 
@@ -782,30 +775,30 @@ do-import-multiple =
 # $id (String) - Key id of the key.
 do-import-one = { $name } ({ $id }) импорттау керек пе?
 cant-import = Ашық кілтті импорттау қатесі
-unverified-reply = Шегіністі хабар бөлігі (жауап) өзгертілген болуы мүмкін
-key-in-message-body = Хабарлама мәтінінде кілт табылды. Кілтті импорттау үшін "Кілтті импорттау" басыңыз
+unverified-reply = Шегініспен берілген хабарлама бөлігі (жауап) өзгертілген болуы мүмкін
+key-in-message-body = Хабарлама мәтінінен кілт табылды. Оны импорттау үшін «Кілтті импорттау» батырмасын басыңыз
 sig-mismatch = Қате - қолтаңба сәйкессіздігі
 invalid-email = Қате – жарамсыз эл. пошта адрестері
 # Variables:
 #   $name (String) - File name of the attachment.
-attachment-pgp-key-import = ‘{ $name }’ салынымы OpenPGP кілт файлы сияқты. Оның ішіндегі кілттерді импорттағыңыз келе ме?
+attachment-pgp-key-import = ‘{ $name }’ тіркемесі OpenPGP кілт файлы сияқты. Оның ішіндегі кілттерді импорттағыңыз келе ме?
 # Variables:
 # $name (String) - File name of the attachment.
 attachment-pgp-key =
-    Сіз ашып жатқан "{ $name }" салынымы OpenPGP кілт файлы сияқты көрінеді.
-    Құрамындағы кілттерді импорттау үшін "Импорттау" батырмасын немесе браузер терезесінде файл мазмұнын қарау үшін "Қарау" батырмасын басыңыз.
+    Сіз ашып жатқан «{ $name }» тіркемесі OpenPGP кілт файлы сияқты көрінеді.
+    Құрамындағы кілттерді импорттау үшін «Импорттау» батырмасын немесе браузер терезесінде файл мазмұнын қарау үшін «Қарау» батырмасын басыңыз.
 dlg-button-view = Қа&рау
 
 ## Strings used in encryption.sys.mjs
 
-not-required = Қате – дешифрлеу керек емес
+not-required = Қате – шифрлеу қажет емес
 
 ## Strings used in windows.sys.mjs
 
-no-photo-available = Қолжетімді фото жоқ
+no-photo-available = Фотосурет қолжетімсіз
 # Variables:
 # $photo (String) - Path of the photo in the key.
-error-photo-path-not-readable = "{ $photo }" фото орналасуын оқу мүмкін емес
+error-photo-path-not-readable = «{ $photo }» жолындағы фотосуретті оқу мүмкін емес
 debug-log-title = OpenPGP жөндеу журналы
 
 ## Strings used in dialog.sys.mjs
@@ -815,7 +808,7 @@ dlg-button-close = &Жабу
 dlg-button-cancel = Ба&с тарту
 dlg-button-open = &Ашу…
 dlg-button-save = &Сақтау
-dlg-no-prompt = Осы сұхбат терезесін маған келесі ретте көрсетпеу
+dlg-no-prompt = Осы терезені енді көрсетпеу
 enig-prompt = OpenPGP сұрауы
 enig-confirm = OpenPGP растауы
 

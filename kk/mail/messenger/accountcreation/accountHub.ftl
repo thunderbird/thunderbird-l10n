@@ -10,12 +10,12 @@
 ## Header
 
 account-hub-brand = { -brand-full-name }
-account-hub-welcome-line = <span data-l10n-name="brand-name">{ -brand-full-name }</span> ішіне қош келдіңіз
+account-hub-welcome-line = <span data-l10n-name="brand-name">{ -brand-full-name }</span> қолданбасына қош келдіңіз
 account-hub-title = Тіркелгілер орталығы
 
 ## Footer
 
-account-hub-release-notes = Шығарылым ескертпесі
+account-hub-release-notes = Шығарылым ескертпелері
 account-hub-support = Қолдау
 account-hub-donate = Демеушілік ету
 
@@ -34,9 +34,9 @@ account-hub-feed-setup-button = RSS таспасы
 account-hub-newsgroup-setup-button = Жаңалықтар тобы
     .title = Жаңалықтар тобы тіркелгісін баптау
 account-hub-import-setup-button = Импорттау
-    .title = Қор көшірмеге сақталған профильді импорттау
+    .title = Профильді сақтық көшірмеден импорттау
 # Note: "Sync" represents the Firefox Sync product so it shouldn't be translated.
-account-hub-sync-button = Синхрондау ішіне кіру…
+account-hub-sync-button = Sync қызметіне кіру…
 
 ## Email page
 
@@ -47,12 +47,12 @@ account-hub-email-stop-button = Тоқтату
 account-hub-email-back-button = Артқа
 account-hub-email-retest-button = Қайта тексеру
 account-hub-email-finish-button = Дайын
-account-hub-email-manually-configure-button = Қолдан баптау
+account-hub-email-manually-configure-button = Қолмен баптау
 account-hub-email-continue-button = Жалғастыру
 account-hub-email-set-up-account-button = Тіркелгіні баптау
 account-hub-email-confirm-button = Растау
 account-hub-email-find-settings-button = Баптауларды табу
-account-hub-email-connect-button = Байланысу
+account-hub-email-connect-button = Қосылу
 account-hub-result-incoming-legend = Кіріс
 account-hub-result-outgoing-legend = Шығыс
 account-hub-all-servers-legend = Барлық серверлер
@@ -65,8 +65,8 @@ account-hub-result-server-label = Сервер:
 account-hub-result-port-label = Порт:
 account-hub-result-security-label = Қауіпсіздік:
 account-hub-result-authentication-type-label = Аутентификация:
-account-hub-result-authentication-none = Ешнәрсе
-    .title = Ешнәрсе
+account-hub-result-authentication-none = Жоқ
+    .title = Жоқ
 account-hub-result-authentication-password = Қалыпты пароль
     .title = Қалыпты пароль
 account-hub-result-authentication-encrypted-password = Шифрленген пароль
@@ -86,7 +86,7 @@ account-hub-ssl-label = Байланыс қауіпсіздігі
 ## Incoming/Outgoing authentication method options
 
 account-hub-ssl-autodetect-option =
-    .label = Автоанықтау
+    .label = Автоматты анықтау
 account-hub-ssl-cleartext-password-option =
     .label = Қалыпты пароль
 account-hub-ssl-encrypted-password-option =
@@ -100,7 +100,7 @@ account-hub-auth-no-authentication-option =
     .label = Аутентификациясыз
 account-hub-auth-label = Аутентификация тәсілі
 account-hub-select-option =
-    .label = Опцияны таңдаңыз
+    .label = Нұсқаны таңдаңыз
 account-hub-username-label = Пайдаланушы аты
 account-hub-username-warning-icon = Пайдаланушы аты керек
 account-hub-address-book-username-error-text = Пайдаланушы атын енгізіңіз
@@ -108,7 +108,7 @@ account-hub-server-label = URL/хост аты
 account-hub-server-tip = Thunderbird хост атауын автоматты түрде анықтауға тырысады
 account-hub-server-warning-icon = Жарамсыз URL
 account-hub-server-error-text = Жарамды URL енгізіңіз
-account-hub-address-book-enter-password = CardDav тіркелгіңіздің паролін енгізіңіз
+account-hub-address-book-enter-password = CardDAV тіркелгіңіздің паролін енгізіңіз
 account-hub-address-book-name-label = Аты
 account-hub-address-book-name-error-text = Атын енгізіңіз
 account-hub-address-book-base-dn = Базалық DN
@@ -116,7 +116,7 @@ account-hub-address-book-bind-dn = Байланыс DN
 account-hub-ldap-form = LDAP каталогына қосылу
 account-hub-advanced-configuration-button = Кеңейтілген баптаулар
 account-hub-ldap-ssl-toggle-label = Қорғалған байланысты қолдану (SSL)
-account-hub-max-results-label = Максималды нәтиже саны
+account-hub-max-results-label = Нәтижелердің ең көп саны
 account-hub-max-results-error-text = 0-ден үлкен санды енгізіңіз
 account-hub-address-book-scope-label = Аумағы
 account-hub-address-book-scope-level-one-label =
@@ -127,30 +127,37 @@ account-hub-address-book-login-method-label = Кіру тәсілі
 account-hub-address-book-login-simple-label =
     .label = Қарапайым
 account-hub-address-book-search-label = Іздеу сүзгісі
-account-hub-simple-configuration-button = Қарапайым конфигурация
-address-book-finding-remote-address-books = Адрестік кітапшалары ізделуде…
+account-hub-simple-configuration-button = Қарапайым баптаулар
+# Graph Address Book Form Labels
+account-hub-graph-form = Microsoft 365 адрестік кітапшасына қосылу
+account-hub-address-book-graph-endpointuri-label = Microsoft Graph URI адресі
+account-hub-address-book-graph-endpointuri-error-text = Жарамды URI адресін енгізіңіз
+account-hub-address-book-graph-username-label = Пайдаланушы аты
+account-hub-address-book-graph-username-error-text = Пайдаланушы атын енгізіңіз
+account-hub-address-book-graph-creation-error = Microsoft Graph тіркелгісін жасау кезінде қате орын алды.
+address-book-finding-remote-address-books = Адрестік кітапшалар ізделуде…
 # $url (String) - URL of CardDAV endpoint we don't support.
 address-book-carddav-known-incompatible = { $url } қызметі { -brand-short-name } өнімімен үйлесімсіз екені белгілі.
 address-book-carddav-connection-error = Байланысты орнату сәтсіз аяқталды.
-address-book-ldap-duplicate-error = Бұл LDAP бума атауы бар болып тұр. Басқа атауын енгізіңіз.
-address-book-ldap-creation-error = LDAP бумасын жасау мүмкін болмады.
+address-book-ldap-duplicate-error = Мұндай атауы бар LDAP каталогы бұрыннан бар. Басқа атау енгізіңіз.
+address-book-ldap-creation-error = LDAP каталогын жасау мүмкін болмады.
 account-hub-email-setup-ews = Сервер баптаулары
 account-hub-result-exchange-url-label = Exchange соңғы нүктесінің URL адресі
-account-hub-exchange-service-url-label = Қызмет URL адресін енгізіңіз
-account-hub-email-credentials-confirmation = Тіркелгіні баптау
+account-hub-exchange-service-url-label = Қызметтің URL адресін енгізіңіз
+account-hub-email-credentials-confirmation = Тіркелгі баптаулары
 account-hub-result-unknown-hostname = Белгісіз хост аты
 account-hub-result-unknown-cert = Тексерілмеген сертификат
 account-hub-close-button =
     .title = Жабу
 account-hub-minimize-button =
-    .title = Қайыру
+    .title = Кішірейту
 account-hub-maximize-button =
-    .title = Тіркелгі хабын жазық қылу
-account-hub-email-manual-configuration = Қолдан баптау
-account-hub-notification-unknown-host = Үшінші тарап домені үшін баптау ақпараты табылды
-account-hub-ssl-noencryption = Ешнәрсе
+    .title = Тіркелгілер орталығының терезесін үлкейту
+account-hub-email-manual-configuration = Қолмен баптау
+account-hub-notification-unknown-host = Баптау ақпараты үшінші тарап доменінен табылды
+account-hub-ssl-noencryption = Жоқ
 account-hub-email-skip-button = Аттап кету
-account-hub-finding-sync-accounts = Тіркелгі жасалды. Адрестік кітапшалар мен күнтізбелер табылуда…
+account-hub-finding-sync-accounts = Тіркелгі жасалды. Адрестік кітапшалар мен күнтізбелер ізделуде…
 account-hub-privacy-policy = Жекелік саясаты
 account-hub-welcome = Қош келдіңіз
 account-hub-welcome-brand = { -brand-short-name }
@@ -168,8 +175,8 @@ account-hub-password-label = Пароль
     .accesskey = а
 account-hub-remember-password = Парольді есте сақтау
     .accesskey = т
-account-hub-exchange-label = Сіздің логиніңіз
-    .accesskey = л
+account-hub-exchange-label = Кіру атыңыз
+    .accesskey = К
 account-hub-installing-addon = Қосымшаны жүктеп алу және орнату…
 account-hub-success-addon = Қосымша сәтті орнатылды.
 account-hub-success-half-manual = Келесі баптаулар берілген сервермен байланысып көру арқылы табылды:
@@ -179,26 +186,26 @@ account-hub-result-security-ssl = SSL/TLS
     .title = SSL/TLS
 account-hub-result-security-starttls = STARTTLS
     .title = STARTTLS
-account-hub-credentials-wrong = Аутентификация сәтсіз аяқталды. Пайдаланушы атын мен парольді тексеріңіз
+account-hub-credentials-wrong = Аутентификация сәтсіз аяқталды. Пайдаланушы атыңыз бен пароліңізді тексеріңіз
 account-hub-result-username-label = Пайдаланушы аты
     .title = Пайдаланушы аты
 account-hub-name-label = Толық аты
     .accesskey = а
 account-hub-adding-account-title = Тіркелгіні қосу
-account-hub-adding-account-subheader = Тіркелгі баптауларын қайта тексерілуде
+account-hub-adding-account-subheader = Тіркелгі баптаулары қайта тексерілуде
 account-hub-lookup-email-configuration-title = Баптауларды іздеу
-account-hub-lookup-email-configuration-subheader = Қалыпты сервер атауларын қолданып көру…
+account-hub-lookup-email-configuration-subheader = Жиі қолданылатын сервер атаулары тексерілуде…
 account-hub-email-account-added-title = Тіркелгі сәтті қосылды
-account-hub-find-account-settings-failed = { -brand-short-name } сіздің эл. пошта тіркелгісі үшін баптауларды таба алмады.
-account-hub-find-settings-failed = { -brand-full-name } сіздің эл. пошта тіркелгісі үшін баптауларды таба алмады.
+account-hub-find-account-settings-failed = { -brand-short-name } эл. пошта тіркелгіңіздің баптауларын таба алмады.
+account-hub-find-settings-failed = { -brand-full-name } эл. пошта тіркелгіңіздің баптауларын таба алмады.
 account-hub-exchange-config-unverifiable = Баптауларды растау мүмкін емес. Пайдаланушы аты мен пароліңіз дұрыс болса, бұл сервер әкімшісі сіздің тіркелгіңіз үшін таңдалған баптауды сөндіргенін білдіруі мүмкін. Басқа хаттаманы таңдап көріңіз.
 account-hub-advanced-setup-button = Кеңейтілген баптаулар
     .accesskey = а
 # Variables:
 #  $domain (String): The name of the server where the configuration was found, e.g. rackspace.com.
-account-hub-exchange-dialog-question = { -brand-short-name } { $domain } жерінде сіздің тіркелгіңіздің баптау ақпаратын тапты. Жалғастырып, тіркеу мәліметтерін жіберуді қалайсыз ба?
+account-hub-exchange-dialog-question = { -brand-short-name } «{ $domain }» доменінен тіркелгіңіздің баптауларын тапты. Жалғастырып, тіркелгі деректерін жіберу керек пе?
 account-hub-creation-error-title = Тіркелгіні жасау қатесі
-account-hub-error-server-exists = Кіріс пошта сервері бар болып тұр.
+account-hub-error-server-exists = Кіріс пошта сервері бұрыннан бар.
 account-hub-confirm-advanced-title = Кеңейтілген баптауларды растау
 account-hub-confirm-advanced-description = Бұл сұхбат терезесі жабылады және конфигурация дұрыс болмаса да, ағымдағы параметрлермен тіркелгі жасалады. Жалғастырғыңыз келе ме?
 account-hub-addon-install-title = Орнату
@@ -222,39 +229,39 @@ account-hub-manual-config-security-changed = { $oldValue } табылмады, �
 # Variables:
 # $oldValue (String): The port requested before the configuration was tested.
 # $newValue (String): The port found after the configuration was tested.
-account-hub-manual-config-port-changed = { $oldValue } портына жету мүмкін болмады, бірақ { $newValue } порты қолжетімді.
+account-hub-manual-config-port-changed = { $oldValue } портына қосылу мүмкін болмады, бірақ { $newValue } порты қолжетімді.
 # Variables:
 # $oldValue (String): The value requested before the configuration was tested.
 # $newValue (String): The value found after the configuration was tested.
-account-hub-manual-config-value-changed = { $oldValue } қолдану мүмкін болмады, бірақ, { $newValue } қолжетімді.
+account-hub-manual-config-value-changed = { $oldValue } мәнін қолдану мүмкін болмады, бірақ { $newValue } қолжетімді.
 account-hub-protocol-imap = Құрылғылар арасында синхрондау
 account-hub-protocol-microsoft = Exchange немесе Microsoft 365
 account-hub-protocol-pop3 = Құрылғыға жүктеп алу
 account-hub-oauth-unsupported-title = Қосымша баптаулар қажет
 # Note: 'Advanced configuration' is the text of the link/button at the bottom of the form (e.g., account-hub-exchange-type-advanced-config)
 # 'Account Settings' is the text of the menu option/tab name accessible outside Account Hub
-account-hub-oauth-unsupported-description = { -brand-short-name } бұл хост үшін OAuth2 автоматты түрде конфигурациялай алмайды. Тіркелгіні жасау үшін «Кеңейтілген конфигурация» тармағын таңдаңыз, содан кейін Тіркелгі параметрлерінен баптауды аяқтаңыз. <a data-l10n-name="oauth-support-link">OAuth2 баптау бойынша көмек алу.</a>
+account-hub-oauth-unsupported-description = { -brand-short-name } бұл хост үшін OAuth2 баптауларын автоматты түрде анықтай алмайды. Тіркелгі жасау үшін «Кеңейтілген баптаулар» тармағын таңдаңыз, содан кейін «Тіркелгі баптаулары» бөлімінде баптауды аяқтаңыз. <a data-l10n-name="oauth-support-link">OAuth2 баптау бойынша көмек алу.</a>
 account-hub-username-help-text = Көбінесе сіздің толық эл. пошта адресіңіз
 account-hub-port-help-text = Егер бос қалдырылса, { -brand-short-name } портты табуға әрекет жасайды.
 account-hub-notification-show-more = Көбірек көрсету
 account-hub-notification-show-less = Азырақ көрсету
 account-hub-email-setup-header = Эл. пошта адресіңізді қосыңыз
-account-hub-email-setup-incoming = Кіріс сервер баптаулары
-account-hub-email-setup-outgoing = Шығыс сервер баптаулары
+account-hub-email-setup-incoming = Кіріс серверінің баптаулары
+account-hub-email-setup-outgoing = Шығыс серверінің баптаулары
 account-hub-email-exchange-settings = Exchange баптаулары
-account-hub-email-connect-settings = Электрондық пошта параметрлерін қосу
+account-hub-email-connect-settings = Эл. пошта баптауларымен қосылу
 account-hub-email-protocol-select-header = Электрондық пошта тіркелгісінің түрін таңдаңыз
 account-hub-email-protocol-select-additional-info = Бұл тіркелгіні баптау үшін қосымша ақпарат қажет.
 account-hub-email-enter-password = Эл. пошта тіркелгіңіздің паролін енгізіңіз
 account-hub-email-sync-accounts = Күнтізбелер мен адрестік кітапшаларыңызды синхрондаңыз
 account-hub-test-configuration = Тексеру
-account-hub-add-new-email = Басқа эл. поштаны қосу
-account-hub-result-imap-description = Бумалар мен эл. пошта хабарламаларын серверде синхрондап ұстау
-account-hub-result-pop-description = Бумалар мен эл. пошта хабарламаларын компьютеріңізде ұстау
+account-hub-add-new-email = Басқа эл. пошта тіркелгісін қосу
+account-hub-result-imap-description = Бумалар мен эл. хаттарды сервермен синхрондау
+account-hub-result-pop-description = Бумалар мен эл. хаттарды компьютерде сақтау
 account-hub-result-ews-shortname = Exchange
 account-hub-result-ews-description = Бумалар мен электрондық поштаны синхрондау үшін Microsoft Exchange веб-қызметтерін пайдалану
 account-hub-result-graph-api-shortname = Microsoft Graph API
-account-hub-result-graph-api-description = Бумалар мен электрондық поштаңызды Microsoft 365 арқылы синхрондау үшін Microsoft Graph API пайдалану
+account-hub-result-graph-api-description = Бумаларыңыз бен эл. хаттарыңызды Microsoft 365 қызметімен синхрондау үшін Microsoft Graph API интерфейсін пайдалану
 account-hub-result-graph-shortname = Exchange (Graph)
 account-hub-result-graph-description = Бумалар мен эл. поштаңызды синхрондау үшін Microsoft Graph API пайдалану
 account-hub-result-exchange-description = Exchange немесе Office 365 қызметтерімен бумалар мен эл. хаттарды синхрондау
@@ -262,24 +269,24 @@ account-hub-result-ews-text = Сервер
 account-hub-result-ews-expanded-text = Exchange веб-қызметтері
 account-hub-result-graph-expanded-text = Graph API
 account-hub-result-recommended-label = Ұсынылатын
-account-hub-result-addon-label = Кеңейтуді талап етеді
+account-hub-result-addon-label = Қосымша қажет
 account-hub-edit-configuration = Баптауларды түзету
-account-hub-config-success-title = Тіркелгі параметрлері автоматты түрде табылды.
-account-hub-config-success-description-db = Конфигурация Mozilla ISPDB ішінен табылды.
-account-hub-config-success-description-exchange = Конфигурация Microsoft Exchange сервері үшін табылды.
-account-hub-config-success-description-guess = Конфигурация сервердің жалпы атауларын қолданып көру арқылы табылды.
-account-hub-config-success-description-disk = Конфигурация { -brand-short-name } орнатуында табылды.
-account-hub-config-success-description-isp = Конфигурация эл. пошта провайдерінен табылды.
-account-hub-config-success-description-read-more = Сіз <a data-l10n-name="automated-setup-link">электрондық поштаны автоматты түрде баптаудың қалай жұмыс істейтіні туралы оқи аласыз.</a>
-account-hub-password-info = Тіркелгі деректеріңіз тек компьютеріңізде жергілікті түрде сақталады
-account-hub-creating-account = Тіркелгіні жасау…
-account-hub-sync-accounts-found = { -brand-short-name } кейбір байланысқан қызметтерді тапты
-account-hub-sync-accounts-not-found = { -brand-short-name } байланысқан қызметтерді таба алмады
-account-hub-sync-accounts-failure = { -brand-short-name } таңдалған қызметтерді байланыстыра алмады
-account-hub-email-added-success = Электрондық пошта тіркелгісі сәтті байланыстырылды
+account-hub-config-success-title = Тіркелгі баптаулары автоматты түрде табылды.
+account-hub-config-success-description-db = Баптаулар Mozilla ISPDB дерекқорынан табылды.
+account-hub-config-success-description-exchange = Microsoft Exchange серверінің баптаулары табылды.
+account-hub-config-success-description-guess = Баптаулар жиі қолданылатын сервер атауларын тексеру арқылы табылды.
+account-hub-config-success-description-disk = Баптаулар орнатылған { -brand-short-name } файлдарынан табылды.
+account-hub-config-success-description-isp = Баптаулар эл. пошта провайдерінен табылды.
+account-hub-config-success-description-read-more = <a data-l10n-name="automated-setup-link">Эл. поштаны автоматты түрде баптау қалай жұмыс істейтіні туралы оқи аласыз.</a>
+account-hub-password-info = Тіркелгі деректері тек осы компьютерде сақталады
+account-hub-creating-account = Тіркелгі жасалуда…
+account-hub-sync-accounts-found = { -brand-short-name } тіркелгімен байланыстырылған бірнеше қызметті тапты
+account-hub-sync-accounts-not-found = { -brand-short-name } тіркелгімен байланыстырылған қызметтерді таба алмады
+account-hub-sync-accounts-failure = { -brand-short-name } таңдалған қызметтерге қосыла алмады
+account-hub-email-added-success = Эл. пошта тіркелгісі сәтті қосылды
 account-hub-config-test-success = { -brand-short-name } дұрыс параметрлерді тауып, оларды жаңартты.
 account-hub-select-all = Барлығын таңдау
-account-hub-deselect-all = Барлығынан таңдауды алып тастау
+account-hub-deselect-all = Барлығының таңдауын алып тастау
 # $count (Number) - The number of sync accounts selected.
 account-hub-sync-accounts-selected =
     { $count ->
@@ -302,22 +309,22 @@ account-hub-manual-config-error-summary = Келесі қателерді түз
 account-hub-oauth-pending = Жүйеге кіру қалқымалы терезесіндегі авторизация күтілуде…
 account-hub-addon-install-button = Орнату
 account-hub-addon-error = Қосымшаны орнату сәтсіз аяқталды. Қайталап көріңіз немесе көмек алу үшін қосымша авторына хабарласыңыз.
-account-hub-select-security-warning = <span data-l10n-name="error-text">Ескерту: Қауіпсіз емес пошта сервері анықталды.</span> Бұл серверде шифрлеу жоқ, бұл сіздің пароліңізді және деректеріңізді ашып көрсетеді. Байланысты қауіпсіздендіру үшін әкімшіге хабарласыңыз немесе өз тәуекеліңізге жалғастырыңыз. <a data-l10n-name="error-link">Қосымша ақпарат алу үшін Жиі қойылатын сұрақтар бөлімін қараңыз.</a>
+account-hub-select-security-warning = <span data-l10n-name="error-text">Ескерту: Қорғалмаған пошта сервері анықталды.</span> Бұл сервер шифрлеуді қолданбайды, сондықтан пароліңіз бен деректеріңізді басқалар көре алады. Қосылымды қорғау үшін әкімшіге хабарласыңыз немесе тәуекелді өз мойныңызға алып жалғастырыңыз. <a data-l10n-name="error-link">Толығырақ жиі қойылатын сұрақтар бөлімінен қараңыз.</a>
 account-hub-account-authentication-error = Аутентификация қатесі.
 account-hub-add-address-book = Адрестік кітапшаны қосу
 address-book-sync-existing-icon =
-    .alt = Адрестік кітапшаны бар болып тұрған тіркелгіден синхрондау
-address-book-sync-existing = Бар болып тұрған тіркелгіден синхрондау
+    .alt = Бұрыннан бар тіркелгідегі адрестік кітапшаны синхрондау
+address-book-sync-existing = Бұрыннан бар тіркелгіден синхрондау
 address-book-add-remote-icon2 =
-    .alt = Қашықтағы адрестік кітапшасын қосу
+    .alt = Қашықтағы адрестік кітапшаны қосу
 address-book-add-remote-icon =
-    .alt = Жаңа қашықтағы адрестік кітапшасын қосу
-address-book-add-remote = Қашықтағы адрестік кітапшасын қосу
-address-book-add-remote-carddav-description = CardDAV адрестік кітапшасына байланысу
-address-book-add-remote-description = Қашықтағы CardDav адрестік кітапшасына қосылу
+    .alt = Жаңа қашықтағы адрестік кітапшаны қосу
+address-book-add-remote = Қашықтағы адрестік кітапшаны қосу
+address-book-add-remote-carddav-description = CardDAV адрестік кітапшасына қосылу
+address-book-add-remote-description = Қашықтағы CardDAV адрестік кітапшасына қосылу
 address-book-add-local-icon =
     .alt = Жаңа жергілікті адрестік кітапшаны жасау
-address-book-add-local = Жаға жергілікті адрестік кітапша
+address-book-add-local = Жаңа жергілікті адрестік кітапша
 address-book-add-local-description = Құрылғыңызда жаңа жергілікті адрестік кітапшаны жасау
 address-book-add-ldap-icon2 =
     .alt = LDAP адрестік кітапшасын қосу
@@ -326,13 +333,17 @@ address-book-add-ldap-icon =
     .alt = Қашықтағы LDAP адрестік кітапшасына қосылу
 address-book-add-ldap = Жаңа LDAP адрестік кітапшасы
 address-book-add-ldap-description = Қашықтағы LDAP адрестік кітапшасына қосылу
+address-book-add-graph-icon =
+    .alt = Microsoft Graph адрестік кітапшасын қосу
+address-book-add-graph-button = Microsoft Graph адрестік кітапшасын қосу
+address-book-add-graph-description = Microsoft Graph адрестік кітапшасына қосылу
 # $addressBooks (Number) - The number of address books that can be synced from existing accounts.
 account-hub-address-book-sync-books-data =
     { $addressBooks ->
         [one] 1 адрестік кітапша қолжетімді
        *[other] { $addressBooks } адрестік кітапша қолжетімді
     }
-address-book-sync-existing-description = Бар болып тұрған тіркелгілерді алу…
+address-book-sync-existing-description = Бұрыннан бар тіркелгілер алынуда…
 account-hub-select-address-book-account = Адрестік кітапшалары бар тіркелгіні таңдаңыз
 # $synced (Number) - The number of address books that are synced.
 # $available (Number) - The number of address books that can be synced.
@@ -342,24 +353,24 @@ account-hub-account-address-book-count = { $total } ішінен { $synced } с�
 account-hub-add-local-address-book = Жергілікті адрестік кітапшаны жасау
 account-hub-local-address-book-label = Адрестік кітапша атауы
 account-hub-local-error-text = Адрестік кітапша атауын енгізіңіз
-account-hub-sync-address-books = Бар адрестік кітапшаларын синхрондау
-account-hub-new-remote-address-book = Қашықтағы жаңа адрестік кітапшасы
+account-hub-sync-address-books = Бұрыннан бар адрестік кітапшаларды синхрондау
+account-hub-new-remote-address-book = Жаңа қашықтағы адрестік кітапша
 
 ## Exchange Type Manual Config Step
 
 account-hub-exchange-type-account-type = Тіркелгі түрі
 account-hub-card-graph-title = Microsoft Graph
-account-hub-card-graph-description = Microsoft Graph - Microsoft 365 үшін заманауи қосылу әдісі.
+account-hub-card-graph-description = Microsoft Graph — Microsoft 365 қызметіне қосылудың заманауи әдісі.
 account-hub-card-ews-title = Exchange веб-қызметтері
-account-hub-card-ews-tag = Классикалық
+account-hub-card-ews-tag = Бұрынғы
 account-hub-card-ews-description = Exchange веб-қызметтері (EWS) поштаңызды синхрондау үшін Microsoft Exchange қызметіне қосылады.
 # This is shown after the type description, so "it" is referring to the type (either Microsoft Graph or Exchange Web Services).
-account-hub-card-recommended-description = Бұл сіздің қызмет URL адресіне сәйкес келетіндіктен ұсынылады.
+account-hub-card-recommended-description = Қызметтің URL адресіне сәйкес келетіндіктен, осы әдіс ұсынылады.
 account-hub-exchange-type-username = Пайдаланушы аты
-account-hub-exchange-type-username-hint = Әдетте сіздің электрондық пошта адресіңіз немесе Active Directory UPN.
+account-hub-exchange-type-username-hint = Әдетте эл. пошта адресіңіз немесе Active Directory пайдаланушы аты (UPN) қолданылады.
 account-hub-exchange-type-authentication = Аутентификация тәсілі
 # Checkbox that can be unchecked to use a custom OAuth config.
-account-hub-exchange-type-default-oauth = Microsoft 365 Copilot үнсіз келісім бойынша аутентификация параметрлерін пайдалану
-account-hub-exchange-type-oauth-tenant = Клиент ID-і
-account-hub-exchange-type-oauth-app = Қолданба ID-і
+account-hub-exchange-type-default-oauth = Microsoft 365 Copilot аутентификациясының әдепкі баптауларын қолдану
+account-hub-exchange-type-oauth-tenant = Тенант идентификаторы
+account-hub-exchange-type-oauth-app = Қолданба идентификаторы
 account-hub-exchange-type-title = Тіркелгі түрін таңдаңыз

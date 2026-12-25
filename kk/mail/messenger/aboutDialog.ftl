@@ -2,9 +2,9 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-about-update-whats-new = Не жаңалық
+about-update-whats-new = Қандай жаңалықтар бар
 about-dialog-title = { -brand-full-name } туралы
-release-notes-link = Шығарылым ескертпесі
+release-notes-link = Шығарылым ескертпелері
 # This describes the codename logo shown in the About Thunderbird dialog for the current annual release.
 # Do not translate: Meadow
 about-dialog-meadow-logo =
@@ -17,20 +17,20 @@ update-update-button = { -brand-shorter-name } жаңарту үшін қайт�
     .accesskey = й
 update-checking-for-updates = Жаңартуларды тексеру…
 update-downloading-message = Жаңартуды жүктеп алу — <span data-l10n-name="download-status"></span>
-update-applying = Жаңартуды іске асыру…
-update-downloading = <img data-l10n-name="icon"/>Жаңартуды жүктеп алу — <span data-l10n-name="download-status"></hspan>
-update-failed = Жаңарту сәтсіз. <a data-l10n-name="failed-link">Соңғы нұсқасын жүктеп алу</a>
-update-admin-disabled = Жаңарту мүмкіндігін жүйелік администраторыңыз сөндірген
-update-no-updates-found = { -brand-short-name } ескірмеді
-update-other-instance-handling-updates = { -brand-short-name } басқа экземплярмен жаңартылуда
+update-applying = Жаңарту орнатылуда…
+update-downloading = <img data-l10n-name="icon"/>Жаңарту жүктелуде — <span data-l10n-name="download-status"></span>
+update-failed = Жаңарту сәтсіз аяқталды. <a data-l10n-name="failed-link">Соңғы нұсқаны жүктеп алу</a>
+update-admin-disabled = Жүйе әкімшісі жаңартуларды сөндірген
+update-no-updates-found = { -brand-short-name } соңғы нұсқаға жаңартылған
+update-other-instance-handling-updates = Жаңартуды { -brand-short-name } қолданбасының басқа данасы орындап жатыр
 update-manual = Жаңартулар <a data-l10n-name="manual-link"/> адресі бойынша қолжетімді
 update-unsupported = Бұл жүйе үшін болашақ жаңартуларды орната алмайсыз. <a data-l10n-name="unsupported-link">Көбірек білу</a>
-update-restarting = Қайта қосылуда…
+update-restarting = Қайта іске қосылуда…
 # Variables:
 #   $channel (String): description of the update channel (e.g. "release", "beta", "nightly" etc.)
-channel-description = Сіз қазір <span data-l10n-name="current-channel">{ $channel }</span> жаңарту арнадасыз.
-warning-desc-version = { -brand-short-name } сынама түрі және тұрақсыз болуы мүмкін.
-warning-desc-telemetry = Ол автоматты түрде { -vendor-short-name } адресіне { -brand-short-name } жақсарту мақсатында өнімділік, құрылғылар, қолданыс пен баптаулар ақпаратын жіберіп отырады.
+channel-description = Сіз қазір <span data-l10n-name="current-channel">{ $channel }</span> жаңарту арнасын пайдаланып отырсыз.
+warning-desc-version = { -brand-short-name } — сынақ нұсқасы, сондықтан тұрақсыз жұмыс істеуі мүмкін.
+warning-desc-telemetry = Ол өнімділік, жабдық, пайдалану және жекелендіру туралы ақпаратты { -vendor-short-name } ұйымына автоматты түрде жіберіп, { -brand-short-name } қолданбасын жақсартуға көмектеседі.
 # Example of resulting string: 66.0.1 (64-bit)
 # Variables:
 #   $version (String): version of Thunderbird, e.g. 66.0.1
@@ -54,9 +54,9 @@ aboutdialog-version-arch = { $version } ({ $arch })
 #   $arch (String): name of the architecture (arm, aarch64, etc.)
 aboutdialog-version-arch-nightly = { $version } ({ $isodate }) ({ $arch })
 aboutdialog-update-checking-failed = Жаңартуларды тексеру сәтсіз аяқталды.
-community-experimental = <a data-l10n-name="community-exp-mozilla-link">{ -vendor-short-name }</a> бұл <a data-l10n-name="community-exp-credits-link">глобалды қоғамдастық,</a> интернетті ашық, ортақ және қолжетімді қылуға бірге жұмыс істейді.
-community-desc = { -brand-short-name } жасаған <a data-l10n-name="community-mozilla-link">{ -vendor-short-name }</a>, ол <a data-l10n-name="community-credits-link">глобалды қоғамдастық,</a> интернетті ашық, ортақ және қолжетімді қылуға бірге жұмыс істейді.
-about-donation = Көмектескіңіз келе ме? <a data-l10n-name="helpus-donate-link">Ақшалай көмектесіңіз</a> немесе <a data-l10n-name="helpus-get-involved-link">үлес қосуға болады!</a>
+community-experimental = <a data-l10n-name="community-exp-mozilla-link">{ -vendor-short-name }</a> — вебтің ашық, жалпыға ортақ және қолжетімді болуы үшін жұмыс істейтін <a data-l10n-name="community-exp-credits-link">әлемдік қауымдастық</a>.
+community-desc = { -brand-short-name } қолданбасын <a data-l10n-name="community-mozilla-link">{ -vendor-short-name }</a> әзірлейді. Бұл — вебтің ашық, жалпыға ортақ және қолжетімді болуы үшін жұмыс істейтін <a data-l10n-name="community-credits-link">әлемдік қауымдастық</a>.
+about-donation = Көмектескіңіз келе ме? <a data-l10n-name="helpus-donate-link">Қайырымдылық жасаңыз</a> немесе <a data-l10n-name="helpus-get-involved-link">жобаға үлес қосыңыз</a>!
 bottom-links-license = Лицензиялық ақпарат
 bottom-links-rights = Түпкі пайдаланушы құқықтары
 bottom-links-privacy = Жекелік саясаты
