@@ -4,13 +4,13 @@
 
 calendar-print-layout-label = Жайма
 calendar-print-layout-list = Тізім
-calendar-print-layout-month-grid = Айлық торы
-calendar-print-layout-week-planner = Апталық жоспарлаушысы
+calendar-print-layout-month-grid = Айлық тор
+calendar-print-layout-week-planner = Апталық жоспар
 calendar-print-filter-label = Нені баспаға шығару
 calendar-print-filter-events = Оқиғалар
 calendar-print-filter-tasks = Тапсырмалар
 calendar-print-filter-completedtasks = Аяқталған тапсырмалар
-calendar-print-filter-taskswithnoduedate = Бітіру уақыты жоқ тапсырмалар
+calendar-print-filter-taskswithnoduedate = Мерзімі көрсетілмеген тапсырмалар
 calendar-print-range-from = Бастап
 calendar-print-range-to = Дейін
 calendar-print-back-button = Артқа

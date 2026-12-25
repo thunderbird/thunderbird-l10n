@@ -5,7 +5,7 @@
 available-status-type = Қолжетімді
 away-status-type = Кетіп қалған
 unavailable-status-type = Қолжетімсіз
-offline-status-type = Желіде емес
+offline-status-type = Офлайн
 invisible-status-type = Жасырын
 idle-status-type = Іссіз
 mobile-status-type = Мобильді
@@ -18,4 +18,4 @@ unknown-status-type = Белгісіз
 status-with-status-message = { $statusType } - { $statusMessage }
 # LOCALIZATION NOTE (messenger-status-default-idle-away-message):
 #  This will be the away message put automatically when the user is idle.
-messenger-status-default-idle-away-message = Мен қазір компьютерден кетіп қалдым.
+messenger-status-default-idle-away-message = Қазір компьютердің алдында отырған жоқпын.

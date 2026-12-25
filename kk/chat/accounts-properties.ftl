@@ -4,7 +4,7 @@
 
 # LOCALIZATION NOTE (password-prompt-title, password-prompt-text):
 # $accountName (String): is replaced with the name of the account
-password-prompt-title = { $accountName } үшін пароль
+password-prompt-title = «{ $accountName }» тіркелгісінің паролі
 # $accountName (String): is replaced with the name of the account
-password-prompt-text = { $accountName } байланысу үшін, сіздің пароліңізді енгізіңіз.
-password-prompt-save-checkbox = Бұл парольді сақтау үшін пароль менджерді қолданыңыз.
+password-prompt-text = «{ $accountName }» тіркелгісін қосу үшін пароліңізді енгізіңіз.
+password-prompt-save-checkbox = Бұл парольді парольдер басқарушысында сақтау.

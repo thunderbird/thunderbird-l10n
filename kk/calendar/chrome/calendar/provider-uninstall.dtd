@@ -1,11 +1,11 @@
 <!-- This Source Code Form is subject to the terms of the Mozilla Public
    - License, v. 2.0. If a copy of the MPL was not distributed with this
    - file, You can obtain one at http://mozilla.org/MPL/2.0/. -->
-<!ENTITY providerUninstall.title "Ұсынушыны өшіру">
-<!ENTITY providerUninstall.accept.label "Таңдалғанның жазылуын өшіру">
-<!ENTITY providerUninstall.accept.accesskey "ш">
+<!ENTITY providerUninstall.title "Провайдерді өшіру">
+<!ENTITY providerUninstall.accept.label "Таңдалған күнтізбелерге жазылудан бас тарту">
+<!ENTITY providerUninstall.accept.accesskey "з">
 <!ENTITY providerUninstall.cancel.label "Қосымшаны қалдыру">
 <!ENTITY providerUninstall.cancel.accesskey "д">
-<!ENTITY providerUninstall.preName.label "Сіз өшіруді немесе сөндіруді сұрадыңыз:">
-<!ENTITY providerUninstall.postName.label "Нәтижесінде төмендегі күнтізбелер сөндірілетін болады.">
-<!ENTITY providerUninstall.reinstallNote.label "Бұл ұсынушыны қайта орнатуды жоспарлаған болмасаңыз, бұл ұсынушының күнтізбелеріне жазылуды өшіруді қалай аласыз.">
+<!ENTITY providerUninstall.preName.label "Өшіргіңіз немесе сөндіргіңіз келген қосымша:">
+<!ENTITY providerUninstall.postName.label "Соның салдарынан төмендегі күнтізбелер сөндіріледі.">
+<!ENTITY providerUninstall.reinstallNote.label "Провайдерді қайта орнатуды жоспарламасаңыз, оның күнтізбелеріне жазылудан бас тарта аласыз.">

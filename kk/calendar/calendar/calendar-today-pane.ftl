@@ -9,4 +9,4 @@ calendar-today-pane-show-tasks-only =
 calendar-today-pane-show-events-only =
     .tooltiptext = Оқиғаларды көрсету
 calendar-today-pane-close-button =
-    .tooltiptext = Бүгінгі панельді жасыру
+    .tooltiptext = «Бүгін» панелін жасыру

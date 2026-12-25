@@ -2,7 +2,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-calendar-recurrence-preview-label = Алдын-ала қарап шығу
+calendar-recurrence-preview-label = Алдын ала қарау
 calendar-recurrence-next = Келесі ай
 calendar-recurrence-previous = Алдыңғы ай
 calendar-recurrence-today = Бүгін
@@ -19,14 +19,14 @@ monthly-order = { $ordinal } { $day }
 # Edit recurrence window -> Recurrence pattern -> Repeat yearly
 # $day - day of month, $article - of, $month - month
 # e.g. "6 [of] September"
-yearly-order-day = { $day } { $article } { $month }
+yearly-order-day = { $day } { $month } { $article }
 # LOCALIZATION NOTE (yearly-order-day): Don't translate, Make sure there are no extra
 # words in this property, just variables. If you don't need $article in your locale
 # please put this on the third place.
 # Edit recurrence window -> Recurrence pattern -> Repeat yearly
 # $ordinal - ordinal with article, $day - weekday, $article  - of, $month - month
 # e.g. "the First Saturday of September"
-yearly-order-ordinal = { $ordinal } { $day } { $article } { $month }
+yearly-order-ordinal = { $month } { $ordinal } { $day } { $article }
 # LOCALIZATION NOTE (event-recurrence-monthly-last-day-label):
 # Edit dialog recurrence -> Monthly Recurrence pattern -> Monthly daypicker
 # The label on the monthly daypicker's last button that allows to select

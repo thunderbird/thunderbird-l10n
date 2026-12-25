@@ -5,4 +5,4 @@
 # LOCALIZATION NOTE (twitter-protocol-name)
 #  This name is used whenever the name of the protocol is shown.
 twitter-protocol-name = Twitter
-twitter-disabled = Twitter өзінің ағындық хаттамасын сөндіргендіктен, Twitter-ге енді қолдау көрсетілмейді.
+twitter-disabled = Twitter ағындық хаттамасын сөндіргендіктен, бұл қызметке енді қолдау көрсетілмейді.

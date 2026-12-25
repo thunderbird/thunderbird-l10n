@@ -6,7 +6,7 @@ calendar-uri-redirect-window-title = Күнтізбе URI-ін қайта бағ
 # Variables:
 # $calendarName (String) - Display name of the calendar.
 calendar-uri-redirect-description =
-    Сервер "{ $calendarName }" күнтізбе URI-ін қайта бағыттауда.
-    Қайта бағыттауды қабылдап, бұл күнтізбе үшін жаңа URI қолданып бастау керек пе?
+    Сервер «{ $calendarName }» күнтізбесінің URI адресін қайта бағыттап жатыр.
+    Қайта бағыттауды қабылдап, осы күнтізбе үшін жаңа URI адресін қолдану керек пе?
 calendar-uri-redirect-original-uri-label = Ағымдағы URI:
 calendar-uri-redirect-target-uri-label = Жаңа URI-ге қайта бағыттау:

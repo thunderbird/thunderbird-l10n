@@ -3,4 +3,4 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 facebook-chat-name = Facebook Chat
-facebook-disabled = Facebook Chat үшін енді қолдау жоқ, өйткені Facebook өз XMPP шлюз мүмкіндігін сөндірді.
+facebook-disabled = Facebook XMPP шлюзін сөндіргендіктен, Facebook Chat қызметіне енді қолдау көрсетілмейді.

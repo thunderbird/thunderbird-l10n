@@ -2,15 +2,15 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-calendar-invitation-panel-status-new = Сіз бұл оқиғаға шақырылдыңыз
+calendar-invitation-panel-status-new = Бұл оқиғаға шақырылдыңыз.
 calendar-invitation-panel-status-processed = Бұл оқиға күнтізбеңізге бұрыннан қосылған.
-calendar-invitation-panel-status-updateminor = Бұл хабарламада осы оқиғаға арналған жаңарту бар.
-calendar-invitation-panel-status-updatemajor = Бұл хабарламада осы оқиғаға арналған жаңарту бар. Сіз өз қатысуыңызды қайта растауыңыз керек.
-calendar-invitation-panel-status-cancelled = Бұл хабарламада осы оқиғаның күшін жоюы бар.
-calendar-invitation-panel-status-cancelled-notfound = Бұл хабарламада күнтізбеңізде табылмаған оқиғаның күшін жоюы бар.
+calendar-invitation-panel-status-updateminor = Бұл хабарламада оқиғаға енгізілген өзгерістер бар.
+calendar-invitation-panel-status-updatemajor = Бұл хабарламада оқиғаға енгізілген өзгерістер бар. Қатысатыныңызды қайта растаған жөн.
+calendar-invitation-panel-status-cancelled = Бұл хабарламада оқиғаның тоқтатылғаны туралы айтылған.
+calendar-invitation-panel-status-cancelled-notfound = Бұл хабарламада күнтізбеңізден табылмаған оқиғаның тоқтатылғаны туралы айтылған.
 # Variables:
 # $organizer (String) - The participant that cancelled the invitation.
-calendar-invitation-panel-intro-cancel = { $organizer } тоқтатты:
+calendar-invitation-panel-intro-cancel = { $organizer } мына оқиғаны тоқтатты:
 # Variables:
 # $summary (String) - A short summary or title of the event.
 calendar-invitation-panel-title = { $summary }
@@ -20,14 +20,14 @@ calendar-invitation-panel-delete-button = Өшіру
 calendar-invitation-panel-accept-button = Иә
 calendar-invitation-panel-decline-button = Жоқ
 calendar-invitation-panel-tentative-button = Мүмкін
-calendar-invitation-panel-more-button = Көбірек
+calendar-invitation-panel-more-button = Тағы
 calendar-invitation-panel-menu-item-save-copy =
     .label = Көшірмесін сақтау
 calendar-invitation-panel-menu-item-toggle-changes =
     .label = Өзгерістерді көрсету
 calendar-invitation-panel-prop-title-when = Қашан:
 calendar-invitation-panel-prop-title-location = Орналасуы:
-calendar-invitation-panel-prop-title-recurrence = Қайталаулар:
+calendar-invitation-panel-prop-title-recurrence = Қайталануы:
 calendar-invitation-panel-prop-title-attendees = Қатысушылар:
 calendar-invitation-panel-prop-title-description = Сипаттамасы:
 # Variables:
@@ -45,7 +45,7 @@ calendar-invitation-panel-partstat-needs-action = { $count } күтуде
 # Variables:
 # $count (Number) - The total number of attendees.
 calendar-invitation-panel-partstat-total = { $count } қатысушы
-calendar-invitation-panel-prop-title-attachments = Салынымдар:
+calendar-invitation-panel-prop-title-attachments = Тіркемелер:
 calendar-invitation-change-indicator-removed = Өшірілген
 calendar-invitation-change-indicator-added = Жаңа
 calendar-invitation-change-indicator-modified = Өзгертілген

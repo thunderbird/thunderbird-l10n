@@ -3,7 +3,7 @@
    - file, You can obtain one at http://mozilla.org/MPL/2.0/. -->
 
 <!ENTITY event.title.label "Элементті түзету">
-<!ENTITY event.dialog.keepDurationButton.tooltip "Аяқталу уақытын өзгерту кезінде ұзақтығын сақтап отыру">
+<!ENTITY event.dialog.keepDurationButton.tooltip "Аяқталу күнін өзгерткенде ұзақтығын сақтау">
 <!ENTITY event.dialog.keepDurationButton.accesskey "с">
 <!ENTITY newevent.from.label "Бастап">
 <!ENTITY newevent.to.label "Дейін">
@@ -12,18 +12,18 @@
 <!ENTITY newevent.eventStatus.none.label "Көрсетілмеген">
 <!ENTITY newevent.eventStatus.none.accesskey "т">
 <!ENTITY newevent.todoStatus.none.label "Көрсетілмеген">
-<!ENTITY newevent.eventStatus.cancelled.label "Бас тартылған">
-<!ENTITY newevent.eventStatus.cancelled.accesskey "с">
-<!ENTITY newevent.todoStatus.cancelled.label "Бас тартылған">
+<!ENTITY newevent.eventStatus.cancelled.label "Тоқтатылған">
+<!ENTITY newevent.eventStatus.cancelled.accesskey "о">
+<!ENTITY newevent.todoStatus.cancelled.label "Тоқтатылған">
 <!ENTITY newevent.status.tentative.label "Мүмкін деп">
 <!ENTITY newevent.status.tentative.accesskey "М">
 <!ENTITY newevent.status.confirmed.label "Расталған">
 <!ENTITY newevent.status.confirmed.accesskey "с">
-<!ENTITY newevent.status.needsaction.label "Әрекет қажет етіледі">
+<!ENTITY newevent.status.needsaction.label "Әрекет қажет">
 <!ENTITY newevent.status.inprogress.label "Орындалуда">
 <!ENTITY newevent.status.completed.label "Аяқталған уақыты">
 <!-- The following entity is for New Task dialog only -->
-<!ENTITY newtodo.percentcomplete.label "&#037; дайын">
+<!ENTITY newtodo.percentcomplete.label "Орындалу пайызы (&#37;)">
 <!-- LOCALIZATON NOTE(event.attendees.notify.label,event.attendees.notifyundisclosed.label,
      event.attendees.disallowcounter.label)
    - These three labels are displayed side by side in the event dialog, make sure
@@ -32,10 +32,10 @@
 <!ENTITY event.attendees.notify.accesskey "е">
 <!ENTITY event.attendees.notifyundisclosed.label "Әр қатысушыға жеке шақыру">
 <!ENTITY event.attendees.notifyundisclosed.accesskey "к">
-<!ENTITY event.attendees.notifyundisclosed.tooltip "Бұл опция әр қатысушыға жеке хатты жібереді. Әр шақыруда тек бір қатысушы бар, сондықтан, басқа қатысушылардың тұлғалары ашылмайды.">
-<!ENTITY event.attendees.disallowcounter.label "Кері ұсыныстарды қабылдамау">
+<!ENTITY event.attendees.notifyundisclosed.tooltip "Әр қатысушыға жеке шақыру хаты жіберіледі. Әр хатта тек сол қатысушының деректері көрсетіледі, сондықтан басқа қатысушылардың кім екені ашылмайды.">
+<!ENTITY event.attendees.disallowcounter.label "Қарсы ұсыныстарға рұқсат бермеу">
 <!ENTITY event.attendees.disallowcounter.accesskey "е">
-<!ENTITY event.attendees.disallowcounter.tooltip "Кері ұсыныстарды қабылдамайтыныңызды көрсетеді">
+<!ENTITY event.attendees.disallowcounter.tooltip "Қарсы ұсыныстарды қабылдамайтыныңызды көрсетеді">
 <!-- Keyboard Shortcuts -->
 <!ENTITY event.dialog.new.message.key2 "N">
 <!ENTITY event.dialog.close.key "W">
@@ -56,7 +56,7 @@
 <!ENTITY event.menu.item.new.task.accesskey "а">
 <!ENTITY event.menu.item.new.message.label "Хабарлама">
 <!ENTITY event.menu.item.new.message.accesskey "Х">
-<!ENTITY event.menu.item.new.contact.label "Адрестік кітапша контакты">
+<!ENTITY event.menu.item.new.contact.label "Адрестік кітапшадағы контакт">
 <!ENTITY event.menu.item.new.contact.accesskey "к">
 <!ENTITY event.menu.item.close.label "Жабу">
 <!ENTITY event.menu.item.close.accesskey "Ж">
@@ -86,13 +86,13 @@
 <!ENTITY event.menu.edit.redo.accesskey "й">
 <!ENTITY event.menu.edit.cut.label "Қиып алу">
 <!ENTITY event.menu.edit.cut.accesskey "ы">
-<!ENTITY event.menu.edit.copy.label "Көшіріп алу">
+<!ENTITY event.menu.edit.copy.label "Көшіру">
 <!ENTITY event.menu.edit.copy.accesskey "К">
 <!ENTITY event.menu.edit.paste.label "Кірістіру">
 <!ENTITY event.menu.edit.paste.accesskey "р">
-<!ENTITY event.menu.edit.select.all.label "Барлығын ерекшелеу">
+<!ENTITY event.menu.edit.select.all.label "Барлығын таңдау">
 <!ENTITY event.menu.edit.select.all.accesskey "Б">
-<!ENTITY event.menu.view.label "Түрі">
+<!ENTITY event.menu.view.label "Көрініс">
 <!ENTITY event.menu.view.accesskey "р">
 <!ENTITY event.menu.view.toolbars.label "Саймандар панельдері">
 <!ENTITY event.menu.view.toolbars.accesskey "С">
@@ -106,8 +106,8 @@
 <!ENTITY event.menu.options.attendees.accesskey "ш">
 <!ENTITY event.menu.options.timezone2.label "Уақыт белдеулерін көрсету">
 <!ENTITY event.menu.options.timezone2.accesskey "л">
-<!ENTITY event.menu.options.priority2.label "Приоритеті">
-<!ENTITY event.menu.options.priority2.accesskey "и">
+<!ENTITY event.menu.options.priority2.label "Басымдық">
+<!ENTITY event.menu.options.priority2.accesskey "Б">
 <!ENTITY event.menu.options.priority.notspecified.label "Көрсетілмеген">
 <!ENTITY event.menu.options.priority.notspecified.accesskey "т">
 <!ENTITY event.menu.options.priority.low.label "Төмен">
@@ -118,13 +118,13 @@
 <!ENTITY event.menu.options.priority.high.accesskey "Ж">
 <!ENTITY event.menu.options.privacy.label "Жекелік">
 <!ENTITY event.menu.options.privacy.accesskey "Ж">
-<!ENTITY event.menu.options.privacy.public.label "Публикалық оқиға">
-<!ENTITY event.menu.options.privacy.public.accesskey "у">
-<!ENTITY event.menu.options.privacy.confidential.label "Тек уақыты және күнін көрсету">
+<!ENTITY event.menu.options.privacy.public.label "Жалпыға қолжетімді оқиға">
+<!ENTITY event.menu.options.privacy.public.accesskey "ж">
+<!ENTITY event.menu.options.privacy.confidential.label "Тек уақыт пен күнді көрсету">
 <!ENTITY event.menu.options.privacy.confidential.accesskey "с">
 <!ENTITY event.menu.options.privacy.private.label "Жеке оқиға">
 <!ENTITY event.menu.options.privacy.private.accesskey "е">
-<!ENTITY event.menu.options.show.time.label "Уақытын қалай көрсету">
+<!ENTITY event.menu.options.show.time.label "Уақытты көрсету күйі">
 <!ENTITY event.menu.options.show.time.accesskey "т">
 <!ENTITY event.menu.options.show.time.busy.label "Бос емес">
 <!ENTITY event.menu.options.show.time.busy.accesskey "Б">
@@ -132,10 +132,10 @@
 <!ENTITY event.menu.options.show.time.free.accesskey "о">
 <!ENTITY event.invite.attendees.label "Қатысушыларды шақыру…">
 <!ENTITY event.invite.attendees.accesskey "ш">
-<!ENTITY event.email.attendees.label "Барлық қатысушыларға хатты жазу…">
+<!ENTITY event.email.attendees.label "Барлық қатысушыға хат жазу…">
 <!ENTITY event.email.attendees.accesskey "а">
-<!ENTITY event.email.tentative.attendees.label "Шешімге келмеген қатысушыларға хатты жазу…">
-<!ENTITY event.email.tentative.attendees.accesskey "Ш">
+<!ENTITY event.email.tentative.attendees.label "Жауап бермеген қатысушыларға хат жазу…">
+<!ENTITY event.email.tentative.attendees.accesskey "Ж">
 <!ENTITY event.remove.attendees.label2 "Барлық қатысушыларды өшіру">
 <!ENTITY event.remove.attendees.accesskey "р">
 <!ENTITY event.remove.attendee.label "Қатысушыны өшіру">
@@ -150,11 +150,11 @@
 <!ENTITY event.toolbar.saveandclose.tooltip "Сақтау және жабу">
 <!ENTITY event.toolbar.delete.tooltip "Өшіру">
 <!ENTITY event.toolbar.attendees.tooltip "Қатысушыларды шақыру">
-<!ENTITY event.toolbar.attachments.tooltip "Салынымдарды қосу">
+<!ENTITY event.toolbar.attachments.tooltip "Тіркемелерді қосу">
 <!ENTITY event.toolbar.privacy.tooltip "Жекелігін өзгерту">
-<!ENTITY event.toolbar.priority.tooltip "Приоритетін өзгерту">
+<!ENTITY event.toolbar.priority.tooltip "Басымдығын өзгерту">
 <!ENTITY event.toolbar.status.tooltip "Қалып-күйін өзгерту">
-<!ENTITY event.toolbar.freebusy.tooltip "Бос/бос емес уақытын өзгерту">
+<!ENTITY event.toolbar.freebusy.tooltip "Бос не бос емес күйін өзгерту">
 <!-- Counter box
      LOCALIZATON NOTE(counter.button.*)
    - This is only visible in the UI if you have received a counterproposal before and are going to
@@ -162,47 +162,47 @@
    - populate the form fields in the dialog, there's no other immediate action on clicking like with
    - the imip bar. Rescheduling will happen after clicking on save&close as usual. This screenshot
    - illustrates how it might look like: https://bugzilla.mozilla.org/attachment.cgi?id=8810121 -->
-<!ENTITY counter.button.proposal.label "Ұсынысты іске асыру">
+<!ENTITY counter.button.proposal.label "Ұсынысты қолдану">
 <!ENTITY counter.button.proposal.accesskey "с">
-<!ENTITY counter.button.proposal.tooltip2 "Оқиға өрістері кері ұсыныстың мәндерімен толтырылатын болады, тек қосымша өзгерістермен немесе оларсыз сақтау барлық қатысушыларды ескертеді">
-<!ENTITY counter.button.original.label "Бастапқы деректерді іске асыру">
+<!ENTITY counter.button.proposal.tooltip2 "Оқиға өрістері қарсы ұсыныстағы мәндермен толтырылады. Қосымша өзгеріс енгізсеңіз де, енгізбесеңіз де, барлық қатысушыға оқиғаны сақтаған кезде ғана хабарланады.">
+<!ENTITY counter.button.original.label "Бастапқы деректерді қолдану">
 <!ENTITY counter.button.original.accesskey "т">
-<!ENTITY counter.button.original.tooltip2 "Өрістер бастапқы оқиғаның деректерімен толтырылады, кері ұсыныс жасалғанға дейінгі күймен">
+<!ENTITY counter.button.original.tooltip2 "Өрістер қарсы ұсыныс жасалғанға дейінгі бастапқы оқиға деректерімен толтырылады">
 <!-- Main page -->
 <!ENTITY event.title.textbox.label "Атауы:">
 <!ENTITY event.title.textbox.accesskey "т">
-<!ENTITY event.location.label "Адресі:">
-<!ENTITY event.location.accesskey "д">
+<!ENTITY event.location.label "Орналасуы:">
+<!ENTITY event.location.accesskey "л">
 <!ENTITY event.categories.label "Санат:">
 <!ENTITY event.categories.accesskey "С">
 <!ENTITY event.categories.textbox.label "Жаңа санатты қосу">
 <!ENTITY event.calendar.label "Күнтізбе:">
 <!ENTITY event.calendar.accesskey "К">
-<!ENTITY event.attendees.label "Қатысушылар">
+<!ENTITY event.attendees.label "Қатысушылар:">
 <!ENTITY event.attendees.accesskey "с">
-<!ENTITY event.from.label "Бастау:">
+<!ENTITY event.from.label "Басталуы:">
 <!ENTITY event.from.accesskey "Б">
-<!ENTITY task.from.label "Бастау:">
+<!ENTITY task.from.label "Басталуы:">
 <!ENTITY task.from.accesskey "Б">
-<!ENTITY event.to.label "Соңы:">
+<!ENTITY event.to.label "Аяқталуы:">
 <!ENTITY event.to.accesskey "ы">
-<!ENTITY task.to.label "Бітіру күні:">
-<!ENTITY task.to.accesskey "т">
+<!ENTITY task.to.label "Мерзімі:">
+<!ENTITY task.to.accesskey "м">
 <!ENTITY task.status.label "Қалып-күйі:">
 <!ENTITY task.status.accesskey "к">
-<!ENTITY event.repeat.label "Қайталау:">
+<!ENTITY event.repeat.label "Қайталануы:">
 <!ENTITY event.repeat.accesskey "а">
 <!ENTITY event.until.label "Дейін:">
 <!ENTITY event.until.accesskey "Д">
-<!ENTITY event.reminder.label "Еске салу:">
+<!ENTITY event.reminder.label "Еске салғыш:">
 <!ENTITY event.reminder.accesskey "с">
-<!ENTITY event.description.label "Анықтамасы:">
+<!ENTITY event.description.label "Сипаттамасы:">
 <!ENTITY event.description.accesskey "ы">
-<!ENTITY event.attachments.label "Салынымдар:">
+<!ENTITY event.attachments.label "Тіркемелер:">
 <!ENTITY event.attachments.accesskey "м">
-<!ENTITY event.attachments.menubutton.label "Салынымды қосу">
-<!ENTITY event.attachments.menubutton.accesskey "С">
-<!ENTITY event.attachments.url.label "Веб-парақ…">
+<!ENTITY event.attachments.menubutton.label "Тіркемені қосу">
+<!ENTITY event.attachments.menubutton.accesskey "р">
+<!ENTITY event.attachments.url.label "Веб-бет…">
 <!ENTITY event.attachments.url.accesskey "В">
 <!ENTITY event.attachments.popup.remove.label "Өшіру">
 <!ENTITY event.attachments.popup.remove.accesskey "ш">
@@ -210,14 +210,14 @@
 <!ENTITY event.attachments.popup.open.accesskey "А">
 <!ENTITY event.attachments.popup.removeAll.label "Барлығын өшіру">
 <!ENTITY event.attachments.popup.removeAll.accesskey "а">
-<!ENTITY event.attachments.popup.attachPage.label "Веб-парақты тіркеу…">
+<!ENTITY event.attachments.popup.attachPage.label "Веб-бетті тіркеу…">
 <!ENTITY event.attachments.popup.attachPage.accesskey "т">
 <!ENTITY event.url.label "Қатысты сілтеме:">
-<!ENTITY event.priority2.label "Приоритеті:">
-<!ENTITY event.reminder.none.label "Еске салу жоқ ">
+<!ENTITY event.priority2.label "Басымдығы:">
+<!ENTITY event.reminder.none.label "Еске салғыш жоқ">
 <!ENTITY event.reminder.0minutes.before.label "0 минут бұрын">
 <!ENTITY event.reminder.5minutes.before.label "5 минут бұрын">
-<!ENTITY event.reminder.15minutes.before.label "15 минут дейін">
+<!ENTITY event.reminder.15minutes.before.label "15 минут бұрын">
 <!ENTITY event.reminder.30minutes.before.label "30 минут бұрын">
 <!ENTITY event.reminder.1hour.before.label "1 сағат бұрын">
 <!ENTITY event.reminder.2hours.before.label "2 сағат бұрын">
@@ -226,31 +226,31 @@
 <!ENTITY event.reminder.2days.before.label "2 күн бұрын">
 <!ENTITY event.reminder.1week.before.label "1 апта бұрын">
 <!ENTITY event.reminder.custom.label "Таңдауыңызша…">
-<!ENTITY event.reminder.multiple.label "Бірнеше еске салулар…">
-<!ENTITY event.statusbarpanel.freebusy.label "Уақытты қалайша көрсету:">
+<!ENTITY event.reminder.multiple.label "Бірнеше еске салғыш…">
+<!ENTITY event.statusbarpanel.freebusy.label "Уақытты көрсету күйі:">
 <!ENTITY event.statusbarpanel.privacy.label "Жекелігі:">
 <!-- Recurrence dialog -->
 <!ENTITY recurrence.title.label "Қайталануын түзету">
 <!ENTITY event.repeat.does.not.repeat.label "Қайталанбайды">
-<!ENTITY event.repeat.daily.label "Күнде">
+<!ENTITY event.repeat.daily.label "Күн сайын">
 <!ENTITY event.repeat.weekly.label "Апта сайын">
-<!ENTITY event.repeat.every.weekday.label "Әр жұмыс күнде">
+<!ENTITY event.repeat.every.weekday.label "Әр жұмыс күні">
 <!ENTITY event.repeat.bi.weekly.label "2 апта сайын">
 <!ENTITY event.repeat.monthly.label "Ай сайын">
 <!ENTITY event.repeat.yearly.label "Жыл сайын">
 <!ENTITY event.repeat.custom.label "Таңдауыңызша…">
 <!ENTITY event.recurrence.pattern.label "Қайталану реті">
 <!ENTITY event.recurrence.occurs.label "Қайталау">
-<!ENTITY event.recurrence.day.label "күнде">
+<!ENTITY event.recurrence.day.label "күн сайын">
 <!ENTITY event.recurrence.week.label "апта сайын">
 <!ENTITY event.recurrence.month.label "ай сайын">
 <!ENTITY event.recurrence.year.label "жыл сайын">
 <!ENTITY event.recurrence.pattern.every.label "Әрбір">
 <!ENTITY repeat.units.days.both "Күн">
-<!ENTITY event.recurrence.pattern.every.weekday.label "Әр жұмыс күнде">
+<!ENTITY event.recurrence.pattern.every.weekday.label "Әр жұмыс күні">
 <!ENTITY event.recurrence.pattern.weekly.every.label "Әрбір">
 <!ENTITY repeat.units.weeks.both "Апта">
-<!ENTITY event.recurrence.on.label "Қашан:">
+<!ENTITY event.recurrence.on.label "Күндері:">
 <!ENTITY event.recurrence.pattern.monthly.every.label "Әрбір">
 <!ENTITY repeat.units.months.both "Ай">
 <!ENTITY event.recurrence.monthly.every.label "Әрбір">
@@ -260,8 +260,8 @@
 <!ENTITY event.recurrence.monthly.fourth.label "Төртінші">
 <!ENTITY event.recurrence.monthly.fifth.label "Бесінші">
 <!ENTITY event.recurrence.monthly.last.label "Соңғы">
-<!ENTITY event.recurrence.repeat.dayofmonth.label "Ай күні">
-<!ENTITY event.recurrence.repeat.recur.label "Күн(дер)де қайталау">
+<!ENTITY event.recurrence.repeat.dayofmonth.label "Айдың күні">
+<!ENTITY event.recurrence.repeat.recur.label "Қайталанатын күндер">
 <!ENTITY event.recurrence.every.label "Әрбір:">
 <!ENTITY repeat.units.years.both "Жыл">
 <!ENTITY event.recurrence.pattern.yearly.every.month.label "Әрбір">
@@ -280,12 +280,12 @@
 <!ENTITY event.recurrence.yearly.fifth.label "Бесінші">
 <!ENTITY event.recurrence.yearly.last.label "Соңғы">
 <!ENTITY event.recurrence.pattern.yearly.day.label "күн">
-<!ENTITY event.recurrence.of.label "барлығы">
-<!ENTITY event.recurrence.range.label "Қайталануы аумағы">
-<!ENTITY event.recurrence.forever.label "Аяқтау күні жоқ">
+<!ENTITY event.recurrence.of.label "">
+<!ENTITY event.recurrence.range.label "Қайталану аралығы">
+<!ENTITY event.recurrence.forever.label "Аяқталу күні жоқ">
 <!ENTITY event.recurrence.repeat.for.label "Жасау">
-<!ENTITY event.recurrence.appointments.label "Кездесу(лер)">
-<!ENTITY event.repeat.until.label "Келесіге дейін қайталау">
+<!ENTITY event.recurrence.appointments.label "Кездесу">
+<!ENTITY event.repeat.until.label "Қайталану шегі">
 <!-- Attendees dialog -->
 <!ENTITY invite.title.label "Қатысушыларды шақыру">
 <!ENTITY event.organizer.label "Ұйымдастырушы">
@@ -304,29 +304,29 @@
 <!ENTITY event.attendee.role.nonparticipant "Қатысушы емес">
 <!ENTITY event.attendee.usertype.individual "Жеке">
 <!ENTITY event.attendee.usertype.group "Топ">
-<!ENTITY event.attendee.usertype.resource "Ресурсы">
+<!ENTITY event.attendee.usertype.resource "Ресурс">
 <!ENTITY event.attendee.usertype.room "Бөлме">
 <!ENTITY event.attendee.usertype.unknown "Белгісіз">
 <!-- Timezone dialog -->
 <!ENTITY timezone.title.label "Уақыт белдеуін көрсетіңіз">
-<!ENTITY event.timezone.custom.label "Көбірек уақыт белдеулері…">
+<!ENTITY event.timezone.custom.label "Басқа уақыт белдеулері…">
 <!-- Read-Only dialog -->
 <!ENTITY read.only.general.label "Жалпы">
 <!ENTITY read.only.title.label "Тақырыбы:">
 <!ENTITY read.only.calendar.label "Күнтізбе:">
-<!ENTITY read.only.event.start.label "Бастапқы күн:">
-<!ENTITY read.only.task.start.label "Бастапқы күн:">
+<!ENTITY read.only.event.start.label "Басталу күні:">
+<!ENTITY read.only.task.start.label "Басталу күні:">
 <!ENTITY read.only.event.end.label "Аяқталу күні:">
-<!ENTITY read.only.task.due.label "Бітіру күні:">
-<!ENTITY read.only.repeat.label "Қайталау:">
+<!ENTITY read.only.task.due.label "Мерзімі:">
+<!ENTITY read.only.repeat.label "Қайталануы:">
 <!ENTITY read.only.location.label "Орналасуы:">
 <!ENTITY read.only.category.label "Санаты:">
 <!-- Read-Only dialog -->
 <!ENTITY read.only.organizer.label "Ұйымдастырушы:">
-<!ENTITY read.only.reminder.label "Еске салу:">
-<!ENTITY read.only.attachments.label "Салынымдар:">
+<!ENTITY read.only.reminder.label "Еске салғыш:">
+<!ENTITY read.only.attachments.label "Тіркемелер:">
 <!ENTITY read.only.attendees.label "Қатысушылар">
-<!ENTITY read.only.description.label "Анықтамасы">
+<!ENTITY read.only.description.label "Сипаттамасы">
 <!ENTITY read.only.link.label "Қатысты сілтеме">
 <!-- Summary dialog -->
 <!ENTITY summary.dialog.saveclose.label "Сақтау және жабу">
@@ -335,8 +335,8 @@
 <!ENTITY summary.dialog.accept.tooltiptext "Шақыруды қабылдау">
 <!ENTITY summary.dialog.tentative.label "Мүмкін деп">
 <!ENTITY summary.dialog.tentative.tooltiptext "Шақыруды мүмкін деп қабылдау">
-<!ENTITY summary.dialog.decline.label "Тайдыру">
-<!ENTITY summary.dialog.decline.tooltiptext "Шақыруды тайдыру">
+<!ENTITY summary.dialog.decline.label "Бас тарту">
+<!ENTITY summary.dialog.decline.tooltiptext "Шақырудан бас тарту">
 <!ENTITY summary.dialog.dontsend.label "Жауапты жібермеу">
 <!ENTITY summary.dialog.dontsend.tooltiptext "Ұйымдастырушыға жауапты жібермей, қатысу күйін өзгерту және терезені жабу">
 <!ENTITY summary.dialog.send.label "Жауапты қазір жіберу">

@@ -3,15 +3,15 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 select-all-calendars = Барлығын таңдау
-select-none-calendars = Ешнәрсе таңдамау
+select-none-calendars = Ештеңе таңдамау
 calendar-creation-dialog-title = Күнтізбені қосу
-calendar-creation-initial-description = Сіздің күнтізбеңіз компьютеріңізде сақтала алады, немесе оған қашықтан қатынау немесе онымен достар және жұмыстастармен бөлісу үшін серверде сақтала алады.
+calendar-creation-initial-description = Күнтізбені компьютерде немесе серверде сақтауға болады. Сервердегі күнтізбеге қашықтан қол жеткізуге және оны достарыңызбен не әріптестеріңізбен бөлісуге болады.
 calendar-creation-initial-computer =
     .label = Менің компьютерімде
 calendar-creation-initial-network =
     .label = Желіде
 calendar-creation-username =
-    .value = Пайдаланушы:
+    .value = Пайдаланушы аты:
 calendar-creation-panel-local-settings =
     .buttonlabelaccept = Күнтізбені жасау
     .buttonlabelextra2 = Артқа
@@ -37,16 +37,16 @@ calendar-creation-type =
 calendar-creation-location =
     .value = Орналасуы:
 calendar-creation-location-placeholder =
-    .default-placeholder = Күнтізбе серверінің URL немесе хост аты
-    .placeholder = Күнтізбе серверінің URL немесе хост аты
+    .default-placeholder = Күнтізбе серверінің URL адресі немесе хост аты
+    .placeholder = Күнтізбе серверінің URL адресі немесе хост аты
 calendar-creation-network-nocredentials =
-    .label = Бұл орналасу тіркелу мәлеметтерін сұрамайды
-calendar-creation-network-loading = Күнтізбелеріңіз өңделгенше күте тұрыңыз.
-calendar-creation-network-notfound = Бұл орналасудан күнтізбелер табылмады. Баптауларды тексеріңіз.
-calendar-creation-network-authfail = Сіз енгізген тіркелу мәліметтері қабылданбады. Баптауларды тексеріңіз.
-calendar-creation-network-certerror = Сертификат мәселесіне байланысты бұл жерде күнтізбелер табылмады.
+    .label = Бұл адреске кіру үшін тіркелгі деректері қажет емес
+calendar-creation-network-loading = Күнтізбелер ізделіп жатыр. Күте тұрыңыз.
+calendar-creation-network-notfound = Бұл адрес бойынша күнтізбелер табылмады. Баптауларды тексеріңіз.
+calendar-creation-network-authfail = Енгізілген тіркелгі деректері қабылданбады. Баптауларды тексеріңіз.
+calendar-creation-network-certerror = Сертификат мәселесіне байланысты бұл адрес бойынша күнтізбелер табылмады.
 calendar-creation-network-subscribe-single = Жазылғыңыз келетін күнтізбелерді таңдаңыз.
-calendar-creation-network-subscribe-multiple = Бұл орналасу үшін бірнеше түрлі күнтізбелер қолжетімді. Күнтізбе түрін таңдап, жазылғыңыз келетін күнтізбелерді белгілеңіз.
+calendar-creation-network-subscribe-multiple = Бұл адрес бойынша күнтізбенің бірнеше түрі қолжетімді. Алдымен күнтізбе түрін таңдаңыз, содан кейін жазылғыңыз келетін күнтізбелерді белгілеңіз.
 # Variables:
 # $location (String) - The calendar server location.
 calendar-creation-mapi-login-text = { $location } үшін пароліңізді енгізіңіз:

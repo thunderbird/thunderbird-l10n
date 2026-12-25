@@ -11,26 +11,26 @@ edit-event-dialog = Оқиғаны түзету
 new-task-dialog = Жаңа тапсырма
 edit-task-dialog = Тапсырманы түзету
 # Remove attachments prompt.
-prompt-remove-attachments-title = Салынымдарды өшіру
+prompt-remove-attachments-title = Тіркемелерді өшіру
 # LOCALIZATION NOTE (prompt-remove-attachments-text):
 #  $count will be replaced with number of attachments
 prompt-remove-attachments-text =
     { $count ->
-        [one] { $count } салынымды өшіруді шынымен қалайсыз ба?
-       *[other] { $count } салынымды өшіруді шынымен қалайсыз ба?
+        [one] { $count } тіркемені өшіру керек пе?
+       *[other] { $count } тіркемені өшіру керек пе?
     }
 # Do you want to save changes?
 ask-save-title-event = Оқиғаны сақтау
 ask-save-title-task = Тапсырманы сақтау
-ask-save-message-event = Оқиға сақталмаған. Оқиғаны сақтауды қалайсыз ба?
-ask-save-message-task = Тапсырма сақталмаған. Тапсырманы сақтауды қалайсыз ба?
+ask-save-message-event = Оқиға сақталмады. Оны сақтау керек пе?
+ask-save-message-task = Тапсырма сақталмады. Оны сақтау керек пе?
 # All day checkbox label, used both for events and tasks
 calendar-item-all-day =
     .label = Күн бойы
     .accesskey = к
 # Event Dialog Warnings
-warning-end-before-start = Сіз енгізген аяқталу уақыты басталу уақытынан бұрын болады
-warning-until-date-before-start = Дейін уақыты басталу уақытынан бұрын болады
+warning-end-before-start = Енгізілген аяқталу күні басталу күнінен ерте
+warning-until-date-before-start = Қайталанудың аяқталу күні басталу күнінен ерте
 # The name of the calendar provided with the application by default
 home-calendar-name = Менің күнтізбем
 # The name given to a calendar if an opened calendar has an empty filename
@@ -41,8 +41,8 @@ status-tentative = Мүмкін деп
 status-confirmed = Расталған
 event-status-cancelled = Тоқтатылды
 todo-status-cancelled = Тоқтатылды
-status-needs-action = Әрекет қажет етіледі
-status-in-process = Іс етілуде
+status-needs-action = Әрекет қажет
+status-in-process = Орындалуда
 status-completed = Аяқталған
 # Task priority, these should match the calendar-priority-* levels
 high-priority = Жоғары
@@ -54,48 +54,48 @@ status-priority-img-normal-priority =
     .alt = Қалыпты
 status-priority-img-low-priority =
     .alt = Төмен
-import-prompt = Бұл нәрселерді қай күнтізбеге импорттауды қалайсыз?
-export-prompt = Қай күнтізбеден экспорттауды қалайсыз?
-paste-prompt = Бұны ағымдағы уақытта жазуға болатын қай күнтізбеге кірістіруді қалайсыз?
-publish-prompt = Қай күнтізбені жариялауды қалайсыз?
+import-prompt = Бұл элементтерді қай күнтізбеге импорттағыңыз келеді?
+export-prompt = Қай күнтізбеден экспорттағыңыз келеді?
+paste-prompt = Өзгертуге болатын күнтізбелердің қайсысына кірістіргіңіз келеді?
+publish-prompt = Қай күнтізбені жариялағыңыз келеді?
 # LOCALIZATION NOTE (paste-event-also): The users pasting operation includes among
 # others also a meeting invitation - this is used as a affix in
 # paste-notify-about
-paste-event-also = Кірістірілетін мәтінде кездесу бар
+paste-event-also = Кірістірілетін элементтер арасында кездесу бар
 # LOCALIZATION NOTE (paste-events-also): The users pasting operation includes among
 # others also several meeting invitations  - this is used as a affix in
 # paste-notify-about
-paste-events-also = Кірістірілетін мәтінде кездесулер бар
+paste-events-also = Кірістірілетін элементтер арасында кездесулер бар
 # LOCALIZATION NOTE (paste-task-also): The users pasting operation includes among
 # others also an assigned task - this is used as a affix in paste-notify-about
-paste-task-also = Кірістірілетін мәтінде тағайындаған тапсырма бар
+paste-task-also = Кірістірілетін элементтер арасында тағайындалған тапсырма бар
 # LOCALIZATION NOTE (paste-tasks-also): The users pasting operation include among
 # others also several assigned tasks - this is used as a affix in
 # paste-notify-about
-paste-tasks-also = Кірістірілетін мәтінде тағайындаған тапсырмалар бар
+paste-tasks-also = Кірістірілетін элементтер арасында тағайындалған тапсырмалар бар
 # LOCALIZATION NOTE (paste-items-also): The users pasting operation includes among
 # others also assigned task(s) and meeting invitation(s) - this is used as a affix
 # in paste-notify-about
-paste-items-also = Кірістірілетін мәтінде кездесулер және тағайындаған тапсырмалар бар
+paste-items-also = Кірістірілетін элементтер арасында кездесулер мен тағайындалған тапсырмалар бар
 # LOCALIZATION NOTE (paste-event-only): The users is pasting a meeting -
 # this is used as a affix in paste-notify-about
-paste-event-only = Сіз кездесуді кірістіріп отырсыз
+paste-event-only = Кездесу кірістірілгелі жатыр
 # LOCALIZATION NOTE (paste-events-only): The users is pasting several meetings -
 # this is used as a affix in paste-notify-about
-paste-events-only = Сіз кездесулерді кірістіріп отырсыз
+paste-events-only = Кездесулер кірістірілгелі жатыр
 # LOCALIZATION NOTE (paste-event-only): The users is pasting an assigned task -
 # this is used as a affix in paste-notify-about
-paste-task-only = Сіз тағайындаған тапсырманы кірістіріп отырсыз
+paste-task-only = Тағайындалған тапсырма кірістірілгелі жатыр
 # LOCALIZATION NOTE (paste-events-only): The users is pasting several assigned
 # tasks - this is used as a affix in paste-notify-about
-paste-tasks-only = Сіз тағайындаған тапсырмаларды кірістіріп отырсыз
+paste-tasks-only = Тағайындалған тапсырмалар кірістірілгелі жатыр
 # LOCALIZATION NOTE (paste-events-only): The users is pasting assigned task(s) and
 # meeting(s) - this is used as a affix in paste-notify-about
-paste-items-only = Сіз кездесулерді және тағайындаған тапсырмаларды кірістіріп отырсыз
+paste-items-only = Кездесулер мен тағайындалған тапсырмалар кірістірілгелі жатыр
 # LOCALIZATION NOTE (paste-notify-about): Text displayed if pasting an invitation
 # or assigned task
 # $pasteItem - pasteEvent* or pasteTask*
-paste-notify-about = { $pasteItem } - қатысушы жақтардың барлығына жаңартуды жіберуді қалайсыз ба?
+paste-notify-about = { $pasteItem }. Өзгерістер туралы барлық қатысушыға хабарлау керек пе?
 # LOCALIZATION NOTE (paste-and-notify-label): button label used in calendar prompt
 # of the pasted item has attendees
 paste-and-notify-label = Кірістіру және қазір жіберу
@@ -105,36 +105,36 @@ paste-dont-notify-label = Жібермей-ақ кірістіру
 # LOCALIZATION NOTE (import-items-failed):
 #    $count will be replaced with number of failed items
 #    $error will be replaced with last error code / error string
-import-items-failed = { $count } нәрсе импорты сәтсіз аяқталды. Соңғы қате: { $error }
+import-items-failed = { $count } элементті импорттау сәтсіз аяқталды. Соңғы қате: { $error }
 # LOCALIZATION NOTE (no-items-in-calendar-file2):
 #    $filePath will be replaced with file path
-no-items-in-calendar-file2 = { $filePath } ішінен импорттау мүмкін емес. Бұл файлдың ішінде импорттауға келетін нәрселер жоқ.
+no-items-in-calendar-file2 = «{ $filePath }» файлынан импорттау мүмкін емес. Файлда импорттауға болатын элементтер жоқ.
 # spaces needed at the end of the following lines
 event-description = Сипаттамасы:
 unable-to-read = Файлдан оқу мүмкін емес:
 # $filePath
-unable-to-write = Файлы жазуға келмейді: { $filePath }
+unable-to-write = «{ $filePath }» файлына жазу мүмкін емес
 default-file-name = MozillaCalEvents
 html-title = Mozilla күнтізбесі
 # LOCALIZATION NOTE (timezone-error):
 # used for an error message like 'An unknown and undefined timezone was found while reading c:\Mycalendarfile.ics'
 #    $filePath will be replaced with the path to a file
-timezone-error = { $filePath } оқу кезінде белгісіз және анықталмаған уақыт белдеуі табылды.
+timezone-error = «{ $filePath }» файлын оқу кезінде белгісіз әрі анықталмаған уақыт белдеуі табылды.
 # LOCALIZATION NOTE (duplicate-error):
 #    $count will be replaced with number of duplicate items
 #    $filePath will be replaced with a file path pointing to a calendar
 duplicate-error =
     { $count ->
-        [one] { $count } нәрсені елемейміз, өйткені олар мақсат күнтізбеде де, { $filePath } ішінде де бар.
-       *[other] { $count } нәрсені елемейміз, өйткені олар мақсат күнтізбеде де, { $filePath } ішінде де бар.
+        [one] { $count } элемент өткізілді, себебі ол импортталатын күнтізбеде де, «{ $filePath }» файлында да бар.
+       *[other] { $count } элемент өткізілді, себебі олар импортталатын күнтізбеде де, «{ $filePath }» файлында да бар.
     }
 # $location unknown calendar location
 unable-to-create-provider = { $location } адресі бойынша орналасқан күнтізбені қолдануға дайындау кезінде қате орын алды. Ол күнтізбе қолжетімсіз болады.
 # Sample: Unknown timezone "USPacific" in "Dentist Appt".  Using the 'floating' local timezone instead: 2008/02/28 14:00:00
 # $timezone timezone name, $title item title, $datetime date-time
-unknown-timezone-in-item = "{ $title }" ішіндегі "{ $timezone }" уақыт белдеуі белгісіз. Орнына 'қалқымалы' жергілікті уақыт белдеуі қолданылады: { $datetime }
-timezone-errors-alert-title = Уақыт белдеу қателері
-timezone-errors-see-console = Қателер консолін қараңыз: Белгісіз уақыт белдеулері 'қалқымалы' жергілікті уақыт белдеуі ретінде алынады.
+unknown-timezone-in-item = «{ $title }» элементіндегі «{ $timezone }» уақыт белдеуі белгісіз. Оның орнына «қалқымалы» жергілікті уақыт белдеуі қолданылады: { $datetime }
+timezone-errors-alert-title = Уақыт белдеулеріне қатысты қателер
+timezone-errors-see-console = Қателер консолін қараңыз. Белгісіз уақыт белдеулері «қалқымалы» жергілікті уақыт белдеуі ретінде қолданылады.
 # The following strings are for the prompt to delete/unsubscribe from the calendar
 remove-calendar-title = Күнтізбені өшіру
 remove-calendar-button-delete = Күнтізбені өшіру
@@ -142,33 +142,33 @@ remove-calendar-button-unsubscribe = Жазылудан бас тарту
 # LOCALIZATION NOTE (remove-calendar-message-delete-or-unsubscribe): Shown for
 # calendar where both deleting and unsubscribing is possible.
 # $name:  The name of a calendar
-remove-calendar-message-delete-or-unsubscribe = "{ $name }" күнтізбесін өшіруді қалайсыз ба? Оған жазылудан бас тарту күнтізбені тізімнен өшіреді, ал, оны жою оның деректерін толығымен кетіреді.
+remove-calendar-message-delete-or-unsubscribe = «{ $name }» күнтізбесін өшіру керек пе? Жазылудан бас тартсаңыз, күнтізбе тізімнен өшіріледі. Күнтізбені өшірсеңіз, оның деректері де біржола өшіріледі.
 # LOCALIZATION NOTE (remove-calendar-message-delete): Shown for calendar where
 # deleting is the only option.
 # $name:  The name of a calendar
-remove-calendar-message-delete = "{ $name }" күнтізбесін толығымен жоюды қалайсыз ба?
+remove-calendar-message-delete = «{ $name }» күнтізбесін біржола өшіру керек пе?
 # LOCALIZATION NOTE (remove-calendar-message-unsubscribe): Shown for calendar
 # where unsubscribing is the only option.
 # $name:  The name of a calendar
-remove-calendar-message-unsubscribe = "{ $name }" күнтізбесіне жазылудан бас тартуды қалайсыз ба?
+remove-calendar-message-unsubscribe = «{ $name }» күнтізбесіне жазылудан бас тарту керек пе?
 # $title title
 week-title = { $title }-апта
 # $title title
 week-title-label =
     .aria-label = { $title }-апта
 calendar-none =
-    .label = Ешнәрсе
+    .label = Ештеңе
 # Variables:
 #   $fileName (String) - The backup file name, e.g. 'local-2020-05-11T21-30-17.sqlite'.
-too-new-dbschema-error-text = Күнтізбеңіздің деректері бұл { -brand-short-name } нұсқасымен үйлесімді емес. Профиліңіздегі күнтізбе деректері жаңалау { -brand-short-name } нұсқасымен жаңартылған. "{ $fileName }" деп аталатын деректер файлының қор көшірмесі жасалды. Жаңадан жасалған деректер файлымен жалғастырамыз.
-imip-bar-unsupported-text = Бұл хабарламада { -brand-short-name } бұл нұсқасы өңдей алмайтын оқиға бар.
+too-new-dbschema-error-text = Күнтізбе деректері { -brand-short-name } қолданбасының осы нұсқасымен үйлесімді емес. Профильдегі күнтізбе деректерін { -brand-short-name } қолданбасының жаңарақ нұсқасы жаңартқан. Деректер файлының «{ $fileName }» атты қор көшірмесі жасалды. Жұмыс жаңа деректер файлымен жалғасады.
+imip-bar-unsupported-text = Бұл хабарламада { -brand-short-name } қолданбасының осы нұсқасы өңдей алмайтын оқиға бар.
 # Error strings
 # @name UID_NOT_FOUND
 # @loc none
 # LOCALIZATION NOTE (too-new-schema-error-text):
 #    $hostApplication will be replaced with the name of the host application, e.g. 'Thunderbird'
 #    $fileName will be replaced with the name of the new copy of the file, e.g. 'local-2020-05-11T21-30-17.sqlite'
-too-new-schema-error-text = Күнтізбеңіздің деректері бұл { $hostApplication } нұсқасымен үйлесімді емес. Профиліңіздегі күнтізбе деректері жаңалау { $hostApplication } нұсқасымен жаңартылған. "{ $fileName }" деп аталатын деректер файлының қор көшірмесі жасалды. Жаңадан жасалған деректер файлымен жалғастырамыз.
+too-new-schema-error-text = Күнтізбе деректері { $hostApplication } қолданбасының осы нұсқасымен үйлесімді емес. Профильдегі күнтізбе деректерін { $hostApplication } қолданбасының жаңарақ нұсқасы жаңартқан. Деректер файлының «{ $fileName }» атты қор көшірмесі жасалды. Жұмыс жаңа деректер файлымен жалғасады.
 # List of events or todos (unifinder)
 event-untitled = Атаусыз
 # Tooltips of events or todos
@@ -179,29 +179,29 @@ tooltip-location = Орналасуы:
 #  Date: Thu 9 Oct 2000 -- Fri 10 Oct 2000
 tooltip-date = Күні:
 # event calendar name
-tooltip-cal-name = Күнтізбе аты:
+tooltip-cal-name = Күнтізбе атауы:
 # event status: tentative, confirmed, cancelled
-tooltip-status = Күйі:
+tooltip-status = Қалып-күйі:
 # event organizer
 tooltip-organizer = Ұйымдастырушы:
 # task/todo fields
 # start date time, due date time, task priority number, completed date time
 tooltip-start = Басталуы:
-tooltip-due = Бітуі:
-tooltip-priority = Приоритеті:
-tooltip-percent = % дайын:
-tooltip-completed = Біткен кезі:
+tooltip-due = Мерзімі:
+tooltip-priority = Басымдығы:
+tooltip-percent = Орындалу пайызы:
+tooltip-completed = Аяқталған уақыты:
 # File commands and dialogs
 calendar-new = Жаңа
 calendar-open = Ашу
 filepicker-title-import = Импорттау
-filepicker-title-export = Экспорт
+filepicker-title-export = Экспорттау
 # Filters for export/import/open file picker.  $wildmat will be replaced with
 # wildmat used to filter files by extension, such as (*.html; *.htm).
 filter-ics = iCalendar ({ $wildmat })
 # Filters for export/import/open file picker.  $wildmat will be replaced with
 # wildmat used to filter files by extension, such as (*.html; *.htm).
-filter-html = Веб-парақ ({ $wildmat })
+filter-html = Веб-бет ({ $wildmat })
 # Remote calendar errors
 generic-error-title = Қате орын алды
 # $statusCode $statusCodeInfo status code info
@@ -215,25 +215,25 @@ other-put-error =
 # LOCALIZATION NOTE (read-only-mode):
 # used for an message like 'There has been an error reading data for calendar: Home. It has been...'
 #    $name will be replaced with the name of a calendar
-read-only-mode = Күнтізбе үшін деректерді оқу кезінде қате орын алды: { $name }. Ол тек оқу үшін режиміне ауыстырылды, өйткені бұл күнтізбеге өзгерістер енгізілсе, ол деректердің жоғалуына әкеп соғуы мүмкін. Сіз бұл баптауды кейін де, 'Күнтізбені түзету' арқылы өзгерте аласыз.
+read-only-mode = «{ $name }» күнтізбесінің деректерін оқу кезінде қате орын алды. Күнтізбедегі өзгерістер деректердің жоғалуына әкелуі мүмкін болғандықтан, ол тек оқу режиміне ауыстырылды. Бұл баптауды «Күнтізбені түзету» арқылы өзгертуге болады.
 # LOCALIZATION NOTE (disabled-mode):
 # used for an message like 'There has been an error reading data for calendar: Home. It has been...'
 #    $name will be replaced with the name of a calendar
-disabled-mode = Күнтізбе үшін деректерді оқу кезінде қате орын алды: { $name }. Оны қолдану қауіпсіз болғанға дейін, күнтізбе сөндірілген.
+disabled-mode = «{ $name }» күнтізбесінің деректерін оқу кезінде қате орын алды. Күнтізбені қауіпсіз қолдануға болғанша, ол сөндіріліп тұрады.
 # LOCALIZATION NOTE (minor-error):
 # used for an message like 'There has been an error reading data for calendar: Home. However this...'
 #    $name will be replaced with the name of a calendar
-minor-error = Күнтізбе үшін деректерді оқу кезінде қате орын алды: { $name }. Алайда, бұл қате қатаң емес деп саналады, бағдарлама өз жұмысын жалғастырып көреді.
+minor-error = «{ $name }» күнтізбесінің деректерін оқу кезінде қате орын алды. Бағдарлама қатені елеусіз деп санап, жұмысын жалғастырып көреді.
 # LOCALIZATION NOTE (still-read-only-error):
 # used for an message like 'There has been an error reading data for calendar: Home.'
 #    $name will be replaced with the name of a calendar
-still-read-only-error = Күнтізбе үшін деректерді оқу кезінде қате орын алды: { $name }.
-utf8-decode-error = iCalendar (ics) күнтізбе файлын UTF-8 ретінде декодтау кезінде қате орын алды. Файл, соның ішінде таңбалар және акценттелген әріптер, UTF-8 таңбалар кодталуы көмегімен кодталғанды тексеріңіз.
-ics-malformed-error = iCalendar (ics) файлы талдау сәтсіз аяқталды. Файл iCalendar (ics) файлдық синтаксисіне сай келетінін тексеріңіз.
-item-modified-on-server-title = Нәрсе серверде өзгерді
-item-modified-on-server = Нәрсе жақында серверде өзгерген.
-modify-will-lose-data = Сіздің өзгерістеріңізді жіберу нәтижесінде серверде жасалған өзгерістер үстінен жазылады.
-delete-will-lose-data = Бұл нәрсені өшіру нәтижесінде серверде жасалған өзгерістердің жоғалуына әкеп соғады.
+still-read-only-error = «{ $name }» күнтізбесінің деректерін оқу кезінде қате орын алды.
+utf8-decode-error = iCalendar (ics) файлын UTF-8 кодтауымен оқу кезінде қате орын алды. Файлдың, оның ішіндегі таңбалар мен диакритикалық белгілері бар әріптерді қоса алғанда, UTF-8 кодтауымен сақталғанын тексеріңіз.
+ics-malformed-error = iCalendar (ics) файлын талдау сәтсіз аяқталды. Файлдың iCalendar (ics) синтаксисіне сай екенін тексеріңіз.
+item-modified-on-server-title = Элемент серверде өзгертілді
+item-modified-on-server = Бұл элемент серверде жақында өзгертілді.
+modify-will-lose-data = Өзгерістеріңізді жіберсеңіз, олар серверде жасалған өзгерістердің үстінен жазылады.
+delete-will-lose-data = Бұл элементті өшірсеңіз, серверде жасалған өзгерістер жоғалады.
 calendar-conflicts-dialog =
     .buttonlabelcancel = Өзгерістерімді елемей, қайта жүктеу
 proceed-modify =
@@ -243,9 +243,9 @@ proceed-delete =
 # $name calendar name
 dav-not-dav = { $name } бойынша орналасқан ресурс DAV жинағы емес немесе қолжетімсіз болып тұр
 # $name calendar name
-dav-dav-not-cal-dav = { $name } бойынша орналасқан ресурс DAV жинағы болып тұр, бірақ, CalDAV күнтізбесі емес
-item-put-error = Нәрсені серверде сақтау кезінде қате орын алды.
-item-delete-error = Нәрсені серверден өшіру кезінде қате орын алды.
+dav-dav-not-cal-dav = «{ $name }» адресіндегі ресурс DAV жинағы болып табылады, бірақ ол CalDAV күнтізбесі емес
+item-put-error = Элементті серверде сақтау кезінде қате орын алды.
+item-delete-error = Элементті серверден өшіру кезінде қате орын алды.
 cal-dav-request-error = Шақыруды жіберу кезінде қате кетті.
 cal-dav-response-error = Жауапты жіберу кезінде қате кетті.
 # $statusCode status code
@@ -254,15 +254,15 @@ cal-dav-request-status-code-string-generic = Сұранымды өңдеу мү�
 cal-dav-request-status-code-string-400 = Сұранымның синтаксисі қате, оны талдау мүмкін емес.
 cal-dav-request-status-code-string-403 = Сұранымды орындау үшін пайдаланушының керек рұқсаттары жоқ.
 cal-dav-request-status-code-string-404 = Ресурс табылмады.
-cal-dav-request-status-code-string-409 = Ресурстар ерегісі.
-cal-dav-request-status-code-string-412 = Алдын-ала керек шарт сәтсіз.
+cal-dav-request-status-code-string-409 = Ресурстар қайшылығы.
+cal-dav-request-status-code-string-412 = Алдын ала шарт орындалмады.
 cal-dav-request-status-code-string-500 = Сервердің ішкі қатесі.
-cal-dav-request-status-code-string-502 = Жарамсыз шлюз (прокси баптаулары?).
-cal-dav-request-status-code-string-503 = Сервердің ішкі қатесі (сервердің уақытша істен шығуы?).
+cal-dav-request-status-code-string-502 = Жарамсыз шлюз (прокси баптауларында мәселе бар ма?).
+cal-dav-request-status-code-string-503 = Сервердің ішкі қатесі (сервер уақытша істен шыққан ба?).
 # $name name of calendar
-cal-dav-redirect-title = { $name } күнтізбесінің орналасуын жаңарту керек пе?
+cal-dav-redirect-title = «{ $name }» күнтізбесінің адресін жаңарту керек пе?
 # $name name of calendar
-cal-dav-redirect-text = { $name } үшін сұраным жаңа орналасуға қайта бағдарланған болып тұр. Орналасуды келесі мәнге ауыстыруды қалайсыз ба?
+cal-dav-redirect-text = «{ $name }» күнтізбесіне жіберілген сұранымдар жаңа адреске қайта бағытталып жатыр. Күнтізбенің адресін төмендегі мәнге ауыстыру керек пе?
 cal-dav-redirect-disable-calendar = Күнтізбені сөндіру
 # LOCALIZATION NOTE (likely-timezone):
 #   Translators, please put the most likely timezone(s) where the people using
@@ -311,26 +311,22 @@ likely-timezone = Asia/Almaty, Asia/Oral
 #   can also trigger this warning.
 # $timezone OS timezone id
 # $zoneInfoTimezoneId ZoneInfo timezone id
-warning-os-tz-no-match =
-    Ескерту: Операциялық жүйенің уақыт белдеуі "{ $timezone }"
-    енді "{ $zoneInfoTimezoneId }" ZoneInfo ішкі уақыт белдеуіне сәйкес келмейді.
+warning-os-tz-no-match = Ескерту. Операциялық жүйедегі «{ $timezone }» уақыт белдеуі енді ZoneInfo деректеріндегі «{ $zoneInfoTimezoneId }» ішкі уақыт белдеуіне сәйкес келмейді.
 # "Skipping Operating System timezone 'Pacific/New_Country'."
 # Testing note: not easily testable.  May occur someday if (non-windows)
 # OS uses different version of ZoneInfo database which has a timezone name
 # that is not included in our current ZoneInfo database (or if the mapping
 # mapping from windows to ZoneInfo timezone ids does).
 # $timezone OS timezone id
-skipping-os-timezone = Операциялық жүйенің "{ $timezone }" уақыт белдеуін аттап кету.
+skipping-os-timezone = Операциялық жүйедегі «{ $timezone }» уақыт белдеуі өткізілді.
 # "Skipping locale timezone 'America/New_Yawk'."
 # Testing note: Skipping occurs if a likely-timezone id is unknown or misspelled.
 # $timezone likely timezone id
-skipping-locale-timezone = "{ $timezone }" локальді уақыт белдеуін аттап кету.
+skipping-locale-timezone = Локальдің «{ $timezone }» уақыт белдеуі өткізілді.
 # Testing note: "No match" timezones include Bucharest on W2k.
 # Brazil timezones may be "No match" (change every year, so often out of date,
 # and changes are often more than a week different).
-warning-using-floating-tz-no-match =
-    Ескерту: "қалқымалы" уақыт белдеуін қолдану.
-    Операциялық жүйенің уақыт белдеуі деректеріне ешбір ZoneInfo уақыт белдеуі деректері сәйкес келмеді.
+warning-using-floating-tz-no-match = Ескерту. «Қалқымалы» уақыт белдеуі қолданылуда. ZoneInfo деректерінен операциялық жүйенің уақыт белдеуіне сәйкес келетін деректер табылмады.
 # "Warning:  Using guessed timezone
 #    America/New York (UTC-0500/-0400).
 #    [rfc2445 summer daylight saving shift rules for timezone]
@@ -338,36 +334,22 @@ warning-using-floating-tz-no-match =
 #  This ZoneInfo timezone was chosen based on ... "
 # $timezone $offset $detail1 $detail2
 warning-using-guessedtz =
-    Ескерту:  Есептелген уақыт белдеуін қолдану
-    { $timezone } (UTC{ $offset }).
+    Ескерту. Болжам бойынша таңдалған
+    { $timezone } (UTC{ $offset }) уақыт белдеуі қолданылуда.
     { $detail1 }
     { $detail2 }
 # Testing note: "Almost match" timezones include Cairo on W2k.
-tz-almost-matches-os-differ-at-mostaweek =
-    Бұл ZoneInfo уақыт белдеуі операциялық жүйенің уақыт белдеуіне көбінесе
-    сәйкес келеді. Бұл ереже үшін, жазғы уақыт және қалыпты уақыт арасында
-    келесі ауысу және операциялық жүйенің уақыт белдеуі ішіндегі ауысудың
-    арасында бір апта айырмашылығы бар. Деректер ішінде сәйкес еместіктер
-    болуы мүмкін, мыс. әр түрлі бастау күні, немесе әр түрлі ереже, немесе
-    грегориандық емес күнтізбе ережесін дөңгелектеу ішінде.
+tz-almost-matches-os-differ-at-mostaweek = Бұл ZoneInfo уақыт белдеуі операциялық жүйенің уақыт белдеуіне шамамен сәйкес келеді. Осы ереже бойынша жазғы және стандартты уақытқа келесі ауысу күндері операциялық жүйедегі күндерден ең көбі бір аптаға өзгеше. Басталу күні, ереже немесе григориан күнтізбесіне негізделмеген ережені жуықтап есептеу салдарынан деректерде айырмашылық болуы мүмкін.
 tz-seems-to-matchos = Бұл ZoneInfo уақыт белдеуі операциялық жүйенің уақыт белдеуіне биыл сәйкес келетін сияқты.
 # LOCALIZATION NOTE (tz-fromos):
 # used for a display of a chosen timezone
 #    $timezone will be replaced with the name of a timezone
-tz-fromos =
-    Бұл ZoneInfo уақыт белдеуі операциялық жүйенің уақыт белдеуі анықтағышына
-    негізделіп алынды: "{ $timezone }".
+tz-fromos = Бұл ZoneInfo уақыт белдеуі операциялық жүйедегі «{ $timezone }» уақыт белдеуінің идентификаторы бойынша таңдалды.
 # Localization note (tz-from-locale): Substitute name of your locale language.
-tz-from-locale =
-    Бұл ZoneInfo уақыт белдеуі операциялық жүйенің уақыт белдеуін және
-    US English қолданатын интернет пайдаланушылары уақыт белдеулерін
-    сәйкестеу негізінде алынды.
-tz-from-known-timezones =
-    Бұл ZoneInfo уақыт белдеуі операциялық жүйенің уақыт белдеуін және
-    уақыт белдеуі анықтағышы бойынша сұрыпталған белгілі уақыт белдеулерін
-    сәйкестеу негізінде алынды.
+tz-from-locale = Бұл ZoneInfo уақыт белдеуі операциялық жүйенің уақыт белдеуін америкалық ағылшын тілін қолданатын Интернет пайдаланушыларының ықтимал уақыт белдеулерімен салыстыру арқылы таңдалды.
+tz-from-known-timezones = Бұл ZoneInfo уақыт белдеуі операциялық жүйенің уақыт белдеуін идентификаторы бойынша әліпби ретімен тізілген белгілі уақыт белдеулерімен салыстыру арқылы таңдалды.
 # Print Layout
-tasks-with-no-due-date = Бітіру уақыты жоқ тапсырмалар
+tasks-with-no-due-date = Мерзімі көрсетілмеген тапсырмалар
 # Providers
 cal-dav-name = CalDAV
 composite-name = Composite
@@ -377,20 +359,20 @@ storage-name = Жергілікті (SQLite)
 # Used in created html code for export
 html-prefix-title = Атауы
 html-prefix-when = Қашан
-html-prefix-location = Орналасқан жері
-html-prefix-description = Анықтамасы
+html-prefix-location = Орналасуы
+html-prefix-description = Сипаттамасы
 # $task task
 html-task-completed = { $task } (аяқталған)
 # Categories
 add-category = Санатты қосу
-multiple-categories = Бірнеше санаттар
-no-categories = Ешнәрсе
+multiple-categories = Бірнеше санат
+no-categories = Ештеңе
 calendar-today = Бүгін
 calendar-tomorrow = Ертең
 yesterday = Кеше
 # Today pane
 events-only = Оқиғалар
-events-and-tasks = Оқиғалар және тапсырмалар
+events-and-tasks = Оқиғалар мен тапсырмалар
 tasks-only = Тапсырмалар
 short-calendar-week = КА
 calendar-go = Өту
@@ -405,8 +387,8 @@ calendar-last2 = өткен
 # $count reminder count
 alarm-window-title-label =
     { $count ->
-        [one] { $count } еске салу
-       *[other] { $count } еске салу
+        [one] { $count } еске салғыш
+       *[other] { $count } еске салғыш
     }
 # LOCALIZATION NOTE (alarm-starts):
 # used for a display the start of an alarm like 'Starts:  Thu 2 Oct 2008 13:21'
@@ -416,46 +398,46 @@ alarm-starts =
 # LOCALIZATION NOTE (alarm-today-at):
 # used for a display the date-time of an alarm like 'Today at Thu 2 Oct 2008 13:21'
 #    $datetime will be replaced with a date-time
-alarm-today-at = Бүгін, уақыты { $datetime }
+alarm-today-at = Бүгін, { $datetime }
 # LOCALIZATION NOTE (alarm-tomorrow-at):
 # used for a display the date-time of an alarm like 'Tomorrow at Thu 2 Oct 2008 13:21'
 #    $datetime will be replaced with a date-time
-alarm-tomorrow-at = Ертең, уақыты { $datetime }
+alarm-tomorrow-at = Ертең, { $datetime }
 # LOCALIZATION NOTE (alarm-yesterday-at):
 # used for a display the date-time of an alarm like 'Yesterday at Thu 2 Oct 2008 13:21'
 #    $datetime will be replaced with a date-time
-alarm-yesterday-at = Кеше, уақыты { $datetime }
+alarm-yesterday-at = Кеше, { $datetime }
 # Alarm interface strings
 # LOCALIZATION NOTE: These strings do not get displayed. They are only visible
 # when exporting an item with i.e a DISPLAY alarm, that doesn't have a
 # description set, or an EMAIL alarm that doesn't have a summary set.
-alarm-default-description = Mozilla бастапқы сипаттамасы
-alarm-default-summary = Default Mozilla Summary
+alarm-default-description = Mozilla әдепкі сипаттамасы
+alarm-default-summary = Mozilla әдепкі тақырыбы
 # $count number of months
 alarm-snooze-limit-exceeded =
     { $count ->
-        [one] Сіз оятқышты { $count } айдан көп уақытқа кейін қалдыра алмайсыз.
-       *[other] Сіз оятқышты { $count } айдан көп уақытқа кейін қалдыра алмайсыз.
+        [one] Еске салғышты { $count } айдан артық уақытқа кейінге қалдыру мүмкін емес.
+       *[other] Еске салғышты { $count } айдан артық уақытқа кейінге қалдыру мүмкін емес.
     }
-task-details-status-needs-action = Әрекет қажет етіледі
+task-details-status-needs-action = Әрекет қажет
 # LOCALIZATION NOTE (task-details-status-in-progress):
 # used for a display of how much of a task is completed ' Complete'
 #    $percent will be replaced with the number of percentage completed
-task-details-status-in-progress = { $percent }% дайын
+task-details-status-in-progress = { $percent }% орындалды
 task-details-status-completed = Аяқталған
 # LOCALIZATION NOTE (task-details-status-completed-on):
 # used for a display of completion date like 'Completed on Thu 2 Oct 2008 13:21'
 #    $datetime will be replaced with the completion date-time of the task
-task-details-status-completed-on = { $datetime } аяқталған
+task-details-status-completed-on = Аяқталған уақыты: { $datetime }
 task-details-status-cancelled = Тоқтатылды
 getting-calendar-info-common =
-    .label = Күнтізбелерді тексеру…
+    .label = Күнтізбелер тексерілуде…
 # LOCALIZATION NOTE (getting-calendar-info-detail):
 # used for a progress-display of processed like 'Checking Calendar 5 of 10'
 #    $index will be replaced with the index of the currently processed calendar
 #    $total will be replaced with the total numbers of calendars
 getting-calendar-info-detail =
-    .label = Күнтізбені тексеру { $index }, барлығы { $total }
+    .label = Күнтізбе тексерілуде ({ $index } / { $total })
 # LOCALIZATION NOTE (error-code):
 #    $errorCode will be replaced with the number of an error code
 error-code = Қате коды: { $errorCode }
@@ -465,10 +447,10 @@ error-description = Сипаттамасы: { $errorDescription }
 # LOCALIZATION NOTE (error-writing):
 # used for an message like 'An error occurred when writing to the calendar Home!'
 #    $name will be replaced with the name of a calendar
-error-writing2 = { $name } күнтізбесіне жазу кезінде қате орын алды! Көбірек білу үшін төменнен қараңыз.
+error-writing2 = «{ $name }» күнтізбесіне жазу кезінде қате орын алды! Толығырақ ақпаратты төменнен қараңыз.
 # LOCALIZATION NOTE (error-writing-details):
 # This will be displayed in the detail section of the error dialog
-error-writing-details = Егер сіз бұл хабарламаны еске салуды кейінге қалдыру немесе тайдырудан кейін көрсеңіз, және бұл күнтізбеге оқиғаларды қосу немесе түзетуді қаламасаңыз, осындай хабарламаларды болашақта көрмеу үшін, бұл күнтізбені тек оқу үшін қолжетімді етіп белгілей аласыз. Бұны жасау үшін, күнтізбе немесе тапсырмалар көрінісінде бұл күнтізбеге оң жақпен шертіп, қасиеттерін ашыңыз.
+error-writing-details = Бұл хабарлама еске салғышты кейінге қалдырғаннан немесе жапқаннан кейін шықса және осы күнтізбедегі оқиғаларды қосуды не түзетуді жоспарламасаңыз, күнтізбені тек оқуға арналған деп белгілей аласыз. Сонда бұл қате қайталанбайды. Ол үшін күнтізбе немесе тапсырмалар көрінісіндегі тізімнен осы күнтізбені оң жақ батырмамен шертіп, қасиеттерін ашыңыз.
 # LOCALIZATION NOTE (tooltip-calendar-disabled):
 # used for an alert-message like 'The calendar Home is momentarily not available'
 #    $name will be replaced with the name of a calendar
@@ -478,7 +460,7 @@ tooltip-calendar-disabled =
 # used for an message like 'The calendar Home is readonly'
 #    $name will be replaced with the name of a calendar
 tooltip-calendar-read-only =
-    .title = { $name } күнтізбесі тек оқу үшін қолжетімді
+    .title = «{ $name }» күнтізбесі тек оқуға арналған
 task-edit-instructions = Жаңа тапсырманы қосу үшін осында шертіңіз
 task-edit-instructions-readonly = Жазуға болатын күнтізбені таңдаңыз
 task-edit-instructions-capability = Тапсырмаларды қолдайтын күнтізбені таңдаңыз
@@ -492,12 +474,12 @@ datetime-with-timezone = { $datetime }, { $timezone }
 # LOCALIZATION NOTE (single-long-calendar-week):
 # used for display of calendar weeks in long form like 'Calendar Week 43'
 #    $index will be replaced with the index of the week
-single-long-calendar-week = Күнтізбе аптасы: { $index }
+single-long-calendar-week = Күнтізбелік апта: { $index }
 # LOCALIZATION NOTE (single-calendar-week):
 # used for display of calendar weeks in short form like 'CW 43'
 #    $index will be replaced with the index of the week
 single-calendar-week = КА: { $index }
-    .title = Күнтізбе аптасы: { $index }
+    .title = Күнтізбелік апта: { $index }
 # LOCALIZATION NOTE (several-long-calendar-weeks):
 # used for display of calendar weeks in long form like 'Calendar Weeks 43 - 45'
 #    $startIndex will be replaced with the index of the start-week
@@ -507,8 +489,8 @@ several-long-calendar-weeks = Күнтізбелік апталар { $startInde
 # used for display of calendar weeks in short form like 'CWs 43 - 45'
 #    $startIndex will be replaced with the index of the start-week
 #    $endIndex will be replaced with the index of the end-week
-several-calendar-weeks = КА-лар: { $startIndex }-{ $endIndex }
-    .title = Күнтізбе апталары { $startIndex }-{ $endIndex }
+several-calendar-weeks = КА: { $startIndex }-{ $endIndex }
+    .title = Күнтізбелік апталар: { $startIndex }-{ $endIndex }
 # LOCALIZATION NOTE (multiweek-view-week):
 # Used for displaying the week number in the first day box of every week
 # in multiweek and month views.
@@ -519,7 +501,7 @@ several-calendar-weeks = КА-лар: { $startIndex }-{ $endIndex }
 # be too long otherwise it will create confusion between the week number and
 # the day number other than a possible crop when the window is resized.
 #    $number is a number from 1 to 53 that represents the week number.
-multiweek-view-week = Апта { $number }
+multiweek-view-week = { $number }-апта
 # Shown after the items of a day in the calendar views, when the day has too
 # many items to display at once. Clicking it displays more of them.
 # Variables:
@@ -553,7 +535,7 @@ due-in-less-than-one-hour = < 1 сағат
 #         (depending on the string dayOrdinalSymbol in dateFormat.properties);
 #    $monthName will be replaced with the name of the month in short format;
 #    $year will be replaced with the year.
-format-date-long = { $dayName } { $dayIndex } { $monthName } { $year }
+format-date-long = { $year } ж. { $dayIndex } { $monthName }, { $dayName }
 # LOCALIZATION NOTE (day-header):
 # used for display the labels in the header of the days in day/week views in short
 # or long format. For example: 'Monday 6 Oct.' or 'Mon. 6 Oct.'
@@ -572,7 +554,7 @@ calendar-multiday-hour-slot = { $date }, { $time }
 # LOCALIZATION NOTE (datetime-interval-task-without-date):
 # used for task without start and due date
 # (showed only in exported calendar in Html format)
-datetime-interval-task-without-date = басталу немесе бітіру күні жоқ
+datetime-interval-task-without-date = басталу күні де, мерзімі де көрсетілмеген
 # LOCALIZATION NOTE (datetime-interval-task-without-due-date):
 # used for intervals in task with only start date
 # displayed form is 'start date 5 Jan 2006 13:00'
@@ -586,13 +568,13 @@ datetime-interval-task-without-due-date = басталу күні { $date } { $t
 # (showed only in exported calendar in Html format)
 #    $date will be replaced with the date of the due date
 #    $time will be replaced with the time of the due date
-datetime-interval-task-without-start-date = бітіру күні { $date } { $time }
+datetime-interval-task-without-start-date = мерзімі: { $date } { $time }
 # LOCALIZATION NOTE (drag-label-tasks-with-only-entry-date
 #                    drag-label-tasks-with-only-due-date)
 # Labels that appear while dragging a task with only
 # entry date OR due date
 drag-label-tasks-with-only-entry-date = Басталу уақыты
-drag-label-tasks-with-only-due-date = Бітіру уақыты
+drag-label-tasks-with-only-due-date = Мерзімі
 delete-task =
     .label = Тапсырманы өшіру
     .accesskey = у
@@ -699,42 +681,42 @@ event-duration-label-weeks =
 #    $name will be replaced with the calendar name
 # uses the access key calendar.context.togglevisible.accesskey
 # $name calendar name
-show-calendar = { $name } көрсету
+show-calendar = «{ $name }» күнтізбесін көрсету
 # $name calendar name
-hide-calendar = { $name } жасыру
+hide-calendar = «{ $name }» күнтізбесін жасыру
 # $name calendar name
 hide-calendar-title =
-    .title = { $name } көрсету
+    .title = «{ $name }» күнтізбесін көрсету
 # $name calendar name
 show-calendar-title =
-    .title = { $name } жасыру
+    .title = «{ $name }» күнтізбесін жасыру
 # Variables:
 # $name (String) - The calendar name
 show-calendar-name =
-    .label = { $name } көрсету
+    .label = «{ $name }» күнтізбесін көрсету
     .accesskey = с
 # Variables:
 # $name (String) - The calendar name
 hide-calendar-name =
-    .label = { $name } жасыру
+    .label = «{ $name }» күнтізбесін жасыру
     .accesskey = С
 # Variables:
 # $name (String) - The calendar name
 show-only-calendar-name =
-    .label = Тек { $name } көрсету
+    .label = Тек «{ $name }» күнтізбесін көрсету
     .accesskey = е
 # LOCALIZATION NOTE (modify-conflict-*)
 # Used by the event dialog to resolve item modification conflicts.
-modify-conflict-prompt-title = Нәрсені түзету ерегісі
-modify-conflict-prompt-message = Сұхбатта түзетіліп тұрған нәрсе ашылғаннан кейін өзгертілген.
-modify-conflict-prompt-button1 = Басқа өзгерістерді үстінен жазу
+modify-conflict-prompt-title = Элементті түзету кезіндегі қайшылық
+modify-conflict-prompt-message = Түзету терезесі ашылғаннан бері элемент өзгертілді.
+modify-conflict-prompt-button1 = Басқа өзгерістердің үстінен жазу
 modify-conflict-prompt-button2 = Бұл өзгерістерді елемеу
 # Accessible description of a grid calendar with no selected date
 minimonth-no-selected-date =
     .aria-label = Күні таңдалмаған
 # Used in the main menu and contextual menus.
 calendar-context-today-pane =
-    .label = Бүгінгі панелі
+    .label = «Бүгін» панелі
     .accesskey = Б
 calendar-context-open-event =
     .label = Ашу
@@ -758,7 +740,7 @@ calendar-context-cut =
     .label = Қиып алу
     .accesskey = ы
 calendar-context-copy =
-    .label = Көшіріп алу
+    .label = Көшіру
     .accesskey = К
 calendar-context-paste =
     .label = Кірістіру
@@ -770,9 +752,9 @@ calendar-context-attendance-menu =
     .label = Қатысу
     .accesskey = т
 calendar-context-attendance-occurrence-label =
-    .value = Бұл қайталануы
+    .value = Осы қайталану
 calendar-context-attendance-all-series-label =
-    .value = Оқиғалардың барлық қайталанулары
+    .value = Барлық қайталанулар
 calendar-context-attendance-send =
     .label = Ескертуді қазір жіберу
     .accesskey = ж
@@ -783,17 +765,17 @@ calendar-context-attendance-occ-accepted =
     .label = Қабылданды
     .accesskey = а
 calendar-context-attendance-occ-tentative =
-    .label = Мүмкін деп қабылданды
-    .accesskey = ы
+    .label = Алдын ала қабылданды
+    .accesskey = л
 calendar-context-attendance-occ-declined =
-    .label = Тайдырылды
-    .accesskey = м
+    .label = Қабылданбады
+    .accesskey = б
 calendar-context-attendance-occ-delegated =
     .label = Тағайындалған
     .accesskey = д
 calendar-context-attendance-occ-needs-action =
-    .label = Әлі де әрекетті талап етеді
-    .accesskey = Т
+    .label = Әлі де әрекет қажет
+    .accesskey = т
 calendar-context-attendance-occ-in-progress =
     .label = Орындалуда
     .accesskey = О
@@ -804,16 +786,16 @@ calendar-context-attendance-all-accepted =
     .label = Қабылданған
     .accesskey = ы
 calendar-context-attendance-all-tentative =
-    .label = Мүмкін деп қабылданған
-    .accesskey = к
+    .label = Алдын ала қабылданған
+    .accesskey = л
 calendar-context-attendance-all-declined =
-    .label = Тайдырылған
+    .label = Қабылданбаған
     .accesskey = д
 calendar-context-attendance-all-delegated =
     .label = Тағайындалған
     .accesskey = й
 calendar-context-attendance-all-needs-action =
-    .label = Әлі де әрекетті талап етеді
+    .label = Әлі де әрекет қажет
     .accesskey = л
 calendar-context-attendance-all-in-progress =
     .label = Орындалуда
@@ -822,8 +804,8 @@ calendar-context-attendance-all-completed =
     .label = Аяқталды
     .accesskey = т
 calendar-context-progress =
-    .label = Прогресс
-    .accesskey = П
+    .label = Орындалуы
+    .accesskey = о
 calendar-context-postpone =
     .label = Тапсырманы кейінге қалдыру
     .accesskey = й
@@ -840,14 +822,14 @@ calendar-context-new-server =
     .label = Жаңа күнтізбе…
     .accesskey = Ж
 calendar-context-delete-server =
-    .label = Күнтізбені жою…
+    .label = Күнтізбені біржола өшіру…
     .accesskey = о
 calendar-context-remove-server =
     .label = Күнтізбені өшіру…
     .accesskey = ш
 calendar-context-unsubscribe-server =
-    .label = Күнтізбеге жазылуын өшіру…
-    .accesskey = ы
+    .label = Күнтізбеге жазылудан бас тарту…
+    .accesskey = з
 calendar-context-publish =
     .label = Күнтізбені жариялау…
     .accesskey = я
@@ -886,7 +868,7 @@ calendar-task-filter-notstarted =
     .label = Басталмаған тапсырмалар
     .accesskey = а
 calendar-task-filter-overdue =
-    .label = Мерзімінен асқан тапсырмалар
+    .label = Мерзімі өткен тапсырмалар
     .accesskey = М
 calendar-task-filter-completed =
     .label = Аяқталған тапсырмалар
@@ -900,25 +882,25 @@ calendar-task-filter-current =
     .label = Ағымдағы тапсырмалар
     .accesskey = ы
 calendar-task-details-title = атауы
-calendar-task-details-organizer = бастап
-calendar-task-details-priority = приоритет
-calendar-task-details-priority-low = төмен
+calendar-task-details-organizer = кімнен
+calendar-task-details-priority = басымдығы
+calendar-task-details-priority-low = Төмен
 calendar-task-details-priority-normal = Қалыпты
 calendar-task-details-priority-high = Жоғары
 calendar-task-details-status = қалып-күйі
 calendar-task-details-category = санат
-calendar-task-details-repeat = қайталау
-calendar-task-details-attachments = салынымдар
-calendar-task-details-start = бастапқы күні
-calendar-task-details-due = бітіру күні
+calendar-task-details-repeat = қайталануы
+calendar-task-details-attachments = тіркемелер
+calendar-task-details-start = басталу күні
+calendar-task-details-due = мерзімі
 calendar-task-mark-completed =
-    .label = Аяқталған етіп белгілеу
-    .tooltiptext = Таңдалған тапсырмаларды аяқталған ретінде белгілеу
-    .accesskey = я
+    .label = Аяқталды деп белгілеу
+    .tooltiptext = Таңдалған тапсырмаларды аяқталды деп белгілеу
+    .accesskey = д
 calendar-task-change-priority =
-    .label = Приоритет
-    .tooltiptext = Приоритетін өзгерту
-    .accesskey = и
+    .label = Басымдық
+    .tooltiptext = Басымдықты өзгерту
+    .accesskey = б
 calendar-task-input-filter-field =
     .aria-label = Тапсырмаларды сүзгілеу
     .emptytextbase = Тапсырмаларды сүзгілеу #1
@@ -929,7 +911,7 @@ calendar-task-text-filter-field =
     .keylabelmac = <⇧⌘K>
     .keylabelnonmac = <Ctrl+Shift+K>
 calendar-copylink =
-    .label = Сілтемені көшіріп алу
+    .label = Сілтеме адресін көшіру
     .accesskey = С
 calendar-progress-level-0 =
     .label = 0% аяқталған
@@ -950,7 +932,7 @@ calendar-priority-none =
     .label = Көрсетілмеген
     .accesskey = с
 calendar-priority-low =
-    .label = төмен
+    .label = Төмен
     .accesskey = т
 calendar-priority-normal =
     .label = Қалыпты
@@ -959,8 +941,8 @@ calendar-priority-high =
     .label = Жоғары
     .accesskey = ж
 calendar-tasks-view-minimonth =
-    .label = Кіші ай көрінісі
-    .accesskey = К
+    .label = Шағын ай күнтізбесі
+    .accesskey = ш
 calendar-tasks-view-calendarlist =
     .label = Күнтізбе тізімі
     .accesskey = т
@@ -976,30 +958,30 @@ calendar-properties-refresh =
 calendar-properties-refresh-manual =
     .label = Қолмен
 calendar-properties-read-only =
-    .label = Тек оқу үшін
+    .label = Тек оқуға арналған
 calendar-properties-show-reminders =
-    .label = Еске салуларды көрсету
+    .label = Еске салғыштарды көрсету
 calendar-properties-offline-support =
     .label = Желіден тыс қолдау
 calendar-properties-enable-calendar =
     .label = Бұл күнтізбені іске қосу
-calendar-properties-provider-missing = Бұл күнтізбенің ұсынушысын табу мүмкін емес. Бұл кейбір қосымшалар сөндірілген немесе өшірілген кезде болуы мүмкін.
+calendar-properties-provider-missing = Бұл күнтізбенің провайдері табылмады. Бұл көбіне кейбір қосымшалар сөндірілгенде немесе өшірілгенде болады.
 calendar-properties-unsubscribe =
     .buttonlabelextra1 = Жазылудан бас тарту
     .buttonaccesskeyextra1 = б
     .label = Жазылудан бас тарту
     .accesskey = б
-calendar-alarm-dialog-title = Күнтізбе еске салулары
+calendar-alarm-dialog-title = Күнтізбе еске салғыштары
 calendar-alarm-details =
-    .value = Көбірек білу…
+    .value = Толығырақ…
 calendar-alarm-dismiss =
-    .label = Елемеу
+    .label = Жабу
 calendar-alarm-dismiss-all =
-    .label = Барлығын тайдыру
+    .label = Барлығын жабу
 calendar-alarm-snooze-for =
-    .label = Келесі уақытқа кейінге қалдыру
+    .label = Кейінге қалдыру
 calendar-alarm-snooze-all-for =
-    .label = Барлығын келесі уақытқа кейінге қалдыру
+    .label = Барлығын кейінге қалдыру
 # Variables:
 # $count (Number) - The number of minutes to snooze.
 calendar-alarm-snooze-preset-minutes =
@@ -1053,21 +1035,21 @@ calendar-orientation =
     .label = Көріністі бұру
     .accesskey = р
 calendar-todaypane-button =
-    .label = Бүгінгі панелі
-    .tooltiptext = Бүгіннің панелін көрсету
+    .label = «Бүгін» панелі
+    .tooltiptext = «Бүгін» панелін көрсету
 calendar-search-options-searchfor =
     .value = құрамында бар
 calendar-properties-dialog-title = Күнтізбені түзету
 calendar-server-dialog-name-label =
-    .value = Күнтізбе аты:
+    .value = Күнтізбе атауы:
 calendar-publish-dialog-window-title = Күнтізбені жариялау
-calendar-publish-url-label = Жариялау сілтемесі
+calendar-publish-url-label = Жариялау URL адресі
 calendar-publish-publish-dialog-button =
     .buttonlabelaccept = Жариялау
 calendar-publish-close-button = Жабу
 calendar-select-dialog-title = Күнтізбені таңдау
 calendar-error-detail =
-    .label = Көбірек білу…
+    .label = Толығырақ…
 calendar-error-code =
     .value = Қате коды:
 calendar-error-description =
@@ -1090,29 +1072,29 @@ item-menu-label-task =
     .label = Тапсырма
     .accesskey = т
 # Link Location Dialog
-specify-link-location = Сілтеменің орналасуын көрсетіңіз
-enter-link-location = Веб парағын, немесе құжат орналасуын көрсетіңіз.
+specify-link-location = Сілтеме адресін көрсетіңіз
+enter-link-location = Веб-беттің немесе құжаттың адресін енгізіңіз.
 # Attach File Dialog
 # Variables:
 #   $providerName - The FileLink provider display name
-attach-via-filelink = Файл, { $providerName } қолданып
-select-a-file = Тіркеу үшін файл(дар)ды таңдаңыз
+attach-via-filelink = { $providerName } арқылы файл тіркеу
+select-a-file = Тіркелетін файлдарды таңдаңыз
 # Variables:
 #   $name - The name of responding invitee.
-counter-accepted = { $name } шақыруды қабылдады, бірақ, кері ұсынысты жасады:
+counter-accepted = { $name } шақыруды қабылдап, қарсы ұсыныс жасады:
 #   $name - The name of responding invitee.
-counter-tentative = { $name } шақыруды мүмкін деп қабылдады, бірақ, кері ұсынысты жасады:
+counter-tentative = { $name } шақыруды мүмкін деп қабылдап, қарсы ұсыныс жасады:
 # Variables:
 #   $name - The name of responding invitee.
-counter-declined = { $name } шақыруды тайдырды, бірақ, кері ұсынысты жасады:
+counter-declined = { $name } шақырудан бас тартып, қарсы ұсыныс жасады:
 # Variables:
 #   $name - The name of responding invitee.
-counter-delegated = { $name } өз шақыруын басқаға берді, бірақ, кері ұсынысты жасады:
+counter-delegated = { $name } шақыруды басқа адамға тапсырып, қарсы ұсыныс жасады:
 # Variables:
 #   $name - The name of responding invitee.
-counter-needs-action = { $name } өз қатысуы туралы шешпеді, бірақ, кері ұсынысты жасады:
-counter-on-previous-version-notification = Бұл - оқиғаның алдыңғы нұсқасына кері ұсыныс.
-counter-on-counter-disallowed-notification = Шақыруды жіберу кезінде сіз кері ұсыныстарды жіберуге тыйым салдыңыз.
+counter-needs-action = { $name } қатысу-қатыспауын әлі шешпеді, бірақ қарсы ұсыныс жасады:
+counter-on-previous-version-notification = Бұл қарсы ұсыныс оқиғаның алдыңғы нұсқасына қатысты.
+counter-on-counter-disallowed-notification = Шақыруды жібергенде қарсы ұсыныс жасауға рұқсат бермедіңіз.
 sendandclose-button =
     .label = Жіберу және жабу
     .tooltiptext = Қатысушыларды ескерту және жабу
@@ -1124,11 +1106,11 @@ saveandsend-menu =
 sendandclose-menu =
     .label = Жіберу және жабу
 event-recurrence-forever =
-    .label = Әрқашан
+    .label = Шексіз
 # $count - the number of attendees
 attendees-tab-label = Қатысушылар ({ $count }):
 # $count - the number of attachments
-attachments-tab-label = Салынымдар ({ $count }):
+attachments-tab-label = Тіркемелер ({ $count }):
 # Variables:
 #   $docTitle (String) - The date or view label for the current calendar view.
 calendar-window-title = { $docTitle } - { -brand-full-name }
@@ -1136,4 +1118,4 @@ calendar-window-title-base = { -brand-full-name }
 # Variables:
 #   $calendarName (String) - Calendar name as given by the user.
 #   $location (String) - The calendar server location.
-calendar-auth-enter-user-password-for-calendar = “{ $calendarName }” ({ $location }) сіздің пайдаланушы атын және паролін сұрап тұр.
+calendar-auth-enter-user-password-for-calendar = «{ $calendarName }» күнтізбесі ({ $location }) пайдаланушы атыңыз бен пароліңізді сұрап тұр.

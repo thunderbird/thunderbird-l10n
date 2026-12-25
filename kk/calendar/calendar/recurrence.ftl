@@ -11,14 +11,14 @@ recurrence-daily-every-nth =
         [one] әр күн
        *[other] әр { $interval } күн
     }
-recurrence-every-weekday = әр жұмыс күнде
+recurrence-every-weekday = әр жұмыс күні
 # Variables:
 #   $interval is a number, the recurrence interval
 #   $weekdays is a list of weekday names
 recurrence-weekly-every-nth-on =
     { $interval ->
-        [one] әр { $weekdays }
-       *[other] әр { $interval } апта, қашан: { $weekdays }
+        [one] апта сайын: { $weekdays }
+       *[other] әр { $interval } апта сайын: { $weekdays }
     }
 # Variables:
 #  $interval is a number, the recurrence interval
@@ -31,8 +31,8 @@ recurrence-weekly-every-nth =
 #   $interval is a number, the recurrence interval
 recurrence-monthly-every-day-of-nth =
     { $interval ->
-        [one] әр айдың әр күні
-       *[other] әр айдың әр күні, әр { $interval } ай
+        [one] ай сайын, айдың әр күні
+       *[other] әр { $interval } ай сайын, сол айдың әр күні
     }
 recurrence-repeat-ordinal-1 = бірінші
 recurrence-repeat-ordinal-2 = екінші
@@ -71,7 +71,7 @@ recurrence-monthly-last-day-of-nth =
         [one] айдың соңғы күні
        *[other] әр { $interval } айдың соңғы күні
     }
-recurrence-monthly-last-day = соңғы күні
+recurrence-monthly-last-day = соңғы күн
 # Variables:
 #   $count - number of days listed in days
 #   $days - day of month or a sequence of days of month, possibly followed by an ordinal symbol
@@ -79,8 +79,8 @@ recurrence-monthly-last-day = соңғы күні
 # e.g. "days 3, 6 and 9" or "days 3rd, 6th and 9th"
 recurrence-monthly-days-of-nth-day =
     { $count ->
-        [one] күн { $days }
-       *[other] күндер { $days }
+        [one] { $days }-күні
+       *[other] мына күндері: { $days }
     }
 # Variables:
 #   $monthlyDays - day of month or a sequence of days of month, possibly followed
@@ -89,8 +89,8 @@ recurrence-monthly-days-of-nth-day =
 # e.g. "days 3, 6, 9 and 12 of every 3 months"
 recurrence-monthly-days-of-nth =
     { $interval ->
-        [one] әр айдың { $monthlyDays }
-       *[other] әр { $interval } айдың { $monthlyDays }
+        [one] ай сайын, { $monthlyDays }
+       *[other] әр { $interval } ай сайын, { $monthlyDays }
     }
 # Edit recurrence window -> Recurrence pattern -> Yearly repeat rules
 # Variables:
@@ -101,8 +101,8 @@ recurrence-monthly-days-of-nth =
 #      "every 2 years on December 8th"
 recurrence-yearly-nth-on =
     { $interval ->
-        [one] әр { $month } { $monthDay }
-       *[other] әр { $interval } жыл { $month } { $monthDay }
+        [one] жыл сайын, { $monthDay } { $month }
+       *[other] әр { $interval } жыл сайын, { $monthDay } { $month }
     }
 # Edit recurrence window -> Recurrence pattern -> Yearly repeat rules
 # This string describes part of a yearly rule which includes every day of a month.
@@ -113,8 +113,8 @@ recurrence-yearly-nth-on =
 # e.g. "every 3 years every day of December"
 recurrence-yearly-every-day-of =
     { $interval ->
-        [one] әр күн, { $month }
-       *[other] әр { $interval } жыл, әр күн, { $month }
+        [one] жыл сайын, { $month } айының әр күні
+       *[other] әр { $interval } жыл сайын, { $month } айының әр күні
     }
 # Edit recurrence window -> Recurrence pattern -> Yearly repeat rules
 # Variables:
@@ -125,8 +125,8 @@ recurrence-yearly-every-day-of =
 # e.g  "every 3 years on every Thursday of March"
 recurrence-yearly-nth-of-nth =
     { $interval ->
-        [one] әр { $weekday }, { $month }
-       *[other] әр { $interval } жыл { $weekday }, { $month }
+        [one] жыл сайын, { $month } айының әр { $weekday } күні
+       *[other] әр { $interval } жыл сайын, { $month } айының әр { $weekday } күні
     }
 # Edit recurrence window -> Recurrence pattern -> Yearly repeat rules
 # Variables:
@@ -138,8 +138,8 @@ recurrence-yearly-nth-of-nth =
 # e.g  "every 3 years the second Monday of March"
 recurrence-yearly-nth-on-nth-of =
     { $interval ->
-        [one] әр { $month } { $ordinal } { $weekday }
-       *[other] әр { $interval } жыл { $ordinal } { $weekday }, { $month }
+        [one] жыл сайын, { $month } айының { $ordinal } { $weekday } күні
+       *[other] әр { $interval } жыл сайын, { $month } айының { $ordinal } { $weekday } күні
     }
 # Variables:
 #   $ruleString - A rule as text
@@ -149,11 +149,11 @@ recurrence-yearly-nth-on-nth-of =
 recurrence-repeat-count-all-day =
     { $count ->
         [one]
-            Орын алады { $ruleString }
-            іске асады { $startDate }, { $count } рет.
+            Қайталануы: { $ruleString }.
+            { $startDate } күнінен бастап { $count } рет.
        *[other]
-            Орын алады { $ruleString }
-            іске асады { $startDate }, { $count } рет.
+            Қайталануы: { $ruleString }.
+            { $startDate } күнінен бастап { $count } рет.
     }
 # Variables:
 #   $ruleString - A rule as text
@@ -161,15 +161,15 @@ recurrence-repeat-count-all-day =
 #   $untilDate - event occurrence times: number
 # e.g. "Occurs day 3 of every 5 month effective 1/1/2009 until 1/1/2010"
 recurrence-details-until-all-day =
-    Орын алады { $ruleString }
-    іске асады { $startDate }, { $untilDate } дейін.
+    Қайталануы: { $ruleString }.
+    Басталуы: { $startDate }. Аяқталуы: { $untilDate }.
 # LOCALIZATION NOTE (recurrence-details-infinite-all-day):
 # $ruleString - A rule as text
 # $startDate - event start date (e.g. mm/gg/yyyy)
 # e.g. "Occurs day 3 of every 5 month effective 1/1/2009"
 recurrence-details-infinite-all-day =
-    Орын алады { $ruleString }
-    іске асады { $startDate }.
+    Қайталануы: { $ruleString }.
+    Басталуы: { $startDate }.
 # Variables:
 #   $ruleString - A rule as text
 #   $startDate - event start date (e.g. mm/gg/yyyy)
@@ -182,13 +182,13 @@ recurrence-details-infinite-all-day =
 recurrence-repeat-count =
     { $count ->
         [one]
-            Орын алады { $ruleString }
-            іске асады { $startDate }, { $count } рет
-            { $startTime } бастап, { $endTime } дейін.
+            Қайталануы: { $ruleString }.
+            { $startDate } күнінен бастап { $count } рет.
+            Уақыты: { $startTime } – { $endTime }.
        *[other]
-            Орын алады { $ruleString }
-            іске асады { $startDate }, { $count } рет
-            { $startTime } бастап, { $endTime } дейін.
+            Қайталануы: { $ruleString }.
+            { $startDate } күнінен бастап { $count } рет.
+            Уақыты: { $startTime } – { $endTime }.
     }
 # Variables:
 #   $ruleString - A rule as text
@@ -200,9 +200,9 @@ recurrence-repeat-count =
 #  effective 1/1/2009 until 1/1/2010
 #  from 5:00 PM to 6:00 PM"
 recurrence-repeat-details-until =
-    Орын алады { $ruleString }
-    іске асады { $startDate }, { $untilDate } дейін
-    { $startTime } бастап, { $endTime } дейін.
+    Қайталануы: { $ruleString }.
+    Басталуы: { $startDate }. Аяқталуы: { $untilDate }.
+    Уақыты: { $startTime } – { $endTime }.
 # Variables:
 #   $ruleString - A rule as text
 #   $startDate - event start date (e.g. mm/gg/yyyy)
@@ -212,6 +212,6 @@ recurrence-repeat-details-until =
 #  effective 1/1/2009
 #  from 5:00 PM to 6:00 PM"
 recurrence-repeat-details-infinite =
-    Орын алады { $ruleString }
-    іске асады { $startDate }
-    { $startTime } бастап, { $endTime } дейін.
+    Қайталануы: { $ruleString }.
+    Басталуы: { $startDate }.
+    Уақыты: { $startTime } – { $endTime }.

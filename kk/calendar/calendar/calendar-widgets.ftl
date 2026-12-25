@@ -2,8 +2,8 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-calendar-deactivated-notification-events = Барлық күнтізбелер қазір сөндірілген. Оқиғаларды қосу немесе түзету үшін бар болып тұрған күнтізбені іске қосыңыз, немесе жаңасын қосыңыз.
-calendar-deactivated-notification-tasks = Барлық күнтізбелер қазір сөндірілген. Тапсырмаларды қосу немесе түзету үшін бар болып тұрған күнтізбені іске қосыңыз, немесе жаңасын қосыңыз.
+calendar-deactivated-notification-events = Барлық күнтізбелер сөндірілген. Оқиғаларды жасау және түзету үшін күнтізбелердің бірін іске қосыңыз немесе жаңасын қосыңыз.
+calendar-deactivated-notification-tasks = Барлық күнтізбелер сөндірілген. Тапсырмаларды жасау және түзету үшін күнтізбелердің бірін іске қосыңыз немесе жаңасын қосыңыз.
 calendar-notifications-label = Алдағы оқиғалар туралы ескертулерді көрсету
 calendar-add-notification-button =
     .label = Ескертуді қосу
@@ -14,12 +14,12 @@ calendar-list-header = Күнтізбелер
 # Variables:
 #  $calendarName (String) - Calendar name as given by the user
 calendar-no-reminders-tooltip =
-    .title = { $calendarName } күнтізбесі басылған
+    .title = { $calendarName } күнтізбесінің еске салғыштары сөндірілген
 calendar-enable-button = Іске қосу
 # Variables:
 #  $calendarName (String) - Calendar name as given by the user
 calendar-list-item-context-button =
-    .title = { $calendarName } күнтізбесі баптаулары
+    .title = { $calendarName } күнтізбесінің баптаулары
 calendar-add-calendar = Күнтізбені қосу…
     .title = Күнтізбені жасау немесе оған жазылу
 calendar-refresh-calendars =
@@ -43,7 +43,7 @@ calendar-nav-button-prev-tooltip-month =
     .accesskey = л
 calendar-nav-button-prev-tooltip-year =
     .title = Алдыңғы жыл
-    .accesskey = s
+    .accesskey = л
 calendar-nav-button-next-tooltip-day =
     .title = Келесі күн
     .accesskey = к
@@ -58,7 +58,7 @@ calendar-nav-button-next-tooltip-month =
     .accesskey = к
 calendar-nav-button-next-tooltip-year =
     .title = Келесі жыл
-    .accesskey = x
+    .accesskey = к
 calendar-today-button-tooltip =
     .title = Бүгінге өту
 calendar-view-toggle-day = Күн
@@ -73,7 +73,7 @@ calendar-view-toggle-month = Ай
 ## Menu on calendar control bar
 
 calendar-control-bar-menu-button =
-    .title = Күнтізбе жаймасының опциялары
+    .title = Күнтізбе жаймасының баптаулары
 calendar-find-events-menu-option =
     .label = Оқиғаларды табу панелі
 calendar-hide-weekends-option =

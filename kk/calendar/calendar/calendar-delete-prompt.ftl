@@ -8,11 +8,13 @@
 
 calendar-delete-event-prompt-title =
     { $count ->
-       *[other] Оқиға(лар) өшіру
+        [one] Оқиғаны өшіру
+       *[other] Оқиғаларды өшіру
     }
 calendar-delete-event-prompt-message =
     { $count ->
-       *[other] Бұл { $count } оқиғаны өшіруді шынымен қалайсыз ба?
+        [one] Бұл оқиғаны өшіру керек пе?
+       *[other] Бұл { $count } оқиғаны өшіру керек пе?
     }
 
 ## Variables:
@@ -20,11 +22,13 @@ calendar-delete-event-prompt-message =
 
 calendar-delete-task-prompt-title =
     { $count ->
-       *[other] Тапсырма(лар) өшіру
+        [one] Тапсырманы өшіру
+       *[other] Тапсырмаларды өшіру
     }
 calendar-delete-task-prompt-message =
     { $count ->
-       *[other] Бұл { $count } тапсырманы өшіруді шынымен қалайсыз ба?
+        [one] Бұл тапсырманы өшіру керек пе?
+       *[other] Бұл { $count } тапсырманы өшіру керек пе?
     }
 
 ## Variables:
@@ -32,13 +36,15 @@ calendar-delete-task-prompt-message =
 
 calendar-delete-item-prompt-title =
     { $count ->
-       *[other] Нәрсе(лер) өшіру
+        [one] Элементті өшіру
+       *[other] Элементтерді өшіру
     }
 calendar-delete-item-prompt-message =
     { $count ->
-       *[other] Бұл { $count } нәрсені өшіруді шынымен қалайсыз ба?
+        [one] Бұл элементті өшіру керек пе?
+       *[other] Бұл { $count } элементті өшіру керек пе?
     }
 
 ##
 
-calendar-delete-prompt-disable-message = Мені қайта сұрамау.
+calendar-delete-prompt-disable-message = Қайта сұрамау.

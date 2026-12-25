@@ -3,6 +3,6 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 calendar-itip-identity-dialog-box-title = Шақырылмаған қонақ
-calendar-itip-identity-warning-body = Осы шақыруды импорттап жатқан күнтізбемен байланысты электрондық пошта адресі қонақтар тізімінде жоқ.
-calendar-itip-identity-label = Келесі ретінде жауап беру:
-calendar-itip-identity-label-none = Бұл оқиғаны келесімен байланыстыру:
+calendar-itip-identity-warning-body = Бұл шақыру импортталатын күнтізбеге байланыстырылған эл. пошта адресі қонақтар тізімінде жоқ.
+calendar-itip-identity-label = Кімнің атынан жауап беру:
+calendar-itip-identity-label-none = Оқиғаны қай тіркелгімен байланыстыру:

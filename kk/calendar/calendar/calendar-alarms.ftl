@@ -10,13 +10,13 @@ reminder-title-at-start-event = Оқиға басталатын уақыт
 reminder-title-at-start-task = Тапсырма басталатын уақыт
 reminder-title-at-end-event = Оқиға аяқталатын уақыт
 reminder-title-at-end-task = Тапсырма аяқталатын уақыт
-reminder-custom-origin-begin-before-event = оқиға басталу алдында
+reminder-custom-origin-begin-before-event = оқиға басталғанға дейін
 reminder-custom-origin-begin-after-event = оқиға басталғаннан кейін
-reminder-custom-origin-end-before-event = оқиға аяқталу алдында
+reminder-custom-origin-end-before-event = оқиға аяқталғанға дейін
 reminder-custom-origin-end-after-event = оқиға аяқталғаннан кейін
-reminder-custom-origin-begin-before-task = тапсырма басталу алдында
+reminder-custom-origin-begin-before-task = тапсырма басталғанға дейін
 reminder-custom-origin-begin-after-task = тапсырма басталғаннан кейін
-reminder-custom-origin-end-before-task = тапсырма аяқталу алдында
+reminder-custom-origin-end-before-task = тапсырма аяқталғанға дейін
 reminder-custom-origin-end-after-task = тапсырма аяқталғаннан кейін
 reminder-custom-origin-begin-before-event-dom =
     .label = { reminder-custom-origin-begin-before-event }
@@ -37,21 +37,21 @@ reminder-custom-origin-end-after-task-dom =
 # $count max count
 reminder-error-max-count-reached-event =
     { $count ->
-        [one] Таңдалған күнтізбенің бір оқиғаға { $count } еске салу шектеуі бар.
-       *[other] Таңдалған күнтізбенің бір оқиғаға { $count } еске салу шектеуі бар.
+        [one] Таңдалған күнтізбеде әр оқиғаға ең көбі { $count } еске салғыш орнатуға болады.
+       *[other] Таңдалған күнтізбеде әр оқиғаға ең көбі { $count } еске салғыш орнатуға болады.
     }
 # $count max count
 reminder-error-max-count-reached-task =
     { $count ->
-        [one] Таңдалған күнтізбенің бір тапсырмаға { $count } еске салу шектеуі бар.
-       *[other] Таңдалған күнтізбенің бір тапсырмаға { $count } еске салу шектеуі бар.
+        [one] Таңдалған күнтізбеде әр тапсырмаға ең көбі { $count } еске салғыш орнатуға болады.
+       *[other] Таңдалған күнтізбеде әр тапсырмаға ең көбі { $count } еске салғыш орнатуға болады.
     }
 # LOCALIZATION NOTE (reminder-readonly-notification)
 # This notification will be presented in the alarm dialog if reminders for not
 # writable items/calendars are displayed.
 # $label - localized value of calendar-alarm-snooze-all-for (defined in calendar.ftl)
-reminder-readonly-notification = Тек оқу үшін қолжетімді күнтізбелер үшін еске салуларды кейінге қалдыру мүмкін емес, оларды тек тайдыруға болады - '{ $label }' батырмасы тек жазу үшін қолжетімді күнтізбелер үшін еске салуларды кейінге қалдырады.
+reminder-readonly-notification = Тек оқуға арналған күнтізбелердің еске салғыштарын кейінге қалдыру мүмкін емес, оларды тек жабуға болады. «{ $label }» батырмасы өзгертуге болатын күнтізбелердің еске салғыштарын ғана кейінге қалдырады.
 # LOCALIZATION NOTE (reminder-disabled-snooze-button-tooltip)
 # This tooltip is only displayed, if the button is disabled
 reminder-disabled-snooze-button-tooltip =
-    .tooltiptext = Тек оқу үшін қолжетімді күнтізбелерде еске салуларды кейінге қалдыруға қолдау жоқ
+    .tooltiptext = Тек оқуға арналған күнтізбедегі еске салғышты кейінге қалдыру мүмкін емес

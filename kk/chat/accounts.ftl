@@ -3,10 +3,10 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 # Instant messaging account status window for Thunderbird
-accounts-window-title = Лезде хабарласу қалып-күйі
+accounts-window-title = Чат тіркелгілерінің қалып-күйі
 account-manager-add-account =
     .label = { add-account-label }
-    .accesskey = A
+    .accesskey = Т
 account-manager-close =
     .label = Жабу
     .accesskey = Ж
@@ -14,13 +14,13 @@ account-manager-close-command =
     .key = к
 # This title must be short, displayed with a big font size
 account-manager-no-account-title = Бапталған тіркелгілер жоқ
-account-manager-no-accounts-description = { -brand-short-name } үшін сізге тіркелгіні баптауға көмектесу үшін { add-account-label } батырмасына басыңыз.
+account-manager-no-accounts-description = «{ add-account-label }» батырмасын басыңыз. { -brand-short-name } тіркелгіні баптауға көмектеседі.
 account-auto-sign-on =
-    .label = Іске қосылған кезде кіру
+    .label = Іске қосылғанда кіру
     .accesskey = к
 account-connect =
-    .label = Байланысу
-    .accesskey = а
+    .label = Қосылу
+    .accesskey = с
 account-disconnect =
     .label = Байланысты үзу
     .accesskey = з
@@ -28,15 +28,15 @@ account-edit =
     .label = Қасиеттері
     .accesskey = а
 account-cancel-reconnection =
-    .label = Қайта байланысудан бас тарту
+    .label = Қайта қосылудан бас тарту
     .accesskey = с
 account-copy-debug-log =
-    .label = Жөндеу журналын көшіріп алу
+    .label = Жөндеу журналын көшіру
     .accesskey = к
 account-connecting =
-    .value = Байланысу…
+    .value = Қосылуда…
 account-disconnecting =
-    .value = Байланысты үзу…
+    .value = Байланыс үзілуде…
 account-disconnected =
-    .value = Байланыспаған
+    .value = Қосылмаған
 add-account-label = Тіркелгіні қосу

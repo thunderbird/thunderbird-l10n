@@ -5,4 +5,4 @@
 # LOCALIZATION NOTE (default-group):
 # This is the name of the group that will automatically be created when adding a
 # buddy without specifying a group.
-default-group = Контакттар
+default-group = Контактілер

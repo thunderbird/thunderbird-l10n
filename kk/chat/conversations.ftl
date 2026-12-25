@@ -5,61 +5,61 @@
 # LOCALIZATION NOTE (target-changed):
 #  $targetName is the new conversation title (display name of the new target),
 #  $targetProtocol is the protocol name used for the new target.
-target-changed = Сөйлесу жалғасады { $targetName }, { $targetProtocol } қолданып.
+target-changed = Сөйлесу «{ $targetName }» контактісімен { $targetProtocol } хаттамасы арқылы жалғасады.
 # LOCALIZATION NOTE (status-changed):
 #  $displayName is the display name of the contact.
 #  $statusType is the new status type (a value from status.ftl).
-status-changed = { $displayName } енді { $statusType }.
+status-changed = «{ $displayName }» контактісінің жаңа қалып-күйі: { $statusType }.
 # LOCALIZATION NOTE (status-changed-with-status-text):
 #  $displayName is the display name of the contact.
 #  $statusType is the new status type (a value from status.ftl).
 #  $statusText is the status text (eg. "I'm currently away from the computer").
-status-changed-with-status-text = { $displayName } енді { $statusType }: { $statusText }.
+status-changed-with-status-text = «{ $displayName }» контактісінің жаңа қалып-күйі: { $statusType } ({ $statusText }).
 # LOCALIZATION NOTE (status-changed-from-unknown[-with-status-text]):
 #  special case of the previous 2 strings for when the status was
 #  previously unknown. These 2 strings should not mislead the user
 #  into thinking the person's status has just changed.
 #  $displayName is the display name of the contact.
 #  $statusType is the new status type (a value from status.ftl).
-status-changed-from-unknown = { $displayName } { $statusType } болып тұр.
+status-changed-from-unknown = «{ $displayName }» контактісінің қалып-күйі: { $statusType }.
 #  $displayName is the display name of the contact.
 #  $statusType is the new status type (a value from status.ftl).
 #  $statusText is the status text (eg. "I'm currently away from the computer").
-status-changed-from-unknown-with-status-text = { $displayName } { $statusType } болып тұр: { $statusText }.
+status-changed-from-unknown-with-status-text = «{ $displayName }» контактісінің қалып-күйі: { $statusType } ({ $statusText }).
 # LOCALIZATION NOTE (status-known[-with-status-text]):
 # special case of the previous 2 strings for when an account has just
 # been reconnected, so the status is now known. These 2 strings should not
 # mislead the user into thinking the person's status has just changed.
 #  $displayName is the display name of the contact.
 #  $statusType is the new status type (a value from status.ftl).
-status-known = Тіркелгіңіз қайта байланысқан ({ $displayName } енді { $statusType }).
+status-known = Тіркелгіңіз қайта қосылды («{ $displayName }» контактісінің қалып-күйі: { $statusType }).
 #  $displayName is the display name of the contact.
 #  $statusType is the new status type (a value from status.ftl).
 #  $statusText is the status text (eg. "I'm currently away from the computer").
-status-known-with-status-text = Тіркелгіңіз қайта байланысқан ({ $displayName } енді { $statusType }: { $statusText }).
+status-known-with-status-text = Тіркелгіңіз қайта қосылды («{ $displayName }» контактісінің қалып-күйі: { $statusType }, { $statusText }).
 # LOCALIZATION NOTE (status-unknown):
 #  $displayName is the display name of the contact.
-status-unknown = Сіздің тіркелгіңіз енді байланыспаған ({ $displayName } қалып-күйі белгісіз).
-account-disconnected = Сіздің тіркелгіңіз байланыстан үзілген.
-account-reconnected = Сіздің тіркелгіңіз қайтадан қосылған.
+status-unknown = Тіркелгіңіздің байланысы үзілді («{ $displayName }» контактісінің қалып-күйі енді белгісіз).
+account-disconnected = Тіркелгіңіздің байланысы үзілді.
+account-reconnected = Тіркелгіңіз қайта қосылды.
 # LOCALIZATION NOTE (auto-reply):
 #  $message is replaced by the text of a message that was sent as an automatic reply.
-auto-reply = Автоматты түрде жауап беру - { $message }
+auto-reply = Автоматты жауап: { $message }
 # LOCALIZATION NOTE (no-topic-key):
 # Displayed instead of the topic when no topic is set.
-no-topic-key = Бұл бөлме үшін тақырып хабарламасы жоқ.
+no-topic-key = Бұл бөлменің тақырыбы көрсетілмеген.
 # LOCALIZATION NOTE (topic-set):
 #  $conversationName is the conversation name, $topic is the topic.
-topic-set = { $conversationName } тақырыбы: { $topic }.
+topic-set = «{ $conversationName }» бөлмесінің тақырыбы: { $topic }.
 # LOCALIZATION NOTE (topic-not-set):
 #  $conversationName is the conversation name.
-topic-not-set = { $conversationName } тақырыбы жоқ.
+topic-not-set = «{ $conversationName }» бөлмесінің тақырыбы көрсетілмеген.
 # LOCALIZATION NOTE (topic-changed):
 #  $user is the user who changed the topic, $topic is the new topic.
-topic-changed = { $user } тақырыпты келесідей орнатты: { $topic }.
+topic-changed = { $user } тақырыпты «{ $topic }» деп өзгертті.
 # LOCALIZATION NOTE (topic-cleared):
 #  $user is the user who cleared the topic.
-topic-cleared = { $user } тақырыпты тазартты.
+topic-cleared = { $user } тақырыпты өшірді.
 # LOCALIZATION NOTE (nick-set-key):
 #   This is displayed as a system message when a participant changes his/her
 #   nickname in a conversation.
