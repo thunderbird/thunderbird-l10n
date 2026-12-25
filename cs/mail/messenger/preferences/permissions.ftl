@@ -4,6 +4,7 @@
 
 permissions-dialog-title = Výjimky
 remote-content-permissions-title = Výjimky - Vzdálený obsah
+remote-content-permissions-description-2 = Povolí nebo zablokuje vzdálený obsah podle webu či e-mailové adresy odesílatele. Oprávnění pro weby platí také pro jejich subdomény. Chcete-li zahrnout všechny odesílatele z určité domény a jejích subdomén, zadejte @ následované názvem domény (například @example.com).
 remote-content-permissions-description = Máte možnost určit, ze kterých serverů se můžou načítat obrázky a jiný vzdálený obsah. Máte také možnost povolit všechen vzdálený obsah podle e-mailové adresy odesílatele. Zadejte adresu serveru nebo e-mailovou adresu a klepněte na Blokovat či Povolit.
 cookie-permissions-title = Výjimky - cookies
 cookie-permissions-description = Zde můžete určit, které servery mohou nebo nesmí používat cookies. Vložte přesnou adresu serveru, který chcete nastavit, a klepněte na tlačítko Blokovat, Povolit pro relaci nebo Povolit.

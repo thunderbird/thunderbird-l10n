@@ -156,10 +156,21 @@ calendar-summary-description = Bude vytvořen nový kalendář s názvem „{ $t
 progress-pane-importing2 = Probíhá import… …{ $progressPercent }
 # $progressPercent (string) - percent formatted progress (for example "10%")
 progress-pane-exporting2 = Probíhá export… { $progressPercent }
+# $progressPercent (string) - percent formatted progress (for example "10%")
+# $minutesLeft (number) - estimated minutes left, 0 when less than a minute is left
+# $timeLeft (string) - estimated time left, formatted as a duration (for example "5 minutes" or "1 hour, 20 minutes")
+progress-pane-exporting-time-left =
+    { $minutesLeft ->
+        [0] Probíhá export… { $progressPercent }, zbývá méně než minuta
+        [one] Probíhá export… { $progressPercent }, zbývá asi { $timeLeft } minuta
+        [few] Probíhá export… { $progressPercent }, zbývá asi { $timeLeft } minuty
+       *[other] Probíhá export… { $progressPercent }, zbývá asi { $timeLeft } minut
+    }
 progress-pane-finished-desc2 = Dokončeno.
 error-pane-title = Chyba
 error-message-zip-file-too-big2 = Vybraný soubor ZIP je větší než 2 GB. Nejprve ho prosím rozbalte na disk a poté importujte rozbalený adresář.
 error-message-extract-zip-file-failed2 = Soubor ZIP se nepodařilo rozbalit. Rozbalte ho prosím ručně a naimportujte místo něj výslednou složku.
+error-message-zip-file-truncated = Tento soubor ZIP je poškozený. Je větší než 4 GB, ale byl uložen bez rozšíření potřebných pro soubory této velikosti, která starší verze aplikace { -brand-product-name } nepoužívaly. Importujte data raději z původní složky profilu.
 error-message-failed = Import se nepodařilo provést. Podrobnosti mohou být dostupné v chybové konzoli.
 error-failed-to-parse-ics-file = V souboru nebylo nalezeno nic k importování.
 error-export-failed = Export se nepodařilo provést. Podrobnosti mohou být dostupné v chybové konzoli.
@@ -176,6 +187,7 @@ csv-target-field = Položka kontaktů
 ## Export tab
 
 export-profile-title = Vyexportuje účty, zprávy, kontakty a nastavení do souboru ZIP.
+export-profile-folder-backup-description = Nebo si profil zazálohujte zkopírováním jeho složky.
 export-profile-description = Pokud je váš aktuální profil větší než 2 GB, doporučujeme ho zazálohovat ručně.
 export-open-profile-folder = Otevřít složku profilu
 export-file-picker2 = Exportovat do souboru ZIP
