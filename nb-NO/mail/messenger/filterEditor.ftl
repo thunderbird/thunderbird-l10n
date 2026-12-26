@@ -33,6 +33,14 @@ filter-failure-move-failed = Flytting mislyktes
 filter-failure-copy-failed = Kopiering mislyktes
 filter-failure-action = Kunne ikke bruke filterhandlingen
 # Variables:
+# $folder (String) - The URI of the destination folder.
+# $errorCode (String) - The hexadecimal error code for the batch.
+filter-copy-batch-failed = Kunne ikke fullføre kopieringen av meldinger til { $folder }. Noen meldinger kan ha blitt kopiert. Feil: { $errorCode }. Forespurte meldings-ID-er: { filter-batch-message-ids }
+# Variables:
+# $folder (String) - The URI of the destination folder.
+# $errorCode (String) - The hexadecimal error code for the batch.
+filter-move-batch-failed = Kunne ikke fullføre flyttingen av meldinger til { $folder }. Noen meldinger kan ha blitt kopiert uten å bli fjernet fra kildemappen. Feil: { $errorCode }. Forespurte meldings-ID-er: { filter-batch-message-ids }
+# Variables:
 # $filterName (String) - The name of the filter that was applied.
 # $author (String) - The sender of the message.
 # $subject (String) - The subject line of the message.

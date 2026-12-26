@@ -238,6 +238,33 @@ calendar-description-link-popup = Lenke
 calendar-description-link-address =
     .aria-label = Lenkeadresse
 calendar-description-invalid-link = Skriv inn en gyldig lenkeadresse.
+calendar-description-apply-link = Bruk lenke
+calendar-description-remove-link = Fjern lenke
+calendar-description-cancel-link = Avbryt
+calendar-description-input =
+    .aria-label = Beskrivelse
+calendar-description-frame =
+    .title = Beskrivelsesredigerer
+calendar-description-strikethrough =
+    .aria-label = Gjennomstreking
+    .title = Gjennomstreking
+calendar-description-undo =
+    .aria-label = Angre
+    .title = Angre
+calendar-description-redo =
+    .aria-label = Gjenta
+    .title = Gjenta
+calendar-event-add-guests = Legg til gjester
+calendar-event-add-guests-expand-icon =
+    .alt = Legg til gjester
+# Variables:
+#   $count (Number): Number of invited guests, including the organizer.
+calendar-event-guests-invited =
+    { $count ->
+        [one] { $count } gjest invitert
+       *[other] { $count } gjester invitert
+    }
+calendar-event-create-edit-location-label = Plassering
 
 ## These strings are formatted as a list using Intl.Listformat,
 ## resulting for example in "1 attending, 2 maybe, etc.".
