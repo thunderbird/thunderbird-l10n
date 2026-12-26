@@ -127,6 +127,8 @@ account-hub-address-book-login-simple-label =
     .label = E thjeshtë
 account-hub-address-book-search-label = Filtër kërkimesh
 account-hub-simple-configuration-button = Formësim i Thjeshtë
+# Graph Address Book Form Labels
+account-hub-graph-form = Lidheni me një libër adresash Microsoft 365
 account-hub-address-book-graph-endpointuri-label = URI Microsoft Graph
 account-hub-address-book-graph-endpointuri-error-text = Ju lutemi, jepni një URI të vlefshme
 account-hub-address-book-graph-username-label = Emër përdoruesi
@@ -219,16 +221,36 @@ account-hub-manual-config-incoming-legend = Shërbyes marrës
 account-hub-manual-config-outgoing-legend = Shërbyes dërgues
 # Label for checkbox that will hide an outgoing username input if it's the same is the incoming
 account-hub-same-username-checkbox = Po atë emër përdoruesi me shërbyesin marrës
+# Variables:
+# $oldValue (String): The value requested before the configuration was tested.
+# $newValue (String): The value found after the configuration was tested.
+account-hub-manual-config-security-changed = S’u gjet dot { $oldValue }, por mund të kihet { $newValue }.
+# Variables:
+# $oldValue (String): The port requested before the configuration was tested.
+# $newValue (String): The port found after the configuration was tested.
+account-hub-manual-config-port-changed = S’u kap dot Porta { $oldValue }, por mund të kihet Porta { $newValue }.
+# Variables:
+# $oldValue (String): The value requested before the configuration was tested.
+# $newValue (String): The value found after the configuration was tested.
+account-hub-manual-config-value-changed = S’u përdor dot { $oldValue }, por mund të përdoret { $newValue }.
 account-hub-protocol-imap = Njëkohësim mes pajisjesh
 account-hub-protocol-microsoft = Exchange,  ose Microsoft 365
 account-hub-protocol-pop3 = Shkarkoje në pajisje
 account-hub-oauth-unsupported-title = Lypset formësim shtesë
+# Note: 'Advanced configuration' is the text of the link/button at the bottom of the form (e.g., account-hub-exchange-type-advanced-config)
+# 'Account Settings' is the text of the menu option/tab name accessible outside Account Hub
+account-hub-oauth-unsupported-description = { -brand-short-name }-i s’mund të formësojë automatikisht OAuth2-në për këtë strehëemër. Përzgjidhni “Formësim i mëtejshëm” që të krijohet llogaria, mandej plotësoni ujdisjen që nga Rregullime Llogarie. <a data-l10n-name="oauth-support-link">Merrni ndihmë për ujdisje të OAuth2-së.</a>
+account-hub-username-help-text = Shpesh adresa juaj e plotë email
+account-hub-port-help-text = Në u Iëntë e zbrazët, { -brand-short-name }-i do të provojë ta pikasë portën.
 account-hub-notification-show-more = Shfaq më tepër
 account-hub-notification-show-less = Shfaq më pak
 account-hub-email-setup-header = Shtoni adresën tuaj email
 account-hub-email-setup-incoming = Rregullime për shërbyesin marrës
 account-hub-email-setup-outgoing = Rregullime për shërbyesin dërgues
+account-hub-email-exchange-settings = Rregullime për Exchange
+account-hub-email-connect-settings = Lidhni rregullimet e email-it tuaj
 account-hub-email-protocol-select-header = Zgjidhni një lloj llogarie email
+account-hub-email-protocol-select-additional-info = Që të ujdiset kjo llogari, lypsen hollësi shtesë.
 account-hub-email-enter-password = Jepni fjalëkalimin për llogarinë tuaj email
 account-hub-email-sync-accounts = Njëkohësoni kalendarët dhe librat tuaj të adresave
 account-hub-test-configuration = Testim
@@ -238,12 +260,23 @@ account-hub-result-pop-description = Mbajini dosjet dhe email-et në kompjuterin
 account-hub-result-ews-shortname = Exchange
 account-hub-result-ews-description = Përdorni Microsoft Exchange Web Services që të njëkohësoni dosjet dhe email-et tuaja
 account-hub-result-graph-api-shortname = API Microsoft Graph
+account-hub-result-graph-api-description = Përdorni  API-n Microsoft Graph që të njëkohësoni dosjet dhe email-et tuaj me Microsoft 365
+account-hub-result-graph-shortname = Exchange (Graph)
 account-hub-result-graph-description = Përdorni API Microsoft Graph që të njëkohësoni dosjet dhe email-et tuaj
 account-hub-result-exchange-description = Njëkohësoni dosje & email-e me Exchange ose Office 365
 account-hub-result-ews-text = Shërbyes
+account-hub-result-ews-expanded-text = Shërbime Web Exchange
+account-hub-result-graph-expanded-text = API Graph
 account-hub-result-recommended-label = E rekomanduar
 account-hub-result-addon-label = Lyp Shtesë
 account-hub-edit-configuration = Përpunoni formësimin
+account-hub-config-success-title = Rregullimet për llogarinë u gjetën automatikisht.
+account-hub-config-success-description-db = Formësim i gjetur te Mozilla ISPDB.
+account-hub-config-success-description-exchange = Formësim i gjetur për një shërbyes Microsoft Exchange.
+account-hub-config-success-description-guess = Formësim i gjetur duke provuar emra shërbyesish të zakonshëm.
+account-hub-config-success-description-disk = Formësim i gjetur në instalimin e { -brand-short-name }-it.
+account-hub-config-success-description-isp = Formësim i gjetur te shërbimi email.
+account-hub-config-success-description-read-more = Mund <a data-l10n-name="automated-setup-link">të lexoni rreth se si funksionon ujdisja e automatizuar e email-it.</a>
 account-hub-password-info = Kredencialet tuaja do të depozitohen vetëm lokalisht, në kompjuterin tuaj
 account-hub-creating-account = Po kriiohet llogari…
 account-hub-sync-accounts-found = { -brand-short-name }-i gjeti disa pajisje të lidhura
