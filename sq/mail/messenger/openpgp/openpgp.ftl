@@ -36,6 +36,19 @@ e2e-csr-success = CSR-ja u ruajt me sukses te { $file }
 # $file A filename
 e2e-csr-failure = S’u ruajt dot CSR te kartela { $file }
 e2e-default-message-encryption = Fshehtëzim parazgjedhje mesazhesh
+account-settings-encryption-default-off =
+    .label = Si parazgjedhje, mos i fshehtëzo mesazhet e rinj
+    .accesskey = m
+account-settings-encryption-default-on =
+    .label = Si parazgjedhje, fshehtëzoji mesazhet e rinj
+    .accesskey = f
+account-settings-encryption-default-description = Teksa shkruhen email-e, fshehtëzimi mund të çaktivizohet për mesazhe individualë.
+account-settings-encryption-auto-controlled = Përdorimi i automatizuar i fshehtëzimit aktualisht administrohet te <a data-l10n-name="e2e-settings-link">Rregullime fshehtëzimi skaj-më-skaj email-esh</a>.
+account-settings-sign-unencrypted-heading = Mesazhet e pafshehtëzuar nënshkruaji në mënyrë dixhitale
+account-settings-sign-unencrypted =
+    .label = Mesazhet e pafshehtëzuar nënshkruaji në mënyrë dixhitale
+    .accesskey = p
+account-settings-sign-unencrypted-description = Provon për marrësit se mesazhi erdhi nga ju dhe s’qe prekur rrugës. Mesazhet e fshehtëzuar, si parazgjedhje, nënshkruhen.
 account-settings-advanced-encryption = Rregullime të thelluara fshehtëzimi
 account-settings-preferred-encryption-type = Teknologji e parapëlqyer fshehtëzimi
 e2e-signing-description = Një nënshkrim dixhital u lejon marrësve të verifikojnë se mesazhi qe dërguar nga ju dhe se lënda e tij s’është ndryshuar. Si parazgjedhje, mesazhet e fshehtëzuar janë përherë të nënshkruar.

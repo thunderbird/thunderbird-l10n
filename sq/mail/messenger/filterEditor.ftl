@@ -32,6 +32,16 @@ filter-failure-sending-reply-aborted = Dërgimi i përgjigjes u ndërpre
 filter-failure-move-failed = Lëvizja dështoi
 filter-failure-copy-failed = Kopjimi dështoi
 filter-failure-action = S’u arrit të zbatohet veprimi i filtrimit
+# Referenced by filter-copy-batch-failed and filter-move-batch-failed.
+# Variables:
+# $messageIds (String) - Up to 20 requested message IDs, separated by commas.
+# $count (Number) - The number of additional requested messages whose IDs are omitted.
+filter-batch-message-ids =
+    { $count ->
+        [0] { $messageIds }
+        [one] { $messageIds } dhe { $count } mesazh tjetër
+       *[other] { $messageIds } dhe { $count } mesazhe të tjerë
+    }
 # Variables:
 # $filterName (String) - The name of the filter that was applied.
 # $author (String) - The sender of the message.

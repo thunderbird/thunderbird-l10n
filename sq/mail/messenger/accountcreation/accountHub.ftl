@@ -304,6 +304,7 @@ account-hub-port-error-text = Porta duhet të jetë mes 1 dhe 65535
     .title = Porta duhet të jetë mes 1 dhe 65535
 account-hub-username-error-text = Emri i përdoruesit është i domosdoshëm
     .title = Emri i përdoruesit është i domosdoshëm
+account-hub-manual-config-error-summary = Ju lutemi, zgjidhni gabimet vijues:
 account-hub-oauth-pending = Po pritet për autorizim te flluska për hyrjen…
 account-hub-addon-install-button = Instaloje
 account-hub-addon-error = Instalimi i shtesës dështoi. Ju lutemi, riprovoni, ose lidhuni me autorin e shtesës, për asistencë.
@@ -331,6 +332,16 @@ address-book-add-ldap-icon =
     .alt = Lidheni me një libër adresash LDAP të largët
 address-book-add-ldap = Libër i Ri Adresash LDAP
 address-book-add-ldap-description = Lidheni me një libër adresash LDAP të largët
+address-book-add-graph-icon =
+    .alt = Shtoni një libër adresash Microsoft Graph
+address-book-add-graph-button = Shtoni Libër Adresash Microsoft Graph
+address-book-add-graph-description = Lidheni me një libër adresash Microsoft Graph
+# $addressBooks (Number) - The number of address books that can be synced from existing accounts.
+account-hub-address-book-sync-books-data =
+    { $addressBooks ->
+        [one] Ka 1 libër adresash
+       *[other] Ka { $addressBooks } libra adresash
+    }
 address-book-sync-existing-description = Po merren llogari ekzistuese…
 account-hub-select-address-book-account = Përzgjidhni një llogari me libra Adresash
 # $synced (Number) - The number of address books that are synced.
@@ -349,6 +360,7 @@ account-hub-new-remote-address-book = Libër i ri i largët Adresash
 account-hub-exchange-type-account-type = Lloj llogarie
 account-hub-card-graph-title = Microsoft Graph
 account-hub-card-graph-description = Microsoft Graph është një metodë moderne lidhjeje për Microsoft 365.
+account-hub-card-ews-title = Shërbime Web Exchange
 account-hub-exchange-type-username = Emër përdoruesi
 account-hub-exchange-type-authentication = Metodë Mirëfilltësimi
 account-hub-exchange-type-oauth-app = ID Aplikacioni

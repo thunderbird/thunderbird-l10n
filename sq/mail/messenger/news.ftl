@@ -66,6 +66,12 @@ cancel-confirm = Jeni i sigurt se doni të fshihet ky mesazh?
 # $newsgroup (String) - The name of the newsgroup.
 auto-subscribe-text = Doni të pajtoheni te { $newsgroup }?
 
+## Unknown News Server Dialog
+
+# Variables:
+# $server (String) - The hostname:port of the news server, e.g. news.example.com:119.
+unknown-news-server-text = Kjo lidhje shpie te { $server }, por për atë shërbyes lajmesh s’është ujdisur ndonjë llogari. Të bëhet lidhja, sido qoftë?
+
 ## News Server Credentials
 
 enter-news-credentials-title = Lypsen Emër Përdoruesi dhe Fjalëkalim Për Te Shërbyesi i Lajmeve

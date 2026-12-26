@@ -13,6 +13,9 @@ multi-message-delete-button =
 multi-message-undelete-button =
     .label = Çfshije
     .tooltiptext = Anuloni fshirjen
+multi-message-flagged-button =
+    .aria-label = Me yll
+    .title = Me yll
 # Variables:
 #   $count - total number of conversations (threads or solitary messages) selected
 num-conversations =

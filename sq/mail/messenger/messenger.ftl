@@ -442,6 +442,11 @@ decrypt-and-copy-failures-multiple =
         [one] { $failures } nga { $total } mesazhe s’u shfshehtëzuan dot dhe s’u kopjua.
        *[other] { $failures } nga { $total } mesazhe s’u shfshehtëzuan dot dhe s’u kopjuan.
     }
+archive-message-error = Mesazhet e përzgjedhur s’u arkivuan dot.
+archive-folder-missing = S’u gjet dot dosja arkiv për këtë identitet. Përzgjidhni një dosje tjetër dhe riprovoni.
+save-template-error-title = Ruaje gabimin e gjedhes
+save-template-error = Mesazhi s’i ruajt dot si gjedhe.
+template-folder-missing = S’u gjet dot dosja e përzgjedhur e gjedheve. Zgjidhni një dosje tjetër dhe riprovoni.
 
 ## Spaces toolbar
 
@@ -477,6 +482,8 @@ spaces-context-switch-tab-item =
     .label = Kalo te { $tabName }
 settings-context-open-settings-item2 =
     .label = Rregullime
+settings-context-open-accounts-item =
+    .label = Llogari
 settings-context-open-account-settings-item2 =
     .label = Rregullime Llogarie
 settings-context-open-addons-item2 =
@@ -690,6 +697,13 @@ attachment-view-attachment-count =
         [one] { $count } bashkëngjitje
        *[other] { $count } bashkëngjitje
     }
+# Variables:
+# $count (Number) - Number of additional attachments that will be shown.
+attachment-view-show-more =
+    { $count ->
+        [one] Shfaq edhe { $count } bashkëngjitje
+       *[other] Shfaq edhe { $count } bashkëngjitje
+    }
 
 ## Remote content blocking
 
@@ -697,6 +711,18 @@ attachment-view-attachment-count =
 #    $origin - an IP address or other origin without subdomain inheritance
 allow-remote-content-resource =
     .label = Lejo lëndë të largët prej { $origin }
+# Variables:
+#    $origin - website origin, including scheme and port
+allow-remote-content-website =
+    .label = Lejo lëndë të largët nga { $origin } dhe nënpërkatësi të saj
+# Variables:
+#    $email - sender email address
+allow-remote-content-sender =
+    .label = Lejo lëndë të largët nga { $email }
+# Variables:
+#    $domain - the sender's email domain
+allow-remote-content-sender-domain =
+    .label = Lejo lëndë të largët nga krejt dërguesit në { $domain } dhe përkatësi të saj
 # Variables:
 #    $count - the number of origins to allow
 remote-content-option-allow-all =
