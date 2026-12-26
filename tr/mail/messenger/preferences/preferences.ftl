@@ -641,6 +641,7 @@ conversation-view-settings-link = Beta özelliklerinden yazışma görünümleri
 conversation-view-callout-description = Birbiriyle ilişkili iletileri tek bir yazışmada gruplayın.
 conversation-view-beta-badge = Beta
 conversation-view-try-beta-link = Beta özelliklerinde deneyin
+dark-mode-message-body-legend = İleti gövdesi için koyu mod
 conversation-view-checkbox-label =
     .label = Yazışma görünümünü etkinleştir
     .accesskey = z
@@ -1203,6 +1204,9 @@ no-preview-description = Bu tema geçersiz veya şu anda kullanılamıyor (devre
 chat-variant-label =
     .value = Varyant:
     .accesskey = V
+# Please keep the placeholder string short to avoid truncation.
+search-settings-input =
+    .placeholder = Arama ayarları…
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
 #

@@ -173,6 +173,7 @@ csv-target-field = Adres defteri alanı
 ## Export tab
 
 export-profile-title = Hesapları, iletileri, adres defterlerini ve ayarları bir ZIP dosyasına aktar.
+export-profile-folder-backup-description = Dilerseniz profil klasörünü kopyalayarak da yedek oluşturabilirsiniz.
 export-profile-description = Mevcut profiliniz 2 GB'den büyükse manuel olarak yedeklemenizi öneririz.
 export-open-profile-folder = Profil klasörünü aç
 export-file-picker2 = ZIP dosyasına aktar

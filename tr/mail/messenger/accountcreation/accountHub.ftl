@@ -128,6 +128,13 @@ account-hub-address-book-login-simple-label =
     .label = Basit
 account-hub-address-book-search-label = Arama süzgeci
 account-hub-simple-configuration-button = Basit yapılandırma
+# Graph Address Book Form Labels
+account-hub-graph-form = Microsoft 365 adres defterine bağlan
+account-hub-address-book-graph-endpointuri-label = Microsoft Graph URI
+account-hub-address-book-graph-endpointuri-error-text = Lütfen geçerli bir URI girin
+account-hub-address-book-graph-username-label = Kullanıcı adı
+account-hub-address-book-graph-username-error-text = Lütfen bir kullanıcı adı yazın
+account-hub-address-book-graph-creation-error = Microsoft Graph hesabı oluşturulurken bir hata oluştu.
 address-book-finding-remote-address-books = Adres defterleri aranıyor…
 # $url (String) - URL of CardDAV endpoint we don't support.
 address-book-carddav-known-incompatible = { $url } { -brand-short-name } ile uyumsuzdur.
@@ -326,6 +333,10 @@ address-book-add-ldap-icon =
     .alt = Uzak LDAP adres defterine bağlan
 address-book-add-ldap = Yeni LDAP adres defteri
 address-book-add-ldap-description = Uzak LDAP adres defterine bağlan
+address-book-add-graph-icon =
+    .alt = Microsoft Graph adres defteri ekle
+address-book-add-graph-button = Microsoft Graph adres defteri ekle
+address-book-add-graph-description = Microsoft Graph adres defterine bağlan
 # $addressBooks (Number) - The number of address books that can be synced from existing accounts.
 account-hub-address-book-sync-books-data =
     { $addressBooks ->
