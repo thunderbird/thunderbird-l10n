@@ -225,6 +225,19 @@ calendar-description-bulleted-list =
 calendar-description-numbered-list =
     .aria-label = Nummerert liste
     .title = Nummerert liste
+calendar-description-indent =
+    .aria-label = Øk innrykk
+    .title = Øk innrykk
+calendar-description-outdent =
+    .aria-label = Reduser innrykk
+    .title = Reduser innrykk
+calendar-description-link =
+    .aria-label = Lenke
+    .title = Lenke
+calendar-description-link-popup = Lenke
+calendar-description-link-address =
+    .aria-label = Lenkeadresse
+calendar-description-invalid-link = Skriv inn en gyldig lenkeadresse.
 
 ## These strings are formatted as a list using Intl.Listformat,
 ## resulting for example in "1 attending, 2 maybe, etc.".
