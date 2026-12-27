@@ -37,7 +37,7 @@ calendar-dialog-description-row-icon =
 calendar-dialog-reminders-row-icon =
     .alt = Promemoria
 calendar-dialog-attendees-row-icon =
-    .alt = Ospiti
+    .alt = Invitati
 # Variables:
 #   $count (Number): Number of guests.
 calendar-dialog-attendee-count =
