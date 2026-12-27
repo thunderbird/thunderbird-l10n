@@ -18,7 +18,7 @@ messenger-file-exists = { $filename } esiste. Sostituirlo?
 # Variables:
 # $folder (String) - The path of the destination folder within its account.
 # $server (String) - The name of the account containing the folder.
-folder-file-not-found = Impossibile trovare il file “{ $folder }” su { $server }. Ripristina il file o scegli un’altra cartella di destinazione, quindi riprova.
+folder-file-not-found = Impossibile trovare il file per la cartella “{ $folder }” su { $server }. Ripristina il file o scegli un’altra cartella di destinazione, quindi riprova.
 # Variables:
 # $folder (String) - The path of the destination folder within its account.
 # $server (String) - The name of the account containing the folder.
@@ -736,7 +736,7 @@ attachment-view-attachment-count =
 # $count (Number) - Number of additional attachments that will be shown.
 attachment-view-show-more =
     { $count ->
-        [one] Mostra altri { $count } allegati
+        [one] Mostra { $count } altro allegato
        *[other] Mostra altri { $count } allegati
     }
 

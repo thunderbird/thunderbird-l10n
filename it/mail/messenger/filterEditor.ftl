@@ -101,11 +101,11 @@ filter-invalid-custom-header = Uno dei tuoi filtri utilizza un’intestazione pe
 # $folder (String) - The path of the moved folder within its account.
 # $server (String) - The name of the account containing the moved folder.
 # $errorName (String) - The name of the error, such as NS_ERROR_FILE_ACCESS_DENIED.
-filter-folder-update-failed = Non è stato possibile aggiornare o salvare alcuni filtri associati a “{ $folder }” su { $server } ({ $errorName }). Controlla i filtri dei messaggi.
+filter-folder-update-failed = Impossibile aggiornare o salvare alcuni filtri associati alla cartella “{ $folder }” su { $server } ({ $errorName }). Controlla i filtri dei messaggi.
 # Variables:
 # $folder (String) - The path of the folder within its account, before it was moved to the trash.
 # $server (String) - The name of the account containing the folder.
-filter-folder-moved-to-trash = I filtri associati a “{ $folder }” su { $server } sono stati disattivati in quanto la cartella è stata spostata nel cestino.
+filter-folder-moved-to-trash = I filtri associati alla cartella “{ $folder }” su { $server } sono stati disattivati in quanto la cartella è stata spostata nel cestino.
 # Variables:
 #   $count - the number items
 filter-count-items =
