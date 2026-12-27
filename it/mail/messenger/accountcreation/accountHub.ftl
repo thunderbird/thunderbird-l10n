@@ -335,7 +335,7 @@ address-book-add-ldap = Nuova rubrica LDAP
 address-book-add-ldap-description = Connetti a una rubrica LDAP remota
 address-book-add-graph-icon =
     .alt = Aggiungi una rubrica di Microsoft Graph
-address-book-add-graph-button = Aggiungi la rubrica di Microsoft Graph
+address-book-add-graph-button = Aggiungi rubrica di Microsoft Graph
 address-book-add-graph-description = Connetti a una rubrica di Microsoft Graph
 # $addressBooks (Number) - The number of address books that can be synced from existing accounts.
 account-hub-address-book-sync-books-data =
