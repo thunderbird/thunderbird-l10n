@@ -1244,7 +1244,7 @@ chat-variant-label =
     .accesskey = V
 # Please keep the placeholder string short to avoid truncation.
 search-settings-input =
-    .placeholder = Impostazioni di ricerca…
+    .placeholder = Cerca impostazioni…
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
 #
