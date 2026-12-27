@@ -184,7 +184,7 @@ csv-target-field = Campo della rubrica
 ## Export tab
 
 export-profile-title = Esporta account, messaggi, rubriche e impostazioni in un file ZIP.
-export-profile-folder-backup-description = In alternativa, creare un backup copiando la cartella del profilo.
+export-profile-folder-backup-description = In alternativa, è possibile creare un backup salvando una copia della cartella del profilo.
 export-profile-description = Se la dimensione della cartella del profilo attuale è superiore a 2 GB, ti consigliamo di eseguirne il backup manualmente.
 export-open-profile-folder = Apri cartella del profilo
 export-file-picker2 = Esporta in un file ZIP

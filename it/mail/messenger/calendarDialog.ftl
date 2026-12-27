@@ -42,8 +42,8 @@ calendar-dialog-attendees-row-icon =
 #   $count (Number): Number of guests.
 calendar-dialog-attendee-count =
     { $count ->
-        [one] { $count } ospite
-       *[other] { $count } ospiti
+        [one] { $count } invitato
+       *[other] { $count } invitati
     }
 calendar-dialog-attendee-organizer = Organizzatore
 calendar-dialog-attendee-optional = Facoltativo
@@ -54,11 +54,11 @@ calendar-dialog-icon-declined =
 calendar-dialog-icon-maybe =
     .alt = Forse
 calendar-attendee-row-menu =
-    .aria-label = Opzioni per gli ospiti
-    .title = Opzioni per gli ospiti
+    .aria-label = Opzioni per gli invitati
+    .title = Opzioni per gli invitati
 calendar-attendee-row-remove =
-    .aria-label = Rimuovi ospite
-    .title = Rimuovi ospite
+    .aria-label = Rimuovi invitato
+    .title = Rimuovi invitato
 calendar-dialog-attendees-expand-icon =
     .alt = Mostra tutti gli invitati
 calendar-dialog-attendees-too-many-guests = Impossibile visualizzare la lista degli invitati in quanto contiene più di 50 elementi.
