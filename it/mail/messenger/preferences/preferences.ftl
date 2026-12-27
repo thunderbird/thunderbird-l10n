@@ -657,6 +657,7 @@ dark-mode-show-messages-description = Visualizza tutti i messaggi su uno sfondo 
 dark-mode-toggle-button-checkbox =
     .label = Aggiungi un pulsante che attiva/disattiva la modalità scura per i messaggi
     .accesskey = A
+dark-mode-toggle-button-description = Aggiunge un pulsante all’intestazione del messaggio per alternare modalità chiara e scura solo per quel messaggio. Questa opzione non cambia l’impostazione precedente.
 conversation-view-checkbox-label =
     .label = Attiva vista conversazione
     .accesskey = A
