@@ -105,7 +105,7 @@ smtp-auth-gssapi = Le credenziali Kerberos/GSSAP non sono state accettate dal se
 smtp-auth-mechanism-not-supported = Il server in uscita (SMTP) { $hostname } non supporta il metodo di autenticazione selezionato. Cambiare il “Metodo di autenticazione” in “Impostazioni account | Server in uscita (SMTP)”.
 # Variables:
 # $serverResponse - server response
-smtp-server-error = Si è verificato un errore durante l’invio della posta: errore nel server posta in uscita (SMTP). Il server ha risposto: { $serverResponse }.
+smtp-server-error = Si è verificato un errore durante l’invio della posta: errore nel server di posta in uscita (SMTP). Il server ha risposto: { $serverResponse }.
 # Variables:
 # $hostname - outgoing server hostname
 smtp-starttls-failed = Si è verificato un errore durante l’invio della posta: Impossibile stabilire un collegamento sicuro con il server di posta in uscita (SMTP) { $hostname } utilizzando STARTTLS in quanto non supporta questa funzione. Disattivare STARTTLS per quel server o contattare il fornitore del servizio.
