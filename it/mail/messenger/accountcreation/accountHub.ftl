@@ -130,7 +130,7 @@ account-hub-address-book-search-label = Filtro di ricerca
 account-hub-simple-configuration-button = Configurazione semplice
 # Graph Address Book Form Labels
 account-hub-graph-form = Connetti a una rubrica di Microsoft 365
-account-hub-address-book-graph-endpointuri-label = URI di Microsoft Graph
+account-hub-address-book-graph-endpointuri-label = URI Microsoft Graph
 account-hub-address-book-graph-endpointuri-error-text = Inserire un URI valido
 account-hub-address-book-graph-username-label = Nome utente
 account-hub-address-book-graph-username-error-text = Inserire un nome utente
