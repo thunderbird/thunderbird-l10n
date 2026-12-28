@@ -644,7 +644,7 @@
 <!ENTITY contextSaveAs.accesskey "v">
 <!ENTITY contextPrint.label "Presi…">
 <!ENTITY contextPrint.accesskey "P">
-<!ENTITY contextPrintPreview.label "Antaŭvidi presadon">
+<!ENTITY contextPrintPreview.label "Antaŭmontri presadon">
 <!ENTITY contextPrintPreview.accesskey "t">
 <!-- LOCALIZATION NOTE (columnPicker.applyTo.label):
      This option in the thread pane column picker pops up a sub-menu containing

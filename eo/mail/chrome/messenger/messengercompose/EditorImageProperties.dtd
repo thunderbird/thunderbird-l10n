@@ -18,7 +18,7 @@
 <!ENTITY altTextEditField.tooltip "Entajpu tekston, kiu estos montrata anstataŭ bildo">
 <!ENTITY noAltText.label "Ne montri alternativan tekston">
 <!ENTITY noAltText.accessKey "N">
-<!ENTITY previewBox.label "Antaŭvido de bildo">
+<!ENTITY previewBox.label "Antaŭmontri bildon">
 <!-- These controls are in the Dimensions tab panel
      actualSize.label should be same as actualSizeRadio.label + ":" -->
 <!ENTITY actualSize.label "Originalaj dimensioj:">

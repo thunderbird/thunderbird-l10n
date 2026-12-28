@@ -8,7 +8,7 @@
 <!ENTITY options.label "Elektebloj">
 <!ENTITY optionInline.label "Enteksta reĝimo">
 <!ENTITY optionInline.accesskey "t">
-<!ENTITY optionDisplay.label "Antaŭvida reĝimo">
+<!ENTITY optionDisplay.label "Montra reĝimo">
 <!ENTITY optionDisplay.accesskey "A">
 <!ENTITY optionLTR.label "Maldekstre-dekstren">
 <!ENTITY optionLTR.accesskey "M">
