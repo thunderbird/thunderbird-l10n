@@ -6,7 +6,7 @@
 <!ENTITY accountName.label "Konta nosaukums:">
 <!ENTITY accountName.accesskey "n">
 <!ENTITY identityTitle.label "Noklusējuma identitāte">
-<!ENTITY identityDesc.label "Katram kontam ir identitāte jeb informācija, ko citi cilvēki redz, lasot jūsu vēstules.">
+<!ENTITY identityDesc.label "Katram kontam ir identitāte, kas ir informācija, ko citi cilvēki redz, kad lasa Tavus ziņojumus.">
 <!ENTITY name.label "Jūsu vārds:">
 <!ENTITY name.accesskey "v">
 <!ENTITY email.label "E-pasta adrese:">
@@ -30,7 +30,7 @@
 <!ENTITY editVCard.label "Labot karti…">
 <!ENTITY editVCard.accesskey "R">
 <!-- LOCALIZATION NOTE (attachVCard.label) : do not translate "vCard" in below line -->
-<!ENTITY attachVCard.label "Pievienot vēstulēm jūsu vCard">
+<!ENTITY attachVCard.label "Pievienot ziņojumiem manu vCard">
 <!ENTITY attachVCard.accesskey "P">
 <!ENTITY manageIdentities.label "Pārvaldīt identitātes…">
 <!ENTITY manageIdentities.accesskey "P">
