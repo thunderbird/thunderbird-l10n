@@ -128,6 +128,10 @@ account-hub-address-book-login-simple-label =
     .label = Sinplea
 account-hub-address-book-search-label = Bilaketa-iragazkia
 account-hub-simple-configuration-button = Konfigurazio sinplea
+account-hub-address-book-graph-endpointuri-label = Microsoft Graph URI
+account-hub-address-book-graph-endpointuri-error-text = Idatzi baliozko URIa
+account-hub-address-book-graph-username-label = Erabiltzaile-izena
+account-hub-address-book-graph-username-error-text = Sartu erabiltzaile izena
 address-book-finding-remote-address-books = Helbide-liburua bilatzen…
 # $url (String) - URL of CardDAV endpoint we don't support.
 address-book-carddav-known-incompatible = { $url } eta { -brand-short-name } bateragarriak ez direla ezaguna da.

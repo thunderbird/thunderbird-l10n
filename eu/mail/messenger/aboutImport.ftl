@@ -67,6 +67,7 @@ profile-source = Inportatu profiletik
 profile-source-named = Inportatu <strong>"{ $profileName }"</strong> profiletik
 profile-file-picker-directory = Hautatu profil-karpeta
 profile-file-picker-archive = Aukeratu <strong>ZIP</strong> fitxategia
+profile-file-picker-archive-dialog-title = Aukeratu ZIP fitxategi bat
 profile-file-picker-archive-description = ZIP fitxategia 2GB baino txikiagoa izan behar du.
 profile-file-picker-archive-title = Hautatu zip fitxategia (2GB baino txikiagoa)
 items-pane-title2 = Aukeratu zer inportatu

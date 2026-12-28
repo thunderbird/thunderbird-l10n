@@ -159,6 +159,11 @@ calendar-event-availability-selector =
 calendar-event-availability-default = Lehenetsia
 calendar-event-availability-busy = Okupatuta
 calendar-event-availability-free = Libre
+calendar-event-privacy-selector =
+    .aria-label = Pribatutasuna
+calendar-event-privacy-public = Publikoa
+calendar-event-privacy-datetime = Erakutsi eguna eta ordua
+calendar-event-privacy-private = Pribatua
 calendar-event-prompt-edit-header = Editatu gertaera hau edo bere errepikapen guztiak?
 calendar-prompt-edit-confirm-button = Berretsi
 calendar-event-prompt-edit-title = Editatu gertaera
@@ -256,6 +261,7 @@ calendar-event-guests-invited =
         [one] Gonbidatu { $count } gonbidatu da
        *[other] { $count } gonbidatu gonbidatu dira
     }
+calendar-event-create-edit-location-label = Kokalekua
 
 ## These strings are formatted as a list using Intl.Listformat,
 ## resulting for example in "1 attending, 2 maybe, etc.".

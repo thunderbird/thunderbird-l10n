@@ -12,3 +12,8 @@ extension-thunderbird-compact-light-name = Argia
 extension-thunderbird-compact-light-description = Kolore-eskema argia duen itxura.
 extension-thunderbird-compact-dark-name = Iluna
 extension-thunderbird-compact-dark-description = Kolore-eskema iluna duen itxura.
+
+## Do not translate following strings.
+
+extension-default-theme-description2 = { extension-default-theme-description }
+extension-default-theme-name2 = { extension-default-theme-name-auto }
