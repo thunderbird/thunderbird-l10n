@@ -242,9 +242,9 @@ applications-delete-action-confirm = Ĉu vi certe volas forigi tiun ĉi agon?
 #   $type (String) - The MIME type of the content, for example "application/pdf".
 applications-type-details-with-ext = ({ $type-description }: { $type })
 applications-type-pdf = Portebla dokumentformo (PDF)
-applications-preview-in-app = Antaŭvidi en { -brand-short-name }
-    .label = Antaŭvidi en { -brand-short-name }
-    .tooltiptext = Antaŭvidi en { -brand-short-name }
+applications-preview-in-app = Antaŭmontri en { -brand-short-name }
+    .label = Antaŭmontri en { -brand-short-name }
+    .tooltiptext = Antaŭmontri en { -brand-short-name }
 save-to-label =
     .label = Save files to
     .accesskey = S
