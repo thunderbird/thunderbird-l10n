@@ -21,6 +21,7 @@ file-calendar = Ezporzhiañ deiziataerioù
 
 from-app-outlook = Enporzhiañ diouzh { app-name-outlook }
 from-app-apple-mail = Enporzhiañ diouzh { app-name-apple-mail }
+items-pane-profile-name = Anv ar profil:
 items-pane-checkbox-calendars = Deiziataerioù
 
 ## Import from calendar file steps

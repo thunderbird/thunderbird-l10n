@@ -47,6 +47,8 @@ power-level-custom = Personelaet
 #    $powerLevelName is the power level name
 #    $powerLevelNumber is the power level number
 power-level-detailed = { $powerLevelName } ({ $powerLevelNumber })
+#    $powerLevelName is the power level name
+power-level-state-default = Kemmañ an arventenn: { $powerLevelName }
 # LOCALIZATION NOTE (detail-*):
 #    These are the string representations of different matrix properties.
 #    $value will typically be strings with the actual values.

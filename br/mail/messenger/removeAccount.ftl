@@ -25,3 +25,14 @@ remove-data-chat-account-description = Dilemel an holl renabloù kaozeadennoù s
 show-data-button =
     .label = Skrammañ lec'hiadur ar roadennoù
     .accesskey = S
+# Variables:
+# $count (Number) - The number of calendars to be removed.
+remove-calendars-checkbox =
+    .label =
+        { $count ->
+            [one] Dilemel an deiziataer
+            [two] Dilemel { $count } zeiziataer
+            [few] Dilemel { $count } deiziataer
+            [many] Dilemel { $count } deiziataer
+           *[other] Dilemel { $count } deiziataer
+        }

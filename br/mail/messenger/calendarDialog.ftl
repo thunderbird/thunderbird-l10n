@@ -112,12 +112,20 @@ calendar-dialog-reminder-days-before =
        *[other] { $count } deiz a-raok
     }
 calendar-dialog-reminder-week-before = 1 sizhunvezh a-raok
+calendar-dialog-accept = Asantiñ
+    .title = Asantiñ
+calendar-dialog-accept-tentative = Marteze
+    .title = Marteze
+calendar-dialog-decline = Nac’hañ
+    .title = Nac’hañ
 calendar-event-add-attachment = Ouzhpennañ stagadennoù
 calendar-event-prompt-delete-title = Dilemel an darvoud
 calendar-prompt-this-event =
     .label = An darvoud-mañ
 calendar-prompt-all-events =
     .label = An holl darvoudoù
+calendar-prompt-delete-button = Dilemel
+calendar-dialog-edit-button = Kemmañ
 calendar-event-create-edit-save-button = Enrollañ
 calendar-event-calendar-selector =
     .aria-label = Deiziataer
@@ -135,6 +143,7 @@ calendar-event-privacy-selector =
 calendar-event-privacy-public = Publik
 calendar-event-privacy-datetime = Diskouez an deiziad hag an eur
 calendar-event-privacy-private = Prevez
+calendar-prompt-edit-confirm-button = Kadarnaat
 calendar-event-prompt-edit-title = Kemmañ an darvoud
 
 ## Category controls in the event create/edit dialog.

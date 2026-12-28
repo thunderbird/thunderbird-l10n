@@ -11,6 +11,11 @@ all-address-books = An holl garnedoù chomlec’hioù
 
 ## Cards
 
+# Variables:
+# $name (String) - Name of the address book that will be searched.
+about-addressbook-search2 =
+    .label = Klask { $name }
+    .placeholder = Klask { $name }…
 about-addressbook-sort-button2 =
     .title = Dibarzhioù ar roll diskouez
 about-addressbook-name-format-display =
@@ -33,10 +38,39 @@ about-addressbook-sort-email-descending =
 
 about-addressbook-column-header-generatedname2 = Anv
     .title = Rummañ dre anv
+about-addressbook-column-label-generatedname2 =
+    .label = Anv
+# Variables:
+# $title (String) - Contact name for tooltip.
+about-addressbook-cell-generatedname2 =
+    .aria-label = Anv
+    .title = { $title }
 about-addressbook-column-header-emailaddresses2 = Chomlec’hioù postel
     .title = Rummañ dre chomlec’h postel
+about-addressbook-column-header-a11y-nickname2 =
+    .aria-label = Lesanv
 about-addressbook-column-header-nickname2 = Lesanv
     .title = Rummañ dre lesanv
+about-addressbook-column-label-nickname2 =
+    .label = Lesanv
+# Variables:
+# $title (String) - Contact nickname for tooltip.
+about-addressbook-cell-nickname2 =
+    .aria-label = Lesanv
+    .title = { $title }
+# Variables:
+# $count (Number) - The number of lists to be deleted.
+# $name (String) - The name of the list to be deleted, if $count is 1.
+about-addressbook-confirm-delete-lists =
+    { $count ->
+        [one] Ha sur oc’h e fell deoc’h dilemel ar roll { $name }?
+        [two] Ha sur oc’h e fell deoc’h dilemel an { $count } roll-mañ?
+        [few] Ha sur oc’h e fell deoc’h dilemel an { $count } roll-mañ?
+        [many] Ha sur oc’h e fell deoc’h dilemel ar { $count } roll-mañ?
+       *[other] Ha sur oc’h e fell deoc’h dilemel ar { $count } roll-mañ?
+    }
+about-addressbook-column-header-a11y-generatedname2 =
+    .aria-label = Anv
 
 ## Card list placeholder
 ## Shown when there are no cards in the list
