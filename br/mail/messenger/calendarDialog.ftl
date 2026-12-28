@@ -15,7 +15,13 @@ calendar-event-title-input-untitled =
     .aria-label = Titl an darvoud
     .placeholder = Darvoud hep titl
 calendar-event-title-required = Rekis
+calendar-event-title-too-long = Ne c’hall ket an titl bezañ hiroc’h eget 180 arouezenn
 calendar-event-create-edit-dialog-back-button = Distreiñ
+calendar-dialog-menu-duplicate =
+    .label = Eilañ an darvoud
+calendar-dialog-menu-delete =
+    .label = Dilemel an darvoud
+calendar-dialog-reminder-event-start = 0 munutenn a-raok
 # Variables:
 #  $count (Number): Number of hours before the event.
 calendar-dialog-reminder-hours-before =
@@ -38,6 +44,10 @@ calendar-dialog-reminder-days-before =
     }
 calendar-event-add-attachment = Ouzhpennañ stagadennoù
 calendar-event-prompt-delete-title = Dilemel an darvoud
+calendar-prompt-this-event =
+    .label = An darvoud-mañ
+calendar-prompt-all-events =
+    .label = An holl darvoudoù
 calendar-event-create-edit-save-button = Enrollañ
 calendar-event-calendar-selector =
     .aria-label = Deiziataer

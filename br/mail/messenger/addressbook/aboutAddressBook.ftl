@@ -46,6 +46,7 @@ about-addressbook-placeholder-new-contact = Darempred nevez
 ## Details
 
 about-addressbook-new-contact-header = Darempred nevez
+about-addressbook-event-action-button = Darvoud
 about-addressbook-new-list-action-button = Roll nevez
 about-addressbook-cancel-edit-contact-button = Dilezel
 about-addressbook-entry-name-birthday = Deiz-ha-bloaz

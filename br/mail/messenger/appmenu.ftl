@@ -15,6 +15,12 @@ appmenu-new-addressbook =
     .label = Karned-chomlec’hioù lec'hel
     .accesskey = K
 
+## Create
+
+appmenu-create-event =
+    .label = Darvoud
+    .accesskey = D
+
 ## Tools
 
 appmenu-tools-import =
