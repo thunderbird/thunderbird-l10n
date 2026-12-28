@@ -16,6 +16,7 @@ languages-customize-select-language =
 languages-customize-add =
     .label = Ouzhpennañ
     .accesskey = O
+messenger-languages-dialog-title = Arventennoù yezh { -brand-short-name }
 messenger-languages-description = { -brand-short-name } a ziskouezo ar yezh kentañ evel ho yezh dre diouer ha diskouez a raio ar yezhoù all m’eo dleet, en urzh m’int diskouezet.
 messenger-languages-search = Klask muioc'h a yezhoù
 messenger-languages-searching =

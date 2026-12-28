@@ -149,6 +149,12 @@ mail-context-menu-forward-forward =
 context-menu-cancel-msg =
     .label = Dilezel ar gemennadenn
 
+## Add-on removal warning
+
+# Variables:
+#  $name (String): The name of the add-on that will be removed.
+addon-removal-title = Dilemel { $name }?
+
 ## Spaces toolbar
 
 spaces-toolbar-element =

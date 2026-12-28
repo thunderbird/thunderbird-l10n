@@ -11,6 +11,12 @@ menu-tools-settings =
 
 ## Help Menu
 
+menu-help-get-release-help =
+    .label = Kaout skoazell gant { -brand-short-name }
+    .accesskey = K
+menu-help-about-product =
+    .label = Diwar-benn { -brand-short-name }
+    .accesskey = D
 # These menu-quit strings are only used on Windows and Linux.
 menu-quit =
     .label =
@@ -26,6 +32,17 @@ menu-quit =
 # This menu-quit-mac string is only used on macOS.
 menu-quit-mac =
     .label = Kuitaat { -brand-shorter-name }
+system-tray-menuitem-quit =
+    { PLATFORM() ->
+        [windows] Kuitaat { -brand-full-name }
+       *[other] Kuitaat { -brand-full-name }
+    }
+system-tray-menu-quit =
+    .label =
+        { PLATFORM() ->
+            [windows] Kuitaat { -brand-full-name }
+           *[other] Kuitaat { -brand-full-name }
+        }
 
 ## View / Layout
 

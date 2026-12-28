@@ -19,3 +19,6 @@ vcard-nickname = Lesanv
 vcard-bday-label = Deiz-ha-bloaz
 vcard-date-day = Deiz
 vcard-date-month = Miz
+vcard-org-org-input =
+    .placeholder = Anv an embregerezh
+    .title = Anv an aozadur

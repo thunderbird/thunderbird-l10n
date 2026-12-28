@@ -3,6 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 offline-dialog-title = Arventennoù ezlinenn
+offline-startup-label = Pa vez digoret { -brand-short-name }:
 autodetect-online-label =
     .label = Heuliañ ar stadoù enlinenn dinoet ent emgefreek
     .accesskey = d

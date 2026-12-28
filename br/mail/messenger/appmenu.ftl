@@ -32,3 +32,17 @@ appmenu-open-calendar =
 appmenu-tools-import =
     .label = Enporzhiañ
     .accesskey = E
+
+## Help
+
+appmenu-help-get-release-help =
+    .label = Kaout skoazell gant { -brand-short-name }
+    .accesskey = K
+appmenu-help-about-product =
+    .label = Diwar-benn { -brand-short-name }
+    .accesskey = D
+
+## Application Update
+
+appmenuitem-banner-update-downloading =
+    .label = O pellgargañ hizivadenn { -brand-shorter-name }

@@ -16,6 +16,13 @@ openpgp-key-expand-section =
 
 key-man-button-import = &Enporzhiañ
 
+## Strings used in decryption.sys.mjs
+
+# Variables:
+# $name (String) - Name and/or email address mentioned in the key.
+# $id (String) - Key id of the key.
+do-import-one = Enporzhiañ { $name } ({ $id })?
+
 ## Strings used in dialog.sys.mjs
 
 dlg-button-cancel = &Dilezel

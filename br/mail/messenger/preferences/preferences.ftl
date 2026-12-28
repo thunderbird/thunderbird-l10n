@@ -373,6 +373,9 @@ open-msg-ex-window =
 close-move-delete =
     .label = Serrin prenestr / ivinell ar gemennadenn goude an dilec'hiañ pe an dilemel
     .accesskey = S
+address-display-name =
+    .label = Anv hepken
+    .accesskey = h
 condensed-addresses-label =
     .label = Diskouez an anv evit an den eus ma c'harned chomlec'hioù nemetken
     .accesskey = D
@@ -547,6 +550,15 @@ security-devices-button =
     .accesskey = T
 account-settings = Arventennoù ar gont
 
+## DoH Section
+
+# Variables:
+#   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
+preferences-doh-resolver = Pourchaser: { $name }
+preferences-doh-steering-status = Ober gant ur pourchaser lec’hel
+preferences-doh-default-detailed-desc-3 = Ober gant ur pourchaser lec’hel, ma’z eus tu
+preferences-doh-select-resolver = Dibab ur pourchaser:
+
 ## Chat Tab
 
 startup-label =
@@ -644,5 +656,7 @@ chat-theme-preview-message-3 = Emaon oc’h esaeañ { -brand-short-name }! ;-)
 ## Sync Tab
 
 sync-pane-sign-in = Kennaskañ
+sync-pane-device-name-title = Anv an trevnad
+sync-pane-change-device-name = Kemmañ anv an trevnad
 sync-pane-cancel = Dilezel
 show-synced-item-calendar = Deiziataerioù
