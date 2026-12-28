@@ -9,7 +9,7 @@
 <!ENTITY globalReceipts.accesskey "G">
 <!ENTITY useCustomPrefs.label "Pielāgot šī konta saņemšanas apliecinājumus">
 <!ENTITY useCustomPrefs.accesskey "P">
-<!ENTITY requestReceipt.label "Sūtot vēstules, vienmēr pieprasīt saņemšanas apliecinājumu">
+<!ENTITY requestReceipt.label "Nosūtot ziņojumus, vienmēr pieprasīt saņemšanas apliecinājumu">
 <!ENTITY requestReceipt.accesskey "s">
 <!ENTITY receiptArrive.label "Kad pienāk apliecinājums:">
 <!ENTITY leaveIt.label "Atstāt to jūsu iesūtnē">
@@ -18,11 +18,11 @@
 <!ENTITY moveToSent.label "Pārvietot tos uz &quot;Nosūtīts&quot; mapi">
 <!ENTITY moveToSent.accesskey "P">
 <!ENTITY requestMDN.label "Kad saņemat saņemšanas apliecināšanas pieprasījumu:">
-<!ENTITY returnSome.label "Ļaut tos dažām vēstulēm">
+<!ENTITY returnSome.label "Atļaut saņemšanas apliecinājumu dažiem ziņojumiem">
 <!ENTITY returnSome.accesskey "d">
 <!ENTITY never.label "Nekad nesūtīt apliecinājumu">
 <!ENTITY never.accesskey "N">
-<!ENTITY notInToCc.label "Ja neesat vēstules vai kopijas saņēmējs:">
+<!ENTITY notInToCc.label "Ja neesmu ziņojuma vai kopijas saņēmējs:">
 <!ENTITY notInToCc.accesskey "T">
 <!ENTITY outsideDomain.label "Ja sūtītājs atrodas ārpus jūsu domēna:">
 <!ENTITY outsideDomain.accesskey "d">
