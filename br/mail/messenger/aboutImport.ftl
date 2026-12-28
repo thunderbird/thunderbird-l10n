@@ -13,10 +13,24 @@ button-cancel = Nullañ
 source-outlook = Enporzhiañ diouzh { app-name-outlook }
 source-apple-mail = Enporzhiañ diouzh { app-name-apple-mail }
 
+## Import from file selections
+
+file-calendar = Ezporzhiañ deiziataerioù
+
 ## Import from app profile steps
 
 from-app-outlook = Enporzhiañ diouzh { app-name-outlook }
 from-app-apple-mail = Enporzhiañ diouzh { app-name-apple-mail }
+items-pane-checkbox-calendars = Deiziataerioù
+
+## Import from calendar file steps
+
+# The column of checkboxes, to choose which items to import.
+calendar-items-column-import-a11y =
+    .aria-label = Enporzhiañ
+calendar-items-column-import = Enporzhiañ
+calendar-select-all-items = Diuzañ pep tra
+calendar-deselect-all-items = Diziuzañ pep tra
 
 ## Import dialog
 

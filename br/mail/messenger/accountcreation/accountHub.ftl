@@ -19,3 +19,8 @@ account-hub-release-notes = Notennoù handelv
 ## Email page
 
 account-hub-email-cancel-button = Dilezel
+
+## Other Account Hub strings (sadly not sorted into sections)
+
+account-hub-calendars-button = Deiziataerioù
+account-hub-no-calendars = Deiziataer ebet kavet

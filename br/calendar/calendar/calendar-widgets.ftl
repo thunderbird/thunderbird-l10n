@@ -7,6 +7,12 @@
 
 calendar-list-header = Deiziataerioù
 calendar-enable-button = Gweredekaat
+# Variables:
+#  $calendarName (String) - Calendar name as given by the user
+calendar-list-item-context-button =
+    .title = Dibarzhioù an deiziataer { $calendarName }
+calendar-add-calendar = Ouzhpennañ un deiziataer…
+    .title = Krouiñ pe koumanantiñ ouzh un deiziataer
 calendar-new-event-primary-button = Darvoud nevez
 calendar-new-task-primary-button = Trevell nevez
 
@@ -30,8 +36,17 @@ calendar-nav-button-prev-tooltip-year =
 calendar-nav-button-next-tooltip-day =
     .title = An devezh o tont
     .accesskey = x
+calendar-nav-button-next-tooltip-week =
+    .title = Ar sizhun a zeu
+    .accesskey = x
+calendar-nav-button-next-tooltip-multiweek =
+    .title = Ar sizhun a zeu
+    .accesskey = x
 calendar-nav-button-next-tooltip-month =
     .title = Ar miz a zeu
+    .accesskey = x
+calendar-nav-button-next-tooltip-year =
+    .title = Ar bloaz o tont
     .accesskey = x
 calendar-today-button-tooltip =
     .title = Mont da hiziv

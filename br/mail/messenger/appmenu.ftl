@@ -21,6 +21,12 @@ appmenu-create-event =
     .label = Darvoud
     .accesskey = D
 
+## Open
+
+appmenu-open-calendar =
+    .label = Deiziataer…
+    .accesskey = D
+
 ## Tools
 
 appmenu-tools-import =

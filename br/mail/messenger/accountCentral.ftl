@@ -6,3 +6,5 @@ account-settings = Arventennoù ar gont
 about-title = A-zivout { -brand-full-name }
 release-notes =
     .title = A-zivout { -brand-full-name }
+calendar-label = Deiziataer
+    .aria-label = Krouiñ un deiziataer nevez

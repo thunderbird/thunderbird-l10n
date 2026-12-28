@@ -3,6 +3,7 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 select-all-calendars = Diuzañ pep tra
+select-none-calendars = Na ziuzañ netra
 calendar-creation-dialog-title = Ouzhpennañ un deiziataer
 calendar-creation-initial-description = Gallout a ra ho teiziataer bezañ kadavet war hoc'h urzhiataer pe war un dafariad evit e haeziñ a-bell pe rannañ anezhañ gant ho mignoned pe genseurted.
 calendar-creation-initial-computer =

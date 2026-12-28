@@ -20,6 +20,8 @@ exchange-dialog-cancel-button = Dilezel
 ## Success view
 
 account-setup-settings-button = Arventennoù ar gont
+account-setup-looking-up-calendars = O klask deiziataerioù…
+account-setup-calendars-button = Deiziataerioù
 
 ## Calendar synchronization dialog
 

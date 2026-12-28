@@ -31,6 +31,9 @@ calendar-invitation-panel-partstat-declined = { $count } ket
 # Variables:
 # $count (Number) - The number of attendees with the "TENTATIVE" participation status.
 calendar-invitation-panel-partstat-tentative = { $count } marteze
+# Variables:
+# $count (Number) - The number of attendees with the "NEEDS-ACTION" participation status.
+calendar-invitation-panel-partstat-needs-action = { $count } o c’hortoz
 calendar-invitation-panel-prop-title-attachments = Kenstagadurioù:
 calendar-invitation-change-indicator-removed = Dilamet
 calendar-invitation-change-indicator-added = Nevez

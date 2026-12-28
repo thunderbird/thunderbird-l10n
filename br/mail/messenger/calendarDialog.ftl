@@ -6,6 +6,9 @@
 ## These strings are formatted as a list using Intl.Listformat,
 ## resulting for example in "1 attending, 2 maybe, etc.".
 
+calendar-dialog-close-button =
+    .aria-label = Serriñ
+    .title = Serriñ
 calendar-event-create-edit-dialog =
     .aria-label = Darvoud
 calendar-event-title-input-new =
@@ -16,12 +19,78 @@ calendar-event-title-input-untitled =
     .placeholder = Darvoud hep titl
 calendar-event-title-required = Rekis
 calendar-event-title-too-long = Ne c’hall ket an titl bezañ hiroc’h eget 180 arouezenn
+calendar-dialog-menu-button =
+    .aria-label = Digeriñ al lañser
+    .title = Digeriñ al lañser
+calendar-dialog-back-button =
+    .aria-label = Distreiñ
+    .title = Distreiñ
 calendar-event-create-edit-dialog-back-button = Distreiñ
+calendar-dialog-date-row-icon =
+    .alt = Deiziataer hag eur
+calendar-dialog-location-row-icon =
+    .alt = Lec’hiadur
+calendar-dialog-description-row-icon =
+    .alt = Deskrivadur
+calendar-dialog-attendees-row-icon =
+    .alt = Kouvidi
+# Variables:
+#   $count (Number): Number of guests.
+calendar-dialog-attendee-count =
+    { $count ->
+        [one] { $count } c’houviad
+        [two] { $count } gouviad
+        [few] { $count } c’houviad
+        [many] { $count } c’houviad
+       *[other] { $count } a gouvidi
+    }
+calendar-dialog-attendee-organizer = Aozer
+calendar-dialog-attendee-optional = Diret
+calendar-dialog-icon-declined =
+    .alt = Nac’het
+calendar-dialog-icon-maybe =
+    .alt = Marteze
+calendar-attendee-row-menu =
+    .aria-label = Dibarzhioù ar gouvidi
+    .title = Dibarzhioù ar gouvidi
+calendar-attendee-row-remove =
+    .aria-label = Dilemel ar c’houviad
+    .title = Dilemel ar c’houviad
+calendar-dialog-attendees-expand-icon =
+    .alt = Diskouez an holl gouvidi
+calendar-dialog-description-label = Deskrivadur
+calendar-dialog-description-expand-icon =
+    .alt = Diskouez an deskrivadur a-bezh
 calendar-dialog-menu-duplicate =
     .label = Eilañ an darvoud
 calendar-dialog-menu-delete =
     .label = Dilemel an darvoud
+calendar-dialog-menu-print =
+    .label = Moullañ
+# Variables:
+#   $additionalCategories (Number): Number of categoires not shown.
+#   $categories (String): List of all categories.
+calendar-dialog-more-categories =
+    { $additionalCategories ->
+        [one] +{ $additionalCategories } all
+        [two] +{ $additionalCategories } all
+        [few] +{ $additionalCategories } all
+        [many] +{ $additionalCategories } all
+       *[other] +{ $additionalCategories } all
+    }
+    .title = { $categories }
+calendar-dialog-save-reminder-button = Enrollañ
 calendar-dialog-reminder-event-start = 0 munutenn a-raok
+# Variables:
+#  $count (Number): Number of minutes before the event.
+calendar-dialog-reminder-minutes-before =
+    { $count ->
+        [one] { $count } vunutenn a-raok
+        [two] { $count } vunutenn a-raok
+        [few] { $count } munutenn a-raok
+        [many] { $count } munutenn a-raok
+       *[other] { $count } a vunutennoù a-raok
+    }
 # Variables:
 #  $count (Number): Number of hours before the event.
 calendar-dialog-reminder-hours-before =
@@ -42,6 +111,7 @@ calendar-dialog-reminder-days-before =
         [many] { $count } deiz a-raok
        *[other] { $count } deiz a-raok
     }
+calendar-dialog-reminder-week-before = 1 sizhunvezh a-raok
 calendar-event-add-attachment = Ouzhpennañ stagadennoù
 calendar-event-prompt-delete-title = Dilemel an darvoud
 calendar-prompt-this-event =
@@ -53,6 +123,7 @@ calendar-event-calendar-selector =
     .aria-label = Deiziataer
 calendar-event-save = Enrollañ
 calendar-event-saving = Oc’h enrollañ…
+calendar-event-save-failed = Ne c’haller ket enrollañ an darvoud-mañ. Klaskit en-dro.
 # The status element announces Save progress and errors to screen readers.
 # Keep this message empty to clear the previous status text when Save is idle.
 calendar-event-save-idle = { "" }
