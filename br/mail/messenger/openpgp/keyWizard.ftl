@@ -6,6 +6,10 @@ key-wizard-learn-more = Gouzout hiroc’h
 
 ## Generate key section
 
+openpgp-keygen-days-label =
+    .label = deiz
+openpgp-keygen-months-label =
+    .label = mizioù
 openpgp-keygen-dismiss =
     .label = Dilezel
 openpgp-keygen-import-complete =

@@ -9,8 +9,10 @@ recurrence-rule-too-complex = Munudoù an adkrogadenn dianav
 recurrence-daily-every-nth =
     { $interval ->
         [one] bemdez
-        [two] bep { $interval } deiz
-       *[other] bep { $interval } deiz
+        [two] pep eil deiz
+        [few] pep { $interval } deiz
+        [many] pep { $interval } deiz
+       *[other] pep { $interval } deiz
     }
 recurrence-every-weekday = bep deiz-pemdez
 # Variables:

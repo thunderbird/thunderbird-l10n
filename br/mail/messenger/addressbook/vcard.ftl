@@ -5,3 +5,6 @@
 vcard-displayname = Anv da skrammañ
 vcard-displayname-placeholder =
     .placeholder = { vcard-displayname }
+vcard-bday-label = Deiz-ha-bloaz
+vcard-date-day = Deiz
+vcard-date-month = Miz

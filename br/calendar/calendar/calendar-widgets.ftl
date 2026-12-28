@@ -27,6 +27,14 @@ calendar-nav-button-prev-tooltip-month =
 calendar-nav-button-prev-tooltip-year =
     .title = Bloaz kent
     .accesskey = z
+calendar-nav-button-next-tooltip-day =
+    .title = An devezh o tont
+    .accesskey = x
+calendar-nav-button-next-tooltip-month =
+    .title = Ar miz a zeu
+    .accesskey = x
+calendar-today-button-tooltip =
+    .title = Mont da hiziv
 calendar-view-toggle-day = Devezh
     .title = Tremen d'ar gwel devezh
 calendar-view-toggle-week = Sizhun
@@ -35,6 +43,11 @@ calendar-view-toggle-multiweek = Lies-sizhun
     .title = Tremen d'ar gwel lies-sizhun
 calendar-view-toggle-month = Miz
     .title = Tremen d'ar gwel miz
+
+## Menu on calendar control bar
+
+calendar-hide-weekends-option =
+    .label = Devezhioù labour nemetken
 
 ## Calendar Context Menu
 

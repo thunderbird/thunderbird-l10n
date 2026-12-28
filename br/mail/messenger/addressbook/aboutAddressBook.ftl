@@ -48,6 +48,7 @@ about-addressbook-placeholder-new-contact = Darempred nevez
 about-addressbook-new-contact-header = Darempred nevez
 about-addressbook-new-list-action-button = Roll nevez
 about-addressbook-cancel-edit-contact-button = Dilezel
+about-addressbook-entry-name-birthday = Deiz-ha-bloaz
 about-addressbook-photo-cancel = Dilezel
 about-addressbook-new-contact-key = D
 

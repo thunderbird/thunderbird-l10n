@@ -51,6 +51,8 @@ calendar-event-listing-column-title =
 
 ## Interval dropdown options
 
+calendar-event-listing-interval-past =
+    .label = Darvoudoù en amzer tremenet
 calendar-event-listing-interval-calendar-month =
     .label = Darvoudoù er miz deiziataer-mañ
 calendar-event-listing-interval-current-view =
@@ -61,6 +63,12 @@ calendar-event-listing-interval-next-14-days =
     .label = Darvoudoù er 14 devezh o tont
 calendar-event-listing-interval-next-31-days =
     .label = Darvoudoù en 31 devezh o tont
+calendar-event-listing-interval-next-6-months =
+    .label = Darvoudoù er 6 mizvezh o tont
+calendar-event-listing-interval-next-12-months =
+    .label = Darvoudoù en 12 mizvezh o tont
+calendar-event-listing-interval-future =
+    .label = An holl darvoudoù da zont
 calendar-event-listing-interval-all =
     .label = An holl darvoudoù
 calendar-event-listing-interval-selected-day =

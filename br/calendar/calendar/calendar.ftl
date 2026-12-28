@@ -27,6 +27,10 @@ ask-save-title-event = Enrollañ an darvoud
 ask-save-title-task = Enrollañ an drevell
 ask-save-message-event = N'eo ket bet enrollet an darvoud. Ha c'hoant ho peus da enrollañ anezhañ ?
 ask-save-message-task = N’eo ket bet enrollet an drevell. C’hoant ho peus da enrollañ anezhi?
+# All day checkbox label, used both for events and tasks
+calendar-item-all-day =
+    .label = An devezh a-bezh
+    .accesskey = D
 # Event Dialog Warnings
 warning-end-before-start = An devezh dibenn enanket ganeoc'h a zo a-raok an devezh deraouiñ
 warning-until-date-before-start = An devezh dibenn a zo a-raok an devezh deraouiñ
@@ -412,6 +416,8 @@ due-in-hours =
     { $count ->
         [one] { $count } eur
         [two] { $count } eur
+        [few] { $count } eur
+        [many] { $count } eur
        *[other] { $count } eur
     }
 due-in-less-than-one-hour = < 1 eur
@@ -471,9 +477,11 @@ delete-event =
 calendar-properties-every-minute =
     .label =
         { $count ->
-            [one] Bep munutenn
-            [two] Bep { $count } a vunutennoù
-           *[other] Bep { $count } a vunutennoù
+            [one] Pep munutenn
+            [two] Pep { $count } vunutenn
+            [few] Pep { $count } munutenn
+            [many] Pep { $count } munutenn
+           *[other] Pep { $count } a vunutennoù
         }
 # LOCALIZATION NOTE (extract-using)
 # Used in message header
