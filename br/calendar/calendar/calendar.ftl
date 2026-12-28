@@ -489,7 +489,9 @@ extract-using-region = Oc'h arverañ { $languageName } ({ $region })
 unit-minutes =
     { $count ->
         [one] { $count } vunutenn
-        [two] { $count } a vunutennoù
+        [two] { $count } vunutenn
+        [few] { $count } munutenn
+        [many] { $count } munutenn
        *[other] { $count } a vunutennoù
     }
 event-duration-menuitem-count-minutes =
@@ -500,6 +502,8 @@ unit-hours =
     { $count ->
         [one] { $count } eur
         [two] { $count } eur
+        [few] { $count } eur
+        [many] { $count } eur
        *[other] { $count } eur
     }
 event-duration-menuitem-count-hours =
@@ -509,7 +513,9 @@ event-duration-menuitem-count-hours =
 unit-days =
     { $count ->
         [one] { $count } devezh
-        [two] { $count } a zevezhioù
+        [two] { $count } zevezh
+        [few] { $count } devezh
+        [many] { $count } devezh
        *[other] { $count } a zevezhioù
     }
 event-duration-menuitem-count-days =
@@ -520,6 +526,8 @@ unit-weeks =
     { $count ->
         [one] { $count } sizhun
         [two] { $count } sizhun
+        [few] { $count } sizhun
+        [many] { $count } sizhun
        *[other] { $count } sizhun
     }
 event-duration-menuitem-count-weeks =
