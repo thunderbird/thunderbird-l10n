@@ -165,6 +165,7 @@ calendar-event-privacy-selector =
     .aria-label = Gizlilik
 calendar-event-privacy-public = Herkese açık
 calendar-event-privacy-datetime = Tarihi ve saati göster
+calendar-event-privacy-private = Özel
 calendar-event-prompt-edit-header = Yalnızca bu etkinlik mi yoksa etkinliğin tüm tekrarları mı düzenlensin?
 calendar-prompt-edit-confirm-button = Onayla
 calendar-event-prompt-edit-title = Etkinliği düzenle
