@@ -94,9 +94,9 @@
 <!ENTITY event.menu.edit.select.all.accesskey "a">
 <!ENTITY event.menu.view.label "Zobraziť">
 <!ENTITY event.menu.view.accesskey "Z">
-<!ENTITY event.menu.view.toolbars.label "Panely">
+<!ENTITY event.menu.view.toolbars.label "Panely s nástrojmi">
 <!ENTITY event.menu.view.toolbars.accesskey "P">
-<!ENTITY event.menu.view.toolbars.event.label "Panel udalostí">
+<!ENTITY event.menu.view.toolbars.event.label "Panel s nástrojmi udalostí">
 <!ENTITY event.menu.view.toolbars.event.accesskey "u">
 <!ENTITY event.menu.view.toolbars.customize.label "Prispôsobiť…">
 <!ENTITY event.menu.view.toolbars.customize.accesskey "P">

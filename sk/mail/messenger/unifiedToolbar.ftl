@@ -58,12 +58,12 @@ customize-cancel = Zrušiť
 customize-save = Uložiť
 customize-unsaved-changes = Neuložené zmeny pre iné karty
 customize-search-bar2 =
-    .label = Hľadať tlačidlá pre panel nástrojov
-    .placeholder = Hľadať tlačidlá pre panel nástrojov…
+    .label = Hľadať tlačidlá pre panel s nástrojmi
+    .placeholder = Hľadať tlačidlá pre panel s nástrojmi…
 customize-spaces-tabs =
     .aria-label = Miesta
 customize-main-toolbar-target =
-    .aria-label = Hlavný panel nástrojov
+    .aria-label = Hlavný panel s nástrojmi
 customize-palette-generic-title = Dostupné pre všetky karty
 customize-palette-mail-specific-title = Dostupné len pre kartu Pošta
 customize-palette-addressbook-specific-title = Dostupné len pre kartu Adresár
@@ -80,7 +80,7 @@ customize-palette-extension-specific-title = Dostupné len pre toto miesto
 customize-palette-add-to =
     .label = Pridať do { $target }
 customize-palette-add-everywhere =
-    .label = Pridať do všetkých panelov nástrojov
+    .label = Pridať do všetkých panelov s nástrojmi
 
 ## Unified toolbar customization target context menu
 
@@ -91,9 +91,9 @@ customize-target-backward =
 customize-target-remove =
     .label = Odstrániť
 customize-target-remove-everywhere =
-    .label = Odstrániť zo všetkých panelov nástrojov
+    .label = Odstrániť zo všetkých panelov s nástrojmi
 customize-target-add-everywhere =
-    .label = Pridať do všetkých panelov nástrojov
+    .label = Pridať do všetkých panelov s nástrojmi
 customize-target-start =
     .label = Presunúť na začiatok
 customize-target-end =

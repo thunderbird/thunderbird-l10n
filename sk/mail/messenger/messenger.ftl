@@ -149,7 +149,7 @@ folder-pane-header-label = Priečinky
 ## Folder Toolbar Header Popup
 
 folder-toolbar-hide-toolbar-toolbarbutton =
-    .label = Skryť panel nástrojov
+    .label = Skryť panel s nástrojmi
     .accesskey = S
 show-all-folders-label =
     .label = Všetky priečinky

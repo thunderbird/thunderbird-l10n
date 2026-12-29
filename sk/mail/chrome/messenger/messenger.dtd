@@ -507,7 +507,7 @@
 <!ENTITY appmenuNewMsgCmd.label "Nová správa">
 <!ENTITY appmenuNewContactCmd.label "Kontakt adresára…">
 <!-- AppMenu Popup -->
-<!ENTITY appmenuToolbarLayout.label "Rozloženie panela nástrojov…">
+<!ENTITY appmenuToolbarLayout.label "Rozloženie panela s nástrojmi…">
 <!-- Folder Pane -->
 <!ENTITY folderNameColumn.label "Názov">
 <!ENTITY folderUnreadColumn.label "Neprečítané">
