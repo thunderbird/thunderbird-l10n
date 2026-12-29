@@ -58,6 +58,12 @@ about-addressbook-column-label-nickname2 =
 about-addressbook-cell-nickname2 =
     .aria-label = Lesanv
     .title = { $title }
+about-addressbook-column-header-addresses2 = Chomlec’hioù
+    .title = Rummañ dre chomlec’h
+about-addressbook-column-header-title2 = Titl
+    .title = Rummañ dre titl
+about-addressbook-column-header-organization2 = Aozadur
+    .title = Rummañ dre aozadur
 # Variables:
 # $count (Number) - The number of lists to be deleted.
 # $name (String) - The name of the list to be deleted, if $count is 1.

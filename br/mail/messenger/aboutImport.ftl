@@ -26,6 +26,8 @@ items-pane-checkbox-calendars = Deiziataerioù
 
 ## Import from calendar file steps
 
+calendar-items-column-title = Titl
+    .title = Rummañ dre ditl
 # The column of checkboxes, to choose which items to import.
 calendar-items-column-import-a11y =
     .aria-label = Enporzhiañ
