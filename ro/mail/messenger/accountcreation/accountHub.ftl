@@ -128,6 +128,7 @@ account-hub-address-book-login-simple-label =
     .label = Simplu
 account-hub-address-book-search-label = Filtru de căutare
 account-hub-simple-configuration-button = Configurare simplă
+account-hub-address-book-graph-username-label = Nume de utilizator
 address-book-finding-remote-address-books = Se caută agende de contacte…
 # $url (String) - URL of CardDAV endpoint we don't support.
 address-book-carddav-known-incompatible = Se știe că { $url } este incompatibil cu { -brand-short-name }.

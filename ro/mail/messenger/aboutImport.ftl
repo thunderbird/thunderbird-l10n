@@ -66,6 +66,7 @@ profile-source = Importă din profil
 profile-source-named = Importă din profilul <strong>"{ $profileName }"</strong>
 profile-file-picker-directory = Alege un dosar de profiluri
 profile-file-picker-archive = Alege un fișier <strong>ZIP</strong>
+profile-file-picker-archive-dialog-title = Alege un fișier ZIP
 profile-file-picker-archive-description = Fișierul ZIP trebuie să fie mai mic de 2GB.
 profile-file-picker-archive-title = Alege un fișier ZIP (mai mic de 2 GB)
 items-pane-title2 = Alege ce să se importe:
