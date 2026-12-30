@@ -1238,6 +1238,9 @@ no-preview-description = Þetta þema er ekki gilt eða er ekki tiltækt í augn
 chat-variant-label =
     .value = Tilbrigði:
     .accesskey = T
+# Please keep the placeholder string short to avoid truncation.
+search-settings-input =
+    .placeholder = Leita í stillingum…
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
 #
@@ -1327,6 +1330,7 @@ qr-export-select-all-accounts = Velja allt
 qr-export-passwords-legend = Lykilorð
 qr-export-include-passwords-label = Hafa lykilorð reikningsins með í QR-kóðanum
 qr-export-web-sign-in-note = <strong>Athugið:</strong> Aðgangur sem notar vefinnskráningu (eins og Gmail eða Yahoo) krefst aftur auðkenningar á tækinu þínu.
+qr-export-private-transfer-note = <strong>Einkaflutningur:</strong> Stillingar þínar og lykilorð flytjast beint úr þessari tölvu í símann þinn. Ekkert er sent á eða geymt á netþjónum Mozilla.
 qr-export-screen-privacy-tip = <strong>Ábending:</strong> Haltu skjánum þínum földum fyrir öðrum á meðan QR-kóðinn birtist.
 qr-export-security-legend = Öryggi
 qr-export-include-passwords = Hafa með öll lykilorð reikninga
@@ -1378,6 +1382,7 @@ qr-export-summary-passwords-included = Lykilorð fylgja með
 qr-export-summary-passwords-excluded = Lykilorð ekki með
 qr-export-more-accounts = Flytja út fleiri reikninga
 qr-export-pane-header-mobile = Flytja út í { -brand-product-name } fyrir farsíma
+qr-export-description-email-accounts = Færðu tölvupóstreikningana þína úr þessari tölvu yfir í { -brand-product-name } á símanum þínum með því að nota QR-kóða.
 qr-export-get-app-google-play = <a data-l10n-name="app-link">Sækja { -brand-product-name } á Google Play</a>
 qr-export-select-accounts-title = Veldu hvaða reikninga á að flytja út:
 
@@ -1404,6 +1409,10 @@ accent-color-ink =
 accent-color-teal =
     .label = Blágrænt
 accent-color-disabled-description = Áherslulitir eru ekki studdir í ham fyrir mikil birtuskil.
+appearance-themes-from-addons-legend = Þemu úr viðbótum
+appearance-find-and-manage-themes-button =
+    .label = Finna og stjórna þemum
+    .accesskey = F
 default-message-list-legend = Skilaboðalisti
 appearance-view-style-select =
     .value = Veldu stíl skoðunar:
