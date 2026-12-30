@@ -134,7 +134,7 @@ account-hub-address-book-graph-endpointuri-label = Microsoft Graph URI
 account-hub-address-book-graph-endpointuri-error-text = Skriv inn en gyldig URI
 account-hub-address-book-graph-username-label = Brukernavn
 account-hub-address-book-graph-username-error-text = Skriv inn et brukernavn
-account-hub-address-book-graph-creation-error = Det oppsto en feil under oppretting av Microsoft Graph-kontoen.
+account-hub-address-book-graph-creation-error = Det oppstod en feil under oppretting av Microsoft Graph-kontoen.
 address-book-finding-remote-address-books = Søker etter adressebøker …
 # $url (String) - URL of CardDAV endpoint we don't support.
 address-book-carddav-known-incompatible = { $url } er kjent for å være inkompatibel med { -brand-short-name }.
