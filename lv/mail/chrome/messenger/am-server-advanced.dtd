@@ -8,7 +8,7 @@
 <!ENTITY serverDirectory.accesskey "k">
 <!ENTITY usingSubscription.label "Rādīt tikai abonētās mapes">
 <!ENTITY usingSubscription.accesskey "R">
-<!ENTITY dualUseFolders.label "Serveris atbalsta mapes, kas satur apakšmapes un vēstules">
+<!ENTITY dualUseFolders.label "Serveris atbalsta mapes, kas satur apakšmapes un ziņojumus">
 <!ENTITY dualUseFolders.accesskey "S">
 <!ENTITY maximumConnectionsNumber.label "Maksimālais kešoto servera savienojumu skaits">
 <!ENTITY maximumConnectionsNumber.accesskey "M">

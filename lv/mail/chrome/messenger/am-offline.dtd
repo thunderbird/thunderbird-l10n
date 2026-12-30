@@ -5,18 +5,18 @@
 <!ENTITY doNotDownloadPop3Movemail.label "Lai ietaupītu diska vietu, nelejuplādēt:">
 <!ENTITY doNotDownloadNntp.label "Lai ietaupītu vietu diskā, nelejupielādēt nesaistes darbam:">
 <!ENTITY doNotDownloadImap.label "Lai ietaupītu diska vietu, vēstuļu lejuplādi no servera un vietējo kopiju glabāšanu nesaistē var ierobežot pēc vecuma vai izmēra.">
-<!ENTITY allFoldersOffline2.label "Saglabāt vēstules šajā datorā visām šī konta mapēm">
+<!ENTITY allFoldersOffline2.label "Turēt šajā datorā visus šī konta ziņojumus visās mapēs">
 <!ENTITY allFoldersOffline2.accesskey "S">
 <!ENTITY allFoldersOfflineNote.label "Piezīme: šīs izmaiņas ietekmē visas šī konta mapes. Lai iestatītu atsevišķas mapes, jāizmanto poga “Paplašināti…”.">
-<!ENTITY offlineNotDownload.label "Vēstules lielākas par">
+<!ENTITY offlineNotDownload.label "Ziņojumus lielākus par">
 <!ENTITY offlineNotDownload.accesskey "L">
-<!ENTITY autosyncNotDownload.label "Nelejuplādēt vēstules lielākas par">
+<!ENTITY autosyncNotDownload.label "Nelejupielādēt ziņojumus lielākus par">
 <!ENTITY autosyncNotDownload.accesskey "N">
 <!ENTITY kb.label "KB">
 <!ENTITY daysOld.label "dienas vecas">
-<!ENTITY nntpNotDownloadRead.label "Lasīt vēstules">
+<!ENTITY nntpNotDownloadRead.label "Lasīt ziņojumus">
 <!ENTITY nntpNotDownloadRead.accesskey "L">
-<!ENTITY nntpDownloadMsg.label "Vēstules vairāk par">
+<!ENTITY nntpDownloadMsg.label "Ziņojumus vairāk par">
 <!ENTITY nntpDownloadMsg.accesskey "v">
 <!ENTITY offlineSelectNntp.label "Atlasiet ziņu grupas lietošanai nesaistē…">
 <!ENTITY offlineSelectNntp.accesskey "A">
@@ -29,7 +29,7 @@
   on a single line within the scope of useAutosync.ByAge as follows:
 
   &ageAutosyncBefore.label [textbox for autosync value] &ageAutosyncMiddle.label; [dropdown for autosync interval] &ageAutosyncAfter.label; -->
-<!ENTITY allAutosync.label "Sinhronizēt visas vēstules lokāli neatkarīgi no vecuma">
+<!ENTITY allAutosync.label "Vienādot visus ziņojumus vietēji neatkarīgi no vecuma">
 <!ENTITY allAutosync.accesskey "v">
 <!ENTITY ageAutosyncBefore.label "Sinhronizēt pašas jaunākās">
 <!ENTITY ageAutosync.accesskey "j">

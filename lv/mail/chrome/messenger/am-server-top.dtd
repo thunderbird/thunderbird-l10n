@@ -29,7 +29,7 @@
 <!ENTITY connectionSecurityType-3.label "SSL/TLS">
 <!ENTITY authMethod.label "Autentifikācijas veids:">
 <!ENTITY authMethod.accesskey "a">
-<!ENTITY leaveOnServer.label "Atstāt vēstules serverī">
+<!ENTITY leaveOnServer.label "Atstāt ziņojumus serverī">
 <!ENTITY leaveOnServer.accesskey "s">
 <!ENTITY headersOnly.label "Ielādēt tikai galvenes">
 <!ENTITY headersOnly.accesskey "g">
@@ -40,7 +40,7 @@
 <!ENTITY deleteOnServer2.accesskey "d">
 <!ENTITY downloadOnBiff.label "Automātiski lejuplādēt jaunus ziņojumus">
 <!ENTITY downloadOnBiff.accesskey "m">
-<!ENTITY deleteMessagePrefix.label "Kad dzēšat vēstuli:">
+<!ENTITY deleteMessagePrefix.label "Kad izdzēšu ziņojumu:">
 <!ENTITY modelMoveToTrash.label "Pārvietot to uz šo mapi:">
 <!ENTITY modelMoveToTrash.accesskey "P">
 <!ENTITY modelMarkDeleted.label "Vienkārši atzīmēt to kā izdzēstu">
@@ -60,7 +60,7 @@
 <!ENTITY maxMessagesStart.label "Jautāt, pirms lejuplādēt vairāk nekā">
 <!ENTITY maxMessagesStart.accesskey "J">
 <!-- LOCALIZATION NOTE (maxMessagesEnd.label) : see note for maxMessagesStart.label -->
-<!ENTITY maxMessagesEnd.label "vēstules">
+<!ENTITY maxMessagesEnd.label "ziņojumi">
 <!ENTITY alwaysAuthenticate.label "Pieslēdzoties šim serverim, vienmēr pieprasīt autentifikāciju">
 <!ENTITY alwaysAuthenticate.accesskey "P">
 <!ENTITY newsrcFilePath1.label "News.rc datne:">
