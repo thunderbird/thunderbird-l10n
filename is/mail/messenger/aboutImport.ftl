@@ -67,6 +67,7 @@ profile-source = Flytja inn úr notandasniði
 profile-source-named = Flytja inn úr notandasniðinu <strong>„{ $profileName }“</strong>
 profile-file-picker-directory = Veldu möppu notandasniðs
 profile-file-picker-archive = Veldu <strong>ZIP</strong>-skrá
+profile-file-picker-archive-dialog-title = Veldu ZIP-skrá
 profile-file-picker-archive-description = ZIP-skráin verður að vera minni en 2GB.
 profile-file-picker-archive-title = Veldu ZIP-skrá (minni en 2GB)
 items-pane-title2 = Veldu hvað á að flytja inn:
@@ -153,6 +154,15 @@ calendar-summary-description = Nýtt dagatal sem heitir "{ $targetCalendar }" ve
 progress-pane-importing2 = Flyt inn... { $progressPercent }
 # $progressPercent (string) - percent formatted progress (for example "10%")
 progress-pane-exporting2 = Flyt út... { $progressPercent }
+# $progressPercent (string) - percent formatted progress (for example "10%")
+# $minutesLeft (number) - estimated minutes left, 0 when less than a minute is left
+# $timeLeft (string) - estimated time left, formatted as a duration (for example "5 minutes" or "1 hour, 20 minutes")
+progress-pane-exporting-time-left =
+    { $minutesLeft ->
+        [0] Flyt út… { $progressPercent }, minna en mínúta eftir
+        [one] Flyt út… { $progressPercent }, um það bil { $timeLeft } eftir
+       *[other] Flyt út… { $progressPercent }, um það bil { $timeLeft } eftir
+    }
 progress-pane-finished-desc2 = Lokið.
 error-pane-title = Villa
 error-message-zip-file-too-big2 = Valin ZIP-skrá er stærri en 2GB. Afþjappaðu hana fyrst, síðan skaltu í staðinn flytja inn úr afþjöppuðu möppunni.

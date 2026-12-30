@@ -461,6 +461,7 @@ decrypt-and-copy-failures-multiple =
        *[other] Ekki var hægt að afkóða { $failures } af { $total } skilaboðum og þau voru ekki afrituð.
     }
 apply-filters-failed-open-log-button = Opna síuatvikaskrá
+save-template-error-title = Villa við að vista sniðmát
 save-template-error = Ekki var hægt að vista skilaboðin sem sniðmát.
 template-folder-missing = Mappan sem valin var fyrir sniðmát fannst ekki. Veldu aðra möppu og reyndu aftur.
 
@@ -712,6 +713,13 @@ attachment-view-attachment-count =
     { $count ->
         [one] { $count } viðhengi
        *[other] { $count } viðhengi
+    }
+# Variables:
+# $count (Number) - Number of additional attachments that will be shown.
+attachment-view-show-more =
+    { $count ->
+        [one] Sýna { $count } viðhengi í viðbót
+       *[other] Sýna { $count } viðhengi í viðbót
     }
 
 ## Remote content blocking

@@ -128,6 +128,13 @@ account-hub-address-book-login-simple-label =
     .label = Einfalt
 account-hub-address-book-search-label = Leitarsía
 account-hub-simple-configuration-button = Einföld uppsetning
+# Graph Address Book Form Labels
+account-hub-graph-form = Tengjast við Microsoft 365 tengiliðaskrá
+account-hub-address-book-graph-endpointuri-label = Microsoft Graph URI-slóð
+account-hub-address-book-graph-endpointuri-error-text = Settu inn gilda URI-slóð
+account-hub-address-book-graph-username-label = Notandanafn
+account-hub-address-book-graph-username-error-text = Settu inn notandanafn
+account-hub-address-book-graph-creation-error = Villa kom upp við að stofna Microsoft Graph reikninginn.
 address-book-finding-remote-address-books = Leita að nafnaskrám…
 # $url (String) - URL of CardDAV endpoint we don't support.
 address-book-carddav-known-incompatible = Vitað er að { $url } er ósamhæft við { -brand-short-name }.
