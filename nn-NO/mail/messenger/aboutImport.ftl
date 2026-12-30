@@ -67,6 +67,7 @@ profile-source = Importer frå profil
 profile-source-named = Importer frå profilen <strong>«{ $profileName }»</strong>
 profile-file-picker-directory = Vel ei profilmappe
 profile-file-picker-archive = Vel ei <strong>ZIP</strong>-fil
+profile-file-picker-archive-dialog-title = Vel ei ZIP-fil
 profile-file-picker-archive-description = ZIP-fila må vere mindre enn 2GB.
 profile-file-picker-archive-title = Vel ei ZIP-fil (mindre enn 2 GB)
 items-pane-title2 = Vel kva du vil importere:
@@ -104,6 +105,12 @@ addr-book-summary-description = Ei ny adressebok som heiter «{ $addressBookName
 import-from-calendar-file-desc = Vel iCalendar-fila (.ics) som du vil importere.
 calendar-items-title = Vel element som skal importerast.
 calendar-items-loading = Lastar inn element…
+# $count (Number) - The number of items in the calendar file.
+calendar-items-count =
+    { $count ->
+        [one] Fila inneheld { $count } element.
+       *[other] Fila inneheld { $count } element.
+    }
 # Column headers of the list of calendar items to import.
 calendar-items-column-title-a11y =
     .aria-label = Tittel
