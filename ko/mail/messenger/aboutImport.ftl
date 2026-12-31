@@ -24,6 +24,7 @@ button-back = 이전
 button-continue = 계속
 button-export = 내보내기
 button-finish = 완료
+button-cancel = 취소
 
 ## Import from app steps
 
@@ -145,6 +146,14 @@ calendar-summary-description = 이름이 "{ $targetCalendar }"인 새 캘린더�
 progress-pane-importing2 = 가져오는 중… { $progressPercent }
 # $progressPercent (string) - percent formatted progress (for example "10%")
 progress-pane-exporting2 = 내보내기 중… { $progressPercent }
+# $progressPercent (string) - percent formatted progress (for example "10%")
+# $minutesLeft (number) - estimated minutes left, 0 when less than a minute is left
+# $timeLeft (string) - estimated time left, formatted as a duration (for example "5 minutes" or "1 hour, 20 minutes")
+progress-pane-exporting-time-left =
+    { $minutesLeft ->
+        [0] 내보내는 중… { $progressPercent }, 1분 미만 남음
+       *[other] 내보내는 중… { $progressPercent }, 약 { $timeLeft } 남음
+    }
 progress-pane-finished-desc2 = 완료되었습니다.
 error-pane-title = 오류
 error-message-zip-file-too-big2 = 선택한 ZIP 파일이 2GB보다 큽니다. 대신 먼저 압축을 푼 다음에 압축을 푼 폴더에서는 가져오세요.

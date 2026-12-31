@@ -128,6 +128,13 @@ account-hub-address-book-login-simple-label =
     .label = 단순
 account-hub-address-book-search-label = 검색 필터
 account-hub-simple-configuration-button = 단순 설정
+# Graph Address Book Form Labels
+account-hub-graph-form = Microsoft 365 주소록에 연결
+account-hub-address-book-graph-endpointuri-label = Microsoft Graph URI
+account-hub-address-book-graph-endpointuri-error-text = 올바른 URI를 입력하세요
+account-hub-address-book-graph-username-label = 사용자 이름
+account-hub-address-book-graph-username-error-text = 사용자 이름을 입력하세요
+account-hub-address-book-graph-creation-error = Microsoft Graph 계정을 만드는 중 오류가 발생했습니다.
 address-book-finding-remote-address-books = 주소록 검색 중…
 # $url (String) - URL of CardDAV endpoint we don't support.
 address-book-carddav-known-incompatible = { $url }은 { -brand-short-name }와 호환되지 않는 것으로 알려져 있습니다.
@@ -322,6 +329,10 @@ address-book-add-ldap-icon =
     .alt = 원격 LDAP 주소록에 연결
 address-book-add-ldap = 새 LDAP  주소록
 address-book-add-ldap-description = 원격 LDAP 주소록에 연결
+address-book-add-graph-icon =
+    .alt = Microsoft Graph 주소록 추가
+address-book-add-graph-button = Microsoft Graph 주소록 추가
+address-book-add-graph-description = Microsoft Graph 주소록에 연결
 # $addressBooks (Number) - The number of address books that can be synced from existing accounts.
 account-hub-address-book-sync-books-data = 주소록 { $addressBooks }개 사용 가능
 address-book-sync-existing-description = 기존 계정을 검색하는 중…

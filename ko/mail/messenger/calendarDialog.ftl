@@ -17,6 +17,7 @@ calendar-event-title-input-new =
 calendar-event-title-input-untitled =
     .aria-label = 이벤트 제목
     .placeholder = 제목 없는 이벤트
+calendar-event-title-required = 필수
 calendar-event-title-too-long = 제목은 180자를 넘지 않아야 합니다
 calendar-dialog-menu-button =
     .aria-label = 메뉴 열기
@@ -100,6 +101,7 @@ calendar-dialog-join-meeting-row-icon =
 calendar-dialog-attachments-row-icon =
     .alt = 첨부 파일
 calendar-dialog-attachments-label = 첨부 파일
+calendar-event-add-attachment = 첨부파일 추가
 calendar-dialog-attachment-link-icon =
     .alt = 링크된 첨부 파일
 calendar-dialog-attachments-expand-icon =
@@ -129,8 +131,32 @@ calendar-event-save-idle = { "" }
 calendar-event-availability-default = 기본
 calendar-event-availability-busy = 일정 있음
 calendar-event-availability-free = 일정 없음
+calendar-event-privacy-datetime = 날짜와 시간 표시
 calendar-prompt-edit-confirm-button = 확인
 calendar-event-prompt-edit-title = 이벤트 편집
+
+## Category controls in the event create/edit dialog.
+
+calendar-event-categories = 분류
+calendar-event-add-category = 분류 추가
+calendar-event-category-name =
+    .aria-label = 새로운 분류 추가
+    .placeholder = 새로운 분류 추가
+calendar-event-category-choices =
+    .aria-label = 사용 가능한 분류
+calendar-event-selected-categories =
+    .aria-label = 선택한 분류
+calendar-event-remaining-categories =
+    .aria-label = 남은 분류
+# Variables:
+#   $category (String): The name of the category to remove.
+calendar-event-remove-category =
+    .aria-label = { $category } 카테고리 제거
+    .title = { $category } 카테고리 제거
+# Variables:
+#   $count (Number): The number of categories not shown in the summary.
+calendar-event-more-categories = +{ $count }개 더
+    .aria-label = +분류 { $count }개 더보기
 
 ## Video row in the event create/edit dialog.
 
@@ -153,6 +179,12 @@ calendar-description-bold =
 calendar-description-italic =
     .aria-label = 기울임
     .title = 기울임
+calendar-description-bulleted-list =
+    .aria-label = 기호 목록
+    .title = 기호 목록
+calendar-description-numbered-list =
+    .aria-label = 번호 목록
+    .title = 번호 목록
 calendar-description-indent =
     .aria-label = 들여쓰기
     .title = 들여쓰기
