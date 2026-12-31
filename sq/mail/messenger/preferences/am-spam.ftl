@@ -43,6 +43,7 @@ global-spam-preferences-button =
 manage-spam-title = Administroni mesazhe të padëshiruar
 manage-spam-header =
     .value = Administroni mesazhe të padëshiruar
+training-description-learns = Kur është e aktivizuar, { -brand-short-name }-i nxë nga mesazhet që u vini shenjë si të padëshiruar ose jo të padëshiruar. Sa më tepër e stërvitni, aq më i mirë bëhet { -brand-short-name }-i në pikasje mesazhesh të padëshiruar.
 spam-auto-detection-checkbox =
     .label = Aktivizo për këtë llogari pikasje të automatizuar mesazhesh të padëshiruar
     .accesskey = i
