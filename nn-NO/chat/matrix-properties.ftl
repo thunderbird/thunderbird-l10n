@@ -267,6 +267,7 @@ message-verification-request2 = { $user } ønskjer å stadfeste { $userReceiving
 #    $reason is the reason given why the verification was cancelled.
 message-verification-cancel2 = { $user } avbraut verifiseringa med årsaka: { $reason }
 message-verification-done = Stadfesting fullført.
+message-decryption-error2 = Klarte ikkje å dekryptere innhaldet i denne meldinga. Krypteringsnøklar vil automatisk bli førespurde på nytt.
 message-decryption-error = Klarte ikkje å dekryptere innhaldet i denne meldinga. For å be om krypteringsnøklar frå dei andre einingane dine, høgreklikk på denne meldinga.
 message-decrypting = Dekrypterer...
 message-redacted = Meldinga vart redigert.
