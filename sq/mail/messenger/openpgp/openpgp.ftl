@@ -361,6 +361,7 @@ openpgp-passphrase-instruction-primary-password = Ndryshe, mbrojeni këtë kyç 
 openpgp-passphrase-instruction-user-passphrase = Që të ndryshohet mbrojtja e tij, zhbllokojeni këtë kyç.
 openpgp-passphrase-unlock = Shkyçe
 openpgp-passphrase-unlocked = Kyçi u shkyç me sukses.
+openpgp-passphrase-unlock-failed = Kyçi, ose pjesë të ulëta të tij, s’u shkyçën dot.
 openpgp-remove-protection = Hiq mbrojtje me frazëkalim
 openpgp-use-primary-password = Hiq frazëkalimin dhe mbroje me Fjalëkalim Parësor
 openpgp-passphrase-new = Frazëkalim i ri
@@ -787,6 +788,9 @@ unverified-reply = Pjesa e mesazhit me shmangie kryeradhe  (përgjigje) ka gjasa
 key-in-message-body = U gjet një kyç te lënda e mesazhit. Klikoni mbi “Importo Kyç” që të importohet kyçi
 sig-mismatch = Gabim - Mospërputhje nënshkrimesh
 invalid-email = Gabim - adresë(a) email e pavlefshme
+# Variables:
+#   $name (String) - File name of the attachment.
+attachment-pgp-key-import = Bashkëngjitja ‘{ $name }’ duket se është një kartelë kyçi OpenPGP. Doni të importohen kyçet që përmban?
 # Variables:
 # $name (String) - File name of the attachment.
 attachment-pgp-key =

@@ -14,6 +14,10 @@ virtual-folder-sources-chosen =
        *[other] { $count } dosje të zgjedhura
     }
 virtual-folder-no-search-folders-selected = Duhet të zgjidhni të paktën një dosje ku të kërkohet për dosje kërkimesh të ruajtur.
+# Variables:
+#   $attribute (String) - The search attribute name from the incomplete rule.
+#   $operator (String) - The search operator from the incomplete rule.
+virtual-folder-missing-value-rule = Jepni një vlerë për termin e kërkimit “{ $attribute } { $operator }”, para ruajtjes së këtij kërkimi.
 virtual-folder-properties-title = Dosje e Re Kërkimi të Ruajtur
 # Variables:
 #   $folderName (String): The name of the saved search folder.

@@ -10,6 +10,7 @@ send-alert-followup-to-sender = Autori i këtij mesazhi ka kërkuar që përgjig
 send-unable-to-save-template = S’arrihet të ruhet mesazhi juaj si gjedhe.
 send-unable-to-save-draft = S’arrihet të ruhet mesazhi juaj si skicë.
 send-error-failed = Dërgimi i mesazhit dështoi.
+send-error-configured-folder-missing = S’u gjet dot dosja e përzgjedhur për mesazhe të dërguar. Zgjidhni një dosje tjetër dhe riprovoni.
 send-unable-to-send-later = Na ndjeni, s’qemë në gjendje ta ruajmë mesazhin tuaj që të dërgohet më vonë.
 # Variables:
 # $hostname - outgoing server hostname

@@ -255,6 +255,8 @@ menu-move-copy-recent-destinations =
 menu-move-copy-favorites =
     .label = Më të pëlqyerit
     .accesskey = p
+menu-move-copy-no-recent =
+    .label = (Pa vendmbërritje së fundi)
 menu-move-copy-no-favorites =
     .label = (S’ka të parpëlqyer)
 

@@ -158,6 +158,7 @@ filter-running-message =
     Do donit të vazhdohet me zbatim filtrash?
 filter-stop-button = Ndale
 filter-continue-button = Vazhdo
+filter-run-failed-open-log-button = Hap Regjistër Filtrash
 
 ## Filter Editor
 
@@ -198,6 +199,10 @@ filter-editor-invalid-search-title = Terma të Pavlefshëm Kërkimi
 #   $attribute (String) - The search attribute name from the invalid rule.
 #   $operator (String) - The search operator from the bad rule.
 filter-editor-invalid-search-rule = Ky filtër nuk mund të ruhet, sepse termi i kërkimit "{ $attribute } { $operator }" është i pavlefshëm në kontekstin e tanishëm.
+# Variables:
+#   $attribute (String) - The search attribute name from the incomplete rule.
+#   $operator (String) - The search operator from the incomplete rule.
+filter-editor-missing-value-rule = Ky filtër s’mund të ruhet, ngaqë s’u dha vlerë për termin e kërkimit “{ $attribute } { $operator }”.
 filter-editor-action-order-explanation = Kur një mesazh ka përputhje me këtë filtër, veprimet do të kryhen sipas kësaj radhe:
 filter-editor-action-order-title = Rendi real i veprimeve
 # Variables:
