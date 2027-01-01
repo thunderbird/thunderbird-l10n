@@ -3,6 +3,9 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 account-prefs-show-address-row-description = Që të shfaqet përherë rreshti i adresës, kur fillohet një mesazh i ri, lëreni të zbrazët fushën e adresës.
+account-prefs-sent-message-copies-description = Zgjidhni ku të ruhen kopje të mesazheve të dërguara dhe ujdisni rregulla të automatizuara për Cc/Bcc
+account-prefs-sent-message-copies-graph-info = Shënim: Microsoft Graph mesazhet e dërguar i ruan automatikisht te dosja Objekte të Dërguar caktuar te shërbyesi.
+account-prefs-automatic-cc-bcc-description = Shënim: Vënia shenjë këtyre kutizave shton automatikisht rreshta Cc/Bcc, kur hartohen mesazhe të rinj.
 account-prefs-sent-folder-on =
     .label = Dosje të dërguarish në:
     .accesskey = u
