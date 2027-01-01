@@ -653,6 +653,11 @@ dark-mode-message-body-legend = Mënyrë e errët për lëndë mesazhesh
 dark-mode-show-messages-checkbox =
     .label = Shfaqi mesazhet nën mënyrën e errët
     .accesskey = d
+dark-mode-show-messages-description = E shfaq çdo mesazh në sfond të errët, edhe kur dërguesi përdori ngjyra të çelëta.
+dark-mode-toggle-button-checkbox =
+    .label = Shtoni te mesazhet një buton ndërrimi i çelët/i errët
+    .accesskey = m
+dark-mode-toggle-button-description = Shton te kryet e mesazhit një buton që e kalon një mesazh në të errët, ose në të çelët. Rregullimi më sipër thotë të njëjtën gjë.
 conversation-view-checkbox-label =
     .label = Aktivizo pamjen bisedë
     .accesskey = A
@@ -1055,6 +1060,7 @@ email-e2ee-turn-off =
     .label = Çaktivizo automatikisht fshehtëzimin, kur marrësit ndryshojnë dhe fshehtëzimi s’është më i mundshëm
 email-e2ee-turn-off-notify =
     .label = Shfaqë një njoftim, kurdo që fshehtëzimi është çaktivizuar automatikisht
+email-e2ee-automatism-note2 = Shënim: Mundeni të aktivizoni, ose çaktivizoni, fshehtëzimin dorazi, teksa shkruani një mesazh. Përgjigja te një mesazh i fshehtëzuar, aktivizon përherë fshehtëzimin.
 email-e2ee-automatism-note = Shënim: Mundeni edhe ta aktivizoni, ose çaktivizoni dorazi fshehtëzimin, teksa shkruani një mesazh. Përgjigja për një mesazh të fshehtëzuar aktivizon përherë fshehtëzimin.
 email-e2ee-automatism-pre =
     { -brand-short-name } mund të ndihmojë duke aktivizuar ose çaktivizuar fshehtëzimin, teksa hartohet një emaill.
@@ -1098,6 +1104,7 @@ preferences-doh-expand-section =
 preferences-doh-setting-automatic =
     .label = Mbrojtje e automatizuar (E këshilluar)
     .accesskey = k
+preferences-doh-automatic-desc = { -brand-short-name }-i fshehtëzon automatikisht kërkime adresash, kur është e mundshme. Kthehet te kërkime standarde rrjeti, nëse ka një problem lidhjeje, ose nëse kjo është e domosdoshme nga një rrjet VPN/i administruar.
 preferences-doh-setting-default =
     .label = Mbrojtje Parazgjedhje
     .accesskey = P
@@ -1110,6 +1117,7 @@ preferences-doh-default-detailed-desc-5 = Çaktivizoje, kur një rrjet i kërkon
 preferences-doh-setting-enabled =
     .label = Mbrojtje e Shtuar
     .accesskey = u
+preferences-doh-increased-desc = Përdor përherë shërbimin e zgjedhur. Përdor lidhje standarde, vetëm nëse dështon shërbimi i siguruar.
 preferences-doh-enabled-desc = Ju keni kontroll kur të përdoret DNS dhe zgjidhet furnizuesi juaj
 preferences-doh-enabled-detailed-desc-1 = Përdorni furnizuesin që përzgjodhët
 preferences-doh-enabled-detailed-desc-2 = Përdoreni ftilluesin tuaj parazgjedhje të DNS-ve vetën nëse ka ndonjë problem me DNS të siguruar
@@ -1141,6 +1149,7 @@ preferences-doh-url-custom =
     .label = Vetjak
     .accesskey = V
 preferences-doh-secure-header = DNS e Siguruar (DNS përmes HTTPS-je)
+preferences-doh-secure-description = DNS e Siguruar i fshehtëzon kërkesa gjetjeje që { -brand-short-name }-i dërgon për të gjetur sajte, duke e mbajtur veprimtarinë tuaj të shfletimit private përballë çfarëdo mbikëqyrjeje rrjeti.
 
 ## Keyservers
 

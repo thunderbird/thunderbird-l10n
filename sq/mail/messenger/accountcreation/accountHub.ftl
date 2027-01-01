@@ -361,7 +361,14 @@ account-hub-exchange-type-account-type = Lloj llogarie
 account-hub-card-graph-title = Microsoft Graph
 account-hub-card-graph-description = Microsoft Graph është një metodë moderne lidhjeje për Microsoft 365.
 account-hub-card-ews-title = Shërbime Web Exchange
+account-hub-card-ews-tag = I dikurshëm
+account-hub-card-ews-description = Exchange Web Services (EWS) lidhet te Microsoft Exchange që të njëkohësojë email-et tuaj.
+# This is shown after the type description, so "it" is referring to the type (either Microsoft Graph or Exchange Web Services).
+account-hub-card-recommended-description = Rekomandohet, ngaqë përkon me URL-në e Shërbimit tuaj.
 account-hub-exchange-type-username = Emër përdoruesi
+account-hub-exchange-type-username-hint = Zakonisht, adresa juaj email, ose Active Directory UPN.
 account-hub-exchange-type-authentication = Metodë Mirëfilltësimi
+# Checkbox that can be unchecked to use a custom OAuth config.
+account-hub-exchange-type-default-oauth = Përdor rregullime mirëfilltësimi nga Microsoft 365 Copilot
 account-hub-exchange-type-oauth-app = ID Aplikacioni
 account-hub-exchange-type-title = Zgjidhni një lloj llogarie
