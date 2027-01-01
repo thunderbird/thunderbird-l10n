@@ -78,6 +78,10 @@ no-proxy-label =
 no-proxy-example = Shembull: .mozilla.org, .net.nz, 192.168.1.0/24
 # Do not translate "localhost", "127.0.0.1/8" and "::1". (You can translate "and".)
 connection-proxy-local-network-desc = Lidhje në rrjet vendor (bie fjala, localhost) s’përdorin kurrë ndërmjetës.
+proxy-auto-login-saved-password =
+    .label = Bëj hyrjen automatikisht, nëse është ruajtur një fjalëkalim
+    .tooltiptext = Kjo mundësi bën heshtas mirëfilltësimin tuaj te ndërmjetësit, kur keni ruajtur kredenciale për ta. Nëse mirëfilltësimi dështon, do t’ju vihet në dukje.
+    .accesskey = i
 proxy-socks-remote-dns =
     .label = Kaloji kërkesat për përkatësi (DNS) përmes ndërmjetësi SOCKS v5
     .accesskey = l
