@@ -1249,6 +1249,9 @@ no-preview-description = Kjo temë s’është e vlefshme ose hëpërhë jo gati
 chat-variant-label =
     .value = Variant:
     .accesskey = V
+# Please keep the placeholder string short to avoid truncation.
+search-settings-input =
+    .placeholder = Kërkoni te rregullime…
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
 #
@@ -1338,6 +1341,8 @@ qr-export-select-all-accounts = Përzgjidhi krejt
 qr-export-passwords-legend = Fjalëkalime
 qr-export-include-passwords-label = Përfshi te kodi QR fjalëkalime llogarish
 qr-export-web-sign-in-note = <strong>Shënim:</strong> Llogaritë që përdorin hyrje që nga web-i (fjala vjen, Gmail, ose Yahoo), lypin sërish mirëfilltësim në pajisjen tuaj.
+qr-export-private-transfer-note = <strong>Shpërngulje private:</strong> Rregullimet dhe fjalëkalimet tuaja lëvizin drejtpërdrejt nga ky kompjuter te telefoni juaj. Asgjë s’dërgohet, apo depozitohet, në shërbyes të Mozilla-s.
+qr-export-screen-privacy-tip = <strong>Ndihmëz:</strong> Mbajeni të fshehur nga të tjerët ekranin tuaj, teksa është shfaqur kodi QR.
 qr-export-security-legend = Siguri
 qr-export-include-passwords = Përfshi krejt fjalëkalimet e llogarive
 qr-export-oauth-warning = Disa nga llogaritë tuaja përdorin një metodë mirëfilltësimi që mund të lypë rimirëfilltësim në pajisjen tuaj celulare. Gjatë këtij procesi mund t’ju duhet të rijepni fjalëkalimin tuaj.
@@ -1387,14 +1392,18 @@ qr-export-summary-accounts =
 qr-export-summary-passwords-included = Me përfshirje fjalëkalimesh
 qr-export-summary-passwords-excluded = Pa përfshirë fjalëkalime
 qr-export-more-accounts = Eksportoni më tepër llogari
+qr-export-pane-header-mobile = Eksportoji te { -brand-product-name }-i për celular
 qr-export-description-email-accounts = Shpërngulni llogaritë tuaja email nga ky kompjuter te { -brand-product-name }- në telefonin tuaj, duke përdorur një kod QR.
 qr-export-get-app-google-play = <a data-l10n-name="app-link">Merreni { -brand-product-name }-in në Google Play</a>
 qr-export-select-accounts-title = Përzgjidhni llogari të eksportohen:
+qr-export-missing-accounts-support = Mungon një llogari? Llogaritë që s’mbulohen në { -brand-product-name }-in për Android, s’mund të përzgjidhen. <a data-l10n-name="account-support-link">Mësoni cilët lloje llogarish mbulohen</a>
 
 ## Appearance Tab
 
 appearance-category-header = Dukje
 accent-color-legend = Ngjyrë Theksimi
+accent-color-selection-label =
+    .value = Përzgjidhni ngjyrë për butonin parësor dhe theksimet
 accent-color-label =
     .value = Përcakton ngjyrën e përdorur për butona parësorë dhe elementë të theksuar:
 accent-color-os =
@@ -1417,10 +1426,15 @@ appearance-find-and-manage-themes-button =
     .label = Gjeni dhe administroni tema
     .accesskey = G
 default-message-list-legend = Listë Mesazhesh
+appearance-view-style-select =
+    .value = Përzgjidhni stil parjeje:
 appearance-view-style =
     .value = Stil Parjeje:
 appearance-radio-table =
     .label = Parje si tabelë
+appearance-radio-card-view =
+    .label = Pamje si kartë
+card-view-options-legend = Mundësi parjesh si kartë
 appearance-radio-cards =
     .label = Parje si skeda
 cards-view-legend = Mundësi Parjeje Si Skeda
@@ -1432,6 +1446,7 @@ appearance-card-style-3 =
 appearance-card-style-2 =
     .label = 2 rreshta
 default-message-list-sorting-legend = Renditje dhe Paraqitje Në Rrjedha
+default-message-list-new-folders-description = Përzgjidhni mundësi renditjeje dhe shfaqje në rrjedhë parazgjedhje për dosje të reja
 default-message-list-description = Përcaktoni për dosje të krijuara rishtazi mundësitë për renditje parazgjedhje dhe vënie parazgjedhje në rrjedha.
 default-flag-label =
     .value = Rrjedha Parazgjedhje:
@@ -1484,6 +1499,7 @@ default-sort-newest-bottom =
     .label = Mesazhet më të rinj në fund
 default-sort-new-messages-top =
     .label = Mesazhet më të rinj në krye
+apply-view-settings-label = Aplikoji këto rregullime pamjeje mbi:
 apply-view-settings-to-all-folders-button =
     .label = Krejt dosjet dhe nëndosjet
     .accesskey = K
