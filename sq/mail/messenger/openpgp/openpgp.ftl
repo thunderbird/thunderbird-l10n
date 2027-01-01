@@ -50,6 +50,19 @@ account-settings-sign-unencrypted =
     .accesskey = p
 account-settings-sign-unencrypted-description = Provon për marrësit se mesazhi erdhi nga ju dhe s’qe prekur rrugës. Mesazhet e fshehtëzuar, si parazgjedhje, nënshkruhen.
 account-settings-advanced-encryption = Rregullime të thelluara fshehtëzimi
+account-settings-attach-public-key-when-signing =
+    .label = Bashkëngjite kyçin publik për këtë identitet, kur nënshkruhen mesazhe në mënyrë dixhitale
+    .accesskey = p
+account-settings-encrypt-message-subject =
+    .label = Fshehtëzo rresht subjekti mesazhi
+    .accesskey = F
+account-settings-encrypt-draft-messages =
+    .label = Fshehtëzo mesazhe skicë
+    .accesskey = c
+# Do not translate "Autocrypt", it's the name of a standard.
+account-settings-include-public-key-autocrypt =
+    .label = Përfshije kyçin publik të kësaj llogarie në krye mesazhesh (për përputhje me Autocrypt-in)
+    .accesskey = i
 account-settings-preferred-encryption-type = Teknologji e parapëlqyer fshehtëzimi
 e2e-signing-description = Një nënshkrim dixhital u lejon marrësve të verifikojnë se mesazhi qe dërguar nga ju dhe se lënda e tij s’është ndryshuar. Si parazgjedhje, mesazhet e fshehtëzuar janë përherë të nënshkruar.
 e2e-sign-message =
@@ -224,6 +237,13 @@ openpgp-key-man-change-expiry =
 openpgp-key-man-refresh-online =
     .label = Rifreskoje Në Internet
     .accesskey = R
+# Do not translate: PQC
+openpgp-key-man-add-pqc =
+    .label = Prodho Nënkyç Fshehtëzimi PQC
+    .accesskey = o
+# Do not translate: PQC
+openpgp-pqc-confirm-generate = Të prodhohet një nënkyç fshehtëzimi duke përdorur fshehtografi post-kuantum (PQC)? Prodhimi mund të dojë disa minuta.
+openpgp-pqc-generate-failed = Nënkyçi i fshehtëzimit PQC s’u prodhua dot.
 openpgp-key-man-ignored-ids =
     .label = Adresa email
 openpgp-key-man-del-key =

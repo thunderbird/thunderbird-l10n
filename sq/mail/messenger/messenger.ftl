@@ -255,6 +255,8 @@ menu-move-copy-recent-destinations =
 menu-move-copy-favorites =
     .label = Më të pëlqyerit
     .accesskey = p
+menu-move-copy-no-favorites =
+    .label = (S’ka të parpëlqyer)
 
 ## AppMenu
 
@@ -262,6 +264,8 @@ appmenu-save-as-file =
     .label = Kartelë…
 appmenu-settings =
     .label = Rregullime
+appmenu-accounts =
+    .label = Llogari
 appmenu-addons-and-themes =
     .label = Shtesa dhe Tema
 
@@ -442,6 +446,11 @@ decrypt-and-copy-failures-multiple =
         [one] { $failures } nga { $total } mesazhe s’u shfshehtëzuan dot dhe s’u kopjua.
        *[other] { $failures } nga { $total } mesazhe s’u shfshehtëzuan dot dhe s’u kopjuan.
     }
+# Shown once at the end of a filter run the user started from the message
+# list, when at least one filter or action failed.
+apply-filters-failed = Ekzekutimi i filtrit s’u plotësua me sukses. Për hollësi, kontrolloni regjistrin e filtrave.
+apply-filters-failed-open-log-button = Hap Regjistër Filtrash
+archive-message-error-title = Gabim gjatë arkivimit të mesazhit
 archive-message-error = Mesazhet e përzgjedhur s’u arkivuan dot.
 archive-folder-missing = S’u gjet dot dosja arkiv për këtë identitet. Përzgjidhni një dosje tjetër dhe riprovoni.
 save-template-error-title = Ruaje gabimin e gjedhes
