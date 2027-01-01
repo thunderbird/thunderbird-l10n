@@ -40,12 +40,17 @@ policy-DisableForgetButton = Pengoni përdorimin e butoni Harroje.
 policy-DisableFormHistory = Mos mba mend historik kërkimesh dhe plotësimi formularësh.
 policy-DisableMacOSUserPolicies = Shpërfill rregulla nga parapëlqimet e përdoruesit dhe nga profile formësimi fushëveprimi përdoruesi në macOS.
 policy-DisableMasterPasswordCreation = Nëse caktohet <em>true</em>, s’mund të krijohet një fjalëkalim i përgjithshëm.
+policy-DisableMessageForwardingFilters = Parandalo përcjellje të automatizuar mesazhesh nga filtra mesazhesh
+policy-DisablePasswordReveal2 = Mos lejo që të shfaqen fjalëkalimet në kredenciale të ruajtur hyrjesh, ose në fusha fjalëkalimesh.
 policy-DisablePasswordReveal = Mos lejo të shfaqen fjalëkalime te kredenciale hyrjesh të ruajtura.
 policy-DisableProfileImport = Çaktivizoni te menuja urdhrin për Importim të dhënash nga një tjetër shfletues.
+policy-DisableExperimentalFeatures = Çaktivizo veçori eksperimentale në Thunderbird.
+policy-DisableQRExport = Çaktivizo prodhim të kodit QR për eksportim rregullimesh dhe kredenciale llogarish.
 policy-DisableSafeMode = Çaktivizoni veçorinë e rinisjes nën Mënyrën e Parrezik. Shënim: tasti Shift për hyrje nën Mënyrën e Parrezik mund të çaktivizohet vetëm në Windows, duke përdorur Rregulla Grupi.
 policy-DisableSecurityBypass = Pengojini përdoruesit të anashkalojë disa sinjalizime sigurie.
 policy-DisableSystemAddonUpdate = Pengojeni { -brand-short-name }-in të instalojë dhe përditësojë shtesa sistemi.
 policy-DisableTelemetry = Çaktivizoni Telemetry-në.
+policy-DisableUpdateSettings = Parandalo ndryshim nga përdoruesi të rregullimeve për përditësim aplikacioni.
 policy-DisplayMenuBar = Shfaqni Shtyllë Menush, si parazgjedhje.
 policy-DNSOverHTTPS = Formësoni DNS përmes HTTPS-je.
 policy-DontCheckDefaultClient = Çaktivizoni kontrollin për klient parazgjedhje gjatë nisjes.
@@ -54,6 +59,9 @@ policy-DownloadDirectory = Caktoni dhe kyçni drejtorinë e shkarkimeve.
 policy-EnableTrackingProtection = Aktivizoni ose çaktivizoni Bllokim Lënde dhe kyçeni, në daçi.
 # “lock” means that the user won’t be able to change this setting
 policy-EncryptedMediaExtensions = Aktivizoni ose çaktivizoni Zgjerime Mediash të Fshehtëzuara dhe kyçeni, në daçi.
+policy-ExtensionInstallAllowlist = ID zgjerimesh që janë të përjashtuar nga bllokimi i krejt zgjerimeve me “*” te listë bllokimesh instalimi zgjerimesh.
+policy-ExtensionInstallBlocklist = ID-ra zgjerimesh që s’mund të instalohen. Përdorni “*” që të bllokohen krejt zgjerimet.
+policy-ExtensionInstallForcelist = ID-ra zgjerimesh që janë instaluar automatikisht dhe s’mund të çaktivizohen apo hiqen.
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.

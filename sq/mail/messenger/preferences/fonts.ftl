@@ -9,12 +9,19 @@ fonts-label-default =
     .label = Parazgjedhje ({ $name })
 fonts-label-default-unnamed =
     .label = Parazgjedhje
+fonts-character-set-legend =
+    .value = Lloj shkronjash
+    .accesskey = L
+font-main-style-label =
+    .value = Stil shkronjash kryesore:
+    .accesskey = i
 fonts-language-legend =
     .value = Shkronja për:
     .accesskey = S
 fonts-proportional-label =
     .value = Proportional:
     .accesskey = P
+text-font-options-dialog-title = Mundësi teksti shkronjash
 
 ## Languages
 
@@ -93,6 +100,9 @@ font-size-monospace-label =
 font-serif-label =
     .value = Serif:
     .accesskey = S
+sans-serif-font-label =
+    .value = Shkronja Sans-serif:
+    .accesskey = n
 font-sans-serif-label =
     .value = Sans-serif:
     .accesskey = n
@@ -114,6 +124,13 @@ use-document-fonts-checkbox =
 use-fixed-width-plain-checkbox =
     .label = Për mesazhe teksti të thjeshtë përdor shkronja me gjerësi të fiksuar
     .accesskey = x
+message-font-permissions-legend = Leje mbi shkronja mesazhesh
+allow-incoming-fonts-checkbox =
+    .label = Lejo mesazhe ardhës të përdorin llojet e tyre të shkronjave
+    .accesskey = e
+display-fixed-width-plain-checkbox =
+    .label = Shfaq mesazhe si tekst i thjeshtë, me një lloj shkronjash me gjerësi të fiksuar
+    .accesskey = u
 
 ## Language settings
 
