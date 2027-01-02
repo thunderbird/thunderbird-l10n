@@ -68,6 +68,32 @@ calendar-dialog-more-categories =
     .title = { $categories }
 calendar-dialog-delete-reminder-button =
     .alt = Eliminar recordatorio
+calendar-dialog-reminder-select =
+    .aria-label = Seleccione la duración del nuevo recordatorio
+calendar-dialog-save-reminder-button = Guardar
+calendar-dialog-reminder-event-start = 0 minutos antes
+# Variables:
+#  $count (Number): Number of minutes before the event.
+calendar-dialog-reminder-minutes-before =
+    { $count ->
+        [one] { $count } minuto antes
+       *[other] { $count } minutos antes
+    }
+# Variables:
+#  $count (Number): Number of hours before the event.
+calendar-dialog-reminder-hours-before =
+    { $count ->
+        [one] { $count } hora antes
+       *[other] { $count } horas antes
+    }
+# Variables:
+#  $count (Number): Number of days before the event.
+calendar-dialog-reminder-days-before =
+    { $count ->
+        [one] { $count } día antes
+       *[other] { $count } días antes
+    }
+calendar-dialog-reminder-week-before = 1 semana antes
 # Variables:
 #   $count (Number): Number of reminders.
 calendar-dialog-reminder-count =
@@ -87,6 +113,7 @@ calendar-dialog-join-meeting-row-icon =
 calendar-dialog-attachments-row-icon =
     .alt = Adjuntos
 calendar-dialog-attachments-label = Adjuntos
+calendar-event-add-attachment = Añadir adjuntos
 calendar-dialog-attachment-link-icon =
     .alt = Adjunto vinculado
 calendar-dialog-attachments-expand-icon =
@@ -98,6 +125,8 @@ calendar-dialog-attachments-summary-label =
         [one] { $count } adjunto
        *[other] { $count } adjuntos
     }
+calendar-event-prompt-delete-title = Eliminar evento
+calendar-event-prompt-delete-header = ¿Quiere eliminar definitivamente el/los siguiente(s) evento(s)?
 
 ## These strings are formatted as a list using Intl.Listformat,
 ## resulting for example in "1 attending, 2 maybe, etc.".
