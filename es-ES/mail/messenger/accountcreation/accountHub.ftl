@@ -99,6 +99,8 @@ account-hub-ssl-noencryption-option =
 account-hub-auth-no-authentication-option =
     .label = Sin autentificación
 account-hub-auth-label = Método de autentificación
+account-hub-select-option =
+    .label = Seleccione una opción
 account-hub-username-label = Nombre de usuario
 account-hub-username-warning-icon = El nombre de usuario es obligatorio
 account-hub-address-book-username-error-text = Introduzca un nombre de usuario
@@ -126,6 +128,13 @@ account-hub-address-book-login-simple-label =
     .label = Simple
 account-hub-address-book-search-label = Filtro de búsqueda
 account-hub-simple-configuration-button = Configuración simple
+# Graph Address Book Form Labels
+account-hub-graph-form = Conectarse a una libreta de direcciones Microsoft 365
+account-hub-address-book-graph-endpointuri-label = URI de Microsoft Graph
+account-hub-address-book-graph-endpointuri-error-text = Introduzca una URL válida
+account-hub-address-book-graph-username-label = Nombre de usuario
+account-hub-address-book-graph-username-error-text = Introduzca un nombre de usuario
+account-hub-address-book-graph-creation-error = Se ha producido un error al crear la cuenta de Microsoft Graph.
 address-book-finding-remote-address-books = Buscando libretas de direcciones…
 # $url (String) - URL of CardDAV endpoint we don't support.
 address-book-carddav-known-incompatible = Se sabe que { $url } es incompatible con { -brand-short-name }.
@@ -232,6 +241,8 @@ account-hub-oauth-unsupported-title = Se requiere configuración adicional
 # Note: 'Advanced configuration' is the text of the link/button at the bottom of the form (e.g., account-hub-exchange-type-advanced-config)
 # 'Account Settings' is the text of the menu option/tab name accessible outside Account Hub
 account-hub-oauth-unsupported-description = { -brand-short-name } no puede configurar automáticamente OAuth2 para este nombre de equipo. Seleccione Configuración avanzada para crear la cuenta y, a continuación, complete la configuración desde Configuración de la cuenta. <a data-l10n-name="oauth-support-link">Obtenga ayuda con la configuración de OAuth2.</a>
+account-hub-username-help-text = Normalmente, su dirección de correo electrónico completa
+account-hub-port-help-text = Si se deja en blanco, { -brand-short-name } intentará detectar el puerto.
 account-hub-notification-show-more = Mostrar más
 account-hub-notification-show-less = Mostrar menos
 account-hub-email-setup-header = Añada su dirección de correo electrónico
@@ -322,6 +333,10 @@ address-book-add-ldap-icon =
     .alt = Conectarse a una libreta de direcciones LDAP remota
 address-book-add-ldap = Nueva libreta de direcciones LDAP
 address-book-add-ldap-description = Conectarse a una libreta de direcciones LDAP remota
+address-book-add-graph-icon =
+    .alt = Añadir una libreta de direcciones Microsoft Graph
+address-book-add-graph-button = Añadir libreta de direcciones Microsoft Graph
+address-book-add-graph-description = Conectarse a una libreta de direcciones Microsoft Graph
 # $addressBooks (Number) - The number of address books that can be synced from existing accounts.
 account-hub-address-book-sync-books-data =
     { $addressBooks ->
