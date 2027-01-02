@@ -267,6 +267,7 @@ message-verification-request2 = { $user } quiere verificar a { $userReceiving }.
 #    $reason is the reason given why the verification was cancelled.
 message-verification-cancel2 = { $user } canceló la verificación por la razón: { $reason }
 message-verification-done = Verificación completada.
+message-decryption-error2 = No se ha podido descifrar el contenido de este mensaje. Se volverán a solicitar automáticamente las claves de cifrado.
 message-decryption-error = No se pudo descifrar el contenido de este mensaje. Para solicitar claves de cifrado de sus otros dispositivos, haga clic en este mensaje con el botón derecho.
 message-decrypting = Descifrando...
 message-redacted = El mensaje fue redactado.

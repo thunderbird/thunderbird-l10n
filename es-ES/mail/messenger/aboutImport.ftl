@@ -24,6 +24,7 @@ button-back = Atrás
 button-continue = Continuar
 button-export = Exportar
 button-finish = Terminar
+button-cancel = Cancelar
 
 ## Import from app steps
 
@@ -66,6 +67,7 @@ profile-source = Importar desde perfil
 profile-source-named = Importar desde el perfil <strong>"{ $profileName }"</strong>
 profile-file-picker-directory = Seleccionar una carpeta de perfil
 profile-file-picker-archive = Seleccionar un archivo <strong>ZIP</strong>
+profile-file-picker-archive-dialog-title = Seleccionar un archivo ZIP
 profile-file-picker-archive-description = El tamaño del archivo ZIP debe ser menor de 2 GiB.
 profile-file-picker-archive-title = Seleccionar un archivo ZIP (menor de 2 GiB)
 items-pane-title2 = Seleccionar qué importar:
@@ -103,6 +105,22 @@ addr-book-summary-description = Se creará una nueva libreta de direcciones llam
 import-from-calendar-file-desc = Seleccione el archivo iCalendar (.ics) que quiere importar.
 calendar-items-title = Seleccionar los elementos que se van a importar:
 calendar-items-loading = Cargando elementos...
+# $count (Number) - The number of items in the calendar file.
+calendar-items-count =
+    { $count ->
+        [one] El archivo contiene { $count } elemento.
+       *[other] El archivo contiene { $count } elementos.
+    }
+# Column headers of the list of calendar items to import.
+calendar-items-column-title-a11y =
+    .aria-label = Título
+calendar-items-column-title = Título
+    .title = Ordenar por título
+# The start date and time of each item.
+calendar-items-column-start-a11y =
+    .aria-label = Inicio
+calendar-items-column-start = Inicio
+    .title = Ordenar por inicio
 calendar-items-filter-input2 =
     .label = Filtrar elementos
     .placeholder = Filtrar elementos…
