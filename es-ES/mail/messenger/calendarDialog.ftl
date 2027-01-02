@@ -127,6 +127,20 @@ calendar-dialog-attachments-summary-label =
     }
 calendar-event-prompt-delete-title = Eliminar evento
 calendar-event-prompt-delete-header = ¿Quiere eliminar definitivamente el/los siguiente(s) evento(s)?
+calendar-single-event-prompt-delete-header = ¿Quiere eliminar este evento de forma definitiva?
+calendar-prompt-this-event =
+    .label = Este evento
+calendar-prompt-all-events =
+    .label = Todos los eventos
+calendar-prompt-delete-button = Eliminar
+calendar-dialog-edit-button = Editar
+calendar-event-create-edit-save-button = Guardar
+calendar-event-calendar-selector =
+    .aria-label = Calendario
+calendar-event-save = Guardar
+calendar-event-saving = Guardando…
+calendar-event-save-failed = No se ha podido guardar el evento. Inténtelo de nuevo.
+calendar-event-calendar-unavailable = Este calendario no acepta nuevos eventos. Seleccione otro calendario e inténtelo de nuevo.
 
 ## These strings are formatted as a list using Intl.Listformat,
 ## resulting for example in "1 attending, 2 maybe, etc.".
