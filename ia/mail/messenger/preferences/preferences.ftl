@@ -651,6 +651,15 @@ conversation-view-settings-link = Configurar modalitate conversation in le funct
 conversation-view-callout-description = Regruppar messages correlate in un conversation.
 conversation-view-beta-badge = Beta
 conversation-view-try-beta-link = Essaya lo in Functionalitates beta
+dark-mode-message-body-legend = Modalitate obscur pro le corpore del message corpore
+dark-mode-show-messages-checkbox =
+    .label = Monstrar messages in modalitate obscur
+    .accesskey = o
+dark-mode-show-messages-description = Monstra cata message sur un fundo obscur, mesmo quando le expeditor usava colores clar.
+dark-mode-toggle-button-checkbox =
+    .label = Adder un button commutator clar e obscur a messages
+    .accesskey = m
+dark-mode-toggle-button-description = Adde un button al testa del message que commuta un message inter clar e obscur. Le configuration supra remane le mesme.
 conversation-view-checkbox-label =
     .label = Activar vista de conversation
     .accesskey = c
@@ -1242,6 +1251,9 @@ no-preview-description = Iste thema non es valide o es actualmente indisponibile
 chat-variant-label =
     .value = Variante:
     .accesskey = V
+# Please keep the placeholder string short to avoid truncation.
+search-settings-input =
+    .placeholder = Cercar in le preferentias…
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
 #
@@ -1411,6 +1423,10 @@ accent-color-ink =
 accent-color-teal =
     .label = Folia de té
 accent-color-disabled-description = Le colores accentual non es supportate in Modalitate alte contrasto.
+appearance-themes-from-addons-legend = Themas de additivos
+appearance-find-and-manage-themes-button =
+    .label = Trovar e gerer themas
+    .accesskey = T
 default-message-list-legend = Lista de messages
 appearance-view-style-select =
     .value = Seliger stilo de vista:

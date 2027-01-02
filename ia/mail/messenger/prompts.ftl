@@ -6,4 +6,5 @@
 ## Confirmation dialog when reloading content that was the result of a form
 ## submission.
 
+confirm-repost-message = Pro monstrar iste contento, { -brand-short-name } debe inviar informationes que repetera alcun action (tal como un recerca o confirmation de ordine) que era exequite ante.
 confirm-repost-resend-button = Reinviar

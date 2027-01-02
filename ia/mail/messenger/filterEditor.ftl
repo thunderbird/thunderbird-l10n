@@ -103,6 +103,10 @@ filter-invalid-custom-header = Un de tu filtros usa un titulo personalisate que 
 # $errorName (String) - The name of the error, such as NS_ERROR_FILE_ACCESS_DENIED.
 filter-folder-update-failed = Alcun filtros associate con “{ $folder }” sur { $server } non poteva esser actualisate o salvate ({ $errorName }). Verifica tu filtros del messages.
 # Variables:
+# $folder (String) - The path of the folder within its account, before it was moved to the trash.
+# $server (String) - The name of the account containing the folder.
+filter-folder-moved-to-trash = Filtros associate con “{ $folder }” sur { $server } ha essite disactivate perque le plica era movite al corbe a papiro.
+# Variables:
 #   $count - the number items
 filter-count-items =
     { $count ->
