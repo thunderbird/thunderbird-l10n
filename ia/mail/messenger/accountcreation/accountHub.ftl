@@ -336,6 +336,7 @@ address-book-add-ldap-description = Connecter se a un libro de adresses LDAP rem
 address-book-add-graph-icon =
     .alt = Adder un libro de adresses Microsoft Graph
 address-book-add-graph-button = Adder un libro de adresses Microsoft Graph
+address-book-add-graph-description = Connecter se a un libro de adresses Microsoft Graph
 # $addressBooks (Number) - The number of address books that can be synced from existing accounts.
 account-hub-address-book-sync-books-data =
     { $addressBooks ->

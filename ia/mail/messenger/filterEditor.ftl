@@ -98,6 +98,11 @@ filter-continue-execution = Le application del filtro { $filterName } falleva. D
 filter-list-backup-message = Tu filtros non functiona perque le file msgFilterRules.dat, que contine tu filtros, non pote esser legite. Un nove file msgFilterRules.dat sera create e un copia de reserva del vetere file, appellate rulesbackup.dat, sera create in le mesme plica.
 filter-invalid-custom-header = Un de tu filtros usa un titulo personalisate que contine un character non valide, tal como ‘:’, non-imprimibile, non-ascii o ascii a octo-bit. Redige le file msgFilterRules.dat, que contine tu filtros, pro eliminar le characteres invalide ex tu titulos personalisate.
 # Variables:
+# $folder (String) - The path of the moved folder within its account.
+# $server (String) - The name of the account containing the moved folder.
+# $errorName (String) - The name of the error, such as NS_ERROR_FILE_ACCESS_DENIED.
+filter-folder-update-failed = Alcun filtros associate con “{ $folder }” sur { $server } non poteva esser actualisate o salvate ({ $errorName }). Verifica tu filtros del messages.
+# Variables:
 #   $count - the number items
 filter-count-items =
     { $count ->
