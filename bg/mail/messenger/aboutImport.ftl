@@ -24,6 +24,7 @@ button-back = Назад
 button-continue = Продължаване
 button-export = Изнасяне
 button-finish = Завършване
+button-cancel = Отказ
 
 ## Import from app steps
 
@@ -66,6 +67,7 @@ profile-source = Внасяне от профил
 profile-source-named = Внасяне от следния профил -  <strong>"{ $profileName }"</strong>
 profile-file-picker-directory = Избор на папка за профила
 profile-file-picker-archive = Избор на <strong>ZIP</strong> файл
+profile-file-picker-archive-dialog-title = Избор на ZIP файл
 profile-file-picker-archive-description = ZIP файлът трябва да е по-малък от 2 GB.
 profile-file-picker-archive-title = Избор на ZIP файл (по-малък от 2 GB)
 items-pane-title2 = Избор на елементи за внасяне:
@@ -103,6 +105,12 @@ addr-book-summary-description = Ще бъде създадена нова адр
 import-from-calendar-file-desc = Изберете файла iCalendar (.ics), който искате да внесете.
 calendar-items-title = Изберете елементите за внасяне:
 calendar-items-loading = Зареждане на елементи…
+# $count (Number) - The number of items in the calendar file.
+calendar-items-count =
+    { $count ->
+        [one] Този файл съдържа { $count } елемент.
+       *[other] Този файл съдържа { $count } елемента.
+    }
 # Column headers of the list of calendar items to import.
 calendar-items-column-title-a11y =
     .aria-label = Заглавие
@@ -166,6 +174,7 @@ csv-target-field = Поле за адресника
 ## Export tab
 
 export-profile-title = Изнасяне на профили, съобщения, адресни книги и настройки в ZIP файл.
+export-profile-folder-backup-description = Като алтернатива, създайте резервно копие, като копирате папката на профила.
 export-profile-description = Ако текущият ви профил е по-голям от 2 GB, ви предлагаме да го архивирате сами.
 export-open-profile-folder = Отваряне на папката на профила
 export-file-picker2 = Изнасяне в zip файл

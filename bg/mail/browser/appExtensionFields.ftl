@@ -12,3 +12,8 @@ extension-thunderbird-compact-light-name = Светла
 extension-thunderbird-compact-light-description = Тема със светла цветова схема.
 extension-thunderbird-compact-dark-name = Тъмна
 extension-thunderbird-compact-dark-description = Тема с тъмна цветова схема.
+
+## Do not translate following strings.
+
+extension-default-theme-description2 = { extension-default-theme-description }
+extension-default-theme-name2 = { extension-default-theme-name-auto }

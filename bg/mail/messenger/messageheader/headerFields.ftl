@@ -97,6 +97,7 @@ message-header-address-in-address-book-button =
     .title = Промяна на контакт
 message-header-field-show-more = Повече
     .title = Показване на повече получатели
+message-ids-field-show-more = Показване на повече
 message-ids-field-show-all = Показване на всички
 
 ## Dark Message Mode
